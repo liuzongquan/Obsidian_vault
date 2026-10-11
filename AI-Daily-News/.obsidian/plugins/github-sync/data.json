@@ -1,0 +1,9 @@
+{
+  "remoteURL": "https://github.com/liuzongquan/Obsidian_vault.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": false,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
