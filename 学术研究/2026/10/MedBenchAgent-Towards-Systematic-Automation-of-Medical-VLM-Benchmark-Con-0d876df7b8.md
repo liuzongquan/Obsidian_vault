@@ -1,0 +1,20 @@
+---
+title: "MedBenchAgent: Towards Systematic Automation of Medical VLM Benchmark Construction"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 80
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.11312"
+tags: ["MedBenchAgent", "医学VLM", "基准构建"]
+---
+
+# MedBenchAgent: Towards Systematic Automation of Medical VLM Benchmark Construction
+
+提出MedBenchAgent多智能体框架，自动推导医学VLM基准规范，任务空间F1达90.9%。
+
+[阅读原文](https://arxiv.org/abs/2610.11312)
+
+## 内容
+
+arXiv:2610.11312v1 Announce Type: new
+Abstract: Large-scale construction of medical vision-language model (VLM) benchmarks is increasingly feasible with richly annotated imaging datasets and large language models (LLMs), yet existing automation largely focuses on generating evaluation items within predefined benchmark specifications. We study the broader problem of automatically deriving the specification itself: what to evaluate, which annotations support each task, and how to translate this evidence into reliable evaluation items. We formulate benchmark construction as constrained compilation, in which the benchmark specification is progressively derived from evaluation requirements, heterogeneous annotations, and medical knowledge. Based on this formulation, we introduce MedBenchAgent, a multi-agent framework with a Benchmark Intermediate Representation (BIR) that encodes task definitions, evidence mappings, evaluation protocols, and item specifications across construction stages. MedBenchAgent separates planning, which derives and verifies the specification, from instantiation, which constructs and audits items under the locked specification. MedBenchAgent achieves a Task-Space F1 of 90.9%, outperforming direct task induction (79.2-80.0%) and prior-guided induction (85.1%); 994 of 1,000 sampled items from correctly identified tasks pass human audit. We further demonstrate portability to a specialized medical domain and evaluate twelve VLMs, revealing task- and setting-specific variation obscured by aggregate scores. These results establish constrained compilation as a scalable and auditable framework for medical VLM benchmark construction beyond question generation.

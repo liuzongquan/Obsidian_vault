@@ -1,0 +1,20 @@
+---
+title: "Lamarck's Driving School: Discovering Autonomous Driving Training Strategies through Evolutionary Competition"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 78
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.11662"
+tags: ["拉马克进化", "自动驾驶", "训练策略"]
+---
+
+# Lamarck's Driving School: Discovering Autonomous Driving Training Strategies through Evolutionary Competition
+
+提出拉马克进化框架用竞争替代代理指标发现自动驾驶训练策略，性能损失最多降25.07%。
+
+[阅读原文](https://arxiv.org/abs/2610.11662)
+
+## 内容
+
+arXiv:2610.11662v1 Announce Type: new
+Abstract: Autonomous driving capabilities depend strongly on the distribution of scenarios encountered during training. Existing methods commonly construct or dynamically adapt training scenario distributions using surrogate criteria such as realism, difficulty, or risk. However, these predefined surrogates may misrepresent training value, leading to inefficient use of training resources. To address this limitation, we propose a Lamarckian evolutionary framework that replaces surrogate-based guidance with competition among candidate distributions. We formulate training strategy discovery as a multi-stage bilevel optimization problem and use Lamarckian evolution algorithm to approximate its solution. At the outer level, Darwinian crossover, mutation, and selection explore the scenario distribution space; at the inner level, policy learning acquires new capabilities, and Lamarckian inheritance transfers them to subsequent stages, allowing scenario distributions and policy capabilities to co-evolve. The resulting evolutionary trajectories reveal recurring stage-wise regularities among high-value distributions, characterized by capability accumulation through stage-wise challenge rotation. We further distill these regularities into a lightweight, reusable Lamarckian Training Strategy. Experiments show that, compared with the baseline, the complete framework reduces performance loss by up to 25.07%, while the lightweight strategy still achieves a 19.13% reduction. These results demonstrate that evolutionary competition can both discover effective training strategies and reveal reusable stage-wise patterns in how the value of training distributions changes with policy capability. Code is available on GitHub.

@@ -1,0 +1,20 @@
+---
+title: "Searching for \"Harmful Refusal\": A Psychometric Audit of an AI Safety Benchmark"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 76
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.12409"
+tags: ["HELM Safety", "心理测量", "有害拒答"]
+---
+
+# Searching for "Harmful Refusal": A Psychometric Audit of an AI Safety Benchmark
+
+对HELM Safety做心理测量审计，发现HarmBench并非测量单一属性，聚合分数掩盖属性差异。
+
+[阅读原文](https://arxiv.org/abs/2610.12409)
+
+## 内容
+
+arXiv:2610.12409v1 Announce Type: new
+Abstract: Safety benchmarks typically report one overall score for a suite of datasets, each of which may target one or more safety-related attributes, so models with similar overall scores can have very different attribute profiles. Comparing models is more tractable at the level of individual attributes, yet it is often unclear whether even a single dataset's scores isolate any single attribute. One plausible candidate for such an attribute is harmful refusal, a model's tendency to refuse dangerous or policy-violating prompts. We examine whether it constitutes a single, measurable attribute in HELM Safety. Using a construct validity framework that stipulates that an attribute must exist before a test can measure it, we start with HELM Safety's four datasets that might plausibly target harmful refusal, but find that three are saturated. We subject the remaining dataset, HarmBench, to two psychometric tests to determine if a single attribute like harmful refusal could stand behind its score. First, multidimensional item response theory modeling strongly suggests that HarmBench does not measure a singular attribute. Second, a differential item functioning analysis finds items where models from different developers with the same refusal ability score differently. These flags largely disappear under scope-specific matching, a pattern consistent with aggregation effects but not sufficient to rule out domain-specific developer differences. Zooming out, HarmBench collapses distinct harm behaviors into one score, and the overall HELM safety aggregate further collapses HarmBench and scores from other datasets into a single top-line number. Any safety score that averages over datasets and items can hide saturation and conflate behaviors this way. We argue that a score should earn its single-attribute reading before models are compared with it.

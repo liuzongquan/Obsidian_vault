@@ -1,0 +1,20 @@
+---
+title: "Learning How to Search for Plans with Exponentially Less Space"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 82
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.10954"
+tags: ["规划搜索", "索引式策略", "IPC 2023"]
+---
+
+# Learning How to Search for Plans with Exponentially Less Space
+
+提出索引式搜索控制策略并用LM反例引导学习，在IPC 2023学习赛道解出1890题中的1709题。
+
+[阅读原文](https://arxiv.org/abs/2610.10954)
+
+## 内容
+
+arXiv:2610.10954v1 Announce Type: new
+Abstract: Heuristic search for a plan can store exponentially many states, even when its heuristic is almost perfect. We instead learn search control, one specification per domain, written as an indexical policy: a generalized policy with registers that hold objects and modes that sequence its rules. We add the choose rule, which loads an object into a register and marks a backtracking point, where one candidate suffices; every other rule must work for all of its outcomes and needs no search. Our main result is that structural termination, which rules out infinite executions, also bounds every execution by a polynomial in the number of objects. A depth-first procedure then finds a plan in polynomial space, however large the state space, with no list of visited states. The cost is time, exponential only in the choice depth, the number of real choices along an execution. Any class that such a policy solves therefore lies in NP, and in P at constant choice depth. We learn these policies with a language model in a counterexample-guided loop that certifies termination, verifies the training tasks, and keeps the choice depth small. With the learned policies, the procedure solves 1,709 of 1,890 test tasks of the IPC 2023 Learning Track and the Autoscale Agile suite, more than LAMA, BFWS, and Levitron, and most of them within one second and 100 MiB.

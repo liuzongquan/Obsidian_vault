@@ -1,0 +1,20 @@
+---
+title: "Learning to Attack and Defend: Adaptive Red Teaming of Language Models via GRPO"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 80
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2606.09701"
+tags: ["GRPO", "红队攻击", "GDPO"]
+---
+
+# Learning to Attack and Defend: Adaptive Red Teaming of Language Models via GRPO
+
+用GRPO与多奖励通道GDPO交替共训攻击者与防御者，得到高可迁移攻击并在保持通用能力下提升安全性。
+
+[阅读原文](https://arxiv.org/abs/2606.09701)
+
+## 内容
+
+arXiv:2606.09701v2 Announce Type: replace-cross
+Abstract: Language model safety must continually adapt to evolving attacks. Recent works have demonstrated that reinforcement learning can be used to train stronger attacker and defender models in tandem by applying PPO-style self-play and DPO-style online preference optimization. In this work, we explore the efficacy of GRPO in this setting. Co-training can be challenging because it requires jointly optimizing multiple properties of both the attacker and defender. We therefore shape model outputs using multiple LLM judge-based reward channels and compute advantages with GDPO, which prevents any single channel from dominating. Our method uses a curriculum that progresses from attacker-only single-turn and multi-turn training to co-training, where attacker and defender models are updated in alternation. We show that this method produces highly effective and transferable attacks, and that co-trained defenders reach competitive safety while preserving general utility. Through a controlled ablation, we further identify which components of our training pipeline most affect the resulting balance between safety and utility. Finally, we find that GRPO tends to collapse attacker diversity over training and discuss possible ways to address this limitation.

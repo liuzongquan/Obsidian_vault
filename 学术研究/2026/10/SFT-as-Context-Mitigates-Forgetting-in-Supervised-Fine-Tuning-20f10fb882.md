@@ -1,0 +1,20 @@
+---
+title: "SFT-as-Context Mitigates Forgetting in Supervised Fine-Tuning"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 82
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.11132"
+tags: ["SFT-as-Context", "灾难性遗忘", "免训练"]
+---
+
+# SFT-as-Context Mitigates Forgetting in Supervised Fine-Tuning
+
+提出免训练方法SFT-as-Context，让父模型以SFT模型回答为上下文，19对模型上兼顾专精与通用能力。
+
+[阅读原文](https://arxiv.org/abs/2610.11132)
+
+## 内容
+
+arXiv:2610.11132v1 Announce Type: cross
+Abstract: Supervised fine-tuning (SFT) equips large language models (LLMs) with specialized capabilities, but often comes at the cost of forgetting the general capabilities of their parent models (i.e., the pretrained models before fine-tuning). This trade-off is especially limiting for queries that require both specialized and general capabilities. We introduce SFT-as-context, a training-free method in which the parent model uses the SFT model's response as context to answer the query. This allows the parent model to acquire fine-tuned capabilities from the SFT response through in-context learning while preserving its own general capabilities. Across 19 parent-SFT model pairs and 11 benchmarks, SFT-as-context remains close to the SFT models on fine-tuned capabilities, with gaps of only 2.2 and 2.1 percentage points on AIME 2024 and LiveCodeBench and 2.0 macro MAE on NutriBench-English, while staying within 2.2 percentage points of the parent models on general capabilities on average. Remarkably, it can solve queries requiring both fine-tuned and general capabilities, even when neither the parent nor SFT model succeeds alone. This approach also extends beyond parent-SFT pairs: responses from a small open-source SFT model can improve a strong closed-source LLM, outperforming either model alone. Furthermore, we use a Bayesian framework to derive theoretical guarantees that bound the error of SFT-as-context relative to the SFT model on fine-tuned capabilities and to the parent model on general capabilities. In addition, we visualize the attention weights and find that the parent model attends more to useful SFT responses and less to irrelevant ones, suggesting that selective attention helps the parent model use the SFT response through in-context learning.

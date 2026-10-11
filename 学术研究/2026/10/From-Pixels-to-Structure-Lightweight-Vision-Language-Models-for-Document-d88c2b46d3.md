@@ -1,0 +1,20 @@
+---
+title: "From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 83
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.11818"
+tags: ["轻量VLM", "文档OCR", "结构化JSON"]
+---
+
+# From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction
+
+比较八种≤7B开源轻量VLM在文化遗产文档OCR转结构化JSON，评估CER、ANLS与mAP-F1。
+
+[阅读原文](https://arxiv.org/abs/2610.11818)
+
+## 内容
+
+arXiv:2610.11818v1 Announce Type: cross
+Abstract: While massive, closed-source Vision-Language Models (VLMs) set strong benchmarks for document understanding, their dependence on commercial APIs limits adoption in institutional archives due to data autonomy concerns, recurring costs, and the environmental footprint of hyperscale computing. This is especially acute in heritage digitization, where documents include historical handwriting, domain-specific terminology (e.g., jewelry, prehistory, architecture), and non-standard layouts requiring high-dimensional structured extraction. We present a comparative study of eight open-source lightweight VLMs (up to 7B parameters) for Optical Character Recognition (OCR)-to-structure across three university heritage collections. Given a document image, models must extract text and generate schema-compliant JSON, enabling automatic validation and downstream use. We evaluate models under a constraint-aware protocol across zero-shot, few-shot, and fine-tuning settings, measuring extraction fidelity and structured-output quality using Character Error Rate (CER), Approximate Normalized Levenshtein Similarity (ANLS\*), and mean Average Precision F1 (mAP-F1). Against a fine-tuning baseline, we further test the independent impact of (i) hyperparameter optimization, (ii) classical image preprocessing (illumination flattening, denoising, and CLAHE), and (iii) multi-stage training. Finally, we analyze the trade-off between dataset-specific fine-tuning and a single multi-dataset checkpoint, where joint training enables one model to operate across collections but can shift performance between datasets. Overall, we show that carefully adapted VLMs with up to 7B parameters can provide a sustainable, private, high-performing alternative to manual transcription or commercial black-box systems, and we offer actionable guidance for heritage institutions seeking institution-controlled OCR-to-JSON extraction.

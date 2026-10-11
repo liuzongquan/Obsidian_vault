@@ -1,0 +1,20 @@
+---
+title: "Bi-temporal Image-driven Acute Stroke Evolution Analysis"
+source: "arXiv Papers(cs.AI)"
+category: "学术研究"
+score: 76
+published: "2026-10-10T12:00:00+08:00"
+link: "https://arxiv.org/abs/2602.07535"
+tags: ["急性卒中", "CTP-DWI", "组织表型"]
+---
+
+# Bi-temporal Image-driven Acute Stroke Evolution Analysis
+
+提出双时间点组织表型框架，联系入院CTP与随访DWI结果，并在ISLES'24队列验证。
+
+[阅读原文](https://arxiv.org/abs/2602.07535)
+
+## 内容
+
+arXiv:2602.07535v2 Announce Type: replace-cross
+Abstract: Acute ischemic stroke requires rapid treatment decisions that are strongly guided by emergency imaging. Admission computed tomography perfusion (CTP) is commonly used to estimate the ischemic core, representing irreversibly damaged tissue, and the penumbra, representing hypoperfused but potentially salvageable tissue. Follow-up diffusion-weighted MRI (DWI) is then used to define the final infarct. Existing imaging approaches primarily focus on core--penumbra segmentation or final-infarct prediction, but provide limited insight into how heterogeneous penumbral tissue evolves after treatment. We propose a bi-temporal tissue phenotyping framework that links admission CTP signatures with follow-up DWI-defined tissue outcome using six outcome-aware region-of-interest classes. Admission tissue signatures are characterized using statistical, radiomic, and deep-learning features extracted from mJ-Net and nnU-Net representations. On an internal cohort (SUH), salvaged and infarcted penumbra showed consistent feature-space separation ($\tilde{\Delta}{\cos}=0.146$, $p<0.05$), while core tissue showed minimal separation by subsequent fate. The largest separation was observed between initially non-hypoperfused tissue that later infarcted and healthy contralateral tissue ($\tilde{\Delta}{\cos}=0.460$, $p<0.05$). Cross-dataset evaluation on the publicly available ISLES'24 dataset showed similar trends, supporting the consistency of the observed feature-space patterns. These findings suggest that admission CTP contains outcome-associated tissue information beyond conventional core-penumbra delineation. The code is available at https://github.com/yokko123/bi-temporal-ctp-dwi-code.
