@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bddd1e3f298b8bc3",
+        "id": "5fe22b42a0206968",
         "type": "tabs",
         "children": [
           {
-            "id": "e993cbd12ff14cc7",
+            "id": "d0c5b58c7bf45e51",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -163,7 +163,8 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -181,6 +182,8 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "e993cbd12ff14cc7",
-  "lastOpenFiles": []
+  "active": "f4559a1ea24ea139",
+  "lastOpenFiles": [
+    "2026-10-11.md"
+  ]
 }
