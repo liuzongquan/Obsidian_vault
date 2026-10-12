@@ -2,15 +2,15 @@
 title: "Supercharge your development with the Google Developer Knowledge API ecosystem"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 75
+score: 78
 published: ""
 link: "https://developers.googleblog.com/supercharge-your-development-with-the-google-developer-knowledge-api-ecosystem/"
-tags: ["MCP Server", "Developer Knowledge API", "文档检索"]
+tags: ["MCP Server", "Developer Knowledge API"]
 ---
 
 # Supercharge your development with the Google Developer Knowledge API ecosystem
 
-Google发布Developer Knowledge API与MCP Server公开预览，供AI助手检索权威文档。
+Google公开预览Developer Knowledge API与MCP Server，让AI助手检索Firebase、Cloud、Android官方文档。
 
 [阅读原文](https://developers.googleblog.com/supercharge-your-development-with-the-google-developer-knowledge-api-ecosystem/)
 

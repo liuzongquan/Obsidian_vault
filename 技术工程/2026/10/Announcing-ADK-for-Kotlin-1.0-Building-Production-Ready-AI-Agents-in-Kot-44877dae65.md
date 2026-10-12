@@ -5,12 +5,12 @@ category: "技术工程"
 score: 80
 published: ""
 link: "https://developers.googleblog.com/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/"
-tags: ["ADK Kotlin", "KMP", "多智能体"]
+tags: ["ADK Kotlin", "KMP", "多Agent"]
 ---
 
 # Announcing ADK for Kotlin 1.0: Building Production-Ready AI Agents in Kotlin, Android, and Beyond
 
-Google发布Agent Development Kit for Kotlin 1.0，与Python、Java核心功能对齐。
+Google发布Kotlin版Agent Development Kit 1.0，基于KMP与KSP实现类型安全多Agent开发与Android端侧集成。
 
 [阅读原文](https://developers.googleblog.com/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/)
 

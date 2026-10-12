@@ -2,7 +2,7 @@
 title: "Introducing Support for Local AI Models in the Antigravity SDK"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 80
 published: ""
 link: "https://developers.googleblog.com/introducing-support-for-local-ai-models-in-the-antigravity-sdk/"
 tags: ["Antigravity SDK", "Gemma 4", "本地模型"]
@@ -10,7 +10,7 @@ tags: ["Antigravity SDK", "Gemma 4", "本地模型"]
 
 # Introducing Support for Local AI Models in the Antigravity SDK
 
-Google Antigravity SDK支持本地运行Gemma 4等模型，并兼容Ollama、vLLM。
+Antigravity SDK新增本地模型支持，可通过LiteRT运行Gemma 4 26B并兼容Ollama、vLLM等推理服务。
 
 [阅读原文](https://developers.googleblog.com/introducing-support-for-local-ai-models-in-the-antigravity-sdk/)
 

@@ -2,15 +2,15 @@
 title: "Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 81
+score: 82
 published: ""
 link: "https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus/"
-tags: ["Olmo 3 7B", "MaxText", "57.4% MFU"]
+tags: ["Olmo 3 7B", "MaxText", "TPU训练"]
 ---
 
 # Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs
 
-MaxText在TPU上从零复现Olmo 3 7B预训练，MFU达57.4%并对齐全部评测。
+MaxText团队在Cloud TPU上用JAX复现Ai2 Olmo 3 7B训练，MFU达57.4%并借此发现静默数据加载记忆化bug。
 
 [阅读原文](https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus/)
 

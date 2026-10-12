@@ -2,15 +2,15 @@
 title: "The Outer Loop, Insights First: An Ambient Quality Agent That Diagnoses Your Production Agent"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 80
 published: ""
 link: "https://developers.googleblog.com/the-outer-loop-insights-first-an-ambient-quality-agent-that-diagnoses-your-production-agent/"
-tags: ["AQuA", "Agent诊断", "开源"]
+tags: ["AQuA", "质量Agent", "开源"]
 ---
 
 # The Outer Loop, Insights First: An Ambient Quality Agent That Diagnoses Your Production Agent
 
-Google开源AQuA，可在生产环境旁路核查对话记录、定位Agent故障根因。
+Google开源AQuA环境质量Agent，在生产Agent旁核验失败聚类并定位根因到具体部署快照。
 
 [阅读原文](https://developers.googleblog.com/the-outer-loop-insights-first-an-ambient-quality-agent-that-diagnoses-your-production-agent/)
 

@@ -5,12 +5,12 @@ category: "技术工程"
 score: 75
 published: ""
 link: "https://developers.googleblog.com/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions/"
-tags: ["MCP", "多智能体", "分层路由"]
+tags: ["多Agent", "MCP", "异步事件总线"]
 ---
 
 # 4 engineering patterns behind the strongest AI Agents Challenge submissions
 
-总结AI Agents挑战赛获奖方案四大工程模式：双向MCP、异步事件总线、统一校验与分层路由。
+Google创业AI Agents挑战赛总结出双向MCP、异步事件总线、统一校验与分层路由四大工程模式。
 
 [阅读原文](https://developers.googleblog.com/4-engineering-patterns-behind-the-strongest-ai-agents-challenge-submissions/)
 

@@ -2,15 +2,15 @@
 title: "Accelerating Spatio-Temporal Attention for Video Diffusion on TPUs"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 81
+score: 82
 published: ""
 link: "https://developers.googleblog.com/accelerating-spatio-temporal-attention-for-video-diffusion-on-tpus/"
-tags: ["Sparse VideoGen", "TPU优化", "1.69倍加速"]
+tags: ["Sparse VideoGen", "TPU", "1.69x加速"]
 ---
 
 # Accelerating Spatio-Temporal Attention for Video Diffusion on TPUs
 
-结合Sparse VideoGen稀疏掩码与Splash Attention内核优化，1440p视频生成推理提速1.69倍。
+团队将Sparse VideoGen稀疏注意力与TPU Splash Attention内核对齐，为1440p视频生成带来最多1.69倍端到端加速。
 
 [阅读原文](https://developers.googleblog.com/accelerating-spatio-temporal-attention-for-video-diffusion-on-tpus/)
 

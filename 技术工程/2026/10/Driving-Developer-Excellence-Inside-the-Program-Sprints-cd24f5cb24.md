@@ -2,15 +2,15 @@
 title: "Driving Developer Excellence: Inside the Program Sprints"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 68
+score: 65
 published: ""
 link: "https://developers.googleblog.com/driving-developer-excellence-inside-the-program-sprints/"
-tags: ["Gemini企业版", "DevEx", "Agent Gateway"]
+tags: ["Gemini Enterprise", "DevEx", "Agent Gateway"]
 ---
 
 # Driving Developer Excellence: Inside the Program Sprints
 
-Gemini企业版DevEx通过冲刺测试优化AI治理配置、文档与代码示例。
+Gemini企业DevEx项目通过冲刺测试优化AI治理配置与文档，改善Agent Gateway与语义治理部署体验。
 
 [阅读原文](https://developers.googleblog.com/driving-developer-excellence-inside-the-program-sprints/)
 

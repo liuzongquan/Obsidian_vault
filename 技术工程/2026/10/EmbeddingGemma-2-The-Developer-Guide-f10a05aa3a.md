@@ -2,15 +2,15 @@
 title: "EmbeddingGemma 2: The Developer Guide"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 73
+score: 77
 published: ""
 link: "https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/"
-tags: ["EmbeddingGemma 2", "Matryoshka", "768维"]
+tags: ["EmbeddingGemma 2", "768维", "Matryoshka"]
 ---
 
 # EmbeddingGemma 2: The Developer Guide
 
-EmbeddingGemma 2开发者指南：统一768维空间，支持Matryoshka截断至128维。
+EmbeddingGemma 2开发者指南介绍其768维统一空间、模块化模态编码器与128维动态截断能力。
 
 [阅读原文](https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/)
 

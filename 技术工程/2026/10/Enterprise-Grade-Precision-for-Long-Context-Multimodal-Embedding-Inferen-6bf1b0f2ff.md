@@ -10,7 +10,7 @@ tags: ["vLLM", "Cloud TPU", "Qwen3-Embedding"]
 
 # Enterprise-Grade Precision for Long-Context Multimodal Embedding Inference on Cloud TPU
 
-Google Cloud为vLLM集成TPU支持，优化Qwen3-Embedding-8B的15K+长上下文嵌入推理。
+Google Cloud将TPU原生集成进vLLM，通过张量对齐与StepPool优化支持Qwen3-Embedding-8B的15K+长上下文嵌入。
 
 [阅读原文](https://developers.googleblog.com/enterprise-grade-precision-for-long-context-multimodal-embedding-inference-on-cloud-tpu/)
 

@@ -2,15 +2,15 @@
 title: "The Anatomy of Harness Engineering: How to Evaluate, Iterate, and Guard AI Coding Agents"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 75
+score: 76
 published: ""
 link: "https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/"
-tags: ["编码Agent", "行为评估", "SWE-bench"]
+tags: ["Harness工程", "行为评测", "SWE-bench"]
 ---
 
 # The Anatomy of Harness Engineering: How to Evaluate, Iterate, and Guard AI Coding Agents
 
-文章主张用快速局部行为评估补充SWE-bench，以精准定位编码Agent逻辑失效点。
+文章主张用快速本地的行为评测补充SWE-bench等端到端基准，以定位编码Agent逻辑断点并防回归。
 
 [阅读原文](https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/)
 
