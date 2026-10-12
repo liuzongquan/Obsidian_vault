@@ -1,0 +1,20 @@
+---
+title: "Tabular Foundation Models Are Effectively Shallow"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-12T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.13253"
+tags: ["表格基础模型", "过参数化", "TabPFN"]
+---
+
+# Tabular Foundation Models Are Effectively Shallow
+
+发现表格基础模型深度高度冗余，替换最多96%块仍保性能，单块TabPFN-3缓存查询快2.4倍。
+
+[阅读原文](https://arxiv.org/abs/2610.13253)
+
+## 内容
+
+arXiv:2610.13253v1 Announce Type: cross
+Abstract: In-context-learning Tabular Foundation Models (TFMs) are uniquely suited to scenarios with limited resources or privacy constraints, as they solve new tasks without additional training. However, their architecture consists of multiple transformer blocks, resulting in high computational and memory footprints. Meanwhile, traditional alternatives like Gradient-Boosted Decision Trees (GBDTs) remain highly competitive and run efficiently on CPUs, suggesting that tabular tasks may not inherently require deep architectures. This contrast raises a fundamental question: can TFMs be simplified by removing architectural redundancies without sacrificing performance? To answer this, we introduce a closed-form, label-free affine translator that replaces a contiguous window of up to 96% of the blocks, leaving the rest unchanged. Evaluating eight frontier TFMs on 171 classification datasets, we reveal that tabular transformers are vastly overparameterized: replacing half of a model's blocks costs at most $0.002$ median AUROC across all architectures, with the half-depth TabFM still outperforming every other full-depth TFMs and tuned GBDTs. Furthermore, different model families are overparameterized in different ways: TabPFN-3 relies on its encoders, maintaining performance regardless of which single block is retained. Other single-axis models spread computation thinly, needing only their first block, while dual-axis models concentrate it in one critical block. Ultimately, removing depth saves up to 1.5B parameters, speeds up GPU inference by up to $6\times$ at a median cost of $0.03$ AUROC, while a single-block TabPFN-3 serves cached queries $2.4\times$ faster using $6\times$ less memory at negligible cost.

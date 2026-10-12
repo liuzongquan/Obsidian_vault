@@ -1,0 +1,20 @@
+---
+title: "GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-10-12T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.13035"
+tags: ["GeoGR", "3D VLM", "token压缩"]
+---
+
+# GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs
+
+提出GeoGR两阶段压缩3D多视图token与视觉计算，保性能同时将LLM prefill加速6.8倍。
+
+[阅读原文](https://arxiv.org/abs/2610.13035)
+
+## 内容
+
+arXiv:2610.13035v1 Announce Type: cross
+Abstract: Multi-view representations enable pretrained image and video vision-language models to understand 3D scenes, but their long visual token sequences make inference costly. Redundancy arises both from repeated observations of the same scene regions across views and from processing all visual tokens at every LLM layer, regardless of their relevance to the current computation. We propose GeoGR, a two-stage framework that jointly compresses scene representations and visual computation. At the projector level, GeoSemZip consolidates cross-view observations into 3D voxel tokens and combines semantic saliency with spatial coverage to construct a compact scene representation. Unselected voxel features are aggregated into contextual anchors to retain scene information that would otherwise be discarded. At the LLM level, we identify an effective visual computation window and observe that query-conditioned token relevance remains locally stable but changes over longer layer intervals. Guided by these findings, GroupRoute combines late entry and early exit with recoverable group-wise skipping. Low-relevance tokens bypass complete LLM layers while retaining their hidden states and can rejoin the active group at subsequent anchor layers selected under a computation budget. For compression-aware post-training, we construct a compact dataset of 67K samples by retaining 30% of the original training pool. With this protocol, GeoGR retains 95.2% and 96.8% of the dense post-trained models' performance on LLaVA-OneVision-7B and Video-3D LLM-7B, respectively, while accelerating LLM prefill by $6.8\times$ and $6.1\times$. These results demonstrate the consistent effectiveness of GeoGR across 3D VLMs with and without explicit 3D spatial encoding, highlighting a favorable performance-efficiency trade-off. The code is available at https://github.com/EIT-NLP/GeoGR.

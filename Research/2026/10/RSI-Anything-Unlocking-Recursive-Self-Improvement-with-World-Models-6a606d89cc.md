@@ -1,0 +1,20 @@
+---
+title: "RSI-Anything: Unlocking Recursive Self-Improvement with World Models"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 83
+published: "2026-10-12T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.13912"
+tags: ["RSI-Anything", "世界模型", "递归自改进"]
+---
+
+# RSI-Anything: Unlocking Recursive Self-Improvement with World Models
+
+提出RSI-Anything递归自改进框架，用预测世界模型指导动作与数据选择，代码修复成功率26.3%升至31.2%。
+
+[阅读原文](https://arxiv.org/abs/2610.13912)
+
+## 内容
+
+arXiv:2610.13912v1 Announce Type: new
+Abstract: Recursive self-improvement (RSI) aims to transform interaction experience into persistent improvements, yet external feedback is costly and world-model predictions may become unreliable as policies evolve. We introduce RSI-Anything, a domain-general framework built on JEPA-Anything that uses predictive world models to guide action and learning-data selection. Observed feedback drives policy or workflow improvement and conditional world-model adaptation, while component and compatibility checks govern the retention of updated policy-model pairs. Across diverse computational and scientific domains, RSI-Anything demonstrates substantial gains. In code repair, with the coder fixed, success increases from 26.3% with a static verifier to 29.2% through predictive selection and 31.2% after world-model adaptation, at comparable test usage. Graphical user interface (GUI) evaluations showed higher task completion, while average actions decrease by 39.4%. Across five successive policy versions, laboratory-planning scores more than double from 21.80% to 46.01%. In reaction optimization, RSI-Anything achieves 96.15% mean best observed yield versus 82.16% for Bayesian optimization under the same 40-experiment budget. An end-to-end immune-science application further connects workflow evolution and predictive modeling with therapeutic hypothesis generation. These results demonstrate how predictive world models and retained system updates enable recursive improvement across diverse environments.
