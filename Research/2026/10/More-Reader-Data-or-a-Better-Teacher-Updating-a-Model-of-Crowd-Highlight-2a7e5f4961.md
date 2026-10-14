@@ -1,0 +1,20 @@
+---
+title: "More Reader Data or a Better Teacher? Updating a Model of Crowd Highlights in Late 2026"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 74
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.17768"
+tags: ["读者高亮", "教师蒸馏", "数据规模"]
+---
+
+# More Reader Data or a Better Teacher? Updating a Model of Crowd Highlights in Late 2026
+
+比较增加读者数据与更强教师模型，发现增加读者数据带来实质提升。
+
+[阅读原文](https://arxiv.org/abs/2610.17768)
+
+## 内容
+
+arXiv:2610.17768v1 Announce Type: cross
+Abstract: A model trained on readers' highlights can show a newcomer where earlier readers converged on a page, even on pages with few readers. A year of stronger language models suggests two upgrades: use them directly, or use them as teachers. We compare both with a third, more reader data, on one social highlighting platform, with the comparisons, the selection rules and a sealed set of fresh pages fixed in advance. On 215 development pages, seven language models released by October 2026 rank sentences zero-shot at an average precision of at most 0.3744 against the sentences half the readers marked most, and 0.3931 when fused with reading position, while a 3-billion-parameter model trained on reader highlights alone reaches 0.4346. Used as the teacher that breaks ties among readers' counts, the stronger fusion changes a trained model by +0.0013 [-0.0012, +0.0040], whereas going from half to all of its training pages adds +0.0242 [+0.0179, +0.0301]. A 27-billion-parameter backbone on the reader-only recipe adds +0.0225 on the development pages; on 131 fresh pages, read once and too few for a confirmatory comparison, its difference from the 3-billion model is unresolved, both score above the fusion, and in an exploratory split their lead over the previous model sits on pages from domains that their fresh training pages also cover. In this recipe, more reader data improves a trained model where a stronger tie-breaking teacher yields no material gain, and frontier models used as rankers still trail a small model trained on readers.

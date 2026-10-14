@@ -1,0 +1,20 @@
+---
+title: "APTree: Extended Behavior Trees for Adaptive and Scalable Automated Robotic Task Planning in Construction"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 74
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18523"
+tags: ["APTree", "行为树", "建筑机器人规划"]
+---
+
+# APTree: Extended Behavior Trees for Adaptive and Scalable Automated Robotic Task Planning in Construction
+
+提出APTree模型驱动框架，用行为树协调多个符号规划器在运行时组合模块化任务计划，并在livMatS仿生壳展馆验证错误检测与形式化安全性。
+
+[阅读原文](https://arxiv.org/abs/2610.18523)
+
+## 内容
+
+arXiv:2610.18523v1 Announce Type: cross
+Abstract: Task planning for robots in off-site construction prefabrication is primarily manual, leading to planning inefficiencies and reluctance to adopt robotic solutions. Existing approaches provide limited support for scalable, modular automated task planning and localized runtime replanning. This paper proposes APTree, a model-driven framework that integrates automated task planning with modular task execution using behavior trees as the execution model. APTree repeatedly applies and coordinates heterogeneous symbolic planners to automatically generate and compose modular task plans at runtime. To support this approach, we develop a domain-specific language for the formal specification and validation of task plans, together with a compatible execution engine. We evaluate APTree on the real-world livMatS Biomimetic Shell pavilion, where it models the construction robotic fabrication domain, detects injected specification and planning errors at design time and runtime, and automatically generates large-scale task plans by coordinating three symbolic planners across numerous planning modules. A machine-checked formal analysis further shows that composed execution and local replanning are safe under explicitly stated assumptions, including planner soundness and non-interference of generated plans, providing practitioners with explicit conditions for dependable plan composition. APTree thus enables construction practitioners to leverage automated task planning without requiring detailed knowledge of symbolic planning techniques or APTree's internal implementation.

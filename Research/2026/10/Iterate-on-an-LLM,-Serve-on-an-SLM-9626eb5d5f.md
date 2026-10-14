@@ -1,0 +1,20 @@
+---
+title: "Iterate on an LLM, Serve on an SLM"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.14576"
+tags: ["SLM蒸馏", "LoRA", "生产行为"]
+---
+
+# Iterate on an LLM, Serve on an SLM
+
+论文提出先在前沿LLM上打磨行为再将其真实生产行为蒸馏进小模型，LoRA调优Qwen3-8B与教师一致率0.913且延迟降低约2.5倍。
+
+[阅读原文](https://arxiv.org/abs/2610.14576)
+
+## 内容
+
+arXiv:2610.14576v1 Announce Type: new
+Abstract: As frontier LLMs gain more capabilities, the cost to run them also goes up. At the same time, small language models (SLMs) also gain more capabilities but have largely been able to keep their cost stable, offering 5-40 times cheaper inference for the narrow, repetitive subtasks that agents decompose work into. However, the standing limiting factor is getting the correct behavior out of a small model in a fast, efficient, and economical way. Unfortunately, in most cases, zero-shot small models fail narrow production tasks. Furthermore, retraining one every time the behavior changes is too slow to iterate on. We propose doing both in sequence. First, develop the desired behavior in prompt space, on a frontier model, with immediate feedback from live traffic. Then, once the behavior converges, distill the recorded production behavior (not synthetic imitations of it) into an SLM through supervised fine-tuning (SFT). We show a proper use case of this method through a scheduling agent for home-care agencies that fans out a single yes/no safety decision per caregiver-shift pair on GPT-5.4-nano. A LoRA-tuned Qwen3-8B trained on 11.6k recorded production decisions reaches 0.913 agreement, while the teacher (GPT-5.4-nano), re-run on its own recorded prompts, agrees with itself only 72.7% of the time, pointing to the fact that the SLM may also be more consistent. Furthermore, when the two disagreed, a blinded professional scheduler sided with the student 48-29. Finally, we find that the SLM has approximately 2.5 times lower median latency and is a fraction of the cost. We believe this lifecycle of quick building, live feedback, and cheap inference is a blueprint for others building similar systems.

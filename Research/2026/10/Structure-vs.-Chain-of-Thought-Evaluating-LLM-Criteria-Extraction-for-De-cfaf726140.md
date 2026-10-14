@@ -1,0 +1,20 @@
+---
+title: "Structure vs. Chain-of-Thought: Evaluating LLM Criteria Extraction for Depression Severity"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2609.39049"
+tags: ["抑郁严重度", "标准抽取", "PHQ-9"]
+---
+
+# Structure vs. Chain-of-Thought: Evaluating LLM Criteria Extraction for Depression Severity
+
+比较LLM直接打分与标准抽取两种抑郁严重度评估方式，发现标准抽取并未显著占优。
+
+[阅读原文](https://arxiv.org/abs/2609.39049)
+
+## 内容
+
+arXiv:2609.39049v2 Announce Type: replace-cross
+Abstract: A large language model (LLM) can rate depression severity directly from a social media post, or mark which clinical criteria the post shows and let a simple rule turn the count into a label. The latter is easier to audit because a clinician can check each marked criterion. We compare these approaches on two Reddit corpora using three LLMs (from 9B to frontier scale) and two questionnaires (PHQ-9, BDI-II), and measure agreement with quadratic weighted kappa. For the two frontier models, criteria extraction scores above chain-of-thought on one corpus only when its decision thresholds are fitted on labeled data. Neither model's gain is significant, with or without recalibrating chain-of-thought on the same labels. With thresholds fixed a priori from PHQ-9's criteria, extraction shows no gain on either corpus, even where models mark over two criteria per post. The 9B model behaves differently on a corpus from depression communities. It labels most posts as severe, whether prompted directly or with chain-of-thought, while the a priori rule, which uses no labels, beats both. After chain-of-thought is recalibrated on the same labels, no significant gap remains, consistent with a calibration effect. Yet higher ordinal agreement does not ensure better detection of severe cases. PHQ-9 criteria extraction misses most severe posts, and moving from direct prompting to chain-of-thought and then to extraction increases misses in nearly all comparisons. On one corpus, a relabeled stress dataset, a model using that dataset's own features, some computed from the post text, is not significantly different from frontier criteria extraction under the a priori rule.

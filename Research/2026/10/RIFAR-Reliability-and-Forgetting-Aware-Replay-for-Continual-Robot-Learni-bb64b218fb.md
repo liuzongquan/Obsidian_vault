@@ -1,0 +1,20 @@
+---
+title: "RIFAR: Reliability and Forgetting-Aware Replay for Continual Robot Learning"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.03079"
+tags: ["RIFAR", "持续学习", "经验回放"]
+---
+
+# RIFAR: Reliability and Forgetting-Aware Replay for Continual Robot Learning
+
+提出RIFAR结合可靠性筛选与漂移感知回放，在LIBERO-Goal达90.97 AUC且仅保留约4.9%历史步。
+
+[阅读原文](https://arxiv.org/abs/2610.03079)
+
+## 内容
+
+arXiv:2610.03079v2 Announce Type: replace
+Abstract: Genuine embodied agency requires robots to turn continuous real-world experience into lasting, transferable skills. This demands continual learning that integrates new capabilities without eroding prior knowledge as tasks and environments evolve. Experience replay mitigates forgetting, but storing complete demonstrations becomes costly as tasks accumulate. World-action models offer a generative alternative, reconstructing past experience through joint predictions of actions and future observations. However, visually coherent rollouts may contain actions that cannot realize the predicted transitions, while new-task adaptation can disrupt previously learned behavior. RIFAR therefore combines reliability screening with drift-aware replay selection. It reconstructs trajectories from compact demonstration prefixes and uses a frozen inverse-dynamics model to assess action-visual consistency. Training first combines current demonstrations with the highest-quality screened trajectories. RIFAR then compares action predictions before and after this adaptation on identical historical inputs, reselecting trajectories with larger normalized drift from the same screened pool for continued training. Across three LIBERO suites and real-world experiments, RIFAR surpasses the previous state of the art in WAM-based generative replay. On LIBERO-Goal, it achieves 90.97 AUC while retaining only 320 historical time steps per task, approximately 4.9% of the steps retained using 50-demonstration replay.

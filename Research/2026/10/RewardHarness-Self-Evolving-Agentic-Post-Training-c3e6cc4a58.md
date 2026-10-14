@@ -1,0 +1,20 @@
+---
+title: "RewardHarness: Self-Evolving Agentic Post-Training"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 84
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.08703"
+tags: ["自进化奖励", "图像编辑", "GPT-5"]
+---
+
+# RewardHarness: Self-Evolving Agentic Post-Training
+
+提出免训练自进化Agent奖励框架RewardHarness，用100个偏好样本超越GPT-5。
+
+[阅读原文](https://arxiv.org/abs/2605.08703)
+
+## 内容
+
+arXiv:2605.08703v2 Announce Type: replace
+Abstract: Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a training-free, self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines its library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Code and model are available at the project page: https://rewardharness.com/

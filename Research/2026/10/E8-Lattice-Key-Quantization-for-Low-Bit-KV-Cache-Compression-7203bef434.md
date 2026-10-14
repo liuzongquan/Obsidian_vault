@@ -1,0 +1,20 @@
+---
+title: "E8 Lattice Key Quantization for Low-Bit KV-Cache Compression"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 83
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.15384"
+tags: ["E8格", "KV缓存压缩", "k2v2"]
+---
+
+# E8 Lattice Key Quantization for Low-Bit KV-Cache Compression
+
+用E8格矢量量化实现2比特键值KV压缩，约6倍压缩并保持近基线长上下文困惑度。
+
+[阅读原文](https://arxiv.org/abs/2610.15384)
+
+## 内容
+
+arXiv:2610.15384v1 Announce Type: cross
+Abstract: Compressing the key-value (KV) cache is essential for serving long-context large language models (LLMs) under memory constraints. While current scalar quantization methods achieve significant compression, they typically face a quality-fidelity trade-off, either suffering from performance instability at 2-bit precision or necessitating 3-bit keys to maintain model quality. In this work, we demonstrate that a uniform low-bit k2v2 configuration (2-bit keys and 2-bit values) can preserve near-baseline quality by using vector quantization (VQ) based on the $E\_8$ lattice for KV keys. We show that structured VQ exploits correlations across adjacent dimensions to achieve signal-to-quantization-noise ratios (SQNR) higher than those of independent scalar quantization at the same key payload rate. To ensure practical utility, we adapt a table-based asymmetric scoring algorithm that avoids explicit codebook dequantization during attention computation and preserves decode-throughput parity with scalar baselines. Across five LLM families, our $E\_8$ k2v2 approach yields \textasciitilde$6\times$ KV compression, roughly 20\% smaller than scalar k3v2 (3-bit keys and 2-bit values), while retaining near-baseline long-context perplexity. In our full-suite perplexity evaluation, $E\_8$ improves over scalar k3v2 in 80\% of model--dataset--context settings. These results indicate that $E\_8$ lattice VQ improves quality per byte while keeping throughput at parity, suggesting that structured key quantization is a useful primitive for KV-compression stacks. Overall, our work provides a low-overhead primitive for expanding the quality-memory frontier in long-context LLM inference.

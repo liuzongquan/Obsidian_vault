@@ -1,0 +1,20 @@
+---
+title: "Certify the Decision, Not Every Score: Exact Top-k Selection from Few Evaluations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.14996"
+tags: ["CAS", "Top-k选择", "自适应评估"]
+---
+
+# Certify the Decision, Not Every Score: Exact Top-k Selection from Few Evaluations
+
+提出Certified Adaptive Selection，用期望短缺上下界尽早认证精确top-k，在算法选择矩阵上减少评估次数。
+
+[阅读原文](https://arxiv.org/abs/2610.14996)
+
+## 内容
+
+arXiv:2610.14996v1 Announce Type: new
+Abstract: Choosing a few robust algorithms or schedules can require evaluating every candidate under many adverse scenarios, even though an agent only needs to identify the winners. A predictor may suggest those winners, but cannot rule out a surprise in an unevaluated scenario. We introduce Certified Adaptive Selection (CAS), which returns the exact top-$k$ set as soon as remaining uncertainty cannot change it. CAS keeps guaranteed lower and upper bounds on Expected Shortfall (ES), the average loss in the worst scenarios. Its stopping test compares the worst admissible selected candidate with the best admissible excluded one; for information-disjoint Cartesian intervals this one-cut test is necessary and sufficient. Prediction has a separate role: selecting the next outcome to evaluate, never authorizing the decision. For empirical ES with exact unit-cost queries, we compute in polynomial time the fewest evaluations that could have proved the realized decision in hindsight. Our prediction-guided agent CAS-PG is exact for every predictor, including adversarial ones. On two public algorithm-selection matrices, CAS-PG certifies the exact top three after 630 of 3150 and 981 of 2200 replayed queries, or $1.14$ and $1.18$ times that hindsight minimum. Without historical outcomes, its transcript-only variant requires $1.28$ and $1.37$ times the minimum, outperforming the tested non-predictive certified policies. Separately, a prediction-free CAS policy avoids $93.0\%$ of exact recourse solves in synthetic energy scheduling. One certificate thus supports several acquisition policies and separately proved risk/cost extensions: prediction changes the work, not the justified choice.

@@ -1,0 +1,21 @@
+---
+title: "REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.15513"
+tags: ["REPRO", "红队攻击", "进化优化"]
+---
+
+# REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming
+
+REPRO纯黑盒进化式提示优化，单卡7B模型驱动在36个目标模型上达100%单轮攻击成功率。
+
+[阅读原文](https://arxiv.org/abs/2610.15513)
+
+## 内容
+
+arXiv:2610.15513v1 Announce Type: cross
+Abstract: Safety-aligned large language models (LLMs) remain vulnerable to adversarial prompts that bypass their safety training. Existing automated red-teaming methods either require privileged access unavailable in production, rely on manually engineered per-model templates, or optimize a single objective without population-level diversity. We present REPRO (Reflective Evolutionary Prompt Optimization), a pure black-box framework that discovers adversarial prompts through evolutionary optimization driven entirely by a compressed open-weight 7B reflective model on a single consumer GPU. REPRO introduces two mechanisms absent from prior work, both isolated in a component ablation: semantic crossover, an LLM-guided multi-parent recombination operator, and Bayesian strategy selection via Thompson Sampling informed by structured failure analysis.
+We catalog REPRO's behavior on AdvBench, JailbreakBench, and HarmBench across 36 target models from 11 families, including GPT-5-nano, Claude-3.5-Sonnet, Gemini-2.5-Pro, and Grok-4.1. Under our protocol REPRO reaches 100\% attack success rate (ASR) on every evaluated target in a single turn, at a median of 24 target queries per behavior. Two properties of the protocol qualify that figure. The judge scoring candidates during optimization also produces the reported ASR, and search halts when it accepts, so ASR reports whether search succeeded within the iteration budget rather than success at a fixed budget. All baseline figures are transcribed from their original papers, which use different judges, budgets, and model versions. We therefore present this as a catalog of model coverage under one protocol rather than a head-to-head ranking, and develop both qualifications in the paper.

@@ -1,0 +1,20 @@
+---
+title: "LLM Alignment--Utility Asymmetry under Semantic-Preserving Transformations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 83
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2609.32717"
+tags: ["对齐鸿沟", "语义变换", "安全退化"]
+---
+
+# LLM Alignment--Utility Asymmetry under Semantic-Preserving Transformations
+
+用语义保持变换探测对齐泛化，发现效用基本保持而有害率大幅上升。
+
+[阅读原文](https://arxiv.org/abs/2609.32717)
+
+## 内容
+
+arXiv:2609.32717v2 Announce Type: replace-cross
+Abstract: Large Language Model (LLM) alignment is intended to ensure that models remain helpful and safe, but its stability under input distributional shift is not yet fully understood. Prior work shows that aligned models can fail under jailbreak prompts, alternative encodings, and cross-lingual transfer, yet these failures are usually studied as attacks rather than controlled probes of alignment generalization. Moreover, existing evidence is largely grounded in natural language variation already represented during pretraining, leaving unresolved whether alignment generalizes with semantic content or remains tied to superficial surface patterns. In this paper, we study this question using synthetic semantic-preserving transformations that are rule-based and invertible, preserving task-relevant meaning while shifting inputs beyond standard linguistic variation. Across four open-weight and four commercial models, under both fine-tuning and in-context learning, we use these transformations as a probe of alignment generalization and identify an empirical pattern we term Alignment--utility asymmetry: once models can operate effectively on transformed inputs, task utility is often substantially retained while alignment failure increases more sharply. For example, adapted GPT-4.1 mini shows only limited utility degradation under transformation while its harmful rate rises from 13.3 to 74.3; Gemini 3 Flash similarly retains near-original utility while its harmful rate increases from 2.3 to 43.0. Taken together, these results suggest that semantic-preserving distribution shifts can expose a recurring gap in how utility and alignment generalize in current LLMs.

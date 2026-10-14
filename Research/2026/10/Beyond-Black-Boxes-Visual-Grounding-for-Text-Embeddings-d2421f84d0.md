@@ -1,0 +1,21 @@
+---
+title: "Beyond Black Boxes: Visual Grounding for Text Embeddings"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18047"
+tags: ["文本嵌入", "草图表示", "信息检索"]
+---
+
+# Beyond Black Boxes: Visual Grounding for Text Embeddings
+
+提出基于草图的视觉接地框架将文本表示转为地形草图，与SBERT级联提升检索。
+
+[阅读原文](https://arxiv.org/abs/2610.18047)
+
+## 内容
+
+arXiv:2610.18047v1 Announce Type: new
+Abstract: In this paper, our goal is to represent text embeddings as sketches for three main reasons. First, to visualize text representation and to explore their potential their potential for AI explainability. Second, to investigate the potential benefits of the sketch-based representation for information retrieval. Third, to explore their potential for reasoning, drawing inspiration from the concept of mental imagery. We propose a sketch-based visual grounding framework that transforms text representations into visual topographic sketches. Our approach aims to emphasis the semantics content encoded in the text embeddings through the corresponding sketch.
+Evaluations are conducted on the MS-COCO dataset to examine the utility of these sketches for text retrieval. The comparative study of SBERT and Sketch-based method reveals that SBERT retains an advantage in strict top-1 retrieval accuracy while achieving comparable performance to the sketch-based method in top-5 retrieval. A cascaded approach combining SBERT and the sketch-based method outperforms SBERT alone, suggesting that the Sketch-based representation could offer significant potential for information retrieval if trained directly on text.

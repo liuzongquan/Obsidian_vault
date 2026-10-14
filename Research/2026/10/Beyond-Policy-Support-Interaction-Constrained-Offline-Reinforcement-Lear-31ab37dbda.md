@@ -1,0 +1,20 @@
+---
+title: "Beyond Policy Support: Interaction Constrained Offline Reinforcement Learning for Autonomous Driving"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.09763"
+tags: ["离线RL", "自动驾驶", "分布偏移"]
+---
+
+# Beyond Policy Support: Interaction Constrained Offline Reinforcement Learning for Autonomous Driving
+
+提出ICDP框架显式约束交互级分布偏移，提升nuPlan等交互关键场景表现。
+
+[阅读原文](https://arxiv.org/abs/2610.09763)
+
+## 内容
+
+arXiv:2610.09763v2 Announce Type: replace-cross
+Abstract: Offline reinforcement learning enables reward-driven policy improvement from fixed datasets without requiring online exploration, making it particularly attractive in safety-critical domains. A central challenge, however, is distribution shift: policy optimization may favor actions that are weakly supported by the offline data, rendering value estimates unreliable. Existing approaches primarily control this shift in the policy's own action space. In interactive environments such as autonomous driving, this can be insufficient: a candidate ego trajectory may remain well supported under the marginal behavior distribution while being poorly supported jointly with the surrounding-agent behavior observed in the logged interaction. We refer to this degradation in interaction support as \emph{interaction distribution shift} (IDS), and introduce \emph{Interaction-Constrained Drive Policy} (ICDP), an offline reinforcement learning framework that explicitly controls interaction-level distribution shift. Starting from the joint data distribution over ego and surrounding-agent futures, we show that joint-support degradation decomposes exactly into an ego-support component and a residual interaction-support component. We recover the latter through contrastive density-ratio estimation, isolating interaction compatibility without explicit joint-density modeling, surrounding-agent prediction, or rollouts in reactive simulators or learned world models during policy optimization. Closed-loop evaluations on nuPlan, Interplan and real-world truck experiments show that ICDP suppresses high-value yet interaction-unsupported trajectory selections and improves performance in interaction-critical driving scenarios. Project webpage: https://mahmoud-selim.github.io/ICDP/

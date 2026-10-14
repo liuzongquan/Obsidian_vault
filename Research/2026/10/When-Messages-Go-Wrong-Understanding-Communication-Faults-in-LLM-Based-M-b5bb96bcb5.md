@@ -1,0 +1,20 @@
+---
+title: "When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 83
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.15459"
+tags: ["LLM-MAS", "通信故障", "拓扑韧性"]
+---
+
+# When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems
+
+大规模实证研究LLM多智能体通信故障传播，扁平拓扑成功率达53%远高于顺序结构的3.3%。
+
+[阅读原文](https://arxiv.org/abs/2610.15459)
+
+## 内容
+
+arXiv:2610.15459v1 Announce Type: cross
+Abstract: LLM-based multi-agent systems (LLM-MAS) use specialized agents that exchange messages to accomplish complex tasks. Their reliance on networked protocols, remote tools, and model endpoints exposes communication to message loss, delay, and context expiration. Because agents often exchange open-ended natural language, anomalies can alter task-relevant information while leaving messages processable, allowing semantic errors to propagate through subsequent interactions. Systematic studies of faults in inter-agent communication remain limited. This paper presents a large-scale empirical study of how communication faults manifest, propagate, and affect task outcomes in LLM-MAS. We construct a cross-layer taxonomy linking lower-stack disturbances to application-visible faults and develop a fault-injection and tracing pipeline. Our evaluation covers more than 29,000 executions across 100 tasks, five domains, three workflow topologies, and three model configurations. We find that 20.7% of failures with complete detection records occur without an immediate failure signal, reaching 76.2% for partial-content faults. Flat maintains 53.0% task success under communication faults, compared with 3.3% and 3.2% for Sequential and Hierarchical, respectively. This advantage primarily arises when an alternative information path preserves the evidence required by downstream agents. We also evaluate execution-side and evidence protection mechanisms and find that they recover different failure cases. Evidence recovery depends on whether trustworthy information remains accessible through an unaffected path. These observations provide empirical insights into communication-fault propagation, workflow resilience, and protection design for LLM-MAS.

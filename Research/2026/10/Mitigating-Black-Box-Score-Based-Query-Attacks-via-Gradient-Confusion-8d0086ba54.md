@@ -1,0 +1,20 @@
+---
+title: "Mitigating Black-Box Score-Based Query Attacks via Gradient Confusion"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 77
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.17382"
+tags: ["GCD", "黑盒攻击防御", "梯度混淆"]
+---
+
+# Mitigating Black-Box Score-Based Query Attacks via Gradient Confusion
+
+提出GCD梯度混淆防御，确定性扭曲返回概率向量，在不降干净精度下实现最先进鲁棒性。
+
+[阅读原文](https://arxiv.org/abs/2610.17382)
+
+## 内容
+
+arXiv:2610.17382v1 Announce Type: cross
+Abstract: Score-based black-box adversarial attacks pose a serious threat to deployed machine learning systems by exploiting repeated model queries to craft adversarial examples, requiring neither access to model parameters nor architecture. Existing defenses predominantly rely on stochastic output perturbations, which fail to prevent determined attackers from recovering stable gradient estimates by increasing query budgets or averaging over randomness. In this work, we propose the Gradient Confusion Defense (GCD), a retraining-free, deterministic test-time wrapper that actively shapes the probability vector returned to querying adversaries. By solving a constrained optimization problem grounded in the model's Jacobian, GCD aligns the exposed logit-gradient with a target confusion direction that is maximally misaligned with the true adversarial loss gradient---increasing the query complexity of attacks without sacrificing predictive utility or top-1 accuracy. We provide rigorous theoretical analysis demonstrating that GCD provably slows gradient-estimation-based attacks and induces systematic accept/reject errors in random search-based attacks, with the confusion effect amplifying as the fraction of defended queries increases. Extensive experiments on CIFAR-10 and ImageNet across multiple architectures (ResNet-18, ResNet-50, ViT-B/16) and four state-of-the-art attacks confirm these predictions: GCD achieves state-of-the-art robustness, while incurring zero clean accuracy degradation. %Crucially, unlike randomization-based defenses, GCD's deterministic structure provides resilience against adaptive attacks that exploit stochasticity, making it well-suited for security-critical deployment settings.

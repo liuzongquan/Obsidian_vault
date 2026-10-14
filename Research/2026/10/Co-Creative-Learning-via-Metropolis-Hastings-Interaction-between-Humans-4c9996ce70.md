@@ -1,0 +1,20 @@
+---
+title: "Co-Creative Learning via Metropolis-Hastings Interaction between Humans and AI"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2506.15468"
+tags: ["共创造学习", "符号涌现", "人机博弈"]
+---
+
+# Co-Creative Learning via Metropolis-Hastings Interaction between Humans and AI
+
+基于Metropolis-Hastings命名博弈实验，首次证明人机配对可通过交互实现共创造学习与符号涌现。
+
+[阅读原文](https://arxiv.org/abs/2506.15468)
+
+## 内容
+
+arXiv:2506.15468v2 Announce Type: replace-cross
+Abstract: We propose co-creative learning as a novel paradigm where humans and AI, i.e., biological and artificial agents, mutually integrate their partial perceptual information and knowledge to construct shared external representations, a process we interpret as symbol emergence. Unlike traditional AI teaching based on unilateral knowledge transfer, this addresses the challenge of integrating information from inherently different modalities. We empirically test this framework using a human-AI interaction model based on the Metropolis-Hastings naming game (MHNG), a decentralized Bayesian inference mechanism. In an online experiment, 69 participants played a joint attention naming game (JA-NG) with one of three computer agent types (MH-based, always-accept, or always-reject) under partial observability. Results show that human-AI pairs with an MH-based agent significantly improved categorization accuracy through interaction and achieved stronger convergence toward a shared sign system. Furthermore, human acceptance behavior aligned closely with the MH-derived acceptance probability. These findings provide the first empirical evidence for co-creative learning emerging in human-AI dyads via MHNG-based interaction. This suggests a promising path toward symbiotic AI systems that learn with humans, rather than from them, by dynamically aligning perceptual experiences, opening a new venue for symbiotic AI alignment.

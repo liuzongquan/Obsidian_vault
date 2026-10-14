@@ -1,0 +1,20 @@
+---
+title: "TopoCurate:Modeling Interaction Topology for Tool-Use Agent Training"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 85
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2603.01714"
+tags: ["TopoCurate", "工具调用Agent", "交互拓扑"]
+---
+
+# TopoCurate:Modeling Interaction Topology for Tool-Use Agent Training
+
+提出TopoCurate，将多轮轨迹投影为语义商拓扑用于工具调用Agent训练，SFT提升4.2%、RL提升6.9%。
+
+[阅读原文](https://arxiv.org/abs/2603.01714)
+
+## 内容
+
+arXiv:2603.01714v2 Announce Type: replace-cross
+Abstract: Training tool-use agents typically relies on outcome-based filtering: Supervised Fine-Tuning (SFT) on successful trajectories and Reinforcement Learning (RL) on pass-rate-selected tasks. However, this paradigm ignores interaction dynamics: successful trajectories may lack error recovery or exhibit redundancy, while pass rates fail to distinguish structurally informative tasks from trivial ones. We propose \textbf{TopoCurate}, an interaction-aware framework that projects multi-trial rollouts from the same task into a unified semantic quotient topology. By merging equivalent action-observation states, this projection transforms scattered linear trajectories into a structured manifold that explicitly captures how tool invocations and environmental responses drive the divergence between effective strategies and failure modes. Leveraging this representation, we introduce a dual-selection mechanism: for SFT, we prioritize trajectories demonstrating reflective recovery, semantic efficiency, and strategic diversity to mitigate covariate shift and mode collapse; for RL, we select tasks with high error branch ratios and strategic heterogeneity, maximizing gradient Signal-to-Noise Ratio to address vanishing signals in sparse-reward settings. Evaluations on BFCLv3 and Tau2 Bench show that TopoCurate achieves consistent gains of 4.2\% (SFT) and 6.9\% (RL) over state-of-the-art baselines. We will release the code and data soon for further investigations.

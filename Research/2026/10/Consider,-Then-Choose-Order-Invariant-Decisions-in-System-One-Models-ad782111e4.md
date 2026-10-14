@@ -1,0 +1,20 @@
+---
+title: "Consider, Then Choose: Order-Invariant Decisions in System One Models"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18233"
+tags: ["Runoff", "顺序不变", "选择问题"]
+---
+
+# Consider, Then Choose: Order-Invariant Decisions in System One Models
+
+提出Runoff方法使System One模型选择问题答案不依赖选项顺序，两遍前向即可。
+
+[阅读原文](https://arxiv.org/abs/2610.18233)
+
+## 内容
+
+arXiv:2610.18233v1 Announce Type: new
+Abstract: System One models answer typed questions in a single forward pass and promise the same answer for the same input. For choice questions, this promise fails: the answer depends on the order of the options, increasingly so as they grow in number, and averaging over their cyclic shifts reduces this dependence without removing it. Scoring each option alone, which the order cannot affect, shows that the order changes the answer mostly when the model is unsure among its top few options, even though the listwise answer looks confident. We therefore propose $\textbf{Runoff}$, which considers, then chooses: it scores each option alone to keep a few candidates, then compares them in listings where each candidate takes every position. It needs no training and can run in two forward passes, and its answer does not depend on the option order by construction. On two open models and five datasets, it changes no answer under shuffling, against 9.3% for cyclic averaging, and with 20 options it is about as accurate and three to four times faster. Wrapped around eight System One models, it removes the order dependence of the five benchmarks, while cyclic averaging changes up to 15.4%.

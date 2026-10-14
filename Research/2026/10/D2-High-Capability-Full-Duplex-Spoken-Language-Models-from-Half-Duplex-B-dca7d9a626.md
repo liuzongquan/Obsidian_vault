@@ -1,0 +1,20 @@
+---
+title: "D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.17124"
+tags: ["D2", "全双工语音", "语音语言模型"]
+---
+
+# D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones
+
+提出D2框架将半双工语音模型转为全双工，Qwen3-Omni-D2实现99.2%轮流成功和70.1 VoiceBench分。
+
+[阅读原文](https://arxiv.org/abs/2610.17124)
+
+## 内容
+
+arXiv:2610.17124v1 Announce Type: cross
+Abstract: Full-duplex spoken language models (FD-SLMs) support simultaneous listening and speaking, but often lag behind half-duplex spoken language models (HD-SLMs) in general capabilities. We propose Dialogue-to-Duplex (D2), a framework that converts pretrained HD-SLMs into high-capability FD-SLMs at fine temporal granularity. D2 adapts the original audio encoder to streaming through decoder-free representation distillation and learns full-duplex interaction through supervised fine-tuning. We systematically study the effects of chunk size on full-duplex interaction, general capabilities, and inference computation. We apply D2 to two distinct HD-SLM architectures, Qwen3-Omni and LLaMA-Omni 2. At a 12.5Hz update rate, Qwen3-Omni-D2 achieves 99.2% turn-taking success with 521-ms latency, 99.5% interruption success, and a state-of-the-art VoiceBench score of 70.1.

@@ -1,0 +1,20 @@
+---
+title: "Certifying Almost-Sure Reachability in Unknown MDPs"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18119"
+tags: ["未知MDP", "几乎必然可达", "PAC保证"]
+---
+
+# Certifying Almost-Sure Reachability in Unknown MDPs
+
+研究仅靠采样能否验证未知MDP中策略的几乎必然可达性，证明需p_min下界才可学习排序超鞅证书。
+
+[阅读原文](https://arxiv.org/abs/2610.18119)
+
+## 内容
+
+arXiv:2610.18119v1 Announce Type: cross
+Abstract: {\em Specification-Guided Reinforcement Learning (RL)} has largely concerned itself with \emph{learning} an optimal policy against a formal specification in an unknown {\em Markov Decision Process (MDP)}. We take up the dual question. Given a policy already in hand, can one \emph{verify} that it is correct against a formal specification in an unknown MDP, using sampling access alone? Such a question arises naturally in safety-critical systems. We investigate it for the {\em almost-sure reachability property}, whose correctness is witnessed by a {\em ranking supermartingale (RSM)} certificate. Our first finding is negative. In the absence of any further information about the MDP, one can neither learn such a certificate nor verify a candidate one with probabilistic guarantees. On the positive side, we show that, under a mild restriction, a known lower bound $p\_{\min}$ on nonzero transition probabilities, a correct certificate \emph{can} be learned with PAC-style guarantees. To the best of our knowledge, this is the first study of learning and verifying certificates for almost-sure reachability in unknown MDPs from sampling access alone. Finally, our experiments show that the $p\_{\min}$-based sufficient condition, while sound, is conservative: the learned certificate often remains valid on the true MDP even when the condition fails.

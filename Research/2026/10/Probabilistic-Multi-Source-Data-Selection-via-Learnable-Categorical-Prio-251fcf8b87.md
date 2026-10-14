@@ -1,0 +1,20 @@
+---
+title: "Probabilistic Multi-Source Data Selection via Learnable Categorical Priors: Variance Reduction and Guaranteed Derandomization"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.14942"
+tags: ["ReSGD", "双层数据选择", "随机梯度"]
+---
+
+# Probabilistic Multi-Source Data Selection via Learnable Categorical Priors: Variance Reduction and Guaranteed Derandomization
+
+提出可学习类别先验的概率松弛与ReSGD算法，解决多源双层数据选择的无损舍入和梯度估计问题，并给出近似保证。
+
+[阅读原文](https://arxiv.org/abs/2610.14942)
+
+## 内容
+
+arXiv:2610.14942v1 Announce Type: cross
+Abstract: Bilevel data selection is a fundamental task with numerous applications in machine learning and statistics. A common strategy for tackling this problem is to relax the original bilevel combinatorial optimization into a continuous one. However, existing methods, including 0-1 relaxation and probabilistic relaxation, still suffer from several limitations, such as unstable gradient estimation and infeasible rounding. To address these issues, this paper proposes a new probabilistic relaxation for the multi-source bilevel data selection problem. Our key idea is to introduce multiple learnable categorical priors to parameterize a probability distribution supported only on feasible data subsets, thus naturally yielding a lossless rounding scheme. We further show that our proposed relaxation admits an effective two-point gradient estimator, which can simultaneously avoid the inverse-Hessian computation required by existing 0-1 relaxation and the unbounded score term appearing in prior probabilistic relaxation. Furthermore, we develop a reducible representation of this estimator, which substantially reduces the number of lower-level retrainings required for gradient computation. Built upon this reducible two-point estimator, we then design a novel stochastic gradient algorithm, termed ReSGD, for multi-source bilevel data selection problem, and establish a rigorous approximation guarantee for the subset returned by ReSGD under weak submodularity. Finally, extensive experiments are conducted to validate the effectiveness of our proposed ReSGD.

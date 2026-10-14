@@ -2,19 +2,19 @@
 title: "Hide and Seek: HIDE Concepts to SEEK explanations for black box models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-12T12:00:00+08:00"
+score: 78
+published: "2026-10-14T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13935"
-tags: ["HnS", "概念归因", "黑箱视觉模型"]
+tags: ["HIDE and SEEK", "概念归因", "黑盒模型"]
 ---
 
 # Hide and Seek: HIDE Concepts to SEEK explanations for black box models
 
-提出HnS方法，无需模型权重或概念标注即可对黑箱视觉模型做概念级归因，并验证于CelebA和COCO-Stuff。
+提出HnS黑盒概念级归因方法，无需模型权重或标注概念集，在CelebA与COCO-Stuff验证。
 
 [阅读原文](https://arxiv.org/abs/2610.13935)
 
 ## 内容
 
-arXiv:2610.13935v1 Announce Type: cross
+arXiv:2610.13935v2 Announce Type: replace-cross
 Abstract: Interpreting machine learning model predictions is a central challenge, particularly for black-box vision models. Concept-based attribution methods interpret models using human-understandable concepts. Existing concept-based methods can only interpret classification and regression models. They require access to model weights or large concept-annotated datasets, and most methods cannot provide image-level attribution. We propose Hide and Seek (HnS), a new method for concept-level attribution that does not require access to model weights or labeled concept datasets. HnS can interpret a wide range of vision models. Given a concept and image set, HnS retrieves concept-aligned images using a vision-language model, localizes the concept within each image, masks the localized region, and measures attribution from the change in the black-box model's output between the original and masked images. This enables faithful attribution by directly measuring the model's behavior and supporting local attributions. We validated HnS on CelebA and COCO-Stuff. Compared to existing methods, HnS showed better agreement with ground-truth attributions. We demonstrated the applicability of HnS on diverse tasks, including image captioning and satellite image segmentation, where no existing concept attribution method can be used. We provided our anonymous code in the supplementary material.

@@ -1,0 +1,20 @@
+---
+title: "MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 84
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.08374"
+tags: ["MemQ", "记忆Agent", "Q学习"]
+---
+
+# MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs
+
+提出MemQ在溯源DAG上传播记忆Q值，提升LLM Agent多基准成功率。
+
+[阅读原文](https://arxiv.org/abs/2605.08374)
+
+## 内容
+
+arXiv:2605.08374v4 Announce Type: replace
+Abstract: Episodic memory allows LLM agents to accumulate and retrieve experience, but current methods treat each memory independently, i.e., evaluating retrieval quality in isolation without accounting for the dependency chains through which memories enable the creation of future memories. We introduce MemQ, which applies TD($\lambda$) eligibility traces to memory Q-values, propagating credit backward through a provenance DAG that records which memories were retrieved when each new memory was created. Credit weight decays as $(\gamma\lambda)^d$ with DAG depth $d$, replacing temporal distance with structural proximity. We formalize this setting as an Exogenous-Context MDP, separating externally supplied tasks from the evolving memory store, and represent retrieval-set values by a first-order mean of per-memory values plus an explicit approximation residual. Across five interaction, code-generation, and agentic benchmarks, MemQ improves average held-out, final runtime, and cumulative success rates over the baseline with the highest average for each metric by 2.53, 4.23, and 2.13 percentage points, respectively. Ablations on LiveCodeBench, BFCL, and DSBench support the benefit of bootstrapping and multi-depth credit propagation. Analyses of Q-values and runtime learning show that learned memory values are associated with subsequent success and that MemQ retains more of its historical task coverage. We also explore the limits of MemQ's benefits using multiple-choice reasoning tasks, where limited interaction offers fewer opportunities to reuse procedural experience. Code is available at https://github.com/jwliao-ai/MemQ.

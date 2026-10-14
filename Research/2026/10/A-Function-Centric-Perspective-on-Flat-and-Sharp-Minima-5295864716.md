@@ -1,0 +1,20 @@
+---
+title: "A Function-Centric Perspective on Flat and Sharp Minima"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 84
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2510.12451"
+tags: ["平坦极小值", "锐度与泛化", "函数中心"]
+---
+
+# A Function-Centric Perspective on Flat and Sharp Minima
+
+从函数中心视角重新审视极小值几何，发现正则化下更锐的极小值常伴随更好泛化。
+
+[阅读原文](https://arxiv.org/abs/2510.12451)
+
+## 内容
+
+arXiv:2510.12451v3 Announce Type: replace-cross
+Abstract: Flat minima are strongly associated with improved generalisation in deep neural networks. However, this connection has proven nuanced in recent studies, with both theoretical counterexamples and empirical exceptions emerging in the literature. In this paper, we revisit the role of sharpness in model performance and examine sharpness as a function-dependent property rather than as a direct indicator of poor generalisation. We conduct extensive empirical studies ranging from single-objective optimisation, synthetic non-linear binary classification tasks, to modern image classification tasks. In single-objective optimisation, we show that flatness and sharpness are relative to the function being learned: equally optimal solutions can exhibit markedly different local geometry. In synthetic non-linear binary classification tasks, we show that increasing decision-boundary tightness can increase sharpness even when models generalise perfectly, suggesting that sharpness is not reducible to memorisation alone. Finally, in large-scale experiments, we find that sharper minima often emerge when models are regularised (e.g., via weight decay, data augmentation, or SAM), and can coincide with better generalisation, calibration, robustness, and functional consistency. Our findings are consistent with a function-centric interpretation of minima geometry: flatness should not be treated as a universal proxy for generalisation, and sharper minima can reflect desirable inductive biases associated with improved predictive behaviour, calling for a function-centric reappraisal of minima geometry.
