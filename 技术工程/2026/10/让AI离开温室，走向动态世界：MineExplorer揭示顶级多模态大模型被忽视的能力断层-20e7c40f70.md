@@ -5,12 +5,12 @@ category: "技术工程"
 score: 82
 published: ""
 link: "https://tech.meituan.com/2026/07/24/LongCat-MineExplorer.html"
-tags: ["MineExplorer", "多模态评测", "Minecraft"]
+tags: ["MineExplorer", "多模态大模型", "长程任务评测"]
 ---
 
 # 让AI离开温室，走向动态世界：MineExplorer揭示顶级多模态大模型被忽视的能力断层
 
-美团LongCat发布MineExplorer，首个开放世界分钟级长程任务评测基准，含813个多跳任务实例。
+美团LongCat团队发布MineExplorer，首个基于Minecraft的分钟级长程任务评测基准，含813个多跳实例并开源数据合成流程。
 
 [阅读原文](https://tech.meituan.com/2026/07/24/LongCat-MineExplorer.html)
 
