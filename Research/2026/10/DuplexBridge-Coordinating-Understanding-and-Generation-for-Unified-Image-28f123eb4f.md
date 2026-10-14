@@ -1,0 +1,20 @@
+---
+title: "DuplexBridge: Coordinating Understanding and Generation for Unified Image Editing"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 81
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18819"
+tags: ["DuplexBridge", "图像编辑", "理解生成协同"]
+---
+
+# DuplexBridge: Coordinating Understanding and Generation for Unified Image Editing
+
+提出DuplexBridge协同理解与生成，完整合规率较直接编辑提升21.75-25.75个百分点。
+
+[阅读原文](https://arxiv.org/abs/2610.18819)
+
+## 内容
+
+arXiv:2610.18819v1 Announce Type: new
+Abstract: Complex image editing requires faithful task interpretation and accurate execution, but a failed edit does not reveal which responsibility failed. We present DuplexBridge, which uses a unified model's own understanding capability to enhance prompts for its own generation capability, without an external understanding module. A source-grounded bridge specifies targets, final-state changes, and preservation constraints. Understanding is supervised on fidelity to the original request without observing the generated image; generation is supervised on execution of the condition it actually receives. Reciprocal trust checks selectively admit global task feedback to each role while retaining independently valid local supervision. We introduce CE-Bench, a 1,200-task benchmark measuring joint satisfaction of task-derived change and preservation requirements. Across three model configurations, the full system improves complete compliance over direct editors by 21.75-25.75 percentage points, with gains also observed on KRIS-Bench, RISEBench, ImgEdit, and GEdit-Bench. From a common supervised Wan-Image initialization, gated joint training reaches 77.08% complete compliance, compared with 70.92% without gates and 75.00% when generation-local supervision instead checks the original task with both gates retained. These results support distinct local responsibilities and selective shared feedback for joint understanding-generation adaptation.

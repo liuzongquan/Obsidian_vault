@@ -1,0 +1,20 @@
+---
+title: "PixelMoE: Scaling Pixel-Space Diffusion with LLM-Style Mixture-of-Experts"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 83
+published: "2026-10-14T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.18857"
+tags: ["PixelMoE", "像素空间扩散", "混合专家"]
+---
+
+# PixelMoE: Scaling Pixel-Space Diffusion with LLM-Style Mixture-of-Experts
+
+提出PixelMoE将LLM式MoE迁移到像素空间扩散，ImageNet-1K上FID达1.47。
+
+[阅读原文](https://arxiv.org/abs/2610.18857)
+
+## 内容
+
+arXiv:2610.18857v1 Announce Type: new
+Abstract: Pixel-space diffusion models provide an appealing alternative to latent-space diffusion models by directly modeling raw images without relying on a learned tokenizer. However, scaling pixel-space models has predominantly followed dense strategies, tightly coupling model capacity with active computation. In this work, we show that standard LLM-style Mixture-of-Experts (MoE) architectures can be effectively transferred to pixel-space diffusion. Building on this finding, we introduce PixelMoE, a pixel-space generative framework that sparsely scales model capacity with standard LLM-style MoE, without diffusion-specific routing mechanisms or auxiliary routing objectives. Specifically, PixelMoE combines standard Token-Choice (TC) routing with fine-grained routed experts for input-adaptive sparse computation, a shared expert for capturing common representations, and a bias-based load-balancing strategy. To complement sparse capacity scaling, PixelMoE further introduces Pixel-Space Hierarchical Flow Matching, which varies spatial resolution along the denoising trajectory from global structure formation to fine-grained detail refinement. At comparable active parameter counts, PixelMoE consistently outperforms its dense counterparts across model scales, demonstrating effective sparse capacity scaling in pixel space. On class-conditional ImageNet-1K, PixelMoE achieves FID scores of 1.47 at 256x256 and 1.53 at 512x512 without representation alignment or perceptual losses, comparing favorably with leading pixel-space and latent-space generative models. Code and models will be released soon.
