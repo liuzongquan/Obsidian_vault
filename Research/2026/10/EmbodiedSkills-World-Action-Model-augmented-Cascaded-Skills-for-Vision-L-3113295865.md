@@ -2,15 +2,15 @@
 title: "EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.01281"
-tags: ["VLA", "世界动作模型", "机器人技能"]
+tags: ["EmbodiedSkills", "世界动作模型", "VLA"]
 ---
 
 # EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent
 
-提出EmbodiedSkills，用世界动作模型增强冻结VLA，MetaWorld成功率从76.28%升至78.64%。
+提出EmbodiedSkills，用世界动作模型为冻结VLA策略做后果感知选择，在MetaWorld与CLIPort上提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2609.01281)
 

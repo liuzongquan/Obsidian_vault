@@ -2,15 +2,15 @@
 title: "Emotion2Skill: Model-Internal Emotion Signals for Adaptive Skill Selection and Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.09248"
-tags: ["情感向量", "技能选择", "技能演化"]
+tags: ["情绪向量", "技能选择", "Qwen3-8B"]
 ---
 
 # Emotion2Skill: Model-Internal Emotion Signals for Adaptive Skill Selection and Evolution
 
-提出Emotion2Skill用模型内部情感表征指导技能选择与演化，WebShop成功率超Trace2Skill 3.1点。
+提出Emotion2Skill提取LLM内部情绪向量指导技能选择与进化，Qwen3-8B在WebShop提升3.1个百分点。
 
 [阅读原文](https://arxiv.org/abs/2608.09248)
 

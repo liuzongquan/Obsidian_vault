@@ -2,15 +2,15 @@
 title: "An LLM-powered Agentic Recommendation System for Connected TV Content Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.09988"
-tags: ["智能体推荐", "CTV", "推理延迟"]
+tags: ["智能体推荐", "Connected TV", "推理延迟"]
 ---
 
 # An LLM-powered Agentic Recommendation System for Connected TV Content Discovery
 
-提出面向联网电视内容发现的LLM智能体推荐系统，用智能体编排混合传统ML与LLM并解决推理延迟问题。
+提出LLM驱动的智能体推荐系统用于CTV内容发现，混用LLM与传统ML组件解决推理延迟等实际限制。
 
 [阅读原文](https://arxiv.org/abs/2607.09988)
 

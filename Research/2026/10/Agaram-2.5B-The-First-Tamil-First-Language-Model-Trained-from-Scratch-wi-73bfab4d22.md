@@ -2,15 +2,15 @@
 title: "Agaram 2.5B: The First Tamil-First Language Model Trained from Scratch with Tool Calling. A Playbook for Under-Represented Languages"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18420"
 tags: ["Agaram 2.5B", "泰米尔语", "工具调用"]
 ---
 
 # Agaram 2.5B: The First Tamil-First Language Model Trained from Scratch with Tool Calling. A Playbook for Under-Represented Languages
 
-从零训练25亿参数泰米尔语优先模型Agaram 2.5B（约500亿tokens、8张H100约六天），支持工具调用并在FLORES六方向翻译上超过Sarvam-1。
+发布2.5B泰米尔语优先模型Agaram，以500亿token从头训练，六方向翻译优于Sarvam-1。
 
 [阅读原文](https://arxiv.org/abs/2610.18420)
 

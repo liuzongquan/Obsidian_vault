@@ -3,14 +3,14 @@ title: "What DNA Foundation Models Learn Beyond Sequence Composition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15711"
-tags: ["DNA基础模型", "NTv3", "k-mer"]
+tags: ["DNA基础模型", "k-mer基线", "基因组表征"]
 ---
 
 # What DNA Foundation Models Learn Beyond Sequence Composition
 
-评估五种DNA基础模型，发现NTv3在57个数据集中46个优于k-mer组成的基线。
+评估五个DNA基础模型的冻结表征，发现简单k-mer特征仍具竞争力，仅NTv3在57个数据集中的46个带来增量提升。
 
 [阅读原文](https://arxiv.org/abs/2610.15711)
 

@@ -2,15 +2,15 @@
 title: "Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.18893"
-tags: ["数值自报告", "情感探针", "可解释性"]
+tags: ["数值自评", "情感探针", "多轮对话"]
 ---
 
 # Don't Ask: Understanding What Numeric Self-Reports Measure in Language Models
 
-研究LLM数值自我报告与内部情感探针的关系，发现评级问题会改变被测状态。
+在八个指令微调模型中训练情感探针并对比数值自评，发现评分问题本身会改变被探测状态，且自评与探针耦合弱、概念特异性差。
 
 [阅读原文](https://arxiv.org/abs/2603.18893)
 

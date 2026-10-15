@@ -2,15 +2,15 @@
 title: "Autoregressive Decoding as a Martingale: Characterizing the Stochastic Dynamics of LLM Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16041"
-tags: ["自回归解码", "鞅", "随机动力学"]
+tags: ["自回归解码", "鞅", "概率分析"]
 ---
 
 # Autoregressive Decoding as a Martingale: Characterizing the Stochastic Dynamics of LLM Generation
 
-证明自回归解码的累积预测误差构成鞅，并推导其可预测二次变差的闭式表达。
+将自回归解码的累积预测误差证明为鞅过程，并给出其可预测二次变差的闭式表达。
 
 [阅读原文](https://arxiv.org/abs/2610.16041)
 

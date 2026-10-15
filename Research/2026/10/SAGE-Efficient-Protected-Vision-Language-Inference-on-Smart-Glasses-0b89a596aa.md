@@ -3,14 +3,14 @@ title: "SAGE: Efficient Protected Vision-Language Inference on Smart Glasses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14089"
-tags: ["智能眼镜", "隐私保护推理", "VLM"]
+tags: ["SAGE", "智能眼镜", "隐私推理"]
 ---
 
 # SAGE: Efficient Protected Vision-Language Inference on Smart Glasses
 
-提出硬件感知的SAGE框架，为智能眼镜提供高效隐私保护VLM推理，延迟降低39.18%、温升减少21.91%、保护包体积缩小96.56%。
+提出面向智能眼镜的硬件感知隐私保护VLM推理框架SAGE，压缩保护表示为256维INT8包，在Mentra Live眼镜上降低延迟39.18%、温度上升21.91%、包体积96.56%。
 
 [阅读原文](https://arxiv.org/abs/2610.14089)
 

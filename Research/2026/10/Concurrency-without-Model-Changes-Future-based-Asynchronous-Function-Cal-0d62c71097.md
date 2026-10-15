@@ -2,15 +2,15 @@
 title: "Concurrency without Model Changes: Future-based Asynchronous Function Calling for LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.15077"
 tags: ["AsyncFC", "异步函数调用", "LLM智能体"]
 ---
 
 # Concurrency without Model Changes: Future-based Asynchronous Function Calling for LLMs
 
-提出AsyncFC纯执行层框架，解耦LLM解码与函数执行并支持函数间并行，无需微调或改协议，在编码任务端到端加速1.4倍且保持准确率。
+提出纯执行层框架AsyncFC，解耦LLM解码与函数执行，在编码任务上取得1.4倍端到端加速。
 
 [阅读原文](https://arxiv.org/abs/2605.15077)
 

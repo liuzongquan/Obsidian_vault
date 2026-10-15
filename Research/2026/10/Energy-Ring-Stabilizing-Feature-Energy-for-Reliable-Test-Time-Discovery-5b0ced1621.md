@@ -2,15 +2,15 @@
 title: "Energy Ring: Stabilizing Feature Energy for Reliable Test-Time Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14525"
-tags: ["Energy Ring", "测试时发现", "能量环"]
+tags: ["Energy Ring", "测试时发现", "能量间隙"]
 ---
 
 # Energy Ring: Stabilizing Feature Energy for Reliable Test-Time Discovery
 
-论文从能量视角重新审视测试时发现，提出Energy Ring将已知与未知类锚定在不同能量环上以稳定能量间隙并提升性能。
+论文从能量视角分析测试时发现中已知与未知类能量间隙易塌缩的问题，提出Energy Ring稳定该间隙，显著提升TTD性能。
 
 [阅读原文](https://arxiv.org/abs/2610.14525)
 

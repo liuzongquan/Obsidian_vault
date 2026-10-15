@@ -2,15 +2,15 @@
 title: "Task-Aligned Stability Analysis of Vision-Language Models for Autonomous Driving Hazard Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.11889"
-tags: ["VLM鲁棒性", "自动驾驶", "危险检测"]
+tags: ["VLM鲁棒性", "危险检测", "自动驾驶"]
 ---
 
 # Task-Aligned Stability Analysis of Vision-Language Models for Autonomous Driving Hazard Detection
 
-研究自动驾驶VLM中嵌入漂移与任务对齐危险分数的关系，发现遮挡类扰动易引发误报等不对称失效。
+研究自动驾驶VLM危险检测的任务对齐稳定性，发现嵌入漂移不能可靠预测危险分数变化且失败方向不对称。
 
 [阅读原文](https://arxiv.org/abs/2606.11889)
 

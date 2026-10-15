@@ -2,15 +2,15 @@
 title: "Who is the 'I' in AI? Establishing Decentralized Identity and Accountability for Autonomous Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17126"
-tags: ["去中心化身份", "AI代理", "问责"]
+tags: ["去中心化身份", "AI智能体", "问责"]
 ---
 
 # Who is the 'I' in AI? Establishing Decentralized Identity and Accountability for Autonomous Agents
 
-提出基于SSI的去中心化AI身份框架ABCD，从算法、行为、密码、委托四层验证AI代理。
+提出基于自主身份的去中心化AI身份框架与ABCD四层智能体识别验证模型。
 
 [阅读原文](https://arxiv.org/abs/2610.17126)
 

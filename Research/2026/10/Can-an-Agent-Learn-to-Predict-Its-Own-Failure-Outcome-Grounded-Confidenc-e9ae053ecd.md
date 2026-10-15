@@ -3,14 +3,14 @@ title: "Can an Agent Learn to Predict Its Own Failure? Outcome-Grounded Confiden
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18614"
-tags: ["置信度校准", "GRPO", "智能体"]
+tags: ["置信度校准", "GRPO", "失败预测"]
 ---
 
 # Can an Agent Learn to Predict Its Own Failure? Outcome-Grounded Confidence Calibration in LLM Agents
 
-提出按回合最终结果校准智能体每步置信度的方法，离线AUROC由近随机升至0.68-0.85，在线期望校准误差从0.42降至0.12以下。
+提出按多步情节最终结果校准智能体逐步置信度，AUROC从近随机升至0.68-0.85。
 
 [阅读原文](https://arxiv.org/abs/2610.18614)
 

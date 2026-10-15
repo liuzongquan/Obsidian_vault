@@ -2,15 +2,15 @@
 title: "VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14939"
-tags: ["VC-OPD", "视觉反事实", "在线蒸馏"]
+tags: ["VC-OPD", "视觉推理", "在线蒸馏"]
 ---
 
 # VC-OPD: Visual Counterfactual On-Policy Distillation for Grounded Vision-Language Reasoning
 
-论文提出VC-OPD，用原图与反事实图下教师分布差估计token的视觉依赖并加权蒸馏，提升视觉推理表现。
+提出VC-OPD视觉反事实在线蒸馏，按图像依赖性重加权token提升视觉推理。
 
 [阅读原文](https://arxiv.org/abs/2610.14939)
 

@@ -2,15 +2,15 @@
 title: "Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17331"
-tags: ["mini-Lean-agent", "Lean", "定理证明"]
+tags: ["mini-Lean-agent", "Lean证明", "bash工具"]
 ---
 
 # Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean
 
-提出仅用bash的极简Lean证明Agent，Putnam 2025上12/12解题，均成本1.28美元。
+提出仅暴露bash的最小Lean智能体mini-Lean-agent，在Putnam 2025上以Astra为基座解出12/12题，平均每题1.28美元。
 
 [阅读原文](https://arxiv.org/abs/2610.17331)
 

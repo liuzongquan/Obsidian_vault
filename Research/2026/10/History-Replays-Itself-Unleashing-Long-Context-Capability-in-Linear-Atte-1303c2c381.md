@@ -2,15 +2,15 @@
 title: "History Replays Itself: Unleashing Long-Context Capability in Linear Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 86
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15715"
 tags: ["NoteBank", "线性注意力", "长上下文"]
 ---
 
 # History Replays Itself: Unleashing Long-Context Capability in Linear Attention
 
-提出NoteBank稀疏情景记忆，训练免费即插即用，将Gated DeltaNet百万token检索准确率从1.7%提升至70.3%。
+提出稀疏情景记忆NoteBank，使Gated DeltaNet在百万token检索任务准确率从1.7%升至70.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.15715)
 

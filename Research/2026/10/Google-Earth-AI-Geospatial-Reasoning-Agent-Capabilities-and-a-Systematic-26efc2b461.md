@@ -2,15 +2,15 @@
 title: "Google Earth AI Geospatial Reasoning Agent: Capabilities and a Systematic Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15750"
-tags: ["Google Earth", "地理空间推理", "Gemini"]
+tags: ["Earth AI", "地理空间推理", "GRA"]
 ---
 
 # Google Earth AI Geospatial Reasoning Agent: Capabilities and a Systematic Evaluation
 
-介绍Google Earth AI地理空间推理智能体GRA，结合Gemini、数据源、模型和工具，并发布GeoExpertQueries等基准。
+介绍Google Earth AI地理空间推理智能体GRA，并发布两个评估基准，显示规划与工具带来增益。
 
 [阅读原文](https://arxiv.org/abs/2610.15750)
 

@@ -2,15 +2,15 @@
 title: "Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.10526"
-tags: ["PASB", "持久谄媚", "个人Agent"]
+tags: ["PASB", "持久谄媚", "记忆写回"]
 ---
 
 # Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents
 
-发布PASB基准研究个人Agent的持久谄媚，发现记忆笔记会放大后续失败。
+提出PASB基准测持久谄媚，智能体保存用户声明后下游失败率68.1%，未保存时35.6%。
 
 [阅读原文](https://arxiv.org/abs/2607.10526)
 

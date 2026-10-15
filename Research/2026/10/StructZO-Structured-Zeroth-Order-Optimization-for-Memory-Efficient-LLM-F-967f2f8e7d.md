@@ -2,15 +2,15 @@
 title: "StructZO: Structured Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16451"
 tags: ["StructZO", "零阶优化", "LLM微调"]
 ---
 
 # StructZO: Structured Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning
 
-提出StructZO结构化零阶优化框架，降低LLM微调内存，在OPT/Llama3.1上平均提升8.7%。
+StructZO在激活诱导子空间内做结构化零阶估计与谱控制，较最强ZO基线平均提升8.7%，接近Adam。
 
 [阅读原文](https://arxiv.org/abs/2610.16451)
 

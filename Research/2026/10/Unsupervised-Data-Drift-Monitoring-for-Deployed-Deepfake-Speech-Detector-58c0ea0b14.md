@@ -2,15 +2,15 @@
 title: "Unsupervised Data Drift Monitoring for Deployed Deepfake Speech Detectors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16826"
-tags: ["漂移监测", "深度伪造语音", "无监督"]
+tags: ["数据漂移", "深伪语音", "无监督监控"]
 ---
 
 # Unsupervised Data Drift Monitoring for Deployed Deepfake Speech Detectors
 
-提出无监督漂移监测器，基于检测器嵌入的马氏距离路由不熟悉输入，降低深度伪造接受风险。
+提出基于检测器内部嵌入的无监督漂移监控，用正则化马氏距离划分可信、模糊与新颖区域。
 
 [阅读原文](https://arxiv.org/abs/2610.16826)
 

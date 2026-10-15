@@ -2,15 +2,15 @@
 title: "FALLNEST: Dual-Domain Dataset Condensation of Imbalanced IMU Data for Wearable Fall Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18260"
-tags: ["FALLNEST", "IMU数据集蒸馏", "跌倒检测"]
+tags: ["FALLNEST", "跌倒检测", "数据集蒸馏"]
 ---
 
 # FALLNEST: Dual-Domain Dataset Condensation of Imbalanced IMU Data for Wearable Fall Detection
 
-提出双域数据集蒸馏框架FALLNEST，将不平衡IMU数据压缩成类别均衡合成样本，仅用约1%训练窗口的TinyCNN达到93.5%-95.8%准确率。
+提出FALLNEST以梯度与嵌入匹配蒸馏IMU数据，TinyCNN仅用约1%窗口达93.5-95.8%精度。
 
 [阅读原文](https://arxiv.org/abs/2610.18260)
 

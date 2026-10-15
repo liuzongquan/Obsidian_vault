@@ -2,15 +2,15 @@
 title: "I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17748"
 tags: ["I3L", "全身移动操作", "模仿学习"]
 ---
 
 # I3L: Iterative Interactive Imitation Learning for Whole-Body Mobile Manipulation
 
-I3L结合全身纠正与迭代策略精炼，在长时移动操作任务上平均提升68.3个百分点成功率。
+提出I3L系统，结合全身纠正与迭代策略优化，在8个任务上平均提升68.3个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.17748)
 

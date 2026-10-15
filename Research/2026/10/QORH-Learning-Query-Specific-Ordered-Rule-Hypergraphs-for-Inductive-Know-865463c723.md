@@ -3,14 +3,14 @@ title: "QORH: Learning Query-Specific Ordered Rule Hypergraphs for Inductive Kno
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18198"
-tags: ["QORH", "知识图谱", "链接预测"]
+tags: ["QORH", "知识图谱补全", "归纳预测"]
 ---
 
 # QORH: Learning Query-Specific Ordered Rule Hypergraphs for Inductive Knowledge Graph Link Prediction
 
-提出QORH查询特定有序规则超图，用于归纳式知识图谱链接预测。
+提出查询特定有序规则超图QORH，在实体归纳与全归纳链接预测基准上超越基线。
 
 [阅读原文](https://arxiv.org/abs/2610.18198)
 

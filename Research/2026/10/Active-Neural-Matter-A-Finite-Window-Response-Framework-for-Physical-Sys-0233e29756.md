@@ -2,15 +2,15 @@
 title: "Active Neural Matter: A Finite-Window Response Framework for Physical Systems and Distributed AI Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14549"
-tags: ["有限窗口响应", "状态表示", "分布式AI"]
+tags: ["Active Neural Matter", "有限窗口响应", "分布式AI"]
 ---
 
 # Active Neural Matter: A Finite-Window Response Framework for Physical Systems and Distributed AI Workflows
 
-提出Active Neural Matter有限窗口响应框架，分析物理系统与分布式AI工作流需保留的历史信息及状态充分性。
+提出Active Neural Matter有限窗口响应框架，用正演分析预测扰动响应、反演分析检验状态信息充分性，将响应预测与可度量信息需求联系起来，并区分行为保真与任务正确性。
 
 [阅读原文](https://arxiv.org/abs/2610.14549)
 

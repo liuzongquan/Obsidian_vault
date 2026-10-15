@@ -2,15 +2,15 @@
 title: "The Impact of AI Search on the Online Content Ecosystem: Evidence from Google and Reddit"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16428"
-tags: ["AI搜索", "AI Overviews", "Reddit"]
+tags: ["AI搜索", "Reddit", "内容生态"]
 ---
 
 # The Impact of AI Search on the Online Content Ecosystem: Evidence from Google and Reddit
 
-用Google AI Overviews与Reddit的准自然实验发现AI摘要使SFW社区日评论增12%、评论用户增12.4%，但AI Mode对话交互基本消除体验类内容增益。
+利用Google AI Overviews与Reddit的DiD设计，发现AI摘要提升SFW社区互动，但AI Mode会抵消体验类内容增益。
 
 [阅读原文](https://arxiv.org/abs/2605.16428)
 

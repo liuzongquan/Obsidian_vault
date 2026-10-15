@@ -2,15 +2,15 @@
 title: "Naga: Vedic Encoding for Deep State Space Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.13510"
-tags: ["Naga", "状态空间模型", "吠陀编码"]
+tags: ["Naga", "状态空间模型", "时间序列预测"]
 ---
 
 # Naga: Vedic Encoding for Deep State Space Models
 
-提出受吠陀数学启发的双向SSM编码Naga，在七个长期时间序列预测基准上超越28个SOTA模型。
+提出受吠陀数学启发的双向SSM编码Naga，在七个长期时间序列预测基准上优于28个现有模型。
 
 [阅读原文](https://arxiv.org/abs/2511.13510)
 

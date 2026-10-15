@@ -3,14 +3,14 @@ title: "Passing Tests, Missing Semantics: Evidence of Interpretive Lock-In in Pl
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15797"
-tags: ["解释锁定", "DataFrame代码生成", "测试误导"]
+tags: ["解释锁定", "DataFrame代码生成", "测试通过"]
 ---
 
 # Passing Tests, Missing Semantics: Evidence of Interpretive Lock-In in Plan-Based DataFrame Code Generation
 
-研究计划式DataFrame代码生成中的解释锁定，测试通过率上升但无生成解匹配参考输出，揭示自生成测试语义盲区。
+研究DataFrame代码生成中的解释锁定，发现自生成测试通过数上升但语义正确性并未建立。
 
 [阅读原文](https://arxiv.org/abs/2610.15797)
 

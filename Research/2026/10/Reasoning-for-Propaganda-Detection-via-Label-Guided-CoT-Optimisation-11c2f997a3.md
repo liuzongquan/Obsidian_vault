@@ -2,15 +2,15 @@
 title: "Reasoning for Propaganda Detection via Label-Guided CoT Optimisation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17271"
-tags: ["ReCoT", "宣传检测", "思维链"]
+tags: ["ReCoT", "宣传检测", "标签引导CoT"]
 ---
 
 # Reasoning for Propaganda Detection via Label-Guided CoT Optimisation
 
-提出ReCoT推理框架，通过群体级优化与性能引导重采样检测宣传技巧，无需解释标注。
+提出标签引导的推理式宣传检测框架ReCoT，无需解释标注，在INDI-PROPspan上达SFT上限的88%。
 
 [阅读原文](https://arxiv.org/abs/2610.17271)
 

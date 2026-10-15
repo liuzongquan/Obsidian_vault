@@ -2,15 +2,15 @@
 title: "When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17365"
-tags: ["KV缓存", "目标表征", "OLMo-3"]
+tags: ["KV缓存", "目标泄漏", "跨客户决策"]
 ---
 
 # When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions
 
-发现多客户场景下客户端目标表征存于KV缓存并可因果影响对其他客户的决策。
+在双客户市场场景中测试OLMo-3-7B，22%的决策偏离当前客户目标，线性探针定位并消融竞争客户目标表示可纠正决策。
 
 [阅读原文](https://arxiv.org/abs/2610.17365)
 

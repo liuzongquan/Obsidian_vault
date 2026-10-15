@@ -2,15 +2,15 @@
 title: "Better Capturing Interactions Between Products in~Retail: Revisited Negative Sampling for~Basket Choice Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17963"
 tags: ["购物篮建模", "负采样", "零售"]
 ---
 
 # Better Capturing Interactions Between Products in~Retail: Revisited Negative Sampling for~Basket Choice Modeling
 
-研究零售购物篮选择建模，基于实际 assortment 的负采样提升产品交互学习。
+提出基于随机负采样的购物篮嵌入模型，捕捉商品、价格与门店交互，优于文献方法。
 
 [阅读原文](https://arxiv.org/abs/2610.17963)
 

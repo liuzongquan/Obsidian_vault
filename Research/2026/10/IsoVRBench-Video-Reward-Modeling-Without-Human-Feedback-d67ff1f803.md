@@ -2,15 +2,15 @@
 title: "IsoVRBench: Video Reward Modeling Without Human Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17234"
 tags: ["IsoVRBench", "视频奖励模型", "无人工反馈"]
 ---
 
 # IsoVRBench: Video Reward Modeling Without Human Feedback
 
-提出IsoVRBench用受控干预对构建视频奖励模型基准，合成数据训练的视频奖励模型提升3.8分。
+提出用单属性干预构造8000对无人工标注偏好对的IsoVRBench，据此训练的IsoVRM在VBench-2.0上超出人类数据对照3.8分。
 
 [阅读原文](https://arxiv.org/abs/2610.17234)
 

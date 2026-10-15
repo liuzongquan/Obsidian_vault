@@ -2,15 +2,15 @@
 title: "ClearNav: Perception-Aligned Quadrotor Flight Using Differential-Physics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17419"
-tags: ["ClearNav", "四旋翼飞行", "避障"]
+tags: ["ClearNav", "四旋翼", "避障"]
 ---
 
 # ClearNav: Perception-Aligned Quadrotor Flight Using Differential-Physics
 
-提出ClearNav感知对齐导航策略，约束运动在观测方向，碰撞率降低65%，最高速5m/s。
+提出ClearNav导航策略，用前视航向与侧向速度惩罚约束运动方向，碰撞率较SOTA降低65%。
 
 [阅读原文](https://arxiv.org/abs/2610.17419)
 

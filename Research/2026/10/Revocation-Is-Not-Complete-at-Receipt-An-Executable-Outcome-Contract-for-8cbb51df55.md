@@ -2,15 +2,15 @@
 title: "Revocation Is Not Complete at Receipt: An Executable Outcome Contract for Distributed Agent-Tool Gateways"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15991"
-tags: ["撤销契约", "Agent工具网关", "分布式"]
+tags: ["撤销完成", "Agent工具网关", "C0-C5"]
 ---
 
 # Revocation Is Not Complete at Receipt: An Executable Outcome Contract for Distributed Agent-Tool Gateways
 
-提出C0-C5撤销结果契约，在分布式Agent工具网关中表明传输确认不等于撤销完成，选择性不交付仍可提交效果。
+为分布式Agent工具网关定义C0-C5撤销结果合约，发现传输确认不等于所有网关已执行撤销。
 
 [阅读原文](https://arxiv.org/abs/2610.15991)
 

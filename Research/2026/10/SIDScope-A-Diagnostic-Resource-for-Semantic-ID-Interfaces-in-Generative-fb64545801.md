@@ -3,14 +3,14 @@ title: "SIDScope: A Diagnostic Resource for Semantic-ID Interfaces in Generative
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.18779"
-tags: ["语义ID", "生成式推荐", "SIDScope"]
+tags: ["SIDScope", "语义ID", "生成式推荐"]
 ---
 
 # SIDScope: A Diagnostic Resource for Semantic-ID Interfaces in Generative Recommendation
 
-发布SIDScope诊断资源，检查生成式推荐中语义ID的编码组织、物品解析与模型复用。
+提出SIDScope诊断资源，检查生成式推荐中语义ID接口的编码组织、物品解析与模型复用兼容性。
 
 [阅读原文](https://arxiv.org/abs/2608.18779)
 

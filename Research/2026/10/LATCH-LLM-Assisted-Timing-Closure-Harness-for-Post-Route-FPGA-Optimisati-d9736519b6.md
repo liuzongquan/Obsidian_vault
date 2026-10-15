@@ -2,15 +2,15 @@
 title: "LATCH: LLM-Assisted Timing Closure Harness for Post-Route FPGA Optimisation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16625"
-tags: ["LATCH", "FPGA时序收敛", "LLM辅助"]
+tags: ["LATCH", "FPGA时序收敛", "LLM编排"]
 ---
 
 # LATCH: LLM-Assisted Timing Closure Harness for Post-Route FPGA Optimisation
 
-提出LATCH两层框架让LLM辅助FPGA布线后时序收敛，分支探索将Fmax提升提至16%。
+提出LATCH两层框架，用LLM编排FPGA布线后时序收敛，比较三种智能体控制粒度并给出多轮迭代策略。
 
 [阅读原文](https://arxiv.org/abs/2610.16625)
 

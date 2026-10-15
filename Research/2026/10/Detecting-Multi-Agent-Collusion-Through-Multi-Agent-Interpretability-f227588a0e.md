@@ -2,15 +2,15 @@
 title: "Detecting Multi-Agent Collusion Through Multi-Agent Interpretability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.01151"
-tags: ["NARCBench", "多智能体合谋", "可解释性"]
+tags: ["NARCBench", "多智能体合谋", "线性探针"]
 ---
 
 # Detecting Multi-Agent Collusion Through Multi-Agent Interpretability
 
-提出NARCBench与五种探针技术，从模型内部表示检测多智能体合谋。
+提出NARCBench及五种探针技术，在多智能体环境中检测合谋，Llama-3.1-70B跨场景AUROC达0.73至0.93。
 
 [阅读原文](https://arxiv.org/abs/2604.01151)
 

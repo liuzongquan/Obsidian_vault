@@ -2,15 +2,15 @@
 title: "Learning with a Single Rollout via Pass@k Policy Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.25451"
-tags: ["SR-PPO", "单轨迹", "Pass@k"]
+tags: ["SR-PPO", "单轨迹RL", "Pass@k"]
 ---
 
 # Learning with a Single Rollout via Pass@k Policy Optimization
 
-提出单轨迹Pass@k策略优化SR-PPO，用蒙特卡洛令牌优势与Pass@k梯度重加权，单次采样即稳定训练。
+提出单轨迹Pass@k策略优化SR-PPO，仅用每提示一次rollout达到与GRPO相当的推理与逻辑表现。
 
 [阅读原文](https://arxiv.org/abs/2606.25451)
 

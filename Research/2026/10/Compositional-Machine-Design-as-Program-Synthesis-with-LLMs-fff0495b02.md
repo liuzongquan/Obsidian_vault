@@ -2,15 +2,15 @@
 title: "Compositional Machine Design as Program Synthesis with LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.14980"
-tags: ["BesiegeField", "程序合成", "机器设计"]
+tags: ["BesiegeField", "机器设计", "程序合成"]
 ---
 
 # Compositional Machine Design as Program Synthesis with LLMs
 
-提出基于Besiege的LLM机器设计测试台，并验证RL微调能提升最佳设计。
+提出物理落地的组合机器设计程序合成问题与BesiegeField测试台，用仿真奖励对Qwen2.5-14B做强化学习提升最优机器性能。
 
 [阅读原文](https://arxiv.org/abs/2510.14980)
 

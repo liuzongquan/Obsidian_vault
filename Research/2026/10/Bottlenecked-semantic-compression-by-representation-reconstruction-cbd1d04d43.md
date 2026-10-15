@@ -3,14 +3,14 @@ title: "Bottlenecked semantic compression by representation reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17412"
 tags: ["ReConV", "视觉token压缩", "重建引导"]
 ---
 
 # Bottlenecked semantic compression by representation reconstruction
 
-提出ReConV重建引导视觉token压缩框架，ImageNet上以少48% GMACs超越未压缩基线。
+提出重建引导的视觉token压缩框架ReConV，ImageNet上减少48% GMACs仍超越未压缩基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17412)
 

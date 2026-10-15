@@ -2,15 +2,15 @@
 title: "Multimodal synthesis of MRI and tabular data with diffusion in a joint latent space via cross-attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.06699"
-tags: ["多模态扩散", "MRI合成", "联合潜在空间"]
+tags: ["多模态扩散", "MRI合成", "表格数据"]
 ---
 
 # Multimodal synthesis of MRI and tabular data with diffusion in a joint latent space via cross-attention
 
-提出跨注意力联合潜空间多模态潜在扩散模型，在德国国家队列1万多名参与者数据上联合合成MRI和表格临床数据，表格性能超过CTGAN。
+提出共享潜在空间跨注意力扩散模型，联合合成MRI与表格临床数据，在NAKO队列验证解剖合理性。
 
 [阅读原文](https://arxiv.org/abs/2605.06699)
 

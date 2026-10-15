@@ -3,14 +3,14 @@ title: "RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Sys
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.04903"
-tags: ["RCR-Router", "多智能体路由", "上下文路由"]
+tags: ["RCR-Router", "多智能体", "上下文路由"]
 ---
 
 # RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory
 
-提出角色条件上下文路由RCR，降低多智能体系统token用量35%与运行时38%。
+提出角色条件上下文路由RCR，多智能体场景下token用量降35%、运行时间降38%。
 
 [阅读原文](https://arxiv.org/abs/2508.04903)
 

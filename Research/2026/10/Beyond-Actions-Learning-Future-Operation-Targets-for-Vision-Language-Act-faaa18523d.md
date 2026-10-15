@@ -2,15 +2,15 @@
 title: "Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13212"
-tags: ["AFCE", "未来效果预测", "DexJoCo"]
+tags: ["AFCE", "未来操作目标", "VLA"]
 ---
 
 # Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models
 
-提出AFCE让VLA策略主预测未来物理效果，DexJoCo成功率50.97%，超基线11.82点。
+提出AFCE，将未来落地的物理Effect作为VLA主预测目标，离线分词器构建有序Effect token，DexJoCo上总成功率50.97%，较π0.5提升11.82个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.13212)
 

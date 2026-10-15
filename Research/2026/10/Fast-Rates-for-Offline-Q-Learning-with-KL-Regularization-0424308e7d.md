@@ -2,15 +2,15 @@
 title: "Fast Rates for Offline Q-Learning with KL Regularization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18839"
-tags: ["KLQ", "离线Q学习", "样本复杂度"]
+tags: ["离线Q学习", "KL正则", "样本复杂度"]
 ---
 
 # Fast Rates for Offline Q-Learning with KL Regularization
 
-提出KL正则化Q学习KLQ与KLPQ，在表格MDP中获得离线Q学习快速率保证。
+研究KL正则化离线Q学习，证明KLQ无需显式悲观即可达Õ(1/ε)样本复杂度，并提出KLPQ去除参数与视界的指数依赖。
 
 [阅读原文](https://arxiv.org/abs/2610.18839)
 

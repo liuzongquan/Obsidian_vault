@@ -2,15 +2,15 @@
 title: "$\\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17862"
-tags: ["f-OPD", "在线策略蒸馏", "异步训练"]
+tags: ["f-OPD", "在线蒸馏", "长时程"]
 ---
 
 # $\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control
 
-提出f-OPD框架，将异步在线蒸馏目标差异分解为rollout漂移和监督漂移，并用样本新鲜度分数调节陈旧样本影响，在长程智能体任务保持同步性能与异步吞吐。
+提出f-OPD框架，用新鲜度感知控制稳定异步在线策略蒸馏，在长时程智能体任务上兼顾性能与吞吐。
 
 [阅读原文](https://arxiv.org/abs/2605.17862)
 

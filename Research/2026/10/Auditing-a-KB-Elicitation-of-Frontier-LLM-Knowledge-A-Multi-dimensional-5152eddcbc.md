@@ -2,15 +2,15 @@
 title: "Auditing a KB Elicitation of Frontier LLM Knowledge: A Multi-dimensional Analysis of GPTKB v1.5"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.07024"
-tags: ["GPTKB", "LLM知识审计", "事实性"]
+tags: ["GPTKB", "知识库审计", "幻觉"]
 ---
 
 # Auditing a KB Elicitation of Frontier LLM Knowledge: A Multi-dimensional Analysis of GPTKB v1.5
 
-对1亿事实的GPT-4.1知识库GPTKB v1.5做多维审计，发现其准确率显著低于以往基准。
+对1亿条事实的GPT-4.1知识库GPTKB v1.5做多维审计，发现准确性低于此前基准且不一致与幻觉突出。
 
 [阅读原文](https://arxiv.org/abs/2510.07024)
 

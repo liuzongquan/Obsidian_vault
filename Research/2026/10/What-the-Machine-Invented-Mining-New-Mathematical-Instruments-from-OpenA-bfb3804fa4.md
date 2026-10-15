@@ -2,15 +2,15 @@
 title: "What the Machine Invented: Mining New Mathematical Instruments from OpenAI's October 2026 Release of AI-Generated Mathematics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17090"
-tags: ["OpenAI数学", "AI生成数学", "数学工具"]
+tags: ["OpenAI数学", "AI生成数学", "形式化"]
 ---
 
 # What the Machine Invented: Mining New Mathematical Instruments from OpenAI's October 2026 Release of AI-Generated Mathematics
 
-分析OpenAI 2026年10月发布的722篇AI数学手稿，提取新引理、构造和证明机制。
+系统梳理OpenAI 2026年10月发布的722篇AI数学手稿，提取新引理与构造并评估其新颖性。
 
 [阅读原文](https://arxiv.org/abs/2610.17090)
 

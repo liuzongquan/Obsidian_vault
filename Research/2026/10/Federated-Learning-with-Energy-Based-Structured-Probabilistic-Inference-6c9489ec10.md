@@ -2,15 +2,15 @@
 title: "Federated Learning with Energy-Based Structured Probabilistic Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.30161"
-tags: ["联邦学习", "条件随机场", "拜占庭鲁棒"]
+tags: ["FedCRF", "联邦学习", "条件随机场"]
 ---
 
 # Federated Learning with Energy-Based Structured Probabilistic Inference
 
-将联邦学习服务器聚合建模为条件随机场结构化推断，用统一表示同时支持拜占庭鲁棒、聚类与个性化。
+提出FedCRF，将联邦学习服务器聚合建模为条件随机场结构化推断，在多个数据集上兼具拜占庭鲁棒与个性化FL能力。
 
 [阅读原文](https://arxiv.org/abs/2606.30161)
 

@@ -2,15 +2,15 @@
 title: "Equal-information evaluation of credit assignment in modular financial reinforcement learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14750"
-tags: ["信用分配", "金融强化学习", "等信息评估"]
+tags: ["信用分配", "金融强化学习", "评估框架"]
 ---
 
 # Equal-information evaluation of credit assignment in modular financial reinforcement learning
 
-论文提出等信息重构控制等评估框架，识别模块化金融RL中冗余归因、表征权衡与组件监督错配三类评估失败。
+提出等信息评估框架，检验模块化金融强化学习中的信用分配信号有效性。
 
 [阅读原文](https://arxiv.org/abs/2610.14750)
 

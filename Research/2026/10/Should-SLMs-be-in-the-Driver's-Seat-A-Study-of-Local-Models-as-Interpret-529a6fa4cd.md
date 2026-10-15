@@ -2,15 +2,15 @@
 title: "Should SLMs be in the Driver's Seat? A Study of Local Models as Interpreters in Cloud-Written Agent Programs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14209"
-tags: ["小模型", "边缘设备", "AppWorld"]
+tags: ["小模型", "AppWorld", "边缘推理"]
 ---
 
 # Should SLMs be in the Driver's Seat? A Study of Local Models as Interpreters in Cloud-Written Agent Programs
 
-论文提出云端写程序、本地小模型解释界面的混合架构，在AppWorld上使代码智能体成功率最高提升14.9个百分点且数据不出端。
+论文提出云模型写程序、本地小模型回答受限问题的混合架构，在AppWorld上最高提升14.9个百分点且数据不出端。
 
 [阅读原文](https://arxiv.org/abs/2610.14209)
 

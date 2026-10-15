@@ -2,15 +2,15 @@
 title: "Rethinking Projector Training in Multimodal LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18598"
-tags: ["PORTAL", "投影器训练", "多模态LLM"]
+tags: ["PORTAL", "投影器初始化", "多模态LLM"]
 ---
 
 # Rethinking Projector Training in Multimodal LLMs
 
-发现投影器训练仅用10%-20%数据即可恢复大部分性能，提出无需成对数据的PORTAL初始化，用最优传输映射高斯近似，在16个基准上匹配55.8万图文对训练的流程。
+发现投影器训练仅需10%-20%数据即可恢复大部分性能，提出无需配对数据的PORTAL初始化，可跳过该训练阶段。
 
 [阅读原文](https://arxiv.org/abs/2610.18598)
 

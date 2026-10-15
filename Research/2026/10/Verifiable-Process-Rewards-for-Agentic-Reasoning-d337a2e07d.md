@@ -2,15 +2,15 @@
 title: "Verifiable Process Rewards for Agentic Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.10325"
-tags: ["VPR", "过程奖励", "智能体推理"]
+tags: ["验证过程奖励", "智能体推理", "Qwen3-4B"]
 ---
 
 # Verifiable Process Rewards for Agentic Reasoning
 
-提出可验证过程奖励VPR，用任务oracle提供动作级密集奖励提升Agent推理。
+提出VPR将任务预言机转为动作级过程验证器，为Sokoban、数独、扫雷提供密集奖励，优于GRPO与VinePPO。
 
 [阅读原文](https://arxiv.org/abs/2605.10325)
 

@@ -2,15 +2,15 @@
 title: "TopoPilot: Reliable Conversational Workflow Automation for Topological Data Analysis and Visualization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.25063"
 tags: ["TopoPilot", "拓扑数据分析", "工作流自动化"]
 ---
 
 # TopoPilot: Reliable Conversational Workflow Automation for Topological Data Analysis and Visualization
 
-提出TopoPilot双智能体框架自动生成和验证拓扑数据分析可视化工作流，在1000次多轮对话中成功率超95%，优于Claude Code和Codex。
+提出可扩展智能体框架TopoPilot，双智能体加确定性护栏，1000轮模拟对话成功率超95%。
 
 [阅读原文](https://arxiv.org/abs/2603.25063)
 

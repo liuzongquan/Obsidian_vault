@@ -3,14 +3,14 @@ title: "Latent World Action Model for GUI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14228"
-tags: ["GUI智能体", "世界模型", "隐空间"]
+tags: ["GUI智能体", "潜空间世界模型", "动作对比"]
 ---
 
 # Latent World Action Model for GUI Agents
 
-提出隐空间世界动作模型，将预测目标从整屏重建转为动作诱导的未来信息并加动作感知对比目标，成功率相对提升最高40.6%、延迟降低98.9%。
+提出潜空间世界动作模型，将GUI世界建模目标从整屏重建改为动作诱导的潜空间未来信息，并加入动作感知对比目标，离线与在线设置下成功率相对像素级世界模型提升31.9%与40.6%，延迟降98.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.14228)
 

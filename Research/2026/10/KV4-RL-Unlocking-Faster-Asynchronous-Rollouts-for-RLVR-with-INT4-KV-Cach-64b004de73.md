@@ -2,15 +2,15 @@
 title: "KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14448"
 tags: ["KV4-RL", "INT4 KV缓存", "RLVR"]
 ---
 
 # KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization
 
-提出KV4-RL，校准无关INT4 KV量化加选择性INT8保护，RLVR异步rollout累计加速1.80倍，精度损失小于0.5点。
+提出KV4-RL，结合免校准INT4 KV量化与注意力汇及近期上下文的选择性INT8保护，在Qwen3-8B GRPO训练400步中累计rollout加速1.80倍，终结精度与BF16训练相差0.5个百分点内。
 
 [阅读原文](https://arxiv.org/abs/2610.14448)
 

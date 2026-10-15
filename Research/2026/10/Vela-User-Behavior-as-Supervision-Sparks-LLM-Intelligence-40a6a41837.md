@@ -2,15 +2,15 @@
 title: "Vela: User Behavior as Supervision Sparks LLM Intelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14709"
-tags: ["Vela", "用户行为监督", "LLM训练"]
+tags: ["Vela", "用户行为监督", "Qwen3.6-35B"]
 ---
 
 # Vela: User Behavior as Supervision Sparks LLM Intelligence
 
-提出Vela框架，将10万用户行为记录转为训练任务，微调Qwen3.6-35B-A3B在用户相关任务提升至多11.5分。
+提出以用户行为为监督信号，Vela从10万匿名用户行为记录生成约7.5万任务与轨迹，微调Qwen3.6-35B-A3B在用户相关任务上提升最多11.5分、通用基准平均提升4分。
 
 [阅读原文](https://arxiv.org/abs/2610.14709)
 

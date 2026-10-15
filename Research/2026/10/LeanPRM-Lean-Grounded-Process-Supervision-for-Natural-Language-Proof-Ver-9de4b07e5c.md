@@ -2,15 +2,15 @@
 title: "LeanPRM: Lean-Grounded Process Supervision for Natural Language Proof Verification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17697"
 tags: ["LeanPRM", "过程监督", "证明验证"]
 ---
 
 # LeanPRM: Lean-Grounded Process Supervision for Natural Language Proof Verification
 
-LeanPRM用Lean为自然语言证明生成步骤标签，训练Qwen3-4B验证器，准确率从48.2升至74.7。
+用Lean生成步骤级标签构建LeanPRM数据集，Qwen3-4B验证器步骤准确率由48.2升至74.7。
 
 [阅读原文](https://arxiv.org/abs/2610.17697)
 

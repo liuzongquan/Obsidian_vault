@@ -2,15 +2,15 @@
 title: "A Tutorial on Quantum Amplitude Embedding with Data Re-Uploading"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17836"
-tags: ["量子振幅嵌入", "数据重上传", "变分量子模型"]
+tags: ["量子振幅嵌入", "数据重上传", "教程"]
 ---
 
 # A Tutorial on Quantum Amplitude Embedding with Data Re-Uploading
 
-教程分析量子振幅嵌入中数据重上传的作用，表明每次上传将可达多项式阶数提高二。
+教程分析振幅嵌入中数据重上传的作用，证明每次上传将可达多项式阶数提高2。
 
 [阅读原文](https://arxiv.org/abs/2610.17836)
 

@@ -2,15 +2,15 @@
 title: "scHFBiMamba: a bidirectional Mamba autoencoder for cardiac disease-state classification from single-nucleus RNA-seq data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15117"
 tags: ["scHFBiMamba", "双向Mamba", "心脏转录组"]
 ---
 
 # scHFBiMamba: a bidirectional Mamba autoencoder for cardiac disease-state classification from single-nucleus RNA-seq data
 
-提出scHFBiMamba双向Mamba自编码器，心脏snRNA-seq分类参数比稠密DAE少14.6倍，F1达0.966。
+提出双向Mamba自编码器scHFBiMamba，参数量减少14.6倍，心脏单核RNA-seq多任务分类macro-F1达0.966。
 
 [阅读原文](https://arxiv.org/abs/2610.15117)
 

@@ -2,15 +2,15 @@
 title: "WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16337"
-tags: ["WorldRoPE", "旋转位置编码", "多视图"]
+tags: ["WorldRoPE", "多视图注意力", "旋转位置编码"]
 ---
 
 # WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention
 
-WorldRoPE将RoPE扩展至世界坐标系高斯基元，闭式积分深度不确定性提升多视图注意力。
+WorldRoPE将patch反投影为世界坐标高斯原语并解析积分旋转算子，提升多视图Transformer跨视图对应。
 
 [阅读原文](https://arxiv.org/abs/2610.16337)
 

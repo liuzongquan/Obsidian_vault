@@ -2,15 +2,15 @@
 title: "Towards Cost-Efficient Video Dataset Construction with Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16857"
-tags: ["视频数据集", "LLM预筛选", "成本效率"]
+tags: ["视频数据集", "LLM筛选", "成本"]
 ---
 
 # Towards Cost-Efficient Video Dataset Construction with Large Language Models
 
-用LLM根据元数据预筛选视频，降低下载和标注成本，与人类多数投票比较评估。
+用LLM基于元数据预筛候选视频再下载，以人类多数投票为基准验证可靠性并比较成本。
 
 [阅读原文](https://arxiv.org/abs/2610.16857)
 

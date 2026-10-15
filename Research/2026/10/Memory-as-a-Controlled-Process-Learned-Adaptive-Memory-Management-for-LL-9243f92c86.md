@@ -2,15 +2,15 @@
 title: "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.13591"
-tags: ["MemCon", "记忆管理", "智能体"]
+tags: ["MemCon", "记忆管理", "上下文赌博机"]
 ---
 
 # Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents
 
-提出MemCon，将智能体记忆操作建模为MDP并在线学习策略，任务成功率最高提升15.2分且降低令牌消耗。
+提出MemCon，将LLM智能体记忆操作建模为MDP并在线学习策略，任务成功率最高提升15.2分并降token消耗。
 
 [阅读原文](https://arxiv.org/abs/2607.13591)
 

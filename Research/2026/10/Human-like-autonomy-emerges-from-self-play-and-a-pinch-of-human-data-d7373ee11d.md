@@ -2,15 +2,15 @@
 title: "Human-like autonomy emerges from self-play and a pinch of human data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19370"
 tags: ["自博弈", "驾驶策略", "人类数据"]
 ---
 
 # Human-like autonomy emerges from self-play and a pinch of human data
 
-以30分钟人类示范作为正则项结合自博弈，训练出与人兼容的驾驶策略，单张消费级GPU15小时完成。
+提出用自博弈加少量人类数据训练驾驶策略，仅30分钟人类演示即可与人类轨迹协调。
 
 [阅读原文](https://arxiv.org/abs/2606.19370)
 

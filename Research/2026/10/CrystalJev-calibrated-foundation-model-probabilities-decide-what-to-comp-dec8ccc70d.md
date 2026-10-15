@@ -3,14 +3,14 @@ title: "CrystalJev: calibrated foundation-model probabilities decide what to com
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06985"
-tags: ["材料发现", "校准概率", "DFT"]
+tags: ["CrystalJev", "校准概率", "材料发现"]
 ---
 
 # CrystalJev: calibrated foundation-model probabilities decide what to compute next in materials discovery
 
-提出CrystalJev，用一次前向给出校准稳定概率与是否升级到DFT的决策规则。
+提出CrystalJev，从冻结势函数单次前向输出校准概率与保形保证并给出升级计算规则，在2100次DFT前瞻测试中纠正了0.9-2.2个百分点的稳定性高估。
 
 [阅读原文](https://arxiv.org/abs/2610.06985)
 

@@ -2,15 +2,15 @@
 title: "From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16498"
-tags: ["生成社会模拟", "人格极化", "LLM智能体"]
+tags: ["生成式社会模拟", "人格构建", "极化"]
 ---
 
 # From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations
 
-研究生成社会模拟中人格构建如何导致极化，发现移除党派陈述可显著增加跨党联系。
+基于ANES人格在类Twitter平台做消融，发现少量党派表述即可让网络从近乎完全隔离转为跨党连接。
 
 [阅读原文](https://arxiv.org/abs/2610.16498)
 

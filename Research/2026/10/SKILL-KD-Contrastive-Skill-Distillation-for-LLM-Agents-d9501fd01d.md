@@ -2,15 +2,15 @@
 title: "SKILL-KD: Contrastive Skill Distillation for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28048"
 tags: ["SKILL-KD", "技能蒸馏", "对比学习"]
 ---
 
 # SKILL-KD: Contrastive Skill Distillation for LLM Agents
 
-提出对比技能蒸馏框架SKILL-KD，将师生轨迹差异蒸馏为技能补丁，在五个agent基准上持续提升。
+提出SKILL-KD对比式技能蒸馏，将师生轨迹差异转为文本技能补丁，在五个智能体基准上提升冻结学生模型。
 
 [阅读原文](https://arxiv.org/abs/2607.28048)
 

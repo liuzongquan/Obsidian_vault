@@ -2,15 +2,15 @@
 title: "OT-FlowRec: Optimal Transport-Guided Multi-Bridge Flow for Multimodal Sequential Recommendation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16038"
-tags: ["OT-FlowRec", "最优传输", "多兴趣推荐"]
+tags: ["OT-FlowRec", "推荐系统", "最优传输"]
 ---
 
 # OT-FlowRec: Optimal Transport-Guided Multi-Bridge Flow for Multimodal Sequential Recommendation
 
-OT-FlowRec用最优传输引导多桥流匹配显式建模多兴趣分布，提升多模态序列推荐。
+OT-FlowRec用最优传输引导多桥流匹配建模多中心兴趣分布，优于现有序列推荐基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16038)
 

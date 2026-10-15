@@ -2,15 +2,15 @@
 title: "Limitations on Autoregressive Token Generation via Sequential Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14615"
-tags: ["自回归采样", "序列采样器", "密码信道"]
+tags: ["顺序采样器", "自回归生成", "隐蔽信道"]
 ---
 
 # Limitations on Autoregressive Token Generation via Sequential Sampling
 
-研究自回归token生成的序列采样器限制，证明小状态采样器无法建立某些隐蔽密码信道，可作安全机制。
+研究自回归token生成，证明k比特状态的顺序采样器可被约O(2^k)开销的无状态采样器模拟、插值采样强于固定顺序顺序采样，且小状态顺序采样器无法建立特定隐蔽密码信道。
 
 [阅读原文](https://arxiv.org/abs/2610.14615)
 

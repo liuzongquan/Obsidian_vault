@@ -2,15 +2,15 @@
 title: "On the Relaxation of Conditional Independence Assumption for Image Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.38930"
-tags: ["语义分割", "条件独立假设", "Dice"]
+tags: ["RankSEG-DEP", "空间局部依赖", "图像分割"]
 ---
 
 # On the Relaxation of Conditional Independence Assumption for Image Segmentation
 
-放松RankSEG的条件独立假设，提出空间局部依赖结构，复杂度降至O(d log d)。
+用空间局部依赖结构替代条件独立假设，并通过倒数矩近似与固定点优化将复杂度降至O(d log d)，在低对比度与小目标分割场景优于argmax与CIA版RankSEG。
 
 [阅读原文](https://arxiv.org/abs/2609.38930)
 

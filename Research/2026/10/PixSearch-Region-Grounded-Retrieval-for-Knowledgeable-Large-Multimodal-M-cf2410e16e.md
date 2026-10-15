@@ -2,15 +2,15 @@
 title: "PixSearch: Region-Grounded Retrieval for Knowledgeable Large Multimodal Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.19060"
-tags: ["PixSearch", "区域级检索", "多模态RAG"]
+tags: ["PixSearch", "区域检索", "多模态RAG"]
 ---
 
 # PixSearch: Region-Grounded Retrieval for Knowledgeable Large Multimodal Models
 
-提出端到端分割大模型PixSearch，统一区域视觉接地与检索增强推理，CRAG-MM相对准确率提升18.3%。
+提出端到端分割式LMM PixSearch，统一区域定位与检索增强推理，CRAG-MM准确率相对提升18.3%。
 
 [阅读原文](https://arxiv.org/abs/2601.19060)
 

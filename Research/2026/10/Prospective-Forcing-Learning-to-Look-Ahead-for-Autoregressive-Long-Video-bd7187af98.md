@@ -2,15 +2,15 @@
 title: "Prospective Forcing: Learning to Look Ahead for Autoregressive Long Video Diffusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14654"
 tags: ["Prospective Forcing", "长视频扩散", "自回归生成"]
 ---
 
 # Prospective Forcing: Learning to Look Ahead for Autoregressive Long Video Diffusion
 
-提出Prospective Forcing多头部预测框架，为自回归长视频生成注入长程预测信号，提升时序一致性并加速推理。
+提出Prospective Forcing多头部预测框架，为滚动窗口生成器附加偏移特定头预测不同未来时间步的块，并将自回归表示监督延伸至下一块之外，推理时用被接受的未来块预测跳过整窗计算。
 
 [阅读原文](https://arxiv.org/abs/2610.14654)
 

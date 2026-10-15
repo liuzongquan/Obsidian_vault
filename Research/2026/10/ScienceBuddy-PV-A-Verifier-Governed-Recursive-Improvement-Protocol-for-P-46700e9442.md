@@ -2,15 +2,15 @@
 title: "ScienceBuddy-PV: A Verifier-Governed Recursive Improvement Protocol for Panvascular Intervention Research"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14523"
-tags: ["ScienceBuddy-PV", "泛血管介入", "验证器治理"]
+tags: ["ScienceBuddy-PV", "血管介入", "弃权机制"]
 ---
 
 # ScienceBuddy-PV: A Verifier-Governed Recursive Improvement Protocol for Panvascular Intervention Research
 
-论文提出ScienceBuddy-PV验证器治理协议，在ARCADE语法与狭窄任务上审计固定组件，报告Dice、AUROC与弃权成本。
+论文报告泛血管介入研究的验证器治理协议，在锁定测试集上狭窄Dice为0.231、AUROC 0.957，并量化了弃权接受率的代价。
 
 [阅读原文](https://arxiv.org/abs/2610.14523)
 

@@ -2,15 +2,15 @@
 title: "CESNET-TimeSeries26: A Multi-Year Network Traffic Time Series Dataset for Annual Seasonality, Concept Drift, and Long-Term Anomaly Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14799"
-tags: ["CESNET-TimeSeries26", "网络流量", "年度季节性"]
+tags: ["CESNET-TimeSeries26", "网络流量数据集", "概念漂移"]
 ---
 
 # CESNET-TimeSeries26: A Multi-Year Network Traffic Time Series Dataset for Annual Seasonality, Concept Drift, and Long-Term Anomaly Detection
 
-论文发布CESNET-TimeSeries26，含995天连续网络流量序列与约4.5年子网数据，用于年度季节性与长期异常检测评测。
+发布CESNET-TimeSeries26多年网络流量数据集，支持年季节性与概念漂移评估。
 
 [阅读原文](https://arxiv.org/abs/2610.14799)
 

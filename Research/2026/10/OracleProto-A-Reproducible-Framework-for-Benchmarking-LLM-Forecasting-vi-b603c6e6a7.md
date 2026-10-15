@@ -3,14 +3,14 @@ title: "OracleProto: A Reproducible Framework for Benchmarking LLM Forecasting v
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.03762"
 tags: ["OracleProto", "LLM预测", "时间掩码"]
 ---
 
 # OracleProto: A Reproducible Framework for Benchmarking LLM Forecasting via Knowledge Cutoffs and Temporal Masking
 
-提出OracleProto可复现框架，通过知识截止与时间掩码评估LLM预测能力。
+提出OracleProto可复现框架，通过知识截止与时间掩码评估LLM预测，27个模型配置残差泄漏仅1.37%。
 
 [阅读原文](https://arxiv.org/abs/2605.03762)
 

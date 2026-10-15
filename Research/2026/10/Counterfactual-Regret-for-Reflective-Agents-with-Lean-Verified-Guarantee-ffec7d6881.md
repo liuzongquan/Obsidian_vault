@@ -2,15 +2,15 @@
 title: "Counterfactual Regret for Reflective Agents with Lean-Verified Guarantees"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14790"
-tags: ["反事实遗憾", "反思智能体", "Lean验证"]
+tags: ["反事实遗憾", "Lean验证", "反思型智能体"]
 ---
 
 # Counterfactual Regret for Reflective Agents with Lean-Verified Guarantees
 
-论文推导局部反思产生次线性反事实遗憾的充分条件，并用Lean形式化全部13条理论结果的条件证明链。
+推导反思型智能体次线性反事实遗憾条件，并在Lean中形式化验证十三条结果。
 
 [阅读原文](https://arxiv.org/abs/2610.14790)
 

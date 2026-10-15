@@ -2,15 +2,15 @@
 title: "Autonomous 3D Visual-Thermal Inspection for Utility-Scale Solar Farms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17762"
-tags: ["光伏巡检", "SLAM", "视觉热成像"]
+tags: ["光伏巡检", "LiDAR-SLAM", "视觉热成像"]
 ---
 
 # Autonomous 3D Visual-Thermal Inspection for Utility-Scale Solar Farms
 
-提出3D视觉-热成像自动巡检系统Tricorder，用于太阳能农场面板下方资产检测。
+提出Tricorder系统，结合LiDAR惯导SLAM与RGB热成像检测太阳能板下连接器等部件缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.17762)
 

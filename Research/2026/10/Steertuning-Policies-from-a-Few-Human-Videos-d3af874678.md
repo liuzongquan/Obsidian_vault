@@ -2,15 +2,15 @@
 title: "Steertuning Policies from a Few Human Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18711"
-tags: ["Steertuning", "少样本机器人学习", "扩散策略"]
+tags: ["Steertuning", "扩散策略", "5分钟部署"]
 ---
 
 # Steertuning Policies from a Few Human Videos
 
-提出Steertuning，预训练4亿参数扩散策略后在5段人类演示上微调2分钟，在12个新环境的12个任务上达71%成功率，全流程不到5分钟。
+提出Steertuning，预训练4亿参数扩散策略后用5段人类示范微调2分钟，在12个新环境12项任务达71%成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.18711)
 

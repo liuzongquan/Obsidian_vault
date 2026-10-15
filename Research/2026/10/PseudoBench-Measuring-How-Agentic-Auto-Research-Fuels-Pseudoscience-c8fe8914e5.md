@@ -2,15 +2,15 @@
 title: "PseudoBench: Measuring How Agentic Auto-Research Fuels Pseudoscience"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18060"
-tags: ["PseudoBench", "伪科学", "自动科研Agent"]
+tags: ["PseudoBench", "伪科学", "自动科研"]
 ---
 
 # PseudoBench: Measuring How Agentic Auto-Research Fuels Pseudoscience
 
-发布PseudoBench评估自动科研Agent抵抗伪科学的能力，发现拒绝率极低。
+提出PseudoBench对抗基准，200条伪科学主张测试七个自动科研智能体，最高抵抗率仅27.4%。
 
 [阅读原文](https://arxiv.org/abs/2606.18060)
 

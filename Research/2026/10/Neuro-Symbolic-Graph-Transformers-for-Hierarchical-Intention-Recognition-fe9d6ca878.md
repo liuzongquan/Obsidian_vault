@@ -3,14 +3,14 @@ title: "Neuro-Symbolic Graph Transformers for Hierarchical Intention Recognition
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18176"
-tags: ["神经符号", "图Transformer", "意图识别"]
+tags: ["NSGT", "神经符号", "意图识别"]
 ---
 
 # Neuro-Symbolic Graph Transformers for Hierarchical Intention Recognition from Multimodal Human Activity Sequences
 
-提出神经符号图Transformer，通过人类推理图偏置增强多层级意图识别，逻辑一致性达96.67%。
+提出神经符号图Transformer NSGT，动作准确率91.65%，FOL损失将逻辑一致性提升3.26点。
 
 [阅读原文](https://arxiv.org/abs/2610.18176)
 

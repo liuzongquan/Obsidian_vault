@@ -2,15 +2,15 @@
 title: "LLM-OSDA: An Optimal-Stopping Dynamic Auction for Native Advertising in Multi-Turn LLM Conversations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.00123"
-tags: ["LLM-OSDA", "动态拍卖", "原生广告"]
+tags: ["LLM-OSDA", "最优停止", "广告拍卖"]
 ---
 
 # LLM-OSDA: An Optimal-Stopping Dynamic Auction for Native Advertising in Multi-Turn LLM Conversations
 
-提出LLM-OSDA最优停止动态拍卖，用Bellman停止与包络定价实现诚实报价，净收入较固定时机基线提升11%。
+提出LLM-OSDA，将LLM原生广告竞价建模为最优停止动态拍卖，净收入较固定时机基线提升11%。
 
 [阅读原文](https://arxiv.org/abs/2608.00123)
 

@@ -2,15 +2,15 @@
 title: "ESTHER: Egocentric Stereo Hand Estimation and Reconstruction in the Wild"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.34817"
-tags: ["立体手部重建", "第一视角", "数据集"]
+tags: ["ESTHER", "第一视角双目", "手部重建"]
 ---
 
 # ESTHER: Egocentric Stereo Hand Estimation and Reconstruction in the Wild
 
-提出ESTHER双目手部重建模型，并构建含运动捕捉真值的ESTHER3D基准。
+提出ESTHER，面向第一视角双目手部估计与重建模型，并发布ESTHER3D数据集，单目下仍保持真实尺度。
 
 [阅读原文](https://arxiv.org/abs/2609.34817)
 

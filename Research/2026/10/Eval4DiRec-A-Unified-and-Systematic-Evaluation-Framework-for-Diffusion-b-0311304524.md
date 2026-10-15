@@ -2,15 +2,15 @@
 title: "Eval4DiRec: A Unified and Systematic Evaluation Framework for Diffusion-based Recommender Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.34404"
-tags: ["扩散推荐", "评测框架", "Eval4DiRec"]
+tags: ["Eval4DiRec", "扩散推荐", "评测框架"]
 ---
 
 # Eval4DiRec: A Unified and Systematic Evaluation Framework for Diffusion-based Recommender Systems
 
-发布Eval4DiRec统一评测框架，覆盖14个扩散推荐模型与五种推荐场景。
+提出Eval4DiRec，首个面向扩散推荐系统的统一开源评测框架，支持14个模型与五种场景。
 
 [阅读原文](https://arxiv.org/abs/2609.34404)
 

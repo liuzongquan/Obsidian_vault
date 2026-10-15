@@ -2,15 +2,15 @@
 title: "TextualRL: Textual Reinforcement Learning for Context Management"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18216"
 tags: ["TextualRL", "上下文管理", "无梯度RL"]
 ---
 
 # TextualRL: Textual Reinforcement Learning for Context Management
 
-提出无梯度强化学习框架TextualRL，以组内rollout对比生成有界文本补丁更新上下文，在6个基准上平均提升GPT-5.5准确率24.4个点。
+提出无梯度TextualRL以组为单位批判策略，六个基准上GPT-5.5平均提升24.4个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.18216)
 

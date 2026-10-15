@@ -2,15 +2,15 @@
 title: "PEARL: Process-Experience Aware Reinforcement Learning for Multi-Turn Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14636"
-tags: ["PEARL", "多轮智能体", "过程奖励"]
+tags: ["PEARL", "多轮智能体", "信用分配"]
 ---
 
 # PEARL: Process-Experience Aware Reinforcement Learning for Multi-Turn Agents
 
-论文提出PEARL，通过定位轨迹首个分歧点并聚类成败决策特征选择性加强负优势，ALFWorld 4B平均成功率97.9%。
+提出PEARL强化学习框架，通过定位分支分歧改善多轮智能体局部信用分配，ALFWorld达97.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.14636)
 

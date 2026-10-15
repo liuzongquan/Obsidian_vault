@@ -2,15 +2,15 @@
 title: "Chain of Thought Monitoring Can Fail Even When CoT Is Necessary"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18105"
-tags: ["思维链监控", "可监控性", "必要性层级"]
+tags: ["CoT监控", "必要性层级", "可监控性"]
 ---
 
 # Chain of Thought Monitoring Can Fail Even When CoT Is Necessary
 
-提出四层思维链必要性层级框架，证明CoT必要仍可能不可监控。
+指出思维链监控在CoT对答案必要时仍会失败，并在医学诊断任务上给出实证。
 
 [阅读原文](https://arxiv.org/abs/2610.18105)
 

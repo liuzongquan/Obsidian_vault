@@ -2,15 +2,15 @@
 title: "PermaFrost-Attack: Stealth Pretraining Seeding(SPS) for planting Logic Landmines During LLM Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.22117"
-tags: ["PermaFrost", "预训练投毒", "SPS威胁"]
+tags: ["PermaFrost", "预训练投毒", "SPS"]
 ---
 
 # PermaFrost-Attack: Stealth Pretraining Seeding(SPS) for planting Logic Landmines During LLM Training
 
-研究Stealth Pretraining Seeding威胁，提出PermaFrost-Attack框架在预训练语料植入触发式逻辑地雷，并用热力学长度等几何诊断检测标准评估下隐藏的不安全行为。
+提出Stealth Pretraining Seeding威胁模型和PermaFrost攻击，研究预训练语料投毒导致LLM潜伏不安全行为。
 
 [阅读原文](https://arxiv.org/abs/2604.22117)
 

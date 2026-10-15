@@ -2,15 +2,15 @@
 title: "Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.14236"
-tags: ["LIFT", "力反馈", "VLA后训练"]
+tags: ["LIFT", "VLA后训练", "力反馈"]
 ---
 
 # Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection
 
-提出LIFT，为预训练VLA嫁接反应式力专家并施加因果力记忆，结合在线DAgger提升接触丰富操作成功率。
+提出LIFT，为预训练VLA策略后期注入接触力反馈并配合在线DAgger，提升接触丰富操作性能。
 
 [阅读原文](https://arxiv.org/abs/2607.14236)
 

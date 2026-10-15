@@ -3,14 +3,14 @@ title: "Rethinking Quality in Large Language Model Routing: Security-Conditioned
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18566"
-tags: ["LLM路由", "安全对齐", "SCRouterBench"]
+tags: ["SCRouter", "安全路由", "预算分配"]
 ---
 
 # Rethinking Quality in Large Language Model Routing: Security-Conditioned Model-and-Budget Selection
 
-提出分别预测效用与安全性的SCRouter路由并构建38869条查询的SCRouterBench，域内提升13-29点、域外19-23点。
+提出同时考虑效用与安全的LLM路由器SCRouter及其基准，域内提升13-29点。
 
 [阅读原文](https://arxiv.org/abs/2610.18566)
 

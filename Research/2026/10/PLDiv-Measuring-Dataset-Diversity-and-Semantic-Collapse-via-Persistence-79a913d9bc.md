@@ -2,15 +2,15 @@
 title: "PLDiv: Measuring Dataset Diversity and Semantic Collapse via Persistence Landscapes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14031"
-tags: ["数据集多样性", "持续同调", "语义坍塌"]
+tags: ["PLDiv", "持久景观", "语义坍塌"]
 ---
 
 # PLDiv: Measuring Dataset Diversity and Semantic Collapse via Persistence Landscapes
 
-提出基于持续同调景观的多样性指标PLDiv，从几何表示刻画数据结构多样性，在语义坍塌检测等任务上与多样性标签高度一致。
+提出基于持久景观的多样性度量PLDiv，从几何表示刻画数据集结构组织，在文本生成与图像嵌入的内在多样性及语义坍塌检测上表现有竞争力并与多样性标签强一致。
 
 [阅读原文](https://arxiv.org/abs/2610.14031)
 

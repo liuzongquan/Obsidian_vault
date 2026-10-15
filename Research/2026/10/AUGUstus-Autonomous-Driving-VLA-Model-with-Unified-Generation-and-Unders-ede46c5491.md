@@ -2,15 +2,15 @@
 title: "AUGUstus: Autonomous Driving VLA Model with Unified Generation and Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16985"
-tags: ["AUGUstus", "自动驾驶VLA", "统一生成理解"]
+tags: ["AUGUstus", "自动驾驶VLA", "NAVSIM"]
 ---
 
 # AUGUstus: Autonomous Driving VLA Model with Unified Generation and Understanding
 
-提出AUGUstus自动驾驶VLA模型，统一扩散动作生成与自回归CoT理解，NAVSIMv1达94.6 PDMS。
+提出统一生成与理解的自动驾驶VLA模型AUGUstus，NAVSIMv1达94.6 PDMS，真车部署12Hz运行。
 
 [阅读原文](https://arxiv.org/abs/2610.16985)
 

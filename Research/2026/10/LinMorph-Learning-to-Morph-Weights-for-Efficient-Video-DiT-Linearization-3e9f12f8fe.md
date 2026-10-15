@@ -2,15 +2,15 @@
 title: "LinMorph: Learning to Morph Weights for Efficient Video DiT Linearization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17914"
-tags: ["LinMorph", "视频DiT", "权重线性化"]
+tags: ["LinMorph", "视频DiT", "线性化"]
 ---
 
 # LinMorph: Learning to Morph Weights for Efficient Video DiT Linearization
 
-LinMorph学习跨参数权重形态，将视频DiT线性化，加速恢复并提升生成质量。
+提出LinMorph学习权重形变实现Video DiT线性化，权重空间学习可跨分辨率复用。
 
 [阅读原文](https://arxiv.org/abs/2610.17914)
 

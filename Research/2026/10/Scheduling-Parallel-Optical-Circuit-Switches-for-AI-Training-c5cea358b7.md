@@ -2,15 +2,15 @@
 title: "Scheduling Parallel Optical Circuit Switches for AI Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.07373"
-tags: ["OCS调度", "AI训练网络", "Spectra算法"]
+tags: ["光交换机", "调度算法", "AI训练网络"]
 ---
 
 # Scheduling Parallel Optical Circuit Switches for AI Training
 
-提出Spectra算法调度并行光电路交换机，减少重配置延迟下AI训练流量矩阵完成时间，在GPT和Qwen MoE负载平均加速1.4-2.7倍。
+提出并行光交换机调度算法Spectra，GPT类负载下makespan平均降低1.4倍，MoE负载降低2.7倍。
 
 [阅读原文](https://arxiv.org/abs/2603.07373)
 

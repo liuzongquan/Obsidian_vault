@@ -2,15 +2,15 @@
 title: "Towards Merging-conditional Backdoor Unalignment against Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14701"
-tags: ["OMCB", "模型合并", "后门攻击"]
+tags: ["SMOKE", "模型合并后门", "安全失对齐"]
 ---
 
 # Towards Merging-conditional Backdoor Unalignment against Large Language Models
 
-揭示单边合并条件后门OMCB，提出SMOKE元学习攻击框架，使模型合并时触发安全不对齐且规避检测。
+提出单边合并条件后门OMCB威胁及SMOKE元学习攻击框架，用双层优化植入恶意后门，使其在单个模型内休眠不可检测、合并后触发安全失对齐，且对现有后门检测有抵抗力。
 
 [阅读原文](https://arxiv.org/abs/2610.14701)
 

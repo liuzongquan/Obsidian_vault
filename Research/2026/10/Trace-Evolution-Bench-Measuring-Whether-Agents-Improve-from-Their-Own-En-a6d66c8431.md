@@ -2,15 +2,15 @@
 title: "Trace Evolution Bench: Measuring Whether Agents Improve from Their Own Environment Traces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15055"
-tags: ["TEB", "Agent自进化", "评测协议"]
+tags: ["Trace Evolution Bench", "自进化智能体", "评测协议"]
 ---
 
 # Trace Evolution Bench: Measuring Whether Agents Improve from Their Own Environment Traces
 
-提出Trace Evolution Bench，分离冻结重打分与上下文/权重更新，发现部分自进化方法提升未超种子波动带。
+提出Trace Evolution Bench协议，区分冻结重评分与真正的上下文或权重更新。
 
 [阅读原文](https://arxiv.org/abs/2610.15055)
 

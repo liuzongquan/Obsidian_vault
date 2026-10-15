@@ -2,15 +2,15 @@
 title: "OPTIC-ER: A Reinforcement Learning Framework for Real-Time Emergency Response and Equitable Resource Allocation in Underserved African Communities"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.12943"
-tags: ["OPTIC-ER", "紧急响应", "RL调度"]
+tags: ["OPTIC-ER", "应急调度", "公平资源分配"]
 ---
 
 # OPTIC-ER: A Reinforcement Learning Framework for Real-Time Emergency Response and Equitable Resource Allocation in Underserved African Communities
 
-提出OPTIC-ER强化学习框架，在尼日利亚紧急响应模拟中缩短响应时间。
+提出强化学习应急响应框架OPTIC-ER，基于尼日利亚真实数据训练，500个未见事件上响应时间降低超35%。
 
 [阅读原文](https://arxiv.org/abs/2508.12943)
 

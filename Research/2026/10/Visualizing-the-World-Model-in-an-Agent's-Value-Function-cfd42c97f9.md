@@ -2,15 +2,15 @@
 title: "Visualizing the World Model in an Agent's Value Function"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14186"
-tags: ["PPO", "价值函数", "世界模型"]
+tags: ["价值函数", "世界模型", "PPO"]
 ---
 
 # Visualizing the World Model in an Agent's Value Function
 
-论文用反事实干预可视化PPO智能体的价值函数，发现其自发学到钻石可采集、食水影响健康等Crafter环境规则。
+论文通过反事实干预发现PPO智能体的价值函数在Crafter中自发学到了钻石可采、水与食物影响健康等环境规则。
 
 [阅读原文](https://arxiv.org/abs/2610.14186)
 

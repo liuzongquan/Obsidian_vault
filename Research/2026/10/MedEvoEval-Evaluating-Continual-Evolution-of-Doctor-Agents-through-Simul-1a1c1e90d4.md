@@ -3,14 +3,14 @@ title: "MedEvoEval: Evaluating Continual Evolution of Doctor Agents through Simu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.28900"
-tags: ["MedEvoEval", "医生Agent", "临床模拟"]
+tags: ["MedEvoEval", "医生智能体", "临床模拟"]
 ---
 
 # MedEvoEval: Evaluating Continual Evolution of Doctor Agents through Simulated Clinical Episodes
 
-提出MedEvoEval基于模拟门诊评估医生Agent的持续演化、迁移与记忆保持。
+提出MedEvoEval纵向评测框架，用动作门控模拟门诊episode，成熟记忆写入使交互轮次减少0.915。
 
 [阅读原文](https://arxiv.org/abs/2606.28900)
 

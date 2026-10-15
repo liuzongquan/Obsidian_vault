@@ -3,14 +3,14 @@ title: "Siam-ALS: An Explainable Siamese Deep Learning Framework for Early ALS D
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15351"
-tags: ["Siam-ALS", "ALS检测", "EEG眼动"]
+tags: ["Siam-ALS", "孪生网络", "ALS早期检测"]
 ---
 
 # Siam-ALS: An Explainable Siamese Deep Learning Framework for Early ALS Detection Using EEG and Eye-Tracking Signals
 
-Siam-ALS联合建模EEG与眼动信号检测ALS，取得0.988准确率与0.998 AUROC。
+提出融合EEG与眼动的可解释孪生框架Siam-ALS，ALS检测准确率0.988，跨数据集AUROC约0.98。
 
 [阅读原文](https://arxiv.org/abs/2610.15351)
 

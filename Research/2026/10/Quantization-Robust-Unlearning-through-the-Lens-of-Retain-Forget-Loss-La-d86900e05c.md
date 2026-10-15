@@ -2,15 +2,15 @@
 title: "Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.27355"
-tags: ["量化鲁棒", "机器遗忘", "损失曲面"]
+tags: ["量化鲁棒遗忘", "损失landscape", "MUSE"]
 ---
 
 # Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction
 
-提出量化鲁棒遗忘框架，用敏感度引导噪声正则与关键层优化，在MUSE与TOFU上验证。
+提出量化鲁棒的LLM遗忘框架，通过损失landscape曲率定位敏感权重，在MUSE与TOFU上更抗量化。
 
 [阅读原文](https://arxiv.org/abs/2609.27355)
 

@@ -2,15 +2,15 @@
 title: "DexFLEX: Contact-Aware Foundation Controller for Command-Guided Dexterity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14372"
-tags: ["DexFLEX", "接触感知", "灵巧操作"]
+tags: ["DexFLEX", "接触感知控制", "灵巧操作"]
 ---
 
 # DexFLEX: Contact-Aware Foundation Controller for Command-Guided Dexterity
 
-提出DexFLEX接触感知基础控制器，将指尖运动草案转为接触一致关节命令，真机遥操作成功率29.2%升至78.3%。
+提出接触感知基础控制器DexFLEX，将上游指尖运动草案视为意图证据并预测短时接触后果，把真实遥操作成功率从29.2%提升至78.3%，策略学习成功率达46.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.14372)
 

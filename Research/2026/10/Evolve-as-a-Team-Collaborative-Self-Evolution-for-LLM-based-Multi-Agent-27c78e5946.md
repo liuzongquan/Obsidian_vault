@@ -2,15 +2,15 @@
 title: "Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.29790"
-tags: ["Meta-Team", "多智能体自进化", "协作"]
+tags: ["Meta-Team", "多智能体", "自进化"]
 ---
 
 # Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems
 
-提出Meta-Team经验驱动多智能体自进化框架，保留执行上下文并协调任务后通信，在六个长程智能体基准持续优于单智能体、手工MAS和先前进化方法。
+提出经验驱动多智能体自进化框架Meta-Team，通过协作通信和多尺度进化提升长时程任务表现。
 
 [阅读原文](https://arxiv.org/abs/2605.29790)
 

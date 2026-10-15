@@ -3,14 +3,14 @@ title: "VL-DocIR: A Benchmark for Vision-Based Long Document Information Retriev
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17057"
-tags: ["VL-DocIR", "视觉文档检索", "长文档"]
+tags: ["VL-DocIR", "长文档检索", "视觉检索基准"]
 ---
 
 # VL-DocIR: A Benchmark for Vision-Based Long Document Information Retrieval
 
-提出VL-DocIR页面级长文档视觉检索基准，含27万查询并揭示跨文档检索仍显著更难。
+发布VL-DocIR页面级视觉长文档检索基准，含388548张页面图像与271760条查询，最强配置达69.3 nDCGAll@10。
 
 [阅读原文](https://arxiv.org/abs/2610.17057)
 

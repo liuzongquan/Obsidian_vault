@@ -2,15 +2,15 @@
 title: "Two Routes to Interoceptive Prioritisation: Dissociating Likelihood Precision and Preference Reweighting in Active Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18617"
-tags: ["主动推理", "内感受", "生存决策"]
+tags: ["主动推理", "内感受", "精度加权"]
 ---
 
 # Two Routes to Interoceptive Prioritisation: Dissociating Likelihood Precision and Preference Reweighting in Active Inference
 
-在三种致命需求的觅食网格中比较提高似然精度与偏好重加权，发现精度提升生存，偏好重加权改变学习到的身体模型覆盖范围。
+在觅食网格世界中比较精度加权与偏好重加权两种内感受优先化干预，发现生存率之外效果不同。
 
 [阅读原文](https://arxiv.org/abs/2610.18617)
 

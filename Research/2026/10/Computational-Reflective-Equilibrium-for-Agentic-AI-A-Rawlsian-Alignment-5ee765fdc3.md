@@ -2,15 +2,15 @@
 title: "Computational Reflective Equilibrium for Agentic AI: A Rawlsian Alignment Scaffold for Governance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16015"
-tags: ["反射均衡", "Agentic AI", "治理"]
+tags: ["反思平衡", "Agentic AI", "治理对齐"]
 ---
 
 # Computational Reflective Equilibrium for Agentic AI: A Rawlsian Alignment Scaffold for Governance
 
-提出智能体反射均衡ARE计算框架，用类型化支持与攻击关系连接原则、判断、工具证据和候选行动，提供治理对齐。
+提出Agentic Reflective Equilibrium治理框架，用类型化支持与攻击关系对齐原则、判断和工具证据。
 
 [阅读原文](https://arxiv.org/abs/2610.16015)
 

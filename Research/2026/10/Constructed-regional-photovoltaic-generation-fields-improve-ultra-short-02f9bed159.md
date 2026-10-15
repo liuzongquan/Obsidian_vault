@@ -2,15 +2,15 @@
 title: "Constructed regional photovoltaic generation fields improve ultra-short-term distributed solar forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16110"
-tags: ["SatPV-Field", "光伏预测", "区域场建模"]
+tags: ["光伏预测", "SatPV-Field", "区域场"]
 ---
 
 # Constructed regional photovoltaic generation fields improve ultra-short-term distributed solar forecasting
 
-提出SatPV-Field区域光伏生成场预测框架，在496个分布式系统中使站点MAE降低约10%。
+提出SatPV-Field将分布式光伏测量转为区域生成场，提升超短期站点级预测，MAE降约10%。
 
 [阅读原文](https://arxiv.org/abs/2610.16110)
 

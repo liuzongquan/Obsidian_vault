@@ -2,15 +2,15 @@
 title: "Logarithmic Scores, Power-Law Discoveries: Disentangling Measurement from Coverage in Agent-Based Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.00477"
-tags: ["Agent评审", "覆盖率", "幂律"]
+tags: ["Agent评判", "评分覆盖解离", "幂律发现"]
 ---
 
 # Logarithmic Scores, Power-Law Discoveries: Disentangling Measurement from Coverage in Agent-Based Evaluation
 
-研究LLM Agent陪审团评估，发现质量分随规模对数增长而问题发现服从幂律。
+960次会话显示基于人格的LLM代理评委与人类评分不可区分，质量分随评委数对数增长而问题发现呈次线性幂律。
 
 [阅读原文](https://arxiv.org/abs/2604.00477)
 

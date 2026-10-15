@@ -2,15 +2,15 @@
 title: "Integrating Feature Understandability into Feature Selection for Human-Centred Tabular Explanations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16627"
-tags: ["特征可理解性", "XAI", "表格解释"]
+tags: ["特征可理解性", "可解释AI", "表格数据"]
 ---
 
 # Integrating Feature Understandability into Feature Selection for Human-Centred Tabular Explanations
 
-将特征可理解性纳入特征选择，生成更易理解的表格数据解释，用户偏好显著提升。
+将人工特征可理解性评分纳入特征选择，比较评估显示受试者显著更偏好可理解性优化的解释。
 
 [阅读原文](https://arxiv.org/abs/2610.16627)
 

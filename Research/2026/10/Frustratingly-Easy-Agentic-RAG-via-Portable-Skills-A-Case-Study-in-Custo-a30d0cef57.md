@@ -2,15 +2,15 @@
 title: "Frustratingly Easy Agentic RAG via Portable Skills: A Case Study in Customer Support"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14428"
-tags: ["Agentic RAG", "客户支持", "可移植技能"]
+tags: ["Agentic RAG", "便携Skill", "客服"]
 ---
 
 # Frustratingly Easy Agentic RAG via Portable Skills: A Case Study in Customer Support
 
-论文报告客服场景部署案例，用自然语言指令加轻量工具与LLM生成导航层的可移植技能，达到99.2%流程等价。
+论文报告客服场景部署案例：用自然语言指令加轻量工具与LLM生成的导航层索引替代复杂RAG栈，达到99.2%流程等价。
 
 [阅读原文](https://arxiv.org/abs/2610.14428)
 

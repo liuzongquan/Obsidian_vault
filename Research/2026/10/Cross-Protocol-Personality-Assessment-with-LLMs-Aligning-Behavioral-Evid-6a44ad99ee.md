@@ -3,14 +3,14 @@ title: "Cross-Protocol Personality Assessment with LLMs: Aligning Behavioral Evi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16050"
 tags: ["CEPA", "人格评估", "跨协议"]
 ---
 
 # Cross-Protocol Personality Assessment with LLMs: Aligning Behavioral Evidence with Human Ratings
 
-提出CEPA跨协议人格评估框架，对齐异步视频面试行为表示，MSE相对最强基线降低43.8%和17.0%。
+提出CEPA跨协议人格评估框架，对齐行为表征并检索人类评分范例，MSE降低最多43.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.16050)
 

@@ -2,15 +2,15 @@
 title: "Learning to GUIDE the Group: Self-Learning LLM Facilitation Across Multi-Party Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16231"
-tags: ["GUIDE", "多方协作", "LLM引导"]
+tags: ["GUIDE", "LLM引导者", "多方任务"]
 ---
 
 # Learning to GUIDE the Group: Self-Learning LLM Facilitation Across Multi-Party Tasks
 
-提出GUIDE自学习LLM引导者框架，在多方对话中胜率61.4%并减少24.7%轮次。
+提出GUIDE框架让LLM从多方对话中自学习通用引导策略，在线实验中减少发言轮次和用词。
 
 [阅读原文](https://arxiv.org/abs/2610.16231)
 

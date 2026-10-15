@@ -2,15 +2,15 @@
 title: "ROI-Reasoning: Rational Optimization for Inference via Pre-Computation Meta-Cognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.03822"
-tags: ["ROI推理", "预算推理", "OS-MCKP"]
+tags: ["ROI-Reasoning", "预算推理", "元认知"]
 ---
 
 # ROI-Reasoning: Rational Optimization for Inference via Pre-Computation Meta-Cognition
 
-将预算推理建模为OS-MCKP并提出ROI-Reasoning，提升紧预算下数学推理得分。
+将有限token预算下的推理建模为有序随机多选择背包问题，提出两阶段ROI-Reasoning框架，数学任务相对提升最高417%。
 
 [阅读原文](https://arxiv.org/abs/2601.03822)
 

@@ -2,15 +2,15 @@
 title: "Words to World: Benchmarking LLMs in Interactive Physical Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15228"
-tags: ["Words2World", "物理环境", "LLM基准"]
+tags: ["Words to World", "物理环境基准", "闭环交互"]
 ---
 
 # Words to World: Benchmarking LLMs in Interactive Physical Environments
 
-发布Words to World基准，让LLM通过机械臂、相机和传感器进行闭环物理交互，揭示状态幻觉和长时程规划失败。
+提出Words to World基准，让LLM控制真实机械臂与传感器进行闭环物理交互。
 
 [阅读原文](https://arxiv.org/abs/2610.15228)
 

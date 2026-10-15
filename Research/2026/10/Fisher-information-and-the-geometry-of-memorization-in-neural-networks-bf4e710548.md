@@ -2,15 +2,15 @@
 title: "Fisher information and the geometry of memorization in neural networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16161"
 tags: ["Fisher信息", "记忆化", "泛化"]
 ---
 
 # Fisher information and the geometry of memorization in neural networks
 
-用Fisher信息分析视觉模型与Transformer中泛化与记忆的几何分离，并给出线性模型闭式解。
+研究Fisher信息与神经网络记忆化的几何关系，将权重投影到Fisher主特征向量可解耦泛化与噪声记忆。
 
 [阅读原文](https://arxiv.org/abs/2610.16161)
 

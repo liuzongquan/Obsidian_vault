@@ -3,14 +3,14 @@ title: "SPLICE: Sparse Physics Library Identification and Compositional Expansio
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17029"
-tags: ["SPLICE", "神经算子", "物理发现"]
+tags: ["SPLICE", "神经算子", "物理机制发现"]
 ---
 
 # SPLICE: Sparse Physics Library Identification and Compositional Expansion
 
-提出SPLICE从无标签混合轨迹中发现并扩展神经算子库，可零样本组合模拟新方程。
+提出SPLICE框架，在无机制标签的混合轨迹中发现神经算子并组合成零样本模拟器。
 
 [阅读原文](https://arxiv.org/abs/2610.17029)
 

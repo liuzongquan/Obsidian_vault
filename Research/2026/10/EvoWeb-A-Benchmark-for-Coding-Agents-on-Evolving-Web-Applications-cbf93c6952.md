@@ -2,15 +2,15 @@
 title: "EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16402"
-tags: ["EvoWeb", "编码Agent", "网页演化"]
+tags: ["EvoWeb", "编码智能体", "Web演化"]
 ---
 
 # EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications
 
-提出EvoWeb基准，用32个Web应用上320个累积请求评估编码智能体的长期演化开发能力。
+发布EvoWeb基准，含32个Web应用上的320个累积请求，揭示编码智能体跨请求集成挑战。
 
 [阅读原文](https://arxiv.org/abs/2610.16402)
 

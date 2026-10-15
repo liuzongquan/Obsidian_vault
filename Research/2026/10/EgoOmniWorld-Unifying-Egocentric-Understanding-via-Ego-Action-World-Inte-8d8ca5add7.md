@@ -2,15 +2,15 @@
 title: "EgoOmniWorld: Unifying Egocentric Understanding via Ego-Action-World Interactions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18499"
-tags: ["EgoOmniWorld", "第一视角视频", "基准"]
+tags: ["EgoOmniWorld", "第一视角视频", "基准数据集"]
 ---
 
 # EgoOmniWorld: Unifying Egocentric Understanding via Ego-Action-World Interactions
 
-提出Ego-Action-World交互循环并构建EgoOmniWorld基准，含24166个QA组，覆盖节点、边、链、环四类交互结构。
+基于自-动作-世界交互环路构建EgoOmniWorld基准，含24166个QA组，揭示多模态大模型在交互结构上的不均衡短板。
 
 [阅读原文](https://arxiv.org/abs/2610.18499)
 

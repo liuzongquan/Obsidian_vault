@@ -2,15 +2,15 @@
 title: "HiSTOR: Structured Treatment-outcome Representation Learning for High-Dimensional Longitudinal Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17739"
-tags: ["HiSTOR", "纵向数据", "因果推断"]
+tags: ["HiSTOR", "纵向数据", "反事实预测"]
 ---
 
 # HiSTOR: Structured Treatment-outcome Representation Learning for High-Dimensional Longitudinal Data
 
-HiSTOR联合非线性降维与纵向反事实预测，在高维协变量下估计治疗序列潜在结果。
+提出HiSTOR端到端框架，结合非线性降维与纵向反事实预测，支持多步治疗序列下的结果估计。
 
 [阅读原文](https://arxiv.org/abs/2610.17739)
 

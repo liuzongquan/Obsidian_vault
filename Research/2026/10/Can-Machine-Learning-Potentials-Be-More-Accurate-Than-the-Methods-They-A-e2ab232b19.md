@@ -2,15 +2,15 @@
 title: "Can Machine Learning Potentials Be More Accurate Than the Methods They Are Trained On?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18027"
 tags: ["机器学习势", "方法迁移", "量子化学"]
 ---
 
 # Can Machine Learning Potentials Be More Accurate Than the Methods They Are Trained On?
 
-观点文章提出方法可迁移的机器学习势，可泛化到未见量子化学方法并超越训练方法精度。
+观点文章提出跨量子化学方法迁移的MLP路线，可使MLP比其训练方法更准确。
 
 [阅读原文](https://arxiv.org/abs/2610.18027)
 

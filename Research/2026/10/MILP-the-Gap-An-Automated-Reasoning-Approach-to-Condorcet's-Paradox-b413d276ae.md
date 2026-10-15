@@ -3,14 +3,14 @@ title: "MILP the Gap: An Automated Reasoning Approach to Condorcet's Paradox"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.19851"
 tags: ["MILP", "Condorcet悖论", "社会选择"]
 ---
 
 # MILP the Gap: An Automated Reasoning Approach to Condorcet's Paradox
 
-提出混合整数线性规划框架计算固定m和k下Condorcet委员会精确边界，消除对选民数n依赖并证明k≥8m/9时上界成立。
+用MILP框架计算Condorcet委员会稳定性的精确界，在k≥8m/9时证明猜想上界成立。
 
 [阅读原文](https://arxiv.org/abs/2604.19851)
 

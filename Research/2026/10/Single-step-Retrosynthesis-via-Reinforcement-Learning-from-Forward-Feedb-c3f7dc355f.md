@@ -2,15 +2,15 @@
 title: "Single-step Retrosynthesis via Reinforcement Learning from Forward Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15141"
 tags: ["RetroRLFF", "逆合成", "强化学习"]
 ---
 
 # Single-step Retrosynthesis via Reinforcement Learning from Forward Feedback
 
-提出RetroRLFF，用正向反应模型反馈和直接优势策略优化训练逆合成，USPTO-50K top-1往返准确率达90.1%。
+提出RetroRLFF用前向反馈强化学习优化逆合成，USPTO-50K往返准确率达90.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.15141)
 

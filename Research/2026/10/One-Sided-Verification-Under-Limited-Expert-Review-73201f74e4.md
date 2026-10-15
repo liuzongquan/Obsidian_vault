@@ -2,15 +2,15 @@
 title: "One-Sided Verification Under Limited Expert Review"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18089"
 tags: ["OSVerify", "单侧验证", "专家评审"]
 ---
 
 # One-Sided Verification Under Limited Expert Review
 
-提出OSVerify单侧验证框架，减少46%无效解人工评审，协助解决三个Langlands猜想。
+提出OSVerify单侧验证框架，将无效解的专家评审量平均减少46%，并用其找到已发表论文的错误。
 
 [阅读原文](https://arxiv.org/abs/2610.18089)
 

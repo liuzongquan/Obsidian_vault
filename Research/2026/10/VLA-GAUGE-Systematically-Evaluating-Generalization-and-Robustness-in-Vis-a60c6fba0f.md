@@ -2,15 +2,15 @@
 title: "VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16567"
-tags: ["VLA-GAUGE", "视觉语言动作", "泛化鲁棒性"]
+tags: ["VLA-GAUGE", "泛化评测", "鲁棒性"]
 ---
 
 # VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models
 
-提出VLA-GAUGE诊断框架，评估12个VLA模型，零样本平均分仅22.3%，微调可提升72.4分。
+VLA-GAUGE诊断12个VLA模型，零样本平均得分仅22.3%，诊断驱动微调使π0.5泛化提升72.4分。
 
 [阅读原文](https://arxiv.org/abs/2610.16567)
 

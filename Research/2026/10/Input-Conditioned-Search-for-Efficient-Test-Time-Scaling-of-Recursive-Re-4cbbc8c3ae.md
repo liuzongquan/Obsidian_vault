@@ -3,14 +3,14 @@ title: "Input-Conditioned Search for Efficient Test-Time Scaling of Recursive Re
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18547"
-tags: ["递归推理", "测试时扩展", "ICS"]
+tags: ["ICS", "测试时扩展", "递归推理器"]
 ---
 
 # Input-Conditioned Search for Efficient Test-Time Scaling of Recursive Reasoners
 
-提出输入条件搜索ICS，无需额外训练即可在同一隐状态上探索多样推理轨迹，在六个推理任务上取得最高平均准确率且FLOPs少两个数量级。
+提出输入条件搜索ICS，对同一潜状态应用不同更新映射探索多样推理轨迹，FLOPs少两个数量级。
 
 [阅读原文](https://arxiv.org/abs/2610.18547)
 

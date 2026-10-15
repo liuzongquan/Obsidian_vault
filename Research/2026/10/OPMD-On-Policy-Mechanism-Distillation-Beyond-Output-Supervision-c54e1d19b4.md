@@ -2,15 +2,15 @@
 title: "OPMD: On-Policy Mechanism Distillation Beyond Output Supervision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14022"
-tags: ["机制蒸馏", "在线蒸馏", "表示对齐"]
+tags: ["OPMD", "机制蒸馏", "同策略蒸馏"]
 ---
 
 # OPMD: On-Policy Mechanism Distillation Beyond Output Supervision
 
-提出OPMD机制蒸馏，先构造学生兼容教师再在策略轨迹上内化其中间计算，在所有师生设置中平均准确率最高并可扩展多教师蒸馏。
+提出OPMD，先构造与学生兼容的教师再在同策略轨迹上内化中间状态，在三种师生设置中平均准确率最高，并可泛化到多教师蒸馏与跨族监督微调。
 
 [阅读原文](https://arxiv.org/abs/2610.14022)
 

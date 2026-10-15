@@ -2,15 +2,15 @@
 title: "GAMW: Generation-Aware Mel-Domain Watermarking for TTS Traceability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15082"
-tags: ["GAMW", "TTS水印", "梅尔域"]
+tags: ["GAMW", "TTS水印", "旋律域"]
 ---
 
 # GAMW: Generation-Aware Mel-Domain Watermarking for TTS Traceability
 
-提出GAMW生成感知梅尔域水印框架，将水印嵌入TTS生成表示，16位载荷下解码准确率显著优于基线。
+提出融入TTS生成过程的旋律域水印框架GAMW，16位载荷下复合扰动解码准确率提升23.5个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.15082)
 

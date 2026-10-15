@@ -2,15 +2,15 @@
 title: "Which Metadata Matters for LLM Tool Selection in MCP? Evidence from Controlled Factor-Level Interventions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14334"
-tags: ["MCP", "工具选择", "参数Schema"]
+tags: ["MCP", "参数Schema", "工具选择"]
 ---
 
 # Which Metadata Matters for LLM Tool Selection in MCP? Evidence from Controlled Factor-Level Interventions
 
-论文分析36.7万个MCP工具，受控实验发现参数schema变化对LLM工具选择影响最大，模型偏好分离的顶层参数。
+论文对36万余个MCP工具的元数据做对照实验，发现参数schema变化对LLM工具选择的影响最大且最一致。
 
 [阅读原文](https://arxiv.org/abs/2610.14334)
 

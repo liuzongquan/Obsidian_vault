@@ -2,15 +2,15 @@
 title: "Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14063"
-tags: ["LLM程序搜索", "最优停止", "对偶界"]
+tags: ["Bermudan期权", "原始-对偶证书", "LLM程序搜索"]
 ---
 
 # Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates
 
-审计LLM程序搜索求解Bermudan期权停止问题，发现无生成的程序显著优于Ridge LSMC，99%估计差距归于对偶界松弛而非策略差距。
+用蒙特卡洛估计下界与对偶上界审计LLM程序搜索生成的Bermudan期权策略，发现无选中程序稳定优于Ridge LSMC，并指出搜索是否有效取决于报告规则。
 
 [阅读原文](https://arxiv.org/abs/2610.14063)
 

@@ -2,15 +2,15 @@
 title: "Fan Out or Relay? Ownership-Aware Routing for LLM Agents Querying Siloed Tables"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18157"
-tags: ["OAR", "LLM智能体", "数据所有权路由"]
+tags: ["Ownership-Aware Routing", "LLM智能体", "数据所有权"]
 ---
 
 # Fan Out or Relay? Ownership-Aware Routing for LLM Agents Querying Siloed Tables
 
-提出所有权感知路由OAR，先按SQL schema统计涉及的owner数再决定fan-out或relay，在PeopleJoin上比最优固定协议高最多9.3个点。
+提出所有权感知路由OAR，在读取私有行前按表所有权决定fan-out或relay，PeopleJoin提升9.3分。
 
 [阅读原文](https://arxiv.org/abs/2610.18157)
 

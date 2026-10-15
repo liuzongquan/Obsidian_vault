@@ -2,15 +2,15 @@
 title: "Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17659"
-tags: ["机器遗忘", "Agent", "AUBench"]
+tags: ["AUBench", "智能体遗忘", "机器遗忘"]
 ---
 
 # Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents
 
-提出Agent Unlearning Benchmark，研究跨参数、记忆与工具调用三通道的智能体遗忘。
+提出AUBench基准，将遗忘问题扩展到参数知识、持久记忆与工具获取三条通道，揭示模型级遗忘与系统级遗忘的差距。
 
 [阅读原文](https://arxiv.org/abs/2610.17659)
 

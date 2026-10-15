@@ -2,15 +2,15 @@
 title: "An Explainable System for Offensive Content Detection in Nastaliq Urdu: Corpus Curation, Transformer Benchmarking, and Word-Level Attribution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15795"
-tags: ["MuRIL", "乌尔都语", "攻击性检测"]
+tags: ["Nastaliq乌尔都语", "攻击性检测", "SHAP归因"]
 ---
 
 # An Explainable System for Offensive Content Detection in Nastaliq Urdu: Corpus Curation, Transformer Benchmarking, and Word-Level Attribution
 
-构建Nastaliq乌尔都语攻击性检测语料，MuRIL达87.05%准确率并做词级SHAP归因。
+构建7604条Nastaliq乌尔都语Facebook评论语料并微调四个Transformer，MuRIL取得87.05%准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.15795)
 

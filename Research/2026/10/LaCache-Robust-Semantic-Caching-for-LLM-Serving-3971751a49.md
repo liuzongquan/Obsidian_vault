@@ -3,14 +3,14 @@ title: "LaCache: Robust Semantic Caching for LLM Serving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.01718"
 tags: ["LaCache", "语义缓存", "缓存碰撞攻击"]
 ---
 
 # LaCache: Robust Semantic Caching for LLM Serving
 
-提出LaCache语义缓存防御，通过校验投机解码token将缓存碰撞攻击命中率降至近零并保留90%以上效用。
+提出LaCache将语义缓存完整性检查从查询转向响应，可证明防御缓存碰撞攻击并保留90%以上良性效用。
 
 [阅读原文](https://arxiv.org/abs/2608.01718)
 

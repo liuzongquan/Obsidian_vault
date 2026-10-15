@@ -2,15 +2,15 @@
 title: "Neural-Surrogate Co-Design of Aerodynamic Shape and Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.06760"
-tags: ["气动协同设计", "神经代理模型", "双层优化"]
+tags: ["控制协同设计", "神经代理模型", "滑翔机"]
 ---
 
 # Neural-Surrogate Co-Design of Aerodynamic Shape and Control
 
-提出梯度双层框架，用可微神经代理替换动力学模型并联合优化气动外形与控制，在固定翼滑翔任务比进化基线快约5倍。
+提出梯度双层协同设计框架，以可微神经代理替代动力学模型，比进化基线快约五倍。
 
 [阅读原文](https://arxiv.org/abs/2603.06760)
 

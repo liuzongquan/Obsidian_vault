@@ -3,14 +3,14 @@ title: "Delegating Earth science model calibration to knowledge-guided LLM agent
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18378"
-tags: ["LLM智能体", "模型校准", "地球科学"]
+tags: ["GCH", "地球科学模型", "标定委托"]
 ---
 
 # Delegating Earth science model calibration to knowledge-guided LLM agents
 
-提出通用校准框架GCH，由知识引导的LLM智能体完成地球科学模型端到端校准，雪模型验证NSE达0.81-0.94。
+开发通用标定框架GCH委托LLM智能体，雪模型验证NSE达0.81-0.94，远高于默认值0.57。
 
 [阅读原文](https://arxiv.org/abs/2610.18378)
 

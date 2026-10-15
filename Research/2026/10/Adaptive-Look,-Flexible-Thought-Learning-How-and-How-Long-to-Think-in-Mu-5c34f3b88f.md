@@ -3,14 +3,14 @@ title: "Adaptive Look, Flexible Thought: Learning How and How Long to Think in M
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15810"
-tags: ["L2T", "多模态推理", "自适应思考"]
+tags: ["L2T", "多模态推理", "快慢思考"]
 ---
 
 # Adaptive Look, Flexible Thought: Learning How and How Long to Think in Multimodal Reasoning
 
-L2T统一视觉感知与文本推理，用模态感知路由与难度自适应策略实现1.7-3.6倍吞吐。
+提出统一推理框架L2T，通过模态感知路由奖励与难度感知快慢策略联合优化视觉感知与文本推理，吞吐提升1.7–3.6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.15810)
 

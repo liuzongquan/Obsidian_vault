@@ -3,14 +3,14 @@ title: "HiLo-Token: Input-Adaptive High-Low Frequency Token Compression for Effi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.13898"
-tags: ["HiLo-Token", "令牌压缩", "图像编辑"]
+tags: ["HiLo-Token", "图像编辑", "Token压缩"]
 ---
 
 # HiLo-Token: Input-Adaptive High-Low Frequency Token Compression for Efficient Image Editing
 
-提出输入自适应的HiLo-Token令牌压缩，在图像编辑中实现最高3.13倍DiT加速，生产GPU需求降低33%。
+提出输入自适应高低频Token压缩框架HiLo-Token，在图像编辑中实现DiT最高3.13倍加速且无质量回退。
 
 [阅读原文](https://arxiv.org/abs/2606.13898)
 

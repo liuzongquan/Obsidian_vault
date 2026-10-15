@@ -2,15 +2,15 @@
 title: "LIFT: Likelihood-Based Intervention Faithfulness Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.13334"
-tags: ["LIFT", "CoT忠实性", "因果干预"]
+tags: ["LIFT", "思维链忠实性", "因果干预"]
 ---
 
 # LIFT: Likelihood-Based Intervention Faithfulness Training
 
-提出LIFT自动评分推理步骤因果影响，微调提升CoT忠实性且精度相当。
+提出LIFT，用替换为无关事实后答案对数概率的下降自动打分每个推理步的因果影响，在三个模型与基准上提升忠实性。
 
 [阅读原文](https://arxiv.org/abs/2509.13334)
 

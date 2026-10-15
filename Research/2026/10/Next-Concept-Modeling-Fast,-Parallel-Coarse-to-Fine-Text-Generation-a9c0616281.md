@@ -3,14 +3,14 @@ title: "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14162"
-tags: ["扩散语言模型", "并行生成", "NCM"]
+tags: ["Next-Concept Modeling", "扩散语言模型", "并行生成"]
 ---
 
 # Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation
 
-提出由粗到细的NCM框架，用多尺度残差VQ-VAE与逐层并行生成，在LM1B上困惑度优于最强扩散LM且快21倍，OpenWebText快10倍。
+提出NCM两阶段粗到细文本生成框架，用多尺度残差VQ-VAE编码文本并由Transformer逐层并行生成，在LM1B上生成困惑度优于最强DLM且快21倍，XSum达31倍加速。
 
 [阅读原文](https://arxiv.org/abs/2610.14162)
 

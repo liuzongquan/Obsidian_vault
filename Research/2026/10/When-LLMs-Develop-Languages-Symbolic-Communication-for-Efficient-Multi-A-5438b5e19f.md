@@ -3,14 +3,14 @@ title: "When LLMs Develop Languages: Symbolic Communication for Efficient Multi-
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29354"
-tags: ["CLSR", "符号通信", "多Agent推理"]
+tags: ["CLSR", "符号通信", "多智能体推理"]
 ---
 
 # When LLMs Develop Languages: Symbolic Communication for Efficient Multi-Agent Reasoning
 
-提出CLSR让多LLM Agent自创符号语言框架并按查询路由，减少3-6倍token。
+提出CLSR让多个LLM智能体自主发明并共享符号语言框架，相比标准CoT减少3至6倍生成token。
 
 [阅读原文](https://arxiv.org/abs/2606.29354)
 

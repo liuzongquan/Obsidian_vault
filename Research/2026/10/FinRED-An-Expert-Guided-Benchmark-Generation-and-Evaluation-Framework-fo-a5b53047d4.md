@@ -2,15 +2,15 @@
 title: "FinRED: An Expert-Guided Benchmark Generation and Evaluation Framework for Financial LLM Red-Teaming"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19887"
-tags: ["FinRED", "金融安全", "红队测试"]
+tags: ["FinRED", "金融红队", "LLM安全"]
 ---
 
 # FinRED: An Expert-Guided Benchmark Generation and Evaluation Framework for Financial LLM Red-Teaming
 
-发布金融LLM红队框架FinRED，含两级风险分类与专家规则评分，已部署于韩国FSI监管沙盒。
+提出金融领域LLM红队框架FinRED，构建专家验证基准与评分标准，并在韩国FSI监管沙盒部署。
 
 [阅读原文](https://arxiv.org/abs/2606.19887)
 

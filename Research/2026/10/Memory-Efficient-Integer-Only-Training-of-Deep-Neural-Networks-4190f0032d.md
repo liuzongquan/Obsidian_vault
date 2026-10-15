@@ -2,15 +2,15 @@
 title: "Memory-Efficient Integer-Only Training of Deep Neural Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16298"
-tags: ["INT8训练", "整数算术", "低内存"]
+tags: ["INT8训练", "整数运算", "内存高效"]
 ---
 
 # Memory-Efficient Integer-Only Training of Deep Neural Networks
 
-提出INT8张量全整数训练算法，训练内存约为FP32的1/4并在ImageNet上保持竞争力。
+提出全整数INT8训练算法，所有张量和运算均为整数，训练内存约为FP32的四分之一。
 
 [阅读原文](https://arxiv.org/abs/2610.16298)
 

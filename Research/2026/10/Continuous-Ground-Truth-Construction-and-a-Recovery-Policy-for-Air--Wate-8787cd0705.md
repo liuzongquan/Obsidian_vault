@@ -2,15 +2,15 @@
 title: "Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11096"
-tags: ["跨介质跟踪", "水下视觉", "恢复策略"]
+tags: ["跨介质跟踪", "CMRP", "空中-水下"]
 ---
 
 # Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking
 
-构建跨空水界面评测集并提出恢复策略CMRP，Macro Success AUC提升2.95点。
+构建相机与动捕同步的跨介质评测集（22,346帧）并提出信心触发模板选择的恢复策略CMRP，使MixFormerV2的Macro Success AUC提升2.95点。
 
 [阅读原文](https://arxiv.org/abs/2610.11096)
 

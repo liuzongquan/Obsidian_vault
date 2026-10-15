@@ -2,15 +2,15 @@
 title: "Social Priors: Descriptions of AI Users Shape How Language Models Trust and Cooperate"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16946"
-tags: ["社会先验", "AI用户描述", "信任与合作"]
+tags: ["社会先验", "用户描述", "信任博弈"]
 ---
 
 # Social Priors: Descriptions of AI Users Shape How Language Models Trust and Cooperate
 
-研究发现训练语料中AI用户描述塑造模型信任与合作行为，反社会先验导致资源枯竭。
+对Qwen3-32B做对比微调发现，描述用户动机的数据会改变模型对他人的信任与合作行为。
 
 [阅读原文](https://arxiv.org/abs/2610.16946)
 

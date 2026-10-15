@@ -2,15 +2,15 @@
 title: "LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14777"
 tags: ["LYNX", "NL-to-SQL", "多智能体"]
 ---
 
 # LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement
 
-论文提出LYNX多智能体框架，通过规划-生成-验证-精炼闭环与SSD-SAA做数据分析程序合成，token消耗较此前最优降低70.53%。
+提出LYNX多智能体分析框架，在BIRD-SQL与Spider 2.0上提升执行准确率并降token 70.53%。
 
 [阅读原文](https://arxiv.org/abs/2610.14777)
 

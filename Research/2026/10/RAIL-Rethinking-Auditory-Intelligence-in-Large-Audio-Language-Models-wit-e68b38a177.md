@@ -2,15 +2,15 @@
 title: "RAIL: Rethinking Auditory Intelligence in Large Audio-Language Models with a CHC-Grounded Benchmark"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.11260"
-tags: ["RAIL", "音频语言模型", "听觉认知"]
+tags: ["RAIL", "听觉智能", "CHC框架"]
 ---
 
 # RAIL: Rethinking Auditory Intelligence in Large Audio-Language Models with a CHC-Grounded Benchmark
 
-发布基于CHC框架的RAIL听觉认知基准，评测26个音频语言模型，发现感知与记忆能力明显落后于人类。
+提出基于CHC框架的听觉智能基准RAIL，评估26个音频语言模型，发现听觉感知与记忆普遍落后人类。
 
 [阅读原文](https://arxiv.org/abs/2606.11260)
 

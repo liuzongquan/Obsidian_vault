@@ -2,15 +2,15 @@
 title: "Rethinking Langevin Thompson Sampling from A Stochastic Approximation Perspective"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.05023"
-tags: ["TS-SA", "随机逼近", "汤普森采样"]
+tags: ["TS-SA", "汤普森采样", "随机近似"]
 ---
 
 # Rethinking Langevin Thompson Sampling from A Stochastic Approximation Perspective
 
-提出TS-SA将随机逼近引入Langevin汤普森采样，每轮单步更新并获得近最优遗憾界。
+提出TS-SA，将随机近似融入Langevin汤普森采样，取得近最优regret界。
 
 [阅读原文](https://arxiv.org/abs/2510.05023)
 

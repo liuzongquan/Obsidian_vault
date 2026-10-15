@@ -2,15 +2,15 @@
 title: "Overcoming a Learning Bottleneck in Impartial Games: A Circuit Complexity Approach"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2411.06403"
-tags: ["NIM", "电路复杂度", "AC0"]
+tags: ["NIM游戏", "AC0电路", "表示瓶颈"]
 ---
 
 # Overcoming a Learning Bottleneck in Impartial Games: A Circuit Complexity Approach
 
-从电路复杂度分析神经网络学习NIM的表示瓶颈，并给出三种绕开路径。
+用电路复杂度分析NIM博弈学习瓶颈，证明浅层量化网络属AC0类无法计算奇偶性，并给出两帧输入与递归等三条绕开路径。
 
 [阅读原文](https://arxiv.org/abs/2411.06403)
 

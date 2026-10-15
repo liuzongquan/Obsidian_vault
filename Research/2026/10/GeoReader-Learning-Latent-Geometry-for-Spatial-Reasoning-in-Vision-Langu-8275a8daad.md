@@ -2,15 +2,15 @@
 title: "GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18694"
-tags: ["GeoReader", "空间推理", "几何latent"]
+tags: ["GeoReader", "空间推理", "几何token"]
 ---
 
 # GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models
 
-提出GeoReader，先训练几何Reader生成连续token再冻结微调VLM，在MindCube-Tiny上以Qwen3-VL-4B达94.3，六个空间基准平均72.5。
+提出GeoReader，训练轻量几何读取器输出连续几何token供VLM读取，在MindCube-Tiny达94.3，六项空间基准平均72.5。
 
 [阅读原文](https://arxiv.org/abs/2610.18694)
 

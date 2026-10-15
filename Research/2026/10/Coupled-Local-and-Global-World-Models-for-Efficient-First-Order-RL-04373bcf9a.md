@@ -2,15 +2,15 @@
 title: "Coupled Local and Global World Models for Efficient First Order RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.06219"
-tags: ["世界模型", "一阶梯度", "Push-T"]
+tags: ["世界模型", "一阶梯度", "扩散模型"]
 ---
 
 # Coupled Local and Global World Models for Efficient First Order RL
 
-提出耦合局部与全局世界模型的一阶梯度方法，直接在扩散世界模型中训练RL策略，在Push-T等任务提高样本效率。
+提出局部与全局世界模型耦合的分解式一阶梯度方法，在Push-T与四足操作任务上样本效率显著优于PPO。
 
 [阅读原文](https://arxiv.org/abs/2602.06219)
 

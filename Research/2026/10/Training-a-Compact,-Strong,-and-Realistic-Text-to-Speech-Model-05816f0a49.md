@@ -2,15 +2,15 @@
 title: "Training a Compact, Strong, and Realistic Text-to-Speech Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14776"
-tags: ["Audio8-TTS", "零样本克隆", "GRPO"]
+tags: ["Audio8-TTS", "零样本语音克隆", "0.6B参数"]
 ---
 
 # Training a Compact, Strong, and Realistic Text-to-Speech Model
 
-提出0.6B参数Audio8-TTS，用三阶段训练和真实性评论器提升零样本语音克隆的韵律自然度与相似度。
+提出0.6B参数的零样本语音克隆模型Audio8-TTS，通过三段式GRPO训练与真实感评论器提升韵律自然度。
 
 [阅读原文](https://arxiv.org/abs/2610.14776)
 

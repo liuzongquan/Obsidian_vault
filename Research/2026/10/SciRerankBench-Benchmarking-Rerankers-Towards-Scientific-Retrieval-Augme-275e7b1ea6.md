@@ -2,15 +2,15 @@
 title: "SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generation with LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.08742"
-tags: ["科学RAG", "重排序基准", "SciRerank"]
+tags: ["SciRerankBench", "重排序", "科学RAG"]
 ---
 
 # SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generation with LLMs
 
-提出首个面向科学RAG重排序器的基准SciRerankBench，覆盖五个学科并系统评测13个重排序器。
+提出首个面向科学RAG重排序器的基准，构建三类问题-上下文-答案对并评测13个重排序器。
 
 [阅读原文](https://arxiv.org/abs/2508.08742)
 

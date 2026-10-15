@@ -2,15 +2,15 @@
 title: "Improving the Bounds on Approximating Weighted Maximin Share for Chores"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15520"
-tags: ["WMMS", "分配公平", "近似比"]
+tags: ["WMMS公平", "不可分杂务分配", "近似比"]
 ---
 
 # Improving the Bounds on Approximating Weighted Maximin Share for Chores
 
-证明不可分杂务分配存在4.124234528-WMMS，并将近似比上下界收窄至[e,4.12424]。
+研究带权最大最小份额的不可分杂务分配，将WMMS近似比下界从[2,12]收窄到[e,4.12424]。
 
 [阅读原文](https://arxiv.org/abs/2610.15520)
 

@@ -2,15 +2,15 @@
 title: "What Survives When Activation Steering Is Used as Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14958"
-tags: ["激活引导", "长时记忆", "Qwen3.5"]
+tags: ["激活引导", "记忆", "事实存储"]
 ---
 
 # What Survives When Activation Steering Is Used as Memory
 
-论文检验以激活引导作为记忆的假设，发现记忆选择性约98%但事实几乎不被使用（≤15%），偏好仅在窄强度窗口可迁移。
+研究激活引导作记忆时的保留内容，发现事实几乎未被使用且偏好方向易反转。
 
 [阅读原文](https://arxiv.org/abs/2610.14958)
 

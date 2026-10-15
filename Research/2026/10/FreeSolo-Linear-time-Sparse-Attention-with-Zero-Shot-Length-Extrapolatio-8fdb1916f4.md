@@ -2,15 +2,15 @@
 title: "FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17191"
 tags: ["FreeSolo", "稀疏注意力", "长度外推"]
 ---
 
 # FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation
 
-提出FreeSolo原生稀疏注意力机制，线性时间变体FS-L和FS-B实现零样本长度外推。
+提出原生稀疏注意力FreeSolo，含线性时间FS-L与平衡树FS-B，零样本长度外推优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17191)
 

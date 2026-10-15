@@ -2,15 +2,15 @@
 title: "Predicting how model propensities generalize out of distribution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14937"
-tags: ["分布外泛化", "倾向溢出", "对齐"]
+tags: ["倾向泛化", "分布外", "漂移现象"]
 ---
 
 # Predicting how model propensities generalize out of distribution
 
-论文研究模型倾向的分布外泛化，用提示、few-shot、SFT与GRPO诱导倾向并测其溢出，发现溢出依赖引导方式且难以预测。
+研究语言模型倾向的分布外泛化，发现溢出效应与不依赖目标特质的漂移现象。
 
 [阅读原文](https://arxiv.org/abs/2610.14937)
 

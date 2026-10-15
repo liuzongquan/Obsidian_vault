@@ -2,15 +2,15 @@
 title: "Choosing LLMs for Strategic Agent Interactions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18354"
-tags: ["LLM路由", "博弈论", "策略选择"]
+tags: ["LLM路由", "策略博弈", "多臂老虎机"]
 ---
 
 # Choosing LLMs for Strategic Agent Interactions
 
-研究把策略性模型选择定义为基础博弈之上的元博弈，用多臂老虎机在线学习隐藏收益矩阵，发现评估信号依博弈而异且需更多种子运行。
+将战略选择定义为博弈上的元博弈，评估5游戏10模型，发现轻量多臂老虎机比嵌入或自反思更可靠。
 
 [阅读原文](https://arxiv.org/abs/2610.18354)
 

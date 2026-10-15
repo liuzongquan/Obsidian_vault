@@ -2,15 +2,15 @@
 title: "ScreenASR-Bench: A Tiered Benchmark for Speech Recognition with Visual Context"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16260"
-tags: ["ScreenASR", "视觉语境", "ASR基准"]
+tags: ["ScreenASR", "视觉上下文", "语音识别"]
 ---
 
 # ScreenASR-Bench: A Tiered Benchmark for Speech Recognition with Visual Context
 
-提出ScreenASR-Bench三层级视觉语境语音识别基准，显示显式文本证据增益最大。
+发布ScreenASR-Bench分级基准，显示视觉上下文能显著提升声学歧义词识别召回。
 
 [阅读原文](https://arxiv.org/abs/2610.16260)
 

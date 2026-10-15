@@ -2,15 +2,15 @@
 title: "Lost in Context Compaction: When LLM Systems Drop Side Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.11242"
-tags: ["上下文压缩", "CONPACT", "侧约束丢失"]
+tags: ["上下文压缩", "侧约束", "CONPACT"]
 ---
 
 # Lost in Context Compaction: When LLM Systems Drop Side Constraints
 
-研究上下文压缩导致侧约束丢失，提出CONPACT评测套件与提取器，保留率超90%。
+研究LLM上下文压缩对侧约束的丢失，压缩后平均仅保留17%，提出提取器使保留超90%。
 
 [阅读原文](https://arxiv.org/abs/2608.11242)
 

@@ -2,15 +2,15 @@
 title: "World Modeling through Spectral Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15429"
-tags: ["SpecWM", "JEPA", "谱对齐"]
+tags: ["SpecWM", "谱对齐", "世界模型"]
 ---
 
 # World Modeling through Spectral Alignment
 
-SpecWM通过指定相似核对齐表示谱，将OGBench规划成功率从52%提升至68%。
+提出通过目标相似核指定表征几何的SpecWM框架，CEM规划成功率在OGBench与CALVIN上大幅提升。
 
 [阅读原文](https://arxiv.org/abs/2610.15429)
 

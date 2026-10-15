@@ -2,15 +2,15 @@
 title: "From Relation-Specific Heads to Shared Interventions: Contextual Entrainment in Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18674"
-tags: ["上下文夹带", "注意力头", "关系迁移"]
+tags: ["语境牵引", "注意力头", "上下文干扰"]
 ---
 
 # From Relation-Specific Heads to Shared Interventions: Contextual Entrainment in Language Models
 
-研究LLM上下文夹带的机制，发现相关注意力头跨关系可复用，用异质攻击提示可找到更通用的干预目标，在减少有害复制的同时保持正常关系补全。
+研究上下文牵引的注意力头机制，发现跨关系存在可复用的共享干预目标，而非仅有关系特异的独立回路。
 
 [阅读原文](https://arxiv.org/abs/2610.18674)
 

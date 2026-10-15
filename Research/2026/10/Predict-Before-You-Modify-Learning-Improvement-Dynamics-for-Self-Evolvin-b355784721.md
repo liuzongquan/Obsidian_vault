@@ -3,14 +3,14 @@ title: "Predict Before You Modify: Learning Improvement Dynamics for Self-Evolvi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13991"
-tags: ["自进化智能体", "改进动力学", "预测"]
+tags: ["IDM", "自演化智能体", "改进动力学"]
 ---
 
 # Predict Before You Modify: Learning Improvement Dynamics for Self-Evolving Agents
 
-提出可编辑的改进动力学模型IDM，在评估前预测修改效果并指导修订，在多语言编码等四个领域相对HyperAgents平均性能最高提升46%。
+提出可编辑的改进动力学模型IDM预测修改效果，在四个领域超越HyperAgents最高提升46%平均表现。
 
 [阅读原文](https://arxiv.org/abs/2610.13991)
 

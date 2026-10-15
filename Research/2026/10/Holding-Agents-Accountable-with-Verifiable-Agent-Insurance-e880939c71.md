@@ -2,15 +2,15 @@
 title: "Holding Agents Accountable with Verifiable Agent Insurance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18230"
-tags: ["可验证Agent保险", "智能合约", "违规检测"]
+tags: ["可验证智能体保险", "智能合约", "责任追究"]
 ---
 
 # Holding Agents Accountable with Verifiable Agent Insurance
 
-提出可验证Agent保险VAI，把服务方承诺与资金托管写入智能合约，可在三个Agent基准上检测42.2%的违规运行，显式结构化输出后升至83.0%。
+提出可验证智能体保险VAI并在以太坊L2实现，显式结构化输出后违规检测率升至83.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.18230)
 

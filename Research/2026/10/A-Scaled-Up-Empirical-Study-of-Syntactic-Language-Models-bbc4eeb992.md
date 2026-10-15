@@ -2,15 +2,15 @@
 title: "A Scaled-Up Empirical Study of Syntactic Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16837"
-tags: ["句法语言模型", "注意力掩码", "规模扩展"]
+tags: ["句法语言模型", "规模化研究", "注意力掩码"]
 ---
 
 # A Scaled-Up Empirical Study of Syntactic Language Models
 
-大规模实证研究句法语言模型，发现标准因果注意力匹配或超过结构掩码变体，规模扩大后优势消失。
+在10亿参数规模对比12种句法语言模型配置，标准因果注意力不逊于结构掩码，优势随规模消失。
 
 [阅读原文](https://arxiv.org/abs/2610.16837)
 

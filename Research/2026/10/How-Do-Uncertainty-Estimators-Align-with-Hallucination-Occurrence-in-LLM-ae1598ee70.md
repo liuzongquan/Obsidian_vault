@@ -2,15 +2,15 @@
 title: "How Do Uncertainty Estimators Align with Hallucination Occurrence in LLMs?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27016"
-tags: ["不确定性估计", "幻觉检测", "46种估计器"]
+tags: ["不确定性估计", "幻觉检测", "LLM可靠性"]
 ---
 
 # How Do Uncertainty Estimators Align with Hallucination Occurrence in LLMs?
 
-系统评估46种不确定性估计器在内在和外在幻觉设置中的表现，发现不确定性与幻觉关联常很弱且依设置和模型而变化。
+系统评估46种不确定性估计器与LLM幻觉的关系，发现二者关联在不同设置下差异大且常较弱。
 
 [阅读原文](https://arxiv.org/abs/2605.27016)
 

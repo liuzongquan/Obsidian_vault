@@ -2,15 +2,15 @@
 title: "TRACE: Temporal Risk Assessment and Concept Editing for Safer Language Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15365"
 tags: ["TRACE", "风险检测", "概念编辑"]
 ---
 
 # TRACE: Temporal Risk Assessment and Concept Editing for Safer Language Generation
 
-提出TRACE框架，在生成中追踪有害风险、选择性编辑token激活并留下可审计轨迹，提升流式检测并降低攻击成功率。
+提出TRACE框架，在生成中追踪有害风险、选择性编辑激活并留下可审计记录。
 
 [阅读原文](https://arxiv.org/abs/2610.15365)
 

@@ -2,15 +2,15 @@
 title: "PatTransBench: an ipc-stratified, multi-dimensional benchmark for patent machine translation evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16538"
-tags: ["PatTransBench", "专利翻译", "基准评测"]
+tags: ["专利翻译", "评测协议", "量化影响"]
 ---
 
 # PatTransBench: an ipc-stratified, multi-dimensional benchmark for patent machine translation evaluation
 
-提出PatTransBench专利机器翻译基准，含12000条数据与四维评估协议。
+发布含12000条中英日韩专利翻译基准PatTransBench及四维评测协议，揭示量化效果的方向依赖性。
 
 [阅读原文](https://arxiv.org/abs/2610.16538)
 

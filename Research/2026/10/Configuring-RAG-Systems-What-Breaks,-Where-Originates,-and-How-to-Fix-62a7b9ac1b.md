@@ -2,15 +2,15 @@
 title: "Configuring RAG Systems: What Breaks, Where Originates, and How to Fix"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18567"
-tags: ["RAG配置", "实证研究", "故障修复"]
+tags: ["RAG配置问题", "实证研究", "修复模式"]
 ---
 
 # Configuring RAG Systems: What Breaks, Where Originates, and How to Fix
 
-首次大规模实证研究10个RAG系统的654个真实配置问题，给出症状、根因、相关阶段与修复模式的完整分类及九条实践建议。
+首次大规模实证研究654个真实RAG配置问题，给出症状、根因、阶段与修复模式分类。
 
 [阅读原文](https://arxiv.org/abs/2610.18567)
 

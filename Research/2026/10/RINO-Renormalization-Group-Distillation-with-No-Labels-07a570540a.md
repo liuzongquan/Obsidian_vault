@@ -2,15 +2,15 @@
 title: "RINO: Renormalization Group Distillation with No Labels"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15919"
-tags: ["RINO", "自监督", "重整化群"]
+tags: ["RINO", "自监督", "高能物理"]
 ---
 
 # RINO: Renormalization Group Distillation with No Labels
 
-RINO利用高能喷注的重整化群多尺度结构做自监督，仅1%标签即达全监督水平。
+提出RINO，用重整化群结构做无标签自蒸馏预训练，JetNet上仅1%标注即达全监督水平。
 
 [阅读原文](https://arxiv.org/abs/2610.15919)
 

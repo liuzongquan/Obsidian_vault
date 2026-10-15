@@ -3,14 +3,14 @@ title: "Visible but Not Avoided: State-Dependent Re-Proposal of Rejected Candida
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15738"
-tags: ["候选重提", "LLM优化循环", "拒绝规避"]
+tags: ["重提议", "LLM优化循环", "拒绝候选"]
 ---
 
 # Visible but Not Avoided: State-Dependent Re-Proposal of Rejected Candidates in Catalog-Based LLM Optimization Loops
 
-研究目录式LLM优化循环中的候选重提，发现静态探针低估自身轨迹中的重提率，明确拒绝状态可降低重提。
+研究目录式LLM优化循环中的重复提议，发现静态探测低估自身轨迹中的拒绝规避失败。
 
 [阅读原文](https://arxiv.org/abs/2610.15738)
 

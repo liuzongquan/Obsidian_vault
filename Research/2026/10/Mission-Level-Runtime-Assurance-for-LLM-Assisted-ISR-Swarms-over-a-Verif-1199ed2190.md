@@ -3,14 +3,14 @@ title: "Mission-Level Runtime Assurance for LLM-Assisted ISR Swarms over a Verif
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.23532"
 tags: ["ISR集群", "运行时验证", "提示注入"]
 ---
 
 # Mission-Level Runtime Assurance for LLM-Assisted ISR Swarms over a Verification-Aware Fabric
 
-提出平台/小队/任务三层组合式运行时验证框架，可检出被拆分到四平台的提示注入违规并给出溯源。
+提出面向LLM辅助ISR集群的三层运行时验证框架，可组合检测跨平台的间接提示注入违反。
 
 [阅读原文](https://arxiv.org/abs/2607.23532)
 

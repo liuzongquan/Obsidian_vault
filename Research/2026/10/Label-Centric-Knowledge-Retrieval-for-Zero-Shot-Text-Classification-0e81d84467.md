@@ -2,15 +2,15 @@
 title: "Label-Centric Knowledge Retrieval for Zero-Shot Text Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16182"
-tags: ["SLKR", "零样本分类", "标签知识"]
+tags: ["SLKR", "零样本文本分类", "标签知识"]
 ---
 
 # Label-Centric Knowledge Retrieval for Zero-Shot Text Classification
 
-提出SLKR标签知识检索框架，用旗舰LLM离线构建标签知识供轻量模型在线零样本分类。
+提出SLKR标签知识检索增强框架，用旗舰LLM离线构建知识，轻量模型在线完成零样本文本分类。
 
 [阅读原文](https://arxiv.org/abs/2610.16182)
 

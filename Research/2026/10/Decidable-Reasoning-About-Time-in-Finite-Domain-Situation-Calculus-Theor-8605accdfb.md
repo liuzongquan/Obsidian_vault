@@ -2,15 +2,15 @@
 title: "Decidable Reasoning About Time in Finite-Domain Situation Calculus Theories"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2402.03164"
-tags: ["情境演算", "时间推理", "可判定性"]
+tags: ["情景演算", "时间可达性", "可判定性"]
 ---
 
 # Decidable Reasoning About Time in Finite-Domain Situation Calculus Theories
 
-用时钟流与限制定理证明有限域基本动作理论的可达性问题可判定。
+证明常用实数时间函数情景演算在有限域下可达性不可判定，提出基于时钟fluent的替代方案使有限域基本动作理论可达性可判定。
 
 [阅读原文](https://arxiv.org/abs/2402.03164)
 

@@ -2,15 +2,15 @@
 title: "The Smart Buildings Challenge: Learning Foundation Models for Real-World Optimization at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18511"
 tags: ["建筑优化", "基础模型", "HVAC"]
 ---
 
 # The Smart Buildings Challenge: Learning Foundation Models for Real-World Optimization at Scale
 
-提出智能建筑挑战，推动可跨建筑迁移的建筑基础模型以优化暖通空调控制，降低建筑能耗与碳排放。
+提出智能建筑挑战赛，呼吁开发可低成本适配新建筑的基础模型以规模化建筑优化。
 
 [阅读原文](https://arxiv.org/abs/2610.18511)
 

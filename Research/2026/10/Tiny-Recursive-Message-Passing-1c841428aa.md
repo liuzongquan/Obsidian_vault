@@ -2,15 +2,15 @@
 title: "Tiny Recursive Message Passing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18649"
-tags: ["递归消息传递", "Sudoku-Extreme", "参数高效"]
+tags: ["递归消息传递", "数独极难", "参数高效"]
 ---
 
 # Tiny Recursive Message Passing
 
-将递归Transformer的训练流程迁移到消息传递网络，用16k参数模型在Sudoku-Extreme上取得约99%测试准确率并零样本迁移到更大实例。
+将递归Transformer的深度监督与截断递归用于消息传递网络，用1.6万参数模型在Sudoku-Extreme达约99%测试准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.18649)
 

@@ -2,15 +2,15 @@
 title: "EmoStance: Response-Side Affective-Orientation Control for Empathetic Response Generation via Emoji Weak Supervision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.02133"
-tags: ["EmoStance", "共情回复", "emoji弱监督"]
+tags: ["EmoStance", "表情符号弱监督", "共情回复"]
 ---
 
 # EmoStance: Response-Side Affective-Orientation Control for Empathetic Response Generation via Emoji Weak Supervision
 
-提出EmoStance用多标注emoji分布学习回复侧情感取向，盲评成对比较决断胜率62.2%。
+提出EmoStance用表情分布弱监督诱导回应侧情感取向控制，盲评800次决断胜率62.2%。
 
 [阅读原文](https://arxiv.org/abs/2609.02133)
 

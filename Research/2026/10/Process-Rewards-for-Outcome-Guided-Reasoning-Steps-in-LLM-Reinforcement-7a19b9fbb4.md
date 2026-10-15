@@ -2,15 +2,15 @@
 title: "Process Rewards for Outcome-Guided Reasoning Steps in LLM Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.02341"
 tags: ["PROGRS", "过程奖励", "GRPO"]
 ---
 
 # Process Rewards for Outcome-Guided Reasoning Steps in LLM Reinforcement Learning
 
-提出PROGRS框架，将过程奖励作为结果组内相对偏好并用结果条件中心化，集成到GRPO后在MATH-500等基准提升Pass@1且减少rollout。
+提出PROGRS将过程奖励视为结果组内相对偏好并做结果条件中心化，在多个数学基准提升Pass@1。
 
 [阅读原文](https://arxiv.org/abs/2604.02341)
 

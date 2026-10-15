@@ -2,15 +2,15 @@
 title: "Scalable Robust MCTS with Anytime Deterministic Optimality Guarantees"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15461"
 tags: ["CAR-MCTS", "鲁棒规划", "确定性保证"]
 ---
 
 # Scalable Robust MCTS with Anytime Deterministic Optimality Guarantees
 
-提出CAR-MCTS鲁棒在线MDP规划，首次提供随时确定性保证，可剪枝并认证最优根动作。
+提出CAR-MCTS，为首个具任意时间确定性最优保证的可扩展鲁棒MCTS规划框架。
 
 [阅读原文](https://arxiv.org/abs/2610.15461)
 

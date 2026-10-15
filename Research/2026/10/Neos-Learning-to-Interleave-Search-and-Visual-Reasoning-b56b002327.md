@@ -3,14 +3,14 @@ title: "Neos: Learning to Interleave Search and Visual Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17043"
-tags: ["Neos", "多模态搜索", "视觉推理"]
+tags: ["Neos", "多模态深度搜索", "证据接口"]
 ---
 
 # Neos: Learning to Interleave Search and Visual Reasoning
 
-提出Neos多模态深度搜索框架，通过证据接口与智能体-环境协同演化提升长程搜索。
+提出Neos多模态深度搜索框架，通过智能体-环境共同进化训练多模态证据接口，Neos-9B/35B在十个基准上领先。
 
 [阅读原文](https://arxiv.org/abs/2610.17043)
 

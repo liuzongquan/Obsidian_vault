@@ -2,15 +2,15 @@
 title: "An Analysis of Role Semantics in Directed Dynamic Graph Modeling for Edge Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.23135"
-tags: ["动态图", "角色语义", "边分类"]
+tags: ["动态图", "角色解耦", "边分类"]
 ---
 
 # An Analysis of Role Semantics in Directed Dynamic Graph Modeling for Edge Classification
 
-研究有向动态图边分类中角色语义，提出显式解耦节点功能角色的序列模型框架，在标签预算受限下提升性能并分析源/目标潜在空间分离。
+研究有向动态图边分类中的角色语义，提出显式解耦源/目标角色的框架并分析其表征收益机制。
 
 [阅读原文](https://arxiv.org/abs/2602.23135)
 

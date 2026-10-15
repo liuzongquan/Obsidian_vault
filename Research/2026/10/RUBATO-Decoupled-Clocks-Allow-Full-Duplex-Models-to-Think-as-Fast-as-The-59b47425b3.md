@@ -2,15 +2,15 @@
 title: "RUBATO: Decoupled Clocks Allow Full-Duplex Models to Think as Fast as They Can"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14299"
-tags: ["RUBATO", "全双工", "位置编码"]
+tags: ["RUBATO", "全双工语音", "位置编码"]
 ---
 
 # RUBATO: Decoupled Clocks Allow Full-Duplex Models to Think as Fast as They Can
 
-提出RUBATO，用多流位置编码解耦全双工模型各流时钟，支持任意解码速度，Spoken GSM8K准确率51.1%。
+提出RUBATO多流位置编码，为各流分配独立时钟以解耦解码速率，在Spoken GSM8K插值速度下保持48.7-51.1%准确率，并将回答时间缩短6.5倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14299)
 

@@ -2,15 +2,15 @@
 title: "Learning Perturbation-Specific Representations through Conditional Energy Prior for Cellular Response Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18456"
-tags: ["PerturbEnergy", "条件能量先验", "细胞响应预测"]
+tags: ["PerturbEnergy", "细胞扰动预测", "条件能量先验"]
 ---
 
 # Learning Perturbation-Specific Representations through Conditional Energy Prior for Cellular Response Prediction
 
-提出PerturbEnergy，在扰动表示上引入条件能量先验并证明其ELBO等价且提升互信息下界，潜空间扰动识别提升最多83.2%。
+提出PerturbEnergy，在扰动表示上引入条件能量先验，可嵌入自编码器，在四个基准上提升扰动识别达83.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.18456)
 

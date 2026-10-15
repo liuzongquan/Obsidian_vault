@@ -2,15 +2,15 @@
 title: "ACCRUE: Continual Off-Policy Reinforcement Learning for Robot Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18596"
 tags: ["ACCRUE", "持续离线RL", "机器人基础模型"]
 ---
 
 # ACCRUE: Continual Off-Policy Reinforcement Learning for Robot Foundation Models
 
-提出持续离线强化学习框架ACCRUE，跨任务携带轻量actor与critic并蒸馏旧行为，在接触富集装配任务上近乎零遗忘并将真机训练时间减少31.0%-68.5%。
+提出持续离线强化学习框架ACCRUE，跨任务继承actor与critic，在装配任务上实现近零遗忘并降低真机训练时间31%-68.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.18596)
 

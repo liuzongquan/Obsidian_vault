@@ -2,15 +2,15 @@
 title: "Does a Hosted Decision Model Respect Irrelevant Alternatives? A Pre-Registered Test of Option-Set Dependence in Jev"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16655"
-tags: ["Jev", "IIA检验", "选项集依赖"]
+tags: ["jev-1.13.0", "IIA假设", "决策API"]
 ---
 
 # Does a Hosted Decision Model Respect Irrelevant Alternatives? A Pre-Registered Test of Option-Set Dependence in Jev
 
-预注册测试Jev决策模型是否满足无关选项独立性，发现选项集显著改变金标对数几率。
+预注册测试托管决策模型jev-1.13.0，发现其概率依赖选项集合，加入无关选项会系统移动对数几率0.20-0.52 nat。
 
 [阅读原文](https://arxiv.org/abs/2610.16655)
 

@@ -3,14 +3,14 @@ title: "Business World Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.10044"
-tags: ["BWM", "业务仿真", "LLM Agent"]
+tags: ["业务世界模型", "LLM智能体", "流失案例"]
 ---
 
 # Business World Model
 
-提出业务世界模型BWM架构，用LLM解释目标并由确定性仿真引擎评估业务动作。
+提出业务世界模型BWM及其开源实现，用LLM解析业务目标、确定性仿真引擎计算，媒体订阅流失案例达标。
 
 [阅读原文](https://arxiv.org/abs/2606.10044)
 

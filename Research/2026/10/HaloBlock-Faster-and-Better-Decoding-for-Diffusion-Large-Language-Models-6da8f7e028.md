@@ -2,15 +2,15 @@
 title: "HaloBlock: Faster and Better Decoding for Diffusion Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17948"
-tags: ["HaloBlock", "扩散语言模型", "并行解码"]
+tags: ["HaloBlock", "扩散LLM", "解码加速"]
 ---
 
 # HaloBlock: Faster and Better Decoding for Diffusion Large Language Models
 
-HaloBlock用难度感知自适应halo机制改善扩散语言模型块解码，提升精度与效率。
+提出HaloBlock难度感知halo机制，在LLaDA与Dream上提升扩散LLM生成质量与效率。
 
 [阅读原文](https://arxiv.org/abs/2610.17948)
 

@@ -2,15 +2,15 @@
 title: "VETNET: Assembling Benchmark Datasets for AI-Driven Veterinary Innovation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14149"
 tags: ["VETNET", "兽医AI", "基准数据集"]
 ---
 
 # VETNET: Assembling Benchmark Datasets for AI-Driven Veterinary Innovation
 
-论文介绍VETNET兽医AI基准数据集生态，通过标准化高质量数据与多机构协作缩小兽医学与人医AI的差距。
+论文提出VETNET兽医领域活体基准数据集与评估框架，推动动物科学与兽医学AI标准化。
 
 [阅读原文](https://arxiv.org/abs/2610.14149)
 

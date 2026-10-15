@@ -2,15 +2,15 @@
 title: "Deep learning from a control vantage point"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14385"
-tags: ["控制理论", "残差网络", "综述"]
+tags: ["控制理论视角", "残差网络", "选择性状态空间"]
 ---
 
 # Deep learning from a control vantage point
 
-从控制理论视角综述深度学习，解释残差网络、Transformer与选择性状态空间模型的训练和架构设计。
+从控制视角综述深度学习，将残差网络视为连续时间控制系统离散化、Transformer视为共识算法离散化，并讨论反向传播与最优控制的联系及开放问题。
 
 [阅读原文](https://arxiv.org/abs/2610.14385)
 

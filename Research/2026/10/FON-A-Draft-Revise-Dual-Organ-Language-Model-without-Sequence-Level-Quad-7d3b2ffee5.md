@@ -2,15 +2,15 @@
 title: "FON: A Draft-Revise Dual-Organ Language Model without Sequence-Level Quadratic Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16301"
-tags: ["FON", "无二次注意力", "草拟修订"]
+tags: ["FON", "双器官语言模型", "无二次注意力"]
 ---
 
 # FON: A Draft-Revise Dual-Organ Language Model without Sequence-Level Quadratic Attention
 
-提出FON草拟-修订双器官语言模型，30M参数下WikiText-103困惑度131.03优于Transformer与Mamba2。
+提出FON双器官语言模型，分离起草与修订，在WikiText-103困惑度上优于同参数Transformer和Mamba2。
 
 [阅读原文](https://arxiv.org/abs/2610.16301)
 

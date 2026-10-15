@@ -3,14 +3,14 @@ title: "LabInstruct: Benchmarking Situated Instructional Video Generation for La
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14020"
-tags: ["实验室视频生成", "基准", "程序正确性"]
+tags: ["LabInstruct", "实验视频生成", "图像到视频"]
 ---
 
 # LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures
 
-提出LabInstruct基准，含5个学科204个任务，评估8个图像到视频模型发现视觉逼真但流程常不正确，揭示真实性与可靠性的差距。
+提出LabInstruct基准，覆盖5个学科204项实验室任务并含结构化标注，评测8个前沿图像到视频模型发现视觉逼真但流程常不正确，揭示真实性与可靠性差距。
 
 [阅读原文](https://arxiv.org/abs/2610.14020)
 

@@ -2,15 +2,15 @@
 title: "Learnable Low-Rank Polynomial Sketch for Effective Linear Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14219"
-tags: ["线性注意力", "多项式核", "低秩草图"]
+tags: ["LLoPS", "线性注意力", "多项式核"]
 ---
 
 # Learnable Low-Rank Polynomial Sketch for Effective Linear Attention
 
-提出可学习低秩多项式草图LLoPS，证明其近似误差严格小于现有线性注意力近似方法，在多个基准上取得最佳性能。
+提出可学习低秩多项式草图LLoPS，证明其近似误差严格小于既有线性注意力方法，在大量基准上取得最高性能，缓解高维多项式核不可精确计算的问题。
 
 [阅读原文](https://arxiv.org/abs/2610.14219)
 

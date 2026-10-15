@@ -2,15 +2,15 @@
 title: "SLS-Bench: A Benchmark for Incident Log Summarization with Synthetic Observability Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16412"
 tags: ["SLS-Bench", "日志摘要", "可观测性"]
 ---
 
 # SLS-Bench: A Benchmark for Incident Log Summarization with Synthetic Observability Data
 
-提出SLS-Bench用合成可观测数据评估事故日志摘要，显示前沿模型成本与延迟仍高。
+发布SLS-Bench事件日志摘要基准，含90个任务，评估显示前沿模型有用但成本与延迟高。
 
 [阅读原文](https://arxiv.org/abs/2610.16412)
 

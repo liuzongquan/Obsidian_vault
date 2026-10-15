@@ -2,15 +2,15 @@
 title: "Benchmarking Self-Supervised 3D Medical Vision Foundation Models and Transferability Estimation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17573"
-tags: ["3D医学影像", "自监督基准", "迁移性估计"]
+tags: ["3D医学基础模型", "迁移性估计", "基准"]
 ---
 
 # Benchmarking Self-Supervised 3D Medical Vision Foundation Models and Transferability Estimation
 
-在14项3D医学任务上基准23个自监督基础模型，并提出InsightRank预排序迁移性。
+在14个任务上基准测试23个3D医学自监督模型，并提出InsightRank低成本预筛排名方法。
 
 [阅读原文](https://arxiv.org/abs/2610.17573)
 

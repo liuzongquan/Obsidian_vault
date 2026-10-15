@@ -2,15 +2,15 @@
 title: "JaxAHT: A JAX-Based Library for Ad Hoc Teamwork"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.13716"
-tags: ["JaxAHT", "JAX", "临时团队"]
+tags: ["JaxAHT", "Ad Hoc Teamwork", "JAX"]
 ---
 
 # JaxAHT: A JAX-Based Library for Ad Hoc Teamwork
 
-发布首个基于JAX的Ad Hoc Teamwork开源库JaxAHT，较PyTorch实现约95倍加速并提供评测队友套件。
+发布JaxAHT首个基于JAX的Ad Hoc Teamwork开源库，较PyTorch实现约95倍墙钟加速并含评估队友套件。
 
 [阅读原文](https://arxiv.org/abs/2609.13716)
 

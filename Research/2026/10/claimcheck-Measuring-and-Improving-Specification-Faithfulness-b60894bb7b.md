@@ -3,14 +3,14 @@ title: "claimcheck: Measuring and Improving Specification Faithfulness"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17358"
-tags: ["claimcheck", "规约忠实性", "形式化验证"]
+tags: ["claimcheck", "规范忠实性", "形式化验证"]
 ---
 
 # claimcheck: Measuring and Improving Specification Faithfulness
 
-提出claimcheck工具检测错误形式化，通过回译和判断提升规约忠实性宏召回8.2-9.8点。
+提出spec形式化基准与claimcheck工具，通过回译与判定提升四种形式语言8.2-9.8个宏召回点。
 
 [阅读原文](https://arxiv.org/abs/2610.17358)
 

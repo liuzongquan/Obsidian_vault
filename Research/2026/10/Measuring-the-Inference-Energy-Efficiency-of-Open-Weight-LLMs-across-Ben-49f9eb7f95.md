@@ -3,14 +3,14 @@ title: "Measuring the Inference Energy Efficiency of Open-Weight LLMs across Ben
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14389"
-tags: ["推理能效", "开放权重模型", "FP8"]
+tags: ["推理能耗", "开源权重LLM", "FP8"]
 ---
 
 # Measuring the Inference Energy Efficiency of Open-Weight LLMs across Benchmarks, Reasoning Modes, and Hardware
 
-论文实测86个开放权重模型在7个基准6种硬件上的推理能耗，多数配置比同分最优配置多耗2.6–4.8倍能源，最高达27倍。
+论文实测86个开源权重模型在7个基准与6类硬件上的能耗，发现多数配置耗能高出Pareto前沿2.6至4.8倍，开启思考平均增耗3.7倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14389)
 

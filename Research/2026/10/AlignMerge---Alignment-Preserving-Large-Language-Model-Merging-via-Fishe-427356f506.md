@@ -2,15 +2,15 @@
 title: "AlignMerge - Alignment-Preserving Large Language Model Merging via Fisher-Guided Geometric Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.16245"
 tags: ["AlignMerge", "模型合并", "对齐保持"]
 ---
 
 # AlignMerge - Alignment-Preserving Large Language Model Merging via Fisher-Guided Geometric Constraints
 
-提出AlignMerge在Fisher几何约束下合并LLM，保持对齐同时匹配专家能力。
+提出几何感知的模型合并框架AlignMerge，用Fisher图下的对齐子空间约束合并，在五个模型家族上改善对齐指标并匹配或超越最优专家。
 
 [阅读原文](https://arxiv.org/abs/2512.16245)
 

@@ -2,15 +2,15 @@
 title: "Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23784"
 tags: ["Grokking", "ReLU MLP", "傅里叶相位"]
 ---
 
 # Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic
 
-研究ReLU MLP模运算的grokking，发现其学到近似二值方波输入权重与满足相位和关系的输出权重，按此重构的理想模型在噪声数据上达95.5%准确率。
+研究ReLU MLP模加法的grokking，发现输入权重二值化为方波且输出权重相位满足相位和关系。
 
 [阅读原文](https://arxiv.org/abs/2603.23784)
 

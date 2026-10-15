@@ -2,15 +2,15 @@
 title: "SurgiCLAW: An Interpretable Atomic-Skill Agent for Precision Robotic Micromanipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15766"
-tags: ["SurgiCLAW", "手术机器人", "技能选择"]
+tags: ["SurgiCLAW", "手术机器人", "原子技能"]
 ---
 
 # SurgiCLAW: An Interpretable Atomic-Skill Agent for Precision Robotic Micromanipulation
 
-SurgiCLAW将MLLM限定于技能选择，原子手术技能选择准确率94.6%，真机成功率88%。
+提出分层技能框架SurgiCLAW，技能选择准确率94.6%，50次真实机器人植入试验任务成功率88.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.15766)
 

@@ -2,15 +2,15 @@
 title: "Does the Explanation Drift Before the Guarantee? Label-Free Early Warning on Evolving Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16534"
-tags: ["归因漂移", "演化图", "早期预警"]
+tags: ["归因漂移", "图流预警", "保形覆盖"]
 ---
 
 # Does the Explanation Drift Before the Guarantee? Label-Free Early Warning on Evolving Graphs
 
-研究演化图上的归因漂移，提出双通道无标签监控可在覆盖率崩溃前8-14.5步预警。
+研究图流中归因漂移能否预警保形覆盖失效，提出双通道监控并在四种渐变场景提前8-14.5步报警。
 
 [阅读原文](https://arxiv.org/abs/2610.16534)
 

@@ -2,15 +2,15 @@
 title: "Protein Crystallization Segmentation and Classification Using Subordinate Color Channel in Fluorescence Microscopy Images"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 71
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15286"
-tags: ["蛋白质结晶", "荧光显微", "颜色通道"]
+tags: ["蛋白结晶检测", "荧光显微成像", "从属色通道"]
 ---
 
 # Protein Crystallization Segmentation and Classification Using Subordinate Color Channel in Fluorescence Microscopy Images
 
-研究荧光显微图像中次级颜色通道用于蛋白质结晶分割分类，误分类率降至2.02%，准确率约94%。
+利用荧光显微图像的从属色通道分割蛋白结晶，将疑似结晶误判率从9.71%降至2.02%，准确率约94%。
 
 [阅读原文](https://arxiv.org/abs/2610.15286)
 

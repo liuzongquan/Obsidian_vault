@@ -2,15 +2,15 @@
 title: "When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16615"
-tags: ["SAVER", "视觉token压缩", "样本自适应"]
+tags: ["SAVER", "视觉Token压缩", "样本自适应"]
 ---
 
 # When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction
 
-提出SAVER样本自适应视觉token压缩框架，仅用11.1% token保留LLaVA-1.5-7B的96.5%性能。
+提出样本自适应相关性-多样性平衡的视觉Token压缩框架SAVER，仅用11.1%的Token保留LLaVA-1.5-7B 96.5%性能。
 
 [阅读原文](https://arxiv.org/abs/2610.16615)
 

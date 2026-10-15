@@ -2,15 +2,15 @@
 title: "Auditing Failure Attribution: Label Predictability and Judge Behavior"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17747"
 tags: ["失败归因", "LLM评判", "基准审计"]
 ---
 
 # Auditing Failure Attribution: Label Predictability and Judge Behavior
 
-提出四项测试审计失败归因基准，揭示LLM评判可能依赖表面线索而非跨步骤检查。
+提出四项测试区分LLM评判的交叉步骤检查与表面线索利用，发现简单预测器可匹敌GPT-4.1。
 
 [阅读原文](https://arxiv.org/abs/2610.17747)
 

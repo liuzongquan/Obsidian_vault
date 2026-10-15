@@ -2,15 +2,15 @@
 title: "Dream2Discern: Learning from Hard Latent Variants for Runtime Failure Prediction in Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16071"
-tags: ["Dream2Discern", "失败预测", "多智能体"]
+tags: ["失败预测", "多智能体", "难例增强"]
 ---
 
 # Dream2Discern: Learning from Hard Latent Variants for Runtime Failure Prediction in Multi-Agent Systems
 
-Dream2Discern通过自损失引导的隐表示扰动生成难例，运行时失败预测准确率超90%。
+Dream2Discern用自身预测损失生成难例增强，在AFTraj-2K和StepShield上超90%轨迹级加权准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.16071)
 

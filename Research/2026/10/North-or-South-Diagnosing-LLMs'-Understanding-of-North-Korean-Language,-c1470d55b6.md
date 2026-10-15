@@ -2,15 +2,15 @@
 title: "North or South? Diagnosing LLMs' Understanding of North Korean Language, Society, and Knowledge"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15282"
-tags: ["LENS", "朝鲜语", "社会文化评估"]
+tags: ["LENS基准", "朝鲜语理解", "社会文化对齐"]
 ---
 
 # North or South? Diagnosing LLMs' Understanding of North Korean Language, Society, and Knowledge
 
-提出LENS基准评估LLM对朝鲜语言、社会与知识的理解，发现社会文化视角对齐与领域知识严重不足。
+发布1765题的朝鲜社会语言文化评测基准LENS，发现LLM在社会文化视角与领域知识上存在明显差距。
 
 [阅读原文](https://arxiv.org/abs/2610.15282)
 

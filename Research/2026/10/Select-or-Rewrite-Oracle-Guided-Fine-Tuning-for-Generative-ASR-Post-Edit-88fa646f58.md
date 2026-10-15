@@ -2,15 +2,15 @@
 title: "Select or Rewrite: Oracle-Guided Fine-Tuning for Generative ASR Post-Editing from N-Best Hypotheses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15056"
-tags: ["ASR后编辑", "N-best", "Oracle引导"]
+tags: ["ASR后编辑", "N-best假设", "Oracle引导微调"]
 ---
 
 # Select or Rewrite: Oracle-Guided Fine-Tuning for Generative ASR Post-Editing from N-Best Hypotheses
 
-提出Oracle引导微调，将N-best假设转为选择或改写监督，约3B参数起在专有数据集上降低WER。
+提出用N-best列表监督的Oracle引导微调方法，学习选择或重写策略以改进ASR转写并抑制幻觉。
 
 [阅读原文](https://arxiv.org/abs/2610.15056)
 

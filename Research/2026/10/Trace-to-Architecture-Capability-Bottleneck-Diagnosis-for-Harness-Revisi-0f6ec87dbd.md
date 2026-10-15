@@ -3,14 +3,14 @@ title: "Trace-to-Architecture: Capability Bottleneck Diagnosis for Harness Revis
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16725"
 tags: ["T2A", "能力瓶颈诊断", "Harness修订"]
 ---
 
 # Trace-to-Architecture: Capability Bottleneck Diagnosis for Harness Revision
 
-提出Trace-to-Architecture框架，用执行轨迹诊断能力瓶颈并定向修订Agent harness。
+提出Trace-to-Architecture框架，用执行轨迹诊断并修订智能体Harness，在ALFWorld等上超出最强基线6.2-30.3分。
 
 [阅读原文](https://arxiv.org/abs/2610.16725)
 

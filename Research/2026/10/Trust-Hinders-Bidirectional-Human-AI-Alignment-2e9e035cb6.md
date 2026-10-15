@@ -2,15 +2,15 @@
 title: "Trust Hinders Bidirectional Human-AI Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15136"
 tags: ["信任校准", "人机对齐", "决策"]
 ---
 
 # Trust Hinders Bidirectional Human-AI Alignment
 
-论文主张信任校准框架过度限制AI辅助决策，提出三个维度并呼吁面向过程的人机耦合系统协商不确定性。
+论证信任校准在模糊决策问题中过于局限，提出人机耦合系统的过程导向设计。
 
 [阅读原文](https://arxiv.org/abs/2610.15136)
 

@@ -2,15 +2,15 @@
 title: "Adaptive Patching Is Harder Than It Looks For Time-Series Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.04074"
-tags: ["自适应分块", "时序预测", "分块分配"]
+tags: ["自适应分块", "时间序列预测", "均匀基线"]
 ---
 
 # Adaptive Patching Is Harder Than It Looks For Time-Series Forecasting
 
-对比自适应与均匀分块后发现自适应无明显优势，并给出预算化分块分配的理论判据。
+比较三种自适应分块方法与调优均匀基线，发现自适应分块无明显优势且训练推理成本更高。
 
 [阅读原文](https://arxiv.org/abs/2606.04074)
 

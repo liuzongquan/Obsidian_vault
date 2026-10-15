@@ -2,15 +2,15 @@
 title: "Learning Perceptual Geometry of Natural Odor Mixtures from LLM-Derived Descriptors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17164"
-tags: ["气味感知", "LLM描述符", "混合物相似度"]
+tags: ["气味感知", "LLM描述符", "分子嵌入"]
 ---
 
 # Learning Perceptual Geometry of Natural Odor Mixtures from LLM-Derived Descriptors
 
-用LLM衍生描述符学习天然气味混合物的感知几何，低秩分子嵌入与人嗅描述空间对齐。
+用LLM为1200多种食物气味混合物生成感知描述，学到的低秩分子嵌入可预测留出混合物相似度并与人类气味描述空间对齐。
 
 [阅读原文](https://arxiv.org/abs/2610.17164)
 

@@ -2,15 +2,15 @@
 title: "Retell, Reward, Repeat: Reinforcement Learning for Narrative Theory-Informed Story Retelling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.17226"
-tags: ["RRR", "叙事理论", "反事实故事"]
+tags: ["反事实叙事", "叙事理论", "RL后训练"]
 ---
 
 # Retell, Reward, Repeat: Reinforcement Learning for Narrative Theory-Informed Story Retelling
 
-提出叙事理论驱动的强化学习流水线RRR，训练7B与8B模型在反事实故事因果结构上超越SFT基线。
+提出叙事理论驱动的RL流程RRR，训练7/8B模型生成因果结构更合理的反事实故事。
 
 [阅读原文](https://arxiv.org/abs/2601.17226)
 

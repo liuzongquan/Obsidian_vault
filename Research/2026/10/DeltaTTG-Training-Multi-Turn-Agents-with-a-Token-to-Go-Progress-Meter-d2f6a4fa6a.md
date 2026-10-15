@@ -2,15 +2,15 @@
 title: "DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17666"
-tags: ["DeltaTTG", "Token-to-Go", "多轮智能体"]
+tags: ["DeltaTTG", "多轮智能体", "Token-to-Go"]
 ---
 
 # DeltaTTG: Training Multi-Turn Agents with a Token-to-Go Progress Meter
 
-DeltaTTG用Token-to-Go进度计重塑多轮智能体RL优势，在ALFWorld等任务提升5.7分以上。
+提出DeltaTTG，用Token-to-Go作为进度信号在步间重分配优势，较GRPO平均提升5.7与7.2分。
 
 [阅读原文](https://arxiv.org/abs/2610.17666)
 

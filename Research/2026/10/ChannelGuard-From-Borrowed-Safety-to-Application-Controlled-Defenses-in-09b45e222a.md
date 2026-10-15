@@ -2,15 +2,15 @@
 title: "ChannelGuard: From Borrowed Safety to Application-Controlled Defenses in Multi-Agent LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19430"
-tags: ["ChannelGuard", "多智能体安全", "提示注入"]
+tags: ["ChannelGuard", "多智能体LLM", "提示攻击"]
 ---
 
 # ChannelGuard: From Borrowed Safety to Application-Controlled Defenses in Multi-Agent LLMs
 
-提出应用侧防御ChannelGuard，在每次模型交接时校验信息，将两个开源模型的攻击成功率从80%/77%降至3%/10%。
+提出CHANNELGUARD，在各传递环节检查多智能体LLM信息，无需再训练即可拦截工具输出中的攻击。
 
 [阅读原文](https://arxiv.org/abs/2607.19430)
 

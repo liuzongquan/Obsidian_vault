@@ -2,15 +2,15 @@
 title: "When \"Must\" Becomes \"Maybe\": Erosion of Workflow Constraints in LLM Agent Handoffs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.24569"
-tags: ["交接损耗", "操作状态保持", "安全阻断"]
+tags: ["智能体交接", "工作流约束", "状态保持"]
 ---
 
 # When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs
 
-研究agent交接中上游约束被侵蚀，归属转移使76.7%阻断失效，多跳压缩下达97.2%。
+研究LLM智能体交接中工作流约束侵蚀，所有权延迟使76.7%阻断条件失效，多跳压缩达97.2%。
 
 [阅读原文](https://arxiv.org/abs/2608.24569)
 

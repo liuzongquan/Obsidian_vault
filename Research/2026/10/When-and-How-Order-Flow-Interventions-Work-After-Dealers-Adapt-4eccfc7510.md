@@ -2,15 +2,15 @@
 title: "When and How Order-Flow Interventions Work After Dealers Adapt"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18158"
-tags: ["SOFA", "订单流", "交易市场"]
+tags: ["SOFA", "订单流分配", "做市商"]
 ---
 
 # When and How Order-Flow Interventions Work After Dealers Adapt
 
-提出SOFA状态对齐订单流分配契约，在ABIDES市场降低低风险执行成本。
+提出SOFA状态对齐订单流合约，在ABIDES市场中平均降低低风险交易成本0.040 tick。
 
 [阅读原文](https://arxiv.org/abs/2610.18158)
 

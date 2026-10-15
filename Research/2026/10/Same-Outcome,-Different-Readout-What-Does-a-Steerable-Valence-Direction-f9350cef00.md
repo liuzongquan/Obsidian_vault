@@ -2,15 +2,15 @@
 title: "Same Outcome, Different Readout: What Does a Steerable Valence Direction in LLMs Represent?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.22850"
-tags: ["激活引导", "效价方向", "可解释性"]
+tags: ["效价方向", "激活引导", "构念效度"]
 ---
 
 # Same Outcome, Different Readout: What Does a Steerable Valence Direction in LLMs Represent?
 
-研究LLM中的好坏效价方向，发现其读出强烈依赖信息历史而非结果本身。
+以构念效度研究LLM迷宫任务中的好坏方向，发现其受历史条件化，并非历史不变的标量效价状态。
 
 [阅读原文](https://arxiv.org/abs/2609.22850)
 

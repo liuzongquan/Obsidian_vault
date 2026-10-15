@@ -3,14 +3,14 @@ title: "Gated Q-learning: Add Off-Policy Bias to Taste"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28916"
 tags: ["Gated Q-learning", "离策略偏差", "资格迹"]
 ---
 
 # Gated Q-learning: Add Off-Policy Bias to Taste
 
-提出Gated Q-learning，用状态动作相关的连续门控平滑插值Watkins与Peng两种极端，安全延长信用分配时程。
+提出Gated Q-learning，用状态动作相关门控在Watkins与Peng的Q(λ)间连续插值，兼顾偏差与信用分配。
 
 [阅读原文](https://arxiv.org/abs/2607.28916)
 

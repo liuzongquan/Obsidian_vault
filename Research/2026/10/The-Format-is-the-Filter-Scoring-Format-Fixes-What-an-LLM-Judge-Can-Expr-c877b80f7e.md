@@ -3,14 +3,14 @@ title: "The Format is the Filter: Scoring Format Fixes What an LLM Judge Can Exp
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17158"
-tags: ["LLM评判", "评分格式", "数据筛选"]
+tags: ["LLM评审", "评分格式", "数据筛选"]
 ---
 
 # The Format is the Filter: Scoring Format Fixes What an LLM Judge Can Express
 
-研究LLM评判的评分格式如何决定其可表达性，发现0-100分实际仅7-12个有效等级。
+固定候选池与解码比较五种评审打分格式，发现0-100分实际仅约7-12个有效档位，二元判定在77-78%提示上最高分并列。
 
 [阅读原文](https://arxiv.org/abs/2610.17158)
 

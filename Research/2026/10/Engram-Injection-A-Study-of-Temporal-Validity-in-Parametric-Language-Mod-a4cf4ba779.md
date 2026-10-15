@@ -2,15 +2,15 @@
 title: "Engram Injection: A Study of Temporal Validity in Parametric Language-Model Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15882"
-tags: ["Engram Injection", "时间有效性", "参数记忆"]
+tags: ["Engram注入", "时间有效性", "参数记忆"]
 ---
 
 # Engram Injection: A Study of Temporal Validity in Parametric Language-Model Memory
 
-研究参数化语言模型记忆的时间有效性，Engram Injection用LoRA和FiLM注入时钟，发现适配器无法按时间选择事实版本。
+研究参数记忆的时间有效性，发现LoRA适配器可存事实但无法学会何时使用，检索与全历史提示更优。
 
 [阅读原文](https://arxiv.org/abs/2610.15882)
 

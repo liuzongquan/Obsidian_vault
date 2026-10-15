@@ -2,15 +2,15 @@
 title: "Training LLMs Beyond Next Token Prediction - Filling the Mutual Information Gap"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.00198"
-tags: ["MaxMI", "目标token组织", "互信息"]
+tags: ["互信息", "预测顺序", "Llama"]
 ---
 
 # Training LLMs Beyond Next Token Prediction - Filling the Mutual Information Gap
 
-提出基于互信息的Max(MI(S;t))启发式选择信息丰富的目标token，在多任务上超越标准NTP。
+提出基于互信息的Max(MI(S;t))启发式重新组织目标token顺序，在推理与分类任务上优于标准NTP。
 
 [阅读原文](https://arxiv.org/abs/2511.00198)
 

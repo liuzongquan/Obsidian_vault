@@ -2,15 +2,15 @@
 title: "Make Every Expansion Count: Learning to Search Efficiently in LLM Code Repair"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15894"
-tags: ["CodeTriage", "代码修复", "搜索策略"]
+tags: ["CodeTriage", "代码修复搜索", "测试失败诊断"]
 ---
 
 # Make Every Expansion Count: Learning to Search Efficiently in LLM Code Repair
 
-CodeTriage用0.6B模型预测修复步数对编辑优先级排序，程序修订减少21%。
+提出提前排序编辑的0.6B策略模型CodeTriage，代码修复所需程序修订减少21%、输出token减少12%。
 
 [阅读原文](https://arxiv.org/abs/2610.15894)
 

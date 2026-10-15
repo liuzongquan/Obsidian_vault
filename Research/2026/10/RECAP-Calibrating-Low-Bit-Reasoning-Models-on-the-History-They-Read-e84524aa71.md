@@ -2,15 +2,15 @@
 title: "RECAP: Calibrating Low-Bit Reasoning Models on the History They Read"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15259"
 tags: ["RECAP", "低比特量化", "推理模型"]
 ---
 
 # RECAP: Calibrating Low-Bit Reasoning Models on the History They Read
 
-提出RECAP量化校准方法，动态前缀校准保留历史依赖，W4A4KV4下MATH500提升13.3点、AIME-120提升15.8点。
+提出RECAP按历史上下文校准低比特推理模型，W4A4KV4下准确率提升13.3至15.8个点。
 
 [阅读原文](https://arxiv.org/abs/2610.15259)
 

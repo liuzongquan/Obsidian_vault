@@ -2,15 +2,15 @@
 title: "Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15227"
-tags: ["统一VLM", "注意力探测", "HeadTuned"]
+tags: ["统一VLM", "注意力探测", "引导调优"]
 ---
 
 # Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation
 
-探测统一VLM注意力头对条件变化的敏感性，提出HeadTuned-CFG在头级别调优条件引导，无需训练提升多模态生成。
+探测统一VLM注意力头对条件变化的敏感性，提出HeadTuned-CFG在推理时调优引导。
 
 [阅读原文](https://arxiv.org/abs/2610.15227)
 

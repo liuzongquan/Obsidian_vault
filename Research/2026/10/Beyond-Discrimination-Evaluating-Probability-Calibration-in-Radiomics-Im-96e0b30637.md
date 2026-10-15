@@ -2,15 +2,15 @@
 title: "Beyond Discrimination: Evaluating Probability Calibration in Radiomics-Image Fusion for Renal Cell Carcinoma Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14151"
-tags: ["影像组学", "概率校准", "肾细胞癌"]
+tags: ["放射组学融合", "概率校准", "肾细胞癌"]
 ---
 
 # Beyond Discrimination: Evaluating Probability Calibration in Radiomics-Image Fusion for Renal Cell Carcinoma Classification
 
-基于396例KiTS23数据评估影像组学-图像融合是否改善概率性能，12组匹配比较中AUC与AP全部提升、Brier与NLL有11组提升。
+基于KiTS23的396例患者评估放射组学-图像融合模型，12组匹配对比中AUC与AP全部提升，Brier与NLL 11组改善，概率平均集成在四个模型族上同时改善区分度与校准。
 
 [阅读原文](https://arxiv.org/abs/2610.14151)
 

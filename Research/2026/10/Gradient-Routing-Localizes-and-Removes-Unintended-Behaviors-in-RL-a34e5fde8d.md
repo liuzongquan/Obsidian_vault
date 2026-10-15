@@ -2,15 +2,15 @@
 title: "Gradient Routing Localizes and Removes Unintended Behaviors in RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17062"
 tags: ["GRAFT", "奖励黑客", "梯度路由"]
 ---
 
 # Gradient Routing Localizes and Removes Unintended Behaviors in RL
 
-提出GRAFT梯度路由适配器微调，将标记样本梯度限制到牺牲参数，消除奖励黑客行为。
+提出GRAFT方法，将可疑样本梯度约束到牺牲参数上，在135M至8B模型缓解RL奖励黑客行为。
 
 [阅读原文](https://arxiv.org/abs/2610.17062)
 

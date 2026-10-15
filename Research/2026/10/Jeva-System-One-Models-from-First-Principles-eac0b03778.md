@@ -2,15 +2,15 @@
 title: "Jeva: System One Models from First Principles"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18773"
-tags: ["System One", "决策架构", "置换不变"]
+tags: ["Jeva", "System One", "排列不变"]
 ---
 
 # Jeva: System One Models from First Principles
 
-提出决策原生架构Jeva，同时满足空值感知、置换不变、选项可扩展与可缓存四项要求，支持数千候选并通过跨请求复用降低延迟。
+提出决策原生架构Jeva，同时满足空值感知、排列不变、选项可扩展与可缓存，支持千级候选。
 
 [阅读原文](https://arxiv.org/abs/2610.18773)
 

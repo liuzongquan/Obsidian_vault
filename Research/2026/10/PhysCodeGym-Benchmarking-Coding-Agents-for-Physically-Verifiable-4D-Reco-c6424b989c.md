@@ -2,15 +2,15 @@
 title: "PhysCodeGym: Benchmarking Coding Agents for Physically Verifiable 4D Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17288"
-tags: ["PhysCodeGym", "4D重建", "编码Agent"]
+tags: ["PhysCodeGym", "4D重建", "编码智能体"]
 ---
 
 # PhysCodeGym: Benchmarking Coding Agents for Physically Verifiable 4D Reconstruction
 
-发布PhysCodeGym基准，含156任务评测编码Agent从视频构建物理可验证的4D重建。
+发布PhysCodeGym基准，含156个物理可验证4D重建任务，用反事实干预揭示通过常规物理检查的场景仍存在接触与支撑缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.17288)
 

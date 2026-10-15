@@ -2,15 +2,15 @@
 title: "Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15724"
-tags: ["质量-多样性", "扩散模型", "谱变异"]
+tags: ["质量-多样性", "扩散模型", "谱变异算子"]
 ---
 
 # Uncovering the Generative Landscape of Diffusion Models: A Spectral-Guided Quality-Diversity Diffusion Framework
 
-将质量-多样性优化与扩散模型结合，提出h空间谱变异算子，在文生图中取得最低FID。
+将质量-多样性优化与扩散模型结合，提出h空间谱变异算子，在文生图任务中取得最低FID。
 
 [阅读原文](https://arxiv.org/abs/2610.15724)
 

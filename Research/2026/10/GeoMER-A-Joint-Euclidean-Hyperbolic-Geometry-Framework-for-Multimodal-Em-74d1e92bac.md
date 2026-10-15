@@ -2,15 +2,15 @@
 title: "GeoMER: A Joint Euclidean-Hyperbolic Geometry Framework for Multimodal Emotion Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18587"
-tags: ["GeoMER", "双曲几何", "多模态情感识别"]
+tags: ["GeoMER", "双曲路由", "多模态情感识别"]
 ---
 
 # GeoMER: A Joint Euclidean-Hyperbolic Geometry Framework for Multimodal Emotion Recognition
 
-提出欧氏-双曲联合建模框架GeoMER，用双曲情感核心路由捕获层次化情绪表示，在IEMOCAP上取得83.54%加权准确率。
+提出欧氏-双曲联合建模框架GeoMER，用双曲情感核心路由捕捉层次结构，在IEMOCAP达83.54%加权准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.18587)
 

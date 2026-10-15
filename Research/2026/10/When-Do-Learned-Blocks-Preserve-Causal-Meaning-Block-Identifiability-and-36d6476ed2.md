@@ -2,15 +2,15 @@
 title: "When Do Learned Blocks Preserve Causal Meaning? Block Identifiability and Constructive Causal Abstractions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18155"
-tags: ["块可辨识性", "因果抽象", "表示学习"]
+tags: ["块可识别性", "因果抽象", "表示学习"]
 ---
 
 # When Do Learned Blocks Preserve Causal Meaning? Block Identifiability and Constructive Causal Abstractions
 
-研究块可辨识性与构造性因果抽象的关系，证明块对角可逆变换加坐标置换是保持因果抽象的最大变换类。
+论文连接块可识别性与构造性因果抽象，给出保持因果抽象的最大变换类。
 
 [阅读原文](https://arxiv.org/abs/2610.18155)
 

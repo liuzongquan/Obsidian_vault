@@ -2,15 +2,15 @@
 title: "Security in LLM-Assisted Coding: A Systematic Literature Review"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15482"
-tags: ["LLM编码安全", "系统综述", "漏洞"]
+tags: ["LLM辅助编码", "安全综述", "系统文献回顾"]
 ---
 
 # Security in LLM-Assisted Coding: A Systematic Literature Review
 
-系统综述指出LLM生成代码常引入漏洞，现有基准存在数据污染且缺乏稳健安全指标。
+系统综述LLM辅助编码的安全风险，指出模型常生成不安全代码与补丁，现有评测存在数据污染且缺乏稳健安全指标。
 
 [阅读原文](https://arxiv.org/abs/2610.15482)
 

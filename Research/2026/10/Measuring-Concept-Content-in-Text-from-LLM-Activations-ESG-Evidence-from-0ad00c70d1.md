@@ -2,15 +2,15 @@
 title: "Measuring Concept Content in Text from LLM Activations: ESG Evidence from Concept Vectors and Linear Probes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07208"
-tags: ["线性探针", "ESG概念", "LLM激活"]
+tags: ["概念向量", "线性探针", "ESG"]
 ---
 
 # Measuring Concept Content in Text from LLM Activations: ESG Evidence from Concept Vectors and Linear Probes
 
-比较线性探针与RFM概念向量在LLM激活上的ESG概念测量，线性探针准确率更高且成本更低。
+比较概念向量与线性探针从LLM激活中测量概念，发现线性探针在ESG文本上更准确且优于模型自身回答。
 
 [阅读原文](https://arxiv.org/abs/2608.07208)
 

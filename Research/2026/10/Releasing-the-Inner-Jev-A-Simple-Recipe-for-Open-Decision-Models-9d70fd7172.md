@@ -2,15 +2,15 @@
 title: "Releasing the Inner Jev: A Simple Recipe for Open Decision Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17205"
-tags: ["Jev", "开放决策模型", "系统一"]
+tags: ["OpenDecisions", "System One", "Logit读出"]
 ---
 
 # Releasing the Inner Jev: A Simple Recipe for Open Decision Models
 
-提出无需额外训练从开源LLM logits读取决策，微调后在OpenDecisions上超越Jev 4.3分。
+提出无需训练的字母logit读出与轻量微调配方，使开源模型在OpenDecisions上达84.4分，超过Jev并开源模型与数据集。
 
 [阅读原文](https://arxiv.org/abs/2610.17205)
 

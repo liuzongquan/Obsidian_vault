@@ -2,15 +2,15 @@
 title: "LiFUSE: Frequency-Spatial Unified Self-Supervised Pretraining for Liver Disease Analysis on Non-contrast CT"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18243"
-tags: ["LiFUSE", "肝脏CT", "自监督预训练"]
+tags: ["LiFUSE", "肝脏疾病", "频域空间预训练"]
 ---
 
 # LiFUSE: Frequency-Spatial Unified Self-Supervised Pretraining for Liver Disease Analysis on Non-contrast CT
 
-提出频域-空间统一的自监督预训练LiFUSE，通过带阻掩码频谱重建与混合粒度体素重建提升非增强CT肝脏病变分析。
+提出频域-空间统一自监督预训练LiFUSE，提升非增强CT肝脏病灶与疾病分析表现。
 
 [阅读原文](https://arxiv.org/abs/2610.18243)
 

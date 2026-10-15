@@ -2,15 +2,15 @@
 title: "Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16491"
-tags: ["SpecRSI", "递归自我改进", "智能体"]
+tags: ["SpecRSI", "递归自改进", "智能体"]
 ---
 
 # Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems
 
-提出SpecRSI推测式递归自我改进，配合VATS和GVO，在科学任务上超越Janus 33.3%-40.0%。
+SpecRSI在验证前先起草后继智能体，终端增益超Janus 33.3%-40.0%，编码验证成功率69.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.16491)
 

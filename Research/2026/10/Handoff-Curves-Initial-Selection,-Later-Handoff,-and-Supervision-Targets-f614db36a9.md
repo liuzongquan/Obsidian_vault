@@ -2,15 +2,15 @@
 title: "Handoff Curves: Initial Selection, Later Handoff, and Supervision Targets in Multi-turn LLM Routing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15993"
-tags: ["Handoff", "LLM路由", "多轮"]
+tags: ["Handoff Curves", "LLM路由", "多轮任务"]
 ---
 
 # Handoff Curves: Initial Selection, Later Handoff, and Supervision Targets in Multi-turn LLM Routing
 
-研究多轮LLM路由的初始选择、后续交接和监督目标，改进目标在TwinRouterBench提升轨迹通过7.8点。
+研究多轮LLM路由中的初始选择与后续交接，改进监督目标可提升路由成功率与成本表现。
 
 [阅读原文](https://arxiv.org/abs/2610.15993)
 

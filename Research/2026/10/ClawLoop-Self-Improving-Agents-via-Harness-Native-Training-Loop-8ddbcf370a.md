@@ -2,15 +2,15 @@
 title: "ClawLoop: Self-Improving Agents via Harness-Native Training Loop"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14118"
-tags: ["ClawLoop", "自改进", "Harness训练"]
+tags: ["ClawLoop", "自改进Agent", "Qwen3.6-27B"]
 ---
 
 # ClawLoop: Self-Improving Agents via Harness-Native Training Loop
 
-论文提出ClawLoop自改进框架，无需外部教师模型，通过任务合成-训练-诊断闭环在多个基准上持续提升并迁移到更小模型。
+论文提出无外部教师模型的自改进循环ClawLoop，含任务合成、训练与诊断反馈三阶段，在多个基准上稳定提升。
 
 [阅读原文](https://arxiv.org/abs/2610.14118)
 

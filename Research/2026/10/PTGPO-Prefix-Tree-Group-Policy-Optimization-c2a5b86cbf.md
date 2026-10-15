@@ -2,15 +2,15 @@
 title: "PTGPO: Prefix Tree Group Policy Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14737"
-tags: ["PTGPO", "前缀树", "策略优化"]
+tags: ["PTGPO", "前缀树", "信用分配"]
 ---
 
 # PTGPO: Prefix Tree Group Policy Optimization
 
-提出PTGPO无评论家策略优化，用前缀树在锚点状态组内分配细粒度信用，在ALFWorld等交互基准优于RL基线。
+提出Prefix Tree Group Policy Optimization，在锚状态组内构建轨迹后缀前缀树，以子父经验回报差分配每条边的信用，无需评论家或额外rollout，在ALFWorld、WebShop、Sokoban上持续超越RL基线。
 
 [阅读原文](https://arxiv.org/abs/2610.14737)
 

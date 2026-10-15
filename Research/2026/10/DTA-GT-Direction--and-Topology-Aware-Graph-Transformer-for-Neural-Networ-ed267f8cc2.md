@@ -3,14 +3,14 @@ title: "DTA-GT: Direction- and Topology-Aware Graph Transformer for Neural Netwo
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16822"
-tags: ["DTA-GT", "图Transformer", "神经架构搜索"]
+tags: ["DTA-GT", "图Transformer", "NAS"]
 ---
 
 # DTA-GT: Direction- and Topology-Aware Graph Transformer for Neural Network Representation Learning
 
-提出DTA-GT方向与拓扑感知图Transformer，在NAS-Bench-101/201上优于序列和GNN预测器。
+DTA-GT以编码器范围方向一致性建模架构DAG，在NAS-Bench-101和201的精度与延迟预测上超越基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16822)
 

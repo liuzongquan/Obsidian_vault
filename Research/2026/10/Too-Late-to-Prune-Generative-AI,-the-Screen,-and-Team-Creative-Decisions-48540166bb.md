@@ -2,15 +2,15 @@
 title: "Too Late to Prune: Generative AI, the Screen, and Team Creative Decisions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14984"
 tags: ["生成式AI", "团队创意", "筛选时机"]
 ---
 
 # Too Late to Prune: Generative AI, the Screen, and Team Creative Decisions
 
-预注册实验发现，同样15分钟LLM访问从搜索移到筛选会降低团队创意评分0.62个标准差，晚访问增加广度但不提升质量。
+148个三人团队实验表明，将相同AI使用时间从搜索阶段移到筛选阶段会使专家评分创意下降0.62个标准差。
 
 [阅读原文](https://arxiv.org/abs/2610.14984)
 

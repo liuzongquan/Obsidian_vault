@@ -2,15 +2,15 @@
 title: "CockpitHAT: Dependency-Graph-Driven Hierarchical Attribution for Embodied Multi-Agent Cockpits"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.01805"
-tags: ["CockpitHAT", "依赖图归因", "CockpitBench"]
+tags: ["CockpitHAT", "依赖图归因", "ISO 26262"]
 ---
 
 # CockpitHAT: Dependency-Graph-Driven Hierarchical Attribution for Embodied Multi-Agent Cockpits
 
-提出依赖图驱动的分层归因框架CockpitHAT与CockpitBench，在Who&When上超越文本SOTA最多17.6分。
+提出CockpitHAT依赖图驱动的多智能体分层归因，在Who&When上超文本SOTA ECHO达17.6个百分点。
 
 [阅读原文](https://arxiv.org/abs/2608.01805)
 

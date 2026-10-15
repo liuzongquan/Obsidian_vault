@@ -3,14 +3,14 @@ title: "Adversarial Detection for Pre-trained Classifiers via Lipschitz-Margin A
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15359"
-tags: ["Lipschitz-margin", "对抗检测", "认证防御"]
+tags: ["认证检测", "Lipschitz裕度", "对抗鲁棒"]
 ---
 
 # Adversarial Detection for Pre-trained Classifiers via Lipschitz-Margin Analysis with Certification
 
-提出Lipschitz-margin归约实现认证式对抗检测，无需重训即可部署于预训练分类器。
+证明从认证L2鲁棒性到认证检测的Lipschitz裕度归约，提出两种检测器在MNIST/CIFAR-10/ImageNet上超越五类基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15359)
 

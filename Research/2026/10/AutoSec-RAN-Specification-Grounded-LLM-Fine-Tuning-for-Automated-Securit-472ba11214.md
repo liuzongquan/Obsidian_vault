@@ -2,15 +2,15 @@
 title: "AutoSec-RAN: Specification-Grounded LLM Fine-Tuning for Automated Security Analysis of O-RAN"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15995"
-tags: ["AutoSec-RAN", "O-RAN", "LoRA微调"]
+tags: ["AutoSec-RAN", "LoRA微调", "O-RAN安全"]
 ---
 
 # AutoSec-RAN: Specification-Grounded LLM Fine-Tuning for Automated Security Analysis of O-RAN
 
-AutoSec-RAN用规范文档LoRA微调加RAG实现O-RAN安全分析，平均评审得分0.713。
+AutoSec-RAN对Mistral-7B两阶段LoRA微调并结合RAG，自动分析O-RAN安全，评测均分0.713。
 
 [阅读原文](https://arxiv.org/abs/2610.15995)
 

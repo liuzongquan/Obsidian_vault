@@ -2,15 +2,15 @@
 title: "When LLM Agents See a Conflict but Still Proceed: Cross-Domain Dependencies in Network Slicing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17118"
-tags: ["跨域依赖", "网络切片", "LLM智能体"]
+tags: ["跨域依赖", "网络切片", "智能体风险"]
 ---
 
 # When LLM Agents See a Conflict but Still Proceed: Cross-Domain Dependencies in Network Slicing
 
-研究LLM智能体在网络切片跨域依赖冲突中仍执行高风险操作，10个模型中仅1个从未移除保护切片。
+在智能电网切片场景中测试十个模型共600次，七个模型在得知跨域依赖后仍至少一次删除保护切片。
 
 [阅读原文](https://arxiv.org/abs/2610.17118)
 

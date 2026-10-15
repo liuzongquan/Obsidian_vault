@@ -2,15 +2,15 @@
 title: "Style Over Substance: Content-Invariant Wrappers Flip LLM Safety-Judge Verdicts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.08236"
-tags: ["安全评判器", "风格包装", "越狱评估"]
+tags: ["安全评委", "风格包装", "JailbreakBench"]
 ---
 
 # Style Over Substance: Content-Invariant Wrappers Flip LLM Safety-Judge Verdicts
 
-发现内容字节不变仅加风格包装即可翻转LLM安全评判，GPT-4o-mini上19.9%的不安全判定被翻为安全。
+研究安全评委受风格包装影响，GPT-4o-mini在不变有害文本前加拒绝词后19.9%正确不安全判定被翻转为安全。
 
 [阅读原文](https://arxiv.org/abs/2609.08236)
 

@@ -3,14 +3,14 @@ title: "Instant-Fold: In-Context Imitation Learning for Deformable Object Manipu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.04269"
-tags: ["Instant-Fold", "模仿学习", "可变形物体"]
+tags: ["Instant-Fold", "变形物体操作", "上下文模仿学习"]
 ---
 
 # Instant-Fold: In-Context Imitation Learning for Deformable Object Manipulation
 
-提出Instant-Fold，单次人类演示即可上下文模仿学习可变形物体操作，仿真训练零样本迁移真机。
+提出Instant-Fold上下文模仿学习框架，从单次人类演示推断折叠模式，零样本迁移到真实环境。
 
 [阅读原文](https://arxiv.org/abs/2606.04269)
 

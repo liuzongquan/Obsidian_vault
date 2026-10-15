@@ -2,15 +2,15 @@
 title: "Learning Multimodal Sensor Fusion with JEPA Representations for Breathing Activity and Pose Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15891"
-tags: ["V-JEPA2", "传感器融合", "呼吸识别"]
+tags: ["JEPA", "多模态传感器融合", "呼吸活动识别"]
 ---
 
 # Learning Multimodal Sensor Fusion with JEPA Representations for Breathing Activity and Pose Recognition
 
-将冻结V-JEPA2特征迁移至多传感器融合，在39名受试者上取得75.23%活动宏F1。
+将冻结V-JEPA2特征迁移至RGB、深度与雷达传感器，融合模型在七种子集上呼吸活动macro-F1达75.23%。
 
 [阅读原文](https://arxiv.org/abs/2610.15891)
 

@@ -2,15 +2,15 @@
 title: "STAMP as a topology-aware molecular language for fragment-level learning and editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18438"
 tags: ["STAMP", "分子语言", "片段编辑"]
 ---
 
 # STAMP as a topology-aware molecular language for fragment-level learning and editing
 
-提出拓扑感知分子语言STAMP，分别编码基元身份、连接位点与树拓扑，在30个靶点中23个降低活性悬崖预测误差，并在15/23个目标上排名第一。
+提出STAMP拓扑感知分子语言，分离编码基序、连接位点与树拓扑，使片段可跨上下文复用并支持子树操作。
 
 [阅读原文](https://arxiv.org/abs/2610.18438)
 

@@ -3,14 +3,14 @@ title: "Subgraph-Aware Training of Language Models for Knowledge Graph Completio
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2407.12703"
-tags: ["知识图谱补全", "对比学习", "子图感知"]
+tags: ["SATKGC", "子图感知", "知识图谱补全"]
 ---
 
 # Subgraph-Aware Training of Language Models for Knowledge Graph Completion Using Structure-Aware Contrastive Learning
 
-提出子图感知训练框架SATKGC，将知识图谱结构归纳偏置引入预训练语言模型微调，在三个KGC基准上验证其优越性。
+提出子图感知训练框架SATKGC，将知识图谱结构归纳偏置引入预训练语言模型微调以提升补全精度。
 
 [阅读原文](https://arxiv.org/abs/2407.12703)
 

@@ -2,15 +2,15 @@
 title: "RewardHarness: Self-Evolving Agentic Post-Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.08703"
-tags: ["自进化奖励", "图像编辑", "GPT-5"]
+tags: ["自进化奖励", "奖励建模", "EditReward"]
 ---
 
 # RewardHarness: Self-Evolving Agentic Post-Training
 
-提出免训练自进化Agent奖励框架RewardHarness，用100个偏好样本超越GPT-5。
+提出RewardHarness免训练自进化奖励框架，仅用0.05%偏好数据在EditReward-Bench上超GPT-5 5.3分。
 
 [阅读原文](https://arxiv.org/abs/2605.08703)
 

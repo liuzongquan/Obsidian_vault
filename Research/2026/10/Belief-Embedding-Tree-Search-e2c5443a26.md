@@ -2,15 +2,15 @@
 title: "Belief Embedding Tree Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15046"
 tags: ["BETS", "信念嵌入", "蒙特卡洛规划"]
 ---
 
 # Belief Embedding Tree Search
 
-提出Belief Embedding Tree Search，用生成分布嵌入表示信念并联合训练策略与价值网络，在多个POMDP基准领先。
+提出BETS信念嵌入树搜索规划器，用生成分布嵌入表示信念并在六个配置上领先。
 
 [阅读原文](https://arxiv.org/abs/2610.15046)
 

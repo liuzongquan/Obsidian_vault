@@ -2,15 +2,15 @@
 title: "Pick the Mixture, Not the Samples: Combinatorial Data Selection for LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14028"
-tags: ["数据选择", "组合优化", "指令微调"]
+tags: ["组合数据选择", "Mixture-then-Select", "指令微调"]
 ---
 
 # Pick the Mixture, Not the Samples: Combinatorial Data Selection for LLMs
 
-提出组合数据选择框架及Mixture-then-Select两阶段算法，先定各域采样量再按归因评分排序，优于强基线20-54%并扩展至预算受限的数据购买。
+将数据选择形式化为组合数据选择CDS，揭示跨域互补与域内冗余，提出先定各域取样量再域内排序的Mixture-then-Select，比强基线提升20-54%且与数据池规模无关。
 
 [阅读原文](https://arxiv.org/abs/2610.14028)
 

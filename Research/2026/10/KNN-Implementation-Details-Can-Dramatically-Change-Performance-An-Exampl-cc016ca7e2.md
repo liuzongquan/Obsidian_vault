@@ -3,14 +3,14 @@ title: "KNN Implementation Details Can Dramatically Change Performance: An Examp
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16940"
-tags: ["KNN", "Cover Tree", "实现细节"]
+tags: ["Cover Tree", "KNN实现", "RustKNN"]
 ---
 
 # KNN Implementation Details Can Dramatically Change Performance: An Example from Cover Trees
 
-以Cover Tree为例揭示KNN实现细节对性能影响巨大，发布RustKNN统一实现。
+以Cover Tree为例说明KNN实现细节影响巨大，查询模式选择不当可致最多7.5倍运行时差异，并开源RustKNN。
 
 [阅读原文](https://arxiv.org/abs/2610.16940)
 

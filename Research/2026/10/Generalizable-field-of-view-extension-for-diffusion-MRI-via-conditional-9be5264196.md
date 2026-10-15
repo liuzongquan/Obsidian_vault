@@ -3,14 +3,14 @@ title: "Generalizable field of view extension for diffusion MRI via conditional 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17401"
-tags: ["扩散MRI", "流匹配", "视野扩展"]
+tags: ["dMRI", "条件流匹配", "视野扩展"]
 ---
 
 # Generalizable field of view extension for diffusion MRI via conditional flow matching
 
-提出条件流匹配生成模型扩展扩散MRI视野，跨站点跨采集方案提升纤维束Dice。
+提出基于条件流匹配的扩散MRI视野扩展模型，预测六方向ADC，训练3103名被试，在五个未见数据集上显著提升束Dice。
 
 [阅读原文](https://arxiv.org/abs/2610.17401)
 

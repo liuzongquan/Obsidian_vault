@@ -3,14 +3,14 @@ title: "Looped Reasoning Finishes Earlier Than You Think"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18174"
 tags: ["QRR", "循环推理", "规范等变"]
 ---
 
 # Looped Reasoning Finishes Earlier Than You Think
 
-提出具有精确逐token相位旋转对称性的等变循环架构QRR，在Sudoku、Maze、Mini-ARC上实现更快收敛且性能不降。
+提出规范等变的循环推理架构QRR，在Sudoku、Maze与Mini-ARC上稳定快速收敛。
 
 [阅读原文](https://arxiv.org/abs/2610.18174)
 

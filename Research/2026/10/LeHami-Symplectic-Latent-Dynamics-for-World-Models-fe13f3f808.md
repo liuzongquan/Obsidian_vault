@@ -2,15 +2,15 @@
 title: "LeHami: Symplectic Latent Dynamics for World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15267"
-tags: ["LeHami", "辛流形", "世界模型"]
+tags: ["LeHami", "辛哈密顿JEPA", "世界模型"]
 ---
 
 # LeHami: Symplectic Latent Dynamics for World Models
 
-提出辛哈密顿JEPA模型LeHami，用作用条件哈密顿流保持相空间体积，改善长时程速度预测和数值时间反演。
+提出辛哈密顿JEPA世界模型LeHami，用辛跳步积分保持相空间体积，显著改善长时程速度预测。
 
 [阅读原文](https://arxiv.org/abs/2610.15267)
 

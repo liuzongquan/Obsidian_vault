@@ -2,15 +2,15 @@
 title: "DualOPSD: Closing the Feedback Loop in On-Policy Self-Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.26019"
-tags: ["DualOPSD", "自蒸馏", "师生耦合"]
+tags: ["DualOPSD", "自蒸馏", "Qwen3"]
 ---
 
 # DualOPSD: Closing the Feedback Loop in On-Policy Self-Distillation
 
-提出DualOPSD，让特权教师随学生更新，数学基准上avg@12比OPSD高9.83个百分点。
+提出DualOPSD，让特权教师随学生更新反馈，在Qwen3上平均@12准确率较OPSD提升9.83分。
 
 [阅读原文](https://arxiv.org/abs/2608.26019)
 

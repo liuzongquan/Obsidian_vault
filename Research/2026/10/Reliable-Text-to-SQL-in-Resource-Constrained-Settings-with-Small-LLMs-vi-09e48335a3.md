@@ -2,15 +2,15 @@
 title: "Reliable Text-to-SQL in Resource-Constrained Settings with Small LLMs via Iterative Retry Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17305"
-tags: ["Text-to-SQL", "小模型", "Spider"]
+tags: ["小模型Text-to-SQL", "迭代重试", "Spider"]
 ---
 
 # Reliable Text-to-SQL in Resource-Constrained Settings with Small LLMs via Iterative Retry Workflows
 
-评估1B-8B开源小模型Text-to-SQL能力，提出轻量重试流程提升端到端成功率。
+在受控推理预算下评估1B-8B开源模型Text-to-SQL，提出三种轻量重试工作流，以少量额外推理调用提升端到端成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.17305)
 

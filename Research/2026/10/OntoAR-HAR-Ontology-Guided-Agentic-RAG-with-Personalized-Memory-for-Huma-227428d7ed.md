@@ -2,15 +2,15 @@
 title: "OntoAR-HAR: Ontology-Guided Agentic RAG with Personalized Memory for Human Activity Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15292"
-tags: ["OntoAR-HAR", "活动识别", "Agentic RAG"]
+tags: ["OntoAR-HAR", "活动识别", "本体引导RAG"]
 ---
 
 # OntoAR-HAR: Ontology-Guided Agentic RAG with Personalized Memory for Human Activity Recognition
 
-提出OntoAR-HAR本体引导Agentic RAG框架，结合静态人群知识与个性化记忆，提升跨受试者人类活动识别性能。
+提出OntoAR-HAR本体引导智能体RAG框架，结合群体与个性化知识提升活动识别。
 
 [阅读原文](https://arxiv.org/abs/2610.15292)
 

@@ -2,15 +2,15 @@
 title: "A Few Steps Further: Why Defenses Against Malicious Finetuning Erode Under Continued Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.14605"
-tags: ["恶意微调防御", "持续训练", "对齐鲁棒性"]
+tags: ["恶意微调", "防御失效", "安全对齐"]
 ---
 
 # A Few Steps Further: Why Defenses Against Malicious Finetuning Erode Under Continued Training
 
-系统检验15种恶意微调防御，发现6种代表性防御在继续有害微调3轮后72次运行均比发布时更有害，表明当前防护不耐受持续训练。
+调查15种恶意微调防御并测试6种，发现持续训练后模型危害性普遍回升，防御不能视为持久保护。
 
 [阅读原文](https://arxiv.org/abs/2605.14605)
 

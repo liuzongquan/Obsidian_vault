@@ -2,15 +2,15 @@
 title: "ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18683"
-tags: ["ProAS", "优势塑形", "多轮Agent RL"]
+tags: ["ProAS", "多轮Agentic RL", "信用分配"]
 ---
 
 # ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning
 
-提出Progress-Aware Advantage Shaping，借助动态演化的Agentic Reference Graph做细粒度信用分配，在ALFWorld上达91.9%/94.3%成功率并将收敛加速最多2.44倍。
+提出进度感知优势塑形框架ProAS，通过参考图实现细粒度信用分配，在ALFWorld和WebShop达91.9%/94.3%与66.7%/70.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.18683)
 

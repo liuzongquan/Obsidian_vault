@@ -2,15 +2,15 @@
 title: "CodeWalk: Generating Coding Benchmarks by Walking a Problem Graph"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15345"
-tags: ["CodeWalk", "编码基准", "问题图"]
+tags: ["CodeWalk", "代码基准生成", "问题图"]
 ---
 
 # CodeWalk: Generating Coding Benchmarks by Walking a Problem Graph
 
-CodeWalk通过组合已验证原子题零成本生成编码基准，前沿模型性能随组合深度下降。
+提出通过组合已验证原子问题生成编码基准的CodeWalk，无需模型生成或验证即可构造高难度任务。
 
 [阅读原文](https://arxiv.org/abs/2610.15345)
 

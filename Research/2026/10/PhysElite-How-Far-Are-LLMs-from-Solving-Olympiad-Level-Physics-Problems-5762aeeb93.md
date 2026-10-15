@@ -2,15 +2,15 @@
 title: "PhysElite: How Far Are LLMs from Solving Olympiad-Level Physics Problems?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.25097"
-tags: ["PhysElite", "物理推理", "奥赛基准"]
+tags: ["PhysElite", "物理奥赛", "多模态基准"]
 ---
 
 # PhysElite: How Far Are LLMs from Solving Olympiad-Level Physics Problems?
 
-发布含11586道奥赛级物理题的双语多模态基准PhysElite，最强模型答案准确率仅33.7%。
+发布PhysElite含11586道奥赛物理中英双语多模态题，最强模型答案准确率仅33.7%。
 
 [阅读原文](https://arxiv.org/abs/2608.25097)
 

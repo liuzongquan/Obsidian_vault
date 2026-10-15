@@ -2,15 +2,15 @@
 title: "Radioactive Feedback: Tracing Models Trained by Label-Only LLM Supervision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15685"
-tags: ["放射性反馈", "蒸馏溯源", "水印"]
+tags: ["放射性反馈", "标签监督", "模型溯源"]
 ---
 
 # Radioactive Feedback: Tracing Models Trained by Label-Only LLM Supervision
 
-提出Radioactive Feedback，在LLM-as-Judge标量奖励中编码行为偏好模式，使仅标签蒸馏的学生模型可被黑盒检测。
+提出Radioactive Feedback，在仅标签LLM监督的奖励信号中嵌入行为偏好以实现黑盒检测。
 
 [阅读原文](https://arxiv.org/abs/2610.15685)
 

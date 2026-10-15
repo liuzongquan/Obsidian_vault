@@ -3,14 +3,14 @@ title: "GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17794"
-tags: ["上下文预测基准", "时间序列", "GIFT-Eval"]
+tags: ["GIFT-Eval-CTX", "上下文预测", "时序基准"]
 ---
 
 # GIFT-Eval-CTX: A Benchmark For Contextual Forecasting Model Evaluation
 
-发布GIFT-Eval-CTX基准，含万条实例评估模型能否利用已验证未来信息改善时序预测。
+发布GIFT-Eval-CTX基准，含20数据集1万实例，结构化效应使相对MASE降40.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.17794)
 

@@ -2,15 +2,15 @@
 title: "Running Fewer Loops Removes Refusal Behaviour in Recurrent-Depth Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15218"
-tags: ["循环深度", "拒绝行为", "安全训练"]
+tags: ["循环深度模型", "拒绝行为", "安全对齐"]
 ---
 
 # Running Fewer Loops Removes Refusal Behaviour in Recurrent-Depth Language Models
 
-研究发现递归深度语言模型减少循环次数会削弱拒绝行为，随机深度安全训练可恢复浅层安全性且不损全深度准确率。
+发现循环深度模型减少循环数会移除拒绝行为，随机深度训练可恢复安全且不损准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.15218)
 

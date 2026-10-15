@@ -2,15 +2,15 @@
 title: "Frequency-Aware Model Parameter Explorer: A new attribution method for improving explainability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.03245"
-tags: ["FAMPE", "频率感知归因", "可解释性"]
+tags: ["FAMPE", "归因方法", "频段扰动"]
 ---
 
 # Frequency-Aware Model Parameter Explorer: A new attribution method for improving explainability
 
-提出频率感知模型参数探索器FAMPE，分别扰动高低频带提升归因忠实度最高24.4%。
+提出频率感知归因方法FAMPE，独立扰动高低频段，ImageNet插入分最高提升24.4%。
 
 [阅读原文](https://arxiv.org/abs/2510.03245)
 

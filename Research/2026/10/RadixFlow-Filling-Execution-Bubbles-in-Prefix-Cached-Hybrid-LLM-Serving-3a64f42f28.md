@@ -2,15 +2,15 @@
 title: "RadixFlow: Filling Execution Bubbles in Prefix-Cached Hybrid LLM Serving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18143"
-tags: ["RadixFlow", "前缀缓存", "混合模型"]
+tags: ["RadixFlow", "前缀缓存", "混合LLM服务"]
 ---
 
 # RadixFlow: Filling Execution Bubbles in Prefix-Cached Hybrid LLM Serving
 
-提出RadixFlow解耦前缀匹配与状态就绪，混合LLM服务平均延迟降低3%-24%。
+提出RadixFlow调度器解耦前缀匹配与状态就绪，在五个混合模型上平均降延迟3-24%。
 
 [阅读原文](https://arxiv.org/abs/2610.18143)
 

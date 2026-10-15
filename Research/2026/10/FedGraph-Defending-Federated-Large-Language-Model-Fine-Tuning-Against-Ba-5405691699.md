@@ -2,15 +2,15 @@
 title: "FedGraph: Defending Federated Large Language Model Fine-Tuning Against Backdoor Attacks via Graph-Based Aggregation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18430"
 tags: ["FedGraph", "联邦微调", "后门防御"]
 ---
 
 # FedGraph: Defending Federated Large Language Model Fine-Tuning Against Backdoor Attacks via Graph-Based Aggregation
 
-提出图聚合框架FedGraph抵御联邦LLM微调中的后门攻击，将攻击成功率压到10%以下，平均检测准确率95.5%、误报率2.33%。
+提出FedGraph图聚合框架防御联邦LLM微调后门，攻击成功率降至10%以下，检测准确率95.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.18430)
 

@@ -2,15 +2,15 @@
 title: "RetryBench: Separating Retry Permission from Recovery Outcomes in GPT Tool Use"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15884"
-tags: ["RetryBench", "工具重试", "GPT"]
+tags: ["RetryBench", "重试权限", "工具使用"]
 ---
 
 # RetryBench: Separating Retry Permission from Recovery Outcomes in GPT Tool Use
 
-提出RetryBench区分重试许可与恢复结果，发现无合同支持的超时工具重试在GPT端点间差异显著。
+提出RetryBench分离工具调用中的重试许可与恢复结果，发现不同GPT端点存在大量无依据重试。
 
 [阅读原文](https://arxiv.org/abs/2610.15884)
 

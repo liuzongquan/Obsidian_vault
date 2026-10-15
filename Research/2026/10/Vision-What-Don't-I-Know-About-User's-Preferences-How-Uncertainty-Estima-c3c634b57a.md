@@ -2,15 +2,15 @@
 title: "Vision: \"What Don't I Know About User's Preferences?\" How Uncertainty Estimation Improves Proactive Assistant Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15948"
 tags: ["不确定性估计", "主动助手", "用户偏好"]
 ---
 
 # Vision: "What Don't I Know About User's Preferences?" How Uncertainty Estimation Improves Proactive Assistant Alignment
 
-愿景论文主张主动智能助手应估计预测偏好的不确定性，区分群体先验与个人数据以改善对齐。
+愿景论文主张不确定性估计可帮助主动助手判断偏好预测可靠性、证据来源与歧义原因。
 
 [阅读原文](https://arxiv.org/abs/2610.15948)
 

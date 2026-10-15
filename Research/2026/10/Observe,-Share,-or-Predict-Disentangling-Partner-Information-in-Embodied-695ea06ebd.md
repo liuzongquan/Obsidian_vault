@@ -2,15 +2,15 @@
 title: "Observe, Share, or Predict? Disentangling Partner Information in Embodied Multi-Agent Collaboration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16895"
-tags: ["具身协作", "部分可观测", "伙伴信息"]
+tags: ["PARTNR", "多智能体协作", "部分可观测"]
 ---
 
 # Observe, Share, or Predict? Disentangling Partner Information in Embodied Multi-Agent Collaboration
 
-在PARTNR基准上解耦部分可观测，研究观察、知识交换与动作预测对具身多智能体协作的影响。
+在Habitat PARTNR上研究具身多智能体协作，发现共享状态观测提升任务质量，而下一个动作预测在16组中有15组降低成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.16895)
 

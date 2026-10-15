@@ -2,15 +2,15 @@
 title: "Scalable Weak-to-Strong Verifier Hardening for Agent Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15924"
-tags: ["验证器加固", "奖励黑客", "弱到强"]
+tags: ["验证器加固", "弱到强", "Agent环境"]
 ---
 
 # Scalable Weak-to-Strong Verifier Hardening for Agent Environments
 
-提出弱到强验证器加固的hacker-fixer循环，已被Terminal Bench官方仓库采用。
+提出自动弱到强验证器加固的hacker-fixer循环，已在Terminal Bench官方仓库采用。
 
 [阅读原文](https://arxiv.org/abs/2610.15924)
 

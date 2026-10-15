@@ -2,15 +2,15 @@
 title: "Relational Learning as World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16763"
-tags: ["TabWM", "关系学习", "世界模型"]
+tags: ["TabWM", "关系世界模型", "上下文学习"]
 ---
 
 # Relational Learning as World Modeling
 
-提出TabWM表格世界模型，从执行上下文预测稀疏关系编辑，512个世界F1从0.016升至0.685。
+提出TabWM与WorldRel，模型凭观测执行上下文预测动作引发的稀疏关系编辑，完整编辑F1从0.016升至0.685。
 
 [阅读原文](https://arxiv.org/abs/2610.16763)
 

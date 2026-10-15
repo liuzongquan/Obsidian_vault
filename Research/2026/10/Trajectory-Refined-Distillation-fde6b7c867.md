@@ -2,15 +2,15 @@
 title: "Trajectory-Refined Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.08432"
-tags: ["TRD", "在线策略蒸馏", "前缀失败"]
+tags: ["TRD", "策略蒸馏", "前缀失败"]
 ---
 
 # Trajectory-Refined Distillation
 
-提出轨迹精炼蒸馏TRD，在教师指导下修正学生rollout前缀失败并提升数学准确率。
+提出轨迹精炼蒸馏TRD，在策略支持内修正问题前缀，在OPSD下解决9/23道AMOBench难题。
 
 [阅读原文](https://arxiv.org/abs/2606.08432)
 

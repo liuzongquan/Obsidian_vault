@@ -2,15 +2,15 @@
 title: "Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29201"
-tags: ["MoRE", "模式重定向", "策略蒸馏"]
+tags: ["MoRE", "行为反克隆", "模式重定向"]
 ---
 
 # Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering
 
-提出MoRE，通过短暂去克隆步骤把模式重定向信号蒸馏进策略权重，部署成功率平均提升44个百分点。
+提出MoRE通过短期反克隆步骤将模式重定向蒸馏到策略权重，平均部署成功率提升44个百分点。
 
 [阅读原文](https://arxiv.org/abs/2606.29201)
 

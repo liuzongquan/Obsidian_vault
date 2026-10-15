@@ -2,15 +2,15 @@
 title: "How Well Do LLMs Perform in Peer Review? Evidence from Finance and Accounting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18435"
-tags: ["LLM同行评审", "金融会计", "论文发表预测"]
+tags: ["LLM评审", "金融学", "论文发表"]
 ---
 
 # How Well Do LLMs Perform in Peer Review? Evidence from Finance and Accounting
 
-让GPT-4o评审2024年AFA与NBER金融论文，发现评分高一个标准差的论文未来两年顶刊发表概率高44%，但原创性与重要性判断无预测力。
+研究发现GPT-4o对2024金融会议论文评分每高一个标准差，两年内发表于顶刊概率高44%。
 
 [阅读原文](https://arxiv.org/abs/2610.18435)
 

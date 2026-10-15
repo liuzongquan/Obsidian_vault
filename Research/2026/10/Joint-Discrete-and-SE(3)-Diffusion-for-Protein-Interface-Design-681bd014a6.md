@@ -2,15 +2,15 @@
 title: "Joint Discrete and SE(3) Diffusion for Protein Interface Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14699"
-tags: ["PIDiff", "蛋白质设计", "SE(3)扩散"]
+tags: ["PIDiff", "蛋白质界面设计", "扩散模型"]
 ---
 
 # Joint Discrete and SE(3) Diffusion for Protein Interface Design
 
-论文提出PIDiff，联合离散序列扩散与SE(3)结构扩散设计蛋白质复合物，并构建PIBench用于minibinder与抗体设计。
+提出PIDiff联合离散与SE(3)扩散框架，用于蛋白质界面序列-结构协同设计。
 
 [阅读原文](https://arxiv.org/abs/2610.14699)
 

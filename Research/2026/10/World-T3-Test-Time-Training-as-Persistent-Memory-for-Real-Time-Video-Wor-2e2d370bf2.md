@@ -2,15 +2,15 @@
 title: "World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17434"
 tags: ["World-T3", "测试时训练", "视频世界模型"]
 ---
 
 # World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models
 
-World-T3用测试时训练记忆与递归最小二乘更新，提升长时视频生成一致性并达20.6 FPS。
+提出相机可控视频世界模型World-T3，用测试时训练作持久记忆，重访PSNR由13.52提升至18.31dB。
 
 [阅读原文](https://arxiv.org/abs/2610.17434)
 

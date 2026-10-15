@@ -2,15 +2,15 @@
 title: "Mitigating Cross-Modal Hallucinations by Correcting Modality Misrouting in Omnimodal LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18141"
 tags: ["CaRe", "跨模态幻觉", "模态误路由"]
 ---
 
 # Mitigating Cross-Modal Hallucinations by Correcting Modality Misrouting in Omnimodal LLMs
 
-提出CaRe无训练推理时方法识别纠正模态误路由，缓解全模态LLM跨模态幻觉。
+提出免训练推理时方法CaRe，纠正全模态模型的模态误路由，降低跨模态幻觉。
 
 [阅读原文](https://arxiv.org/abs/2610.18141)
 

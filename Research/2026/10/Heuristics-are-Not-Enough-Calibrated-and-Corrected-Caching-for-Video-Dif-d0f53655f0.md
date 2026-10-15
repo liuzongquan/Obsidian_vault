@@ -2,15 +2,15 @@
 title: "Heuristics are Not Enough: Calibrated and Corrected Caching for Video Diffusion Acceleration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16545"
 tags: ["AlignCache", "视频扩散", "缓存加速"]
 ---
 
 # Heuristics are Not Enough: Calibrated and Corrected Caching for Video Diffusion Acceleration
 
-提出AlignCache闭环缓存框架，通过相位自适应预算和闭环校准加速视频扩散模型。
+AlignCache用相位自适应预算路由与闭环阈值校准加速视频扩散，改善加速与质量权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.16545)
 

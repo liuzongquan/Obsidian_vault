@@ -2,15 +2,15 @@
 title: "Actionable Meta-Requirements for AI Robustness Auditing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14356"
-tags: ["鲁棒性审计", "元需求", "设计科学"]
+tags: ["鲁棒性审计", "Meta-Requirements", "设计科学"]
 ---
 
 # Actionable Meta-Requirements for AI Robustness Auditing
 
-论文经文献综述与128位实践者评估，提炼出44条AI鲁棒性审计框架元需求，覆盖16个类别。
+论文通过文献与128名从业者评审，提炼出16类共44条AI鲁棒性审计框架元需求。
 
 [阅读原文](https://arxiv.org/abs/2610.14356)
 

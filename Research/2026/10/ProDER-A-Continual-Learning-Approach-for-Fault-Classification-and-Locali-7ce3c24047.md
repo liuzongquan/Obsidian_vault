@@ -2,15 +2,15 @@
 title: "ProDER: A Continual Learning Approach for Fault Classification and Localization in Evolving Smart Grids"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.05420"
 tags: ["ProDER", "持续学习", "电网故障诊断"]
 ---
 
 # ProDER: A Continual Learning Approach for Fault Classification and Localization in Evolving Smart Grids
 
-提出原型引导经验回放ProDER，在智能电网故障分类与定位持续学习中平均准确率58.2%。
+提出原型引导回放的ProDER持续学习方法，电网故障分类平均准确率58.2%，高于最强基线6.6个点。
 
 [阅读原文](https://arxiv.org/abs/2511.05420)
 

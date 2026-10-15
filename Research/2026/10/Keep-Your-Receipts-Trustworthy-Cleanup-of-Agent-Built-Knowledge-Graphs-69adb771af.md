@@ -2,15 +2,15 @@
 title: "Keep Your Receipts: Trustworthy Cleanup of Agent-Built Knowledge Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17719"
-tags: ["知识图谱", "Provenance", "清理"]
+tags: ["PolyGraph", "知识图谱清理", "回执机制"]
 ---
 
 # Keep Your Receipts: Trustworthy Cleanup of Agent-Built Knowledge Graphs
 
-提出PolyGraph为Agent构建的知识图谱生成来源收据，将污染查询降至0.4%-0.8%。
+提出PolyGraph让构建器为每个产物附带证据回执，清理无需模型调用，审计后污染查询降至0.4%-0.8%并保留近满召回。
 
 [阅读原文](https://arxiv.org/abs/2610.17719)
 

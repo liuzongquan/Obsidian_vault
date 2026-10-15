@@ -2,15 +2,15 @@
 title: "Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.24658"
-tags: ["Parason", "试次并行", "PA-GRPO"]
+tags: ["Parason", "并行推理", "PA-GRPO"]
 ---
 
 # Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning
 
-提出Parason揭示并学习子任务与试次两类并行，在AIME24/25上平均加速约1.7倍且保持精度。
+提出Parason揭示子任务与试验并行，在AIME24/25上平均加速约1.7倍并保持准确率。
 
 [阅读原文](https://arxiv.org/abs/2608.24658)
 

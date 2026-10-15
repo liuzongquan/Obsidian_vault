@@ -2,15 +2,15 @@
 title: "Probable but Not Valid: A Psychometric Audit of Decision Models as Synthetic Survey Respondents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14912"
 tags: ["合成受访者", "心理测量审计", "决策模型"]
 ---
 
 # Probable but Not Valid: A Psychometric Audit of Decision Models as Synthetic Survey Respondents
 
-论文用立陶宛组织心理学调查审计14个决策模型与47个生成式LLM作为合成受访者的效度，最佳PSS为0.813。
+对决策模型与生成式LLM作合成调查受访者进行心理测量审计，发现仍难替代真人。
 
 [阅读原文](https://arxiv.org/abs/2610.14912)
 

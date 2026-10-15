@@ -3,14 +3,14 @@ title: "Posterior Flow Matching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13994"
-tags: ["流匹配", "不确定性", "生成模型"]
+tags: ["PFM", "流匹配", "端点不确定性"]
 ---
 
 # Posterior Flow Matching
 
-提出后验流匹配PFM，同时学习条件速度均值与逐分量方差，支持均值驱动ODE与后验驱动SDE，在图像、点云、分子与动作生成上提升质量。
+提出后验流匹配PFM，同时学习条件速度均值与分量方差，在生成同时提供端点不确定性。
 
 [阅读原文](https://arxiv.org/abs/2610.13994)
 

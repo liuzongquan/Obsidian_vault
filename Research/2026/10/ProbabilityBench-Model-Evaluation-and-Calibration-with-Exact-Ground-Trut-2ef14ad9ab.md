@@ -3,14 +3,14 @@ title: "ProbabilityBench: Model Evaluation and Calibration with Exact Ground-Tru
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17016"
-tags: ["ProbabilityBench", "不确定性校准", "基准评测"]
+tags: ["ProbabilityBench", "不确定性校准", "精确真值"]
 ---
 
 # ProbabilityBench: Model Evaluation and Calibration with Exact Ground-Truth Uncertainty
 
-提出ProbabilityBench提供精确类概率的基准，用于评估模型不确定性和校准指标本身。
+提出ProbabilityBench基准，在三个模拟文本域提供精确类别概率与贝叶斯误差，评估16个模型的不确定性。
 
 [阅读原文](https://arxiv.org/abs/2610.17016)
 

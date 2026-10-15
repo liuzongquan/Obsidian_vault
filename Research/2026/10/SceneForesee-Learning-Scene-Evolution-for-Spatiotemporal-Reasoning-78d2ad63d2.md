@@ -2,15 +2,15 @@
 title: "SceneForesee: Learning Scene Evolution for Spatiotemporal Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14439"
-tags: ["SceneForesee", "时空推理", "场景演化"]
+tags: ["SceneForesee", "场景演化", "EvoSee"]
 ---
 
 # SceneForesee: Learning Scene Evolution for Spatiotemporal Reasoning
 
-提出SceneForesee基准与EvoSee框架，学习场景演化，在组合Point-F1和Event F1上超过Qwen3.5-9B。
+提出场景演化理解任务SEU与基准SceneForesee，含144.57K时序对与272.49K事件，提出EvoSee框架在Combined Point-F1超Qwen3.5-9B 10.45分、事件Global F1超17.24分。
 
 [阅读原文](https://arxiv.org/abs/2610.14439)
 

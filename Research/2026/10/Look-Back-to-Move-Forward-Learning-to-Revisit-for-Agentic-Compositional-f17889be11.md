@@ -3,14 +3,14 @@ title: "Look Back to Move Forward: Learning to Revisit for Agentic Compositional
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16224"
-tags: ["GenRevisit", "组合图像生成", "状态选择"]
+tags: ["GenRevisit", "组合生成", "NACA"]
 ---
 
 # Look Back to Move Forward: Learning to Revisit for Agentic Compositional Image Generation
 
-GenRevisit将动作选择扩展为延续状态与动作联合选择，在GenEval2上GM达84.3。
+GenRevisit联合选择续写状态与动作，在GenEval2上GM达84.3，超同生成器最强基线12.7分。
 
 [阅读原文](https://arxiv.org/abs/2610.16224)
 

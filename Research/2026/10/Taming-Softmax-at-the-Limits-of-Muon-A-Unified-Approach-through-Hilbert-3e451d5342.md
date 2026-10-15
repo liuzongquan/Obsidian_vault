@@ -2,15 +2,15 @@
 title: "Taming Softmax at the Limits of Muon: A Unified Approach through Hilbert Geometry"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17588"
-tags: ["Muon优化器", "Hilbert距离", "Softmax"]
+tags: ["Muon优化器", "Softmax", "希尔伯特几何"]
 ---
 
 # Taming Softmax at the Limits of Muon: A Unified Approach through Hilbert Geometry
 
-用Hilbert距离统一分析Muon等优化器，为softmax模块的优化器设计提供几何原理。
+用希尔伯特距离统一刻画Softmax模块的优化问题，将RowNorm与Compositional Muon纳入同一框架。
 
 [阅读原文](https://arxiv.org/abs/2610.17588)
 

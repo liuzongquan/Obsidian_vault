@@ -2,15 +2,15 @@
 title: "Explore with Memory, Learn without It: In-Context Exploration and Self-Distillation for LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17734"
 tags: ["LEAF", "上下文探索", "自蒸馏"]
 ---
 
 # Explore with Memory, Learn without It: In-Context Exploration and Self-Distillation for LLM Reasoning
 
-LEAF在每次 rollout 前注入动态记忆并用自蒸馏更新策略，加速探索约4倍。
+提出LEAF，在每次rollout前注入含奖励与反馈的动态记忆并以自蒸馏更新策略，探索加速约4倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17734)
 

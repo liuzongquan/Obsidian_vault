@@ -3,14 +3,14 @@ title: "TempoBridge: Source-Conditioned Flow Matching with Optimal Transport Cou
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04945"
-tags: ["单细胞", "流匹配", "最优传输"]
+tags: ["TempoBridge", "流匹配", "单细胞迁移"]
 ---
 
 # TempoBridge: Source-Conditioned Flow Matching with Optimal Transport Couplings for Single-Cell Population Transitions
 
-提出TempoBridge源条件传输公式，用于时间、遗传与化学的单细胞群体转变预测。
+提出TempoBridge源条件化流匹配框架，用微批次最优传输耦合训练且推理不需目标表达，留出供体上Energy距离0.129优于scGen的0.144。
 
 [阅读原文](https://arxiv.org/abs/2610.04945)
 

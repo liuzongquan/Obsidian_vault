@@ -2,15 +2,15 @@
 title: "Efficient Safety Guardrails through Latent Dual-Hypothesis Reasoning with On-Demand Trace Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18304"
-tags: ["LR-Guard", "安全护栏", "潜推理"]
+tags: ["LR-Guard", "隐式推理", "护栏"]
 ---
 
 # Efficient Safety Guardrails through Latent Dual-Hypothesis Reasoning with On-Demand Trace Reconstruction
 
-提出LR-Guard潜推理护栏，联合学习潜推理与按需重构，推理提速19.4倍。
+提出隐式推理护栏LR-Guard，安全分类超过显式推理教师，批量1时推理加速19.4倍。
 
 [阅读原文](https://arxiv.org/abs/2610.18304)
 

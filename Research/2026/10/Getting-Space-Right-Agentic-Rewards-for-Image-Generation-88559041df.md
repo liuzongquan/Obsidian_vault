@@ -2,15 +2,15 @@
 title: "Getting Space Right: Agentic Rewards for Image Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14852"
-tags: ["SpatialCritic", "空间生成", "奖励模型"]
+tags: ["SpatialCritic", "空间文生图", "课程强化学习"]
 ---
 
 # Getting Space Right: Agentic Rewards for Image Generation
 
-提出SpatialCritic代理奖励模型与课程RL框架，8B骨干达95.1%验证准确率，提升SD3.5-Medium等空间生成评分。
+提出SpatialCritic智能体奖励模型与课程RL框架，8B骨干在SpaRW-Eval达95.1%验证准确率，超越320B模型。
 
 [阅读原文](https://arxiv.org/abs/2610.14852)
 

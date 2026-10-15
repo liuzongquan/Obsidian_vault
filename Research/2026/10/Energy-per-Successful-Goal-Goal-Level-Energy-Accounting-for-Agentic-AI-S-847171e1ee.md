@@ -2,15 +2,15 @@
 title: "Energy per Successful Goal: Goal-Level Energy Accounting for Agentic AI Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.22883"
-tags: ["A-LEMS", "能耗测量", "Agentic AI"]
+tags: ["A-LEMS", "每成功目标能耗", "编排开销"]
 ---
 
 # Energy per Successful Goal: Goal-Level Energy Accounting for Agentic AI Systems
 
-提出A-LEMS与每成功目标能耗EpG，量化Agentic AI编排开销与环境能耗。
+提出A-LEMS与每成功目标能耗EpG指标，在x86/ARM上测得智能体编排开销为线性执行的0.35至11.07倍。
 
 [阅读原文](https://arxiv.org/abs/2605.22883)
 

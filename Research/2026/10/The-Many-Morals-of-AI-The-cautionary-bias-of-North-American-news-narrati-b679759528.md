@@ -2,15 +2,15 @@
 title: "The Many Morals of AI: The cautionary bias of North American news narratives in global perspective"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18573"
-tags: ["AI新闻叙事", "故事寓意", "跨区域比较"]
+tags: ["AI新闻叙事", "北美谨慎倾向", "跨区域语料"]
 ---
 
 # The Many Morals of AI: The cautionary bias of North American news narratives in global perspective
 
-基于2022年以来12924篇英文AI新闻，用LLM提取隐性叙事寓意，发现北美报道以警示叙事为主，但主要源于该地区整体的负面倾向偏差。
+分析2022年以来12924篇英文AI新闻的隐含叙事，发现北美报道以警示叙事为主，但可由区域负面偏差解释。
 
 [阅读原文](https://arxiv.org/abs/2610.18573)
 

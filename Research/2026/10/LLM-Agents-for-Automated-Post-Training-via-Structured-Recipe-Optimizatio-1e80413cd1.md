@@ -2,15 +2,15 @@
 title: "LLM Agents for Automated Post-Training via Structured Recipe Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18572"
-tags: ["自动后训练", "配方优化", "多目标贝叶斯"]
+tags: ["SRO", "自动后训练", "配方优化"]
 ---
 
 # LLM Agents for Automated Post-Training via Structured Recipe Optimization
 
-提出结构化配方优化SRO，由LLM设计任务适配配方空间并做多目标贝叶斯试验选择，联合后训练中在Qwen3-1.7B上达41.1对基线15.4。
+提出结构化配方优化SRO，让LLM构建任务适配配方空间并做多目标贝叶斯选择，组合均最优。
 
 [阅读原文](https://arxiv.org/abs/2610.18572)
 

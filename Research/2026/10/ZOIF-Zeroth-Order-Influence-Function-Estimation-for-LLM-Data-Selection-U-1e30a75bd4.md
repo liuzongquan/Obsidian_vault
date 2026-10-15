@@ -2,15 +2,15 @@
 title: "ZOIF: Zeroth-Order Influence Function Estimation for LLM Data Selection Using Only Forward Passes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15336"
-tags: ["ZOIF", "零阶优化", "影响函数"]
+tags: ["ZOIF", "零阶影响函数", "前向传播"]
 ---
 
 # ZOIF: Zeroth-Order Influence Function Estimation for LLM Data Selection Using Only Forward Passes
 
-提出ZOIF零阶框架，仅用前向传播估计影响函数，降低LLM数据选择的显存开销。
+提出仅用前向传播的零阶影响函数估计框架ZOIF，在降低峰值显存的同时保持数据选择的下游效用。
 
 [阅读原文](https://arxiv.org/abs/2610.15336)
 

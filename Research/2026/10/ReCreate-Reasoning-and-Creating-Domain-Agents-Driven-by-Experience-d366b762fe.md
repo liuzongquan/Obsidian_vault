@@ -2,15 +2,15 @@
 title: "ReCreate: Reasoning and Creating Domain Agents Driven by Experience"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.11100"
-tags: ["ReCreate", "领域Agent", "经验驱动"]
+tags: ["ReCreate", "领域智能体", "经验驱动"]
 ---
 
 # ReCreate: Reasoning and Creating Domain Agents Driven by Experience
 
-提出经验驱动框架ReCreate，通过交互历史自动创建和演化领域Agent。
+提出经验驱动的领域智能体创建与演化框架ReCreate，用优化器智能体检视执行经验迭代精化提示、工作流、工具与记忆。
 
 [阅读原文](https://arxiv.org/abs/2601.11100)
 

@@ -2,15 +2,15 @@
 title: "SHELDON: Reasoning through Dual Search over Hypothesis and Observation Spaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18025"
-tags: ["SHELDON", "双空间搜索", "假设检验"]
+tags: ["SHELDON", "假设空间", "观测空间"]
 ---
 
 # SHELDON: Reasoning through Dual Search over Hypothesis and Observation Spaces
 
-提出SHELDON推理框架分离假设与观测空间联合探索，基准超越最高26.7点。
+提出SHELDON推理框架，分离并联合探索假设与观测空间，在诊断等基准上最高领先26.7点。
 
 [阅读原文](https://arxiv.org/abs/2610.18025)
 

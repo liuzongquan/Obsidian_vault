@@ -2,15 +2,15 @@
 title: "Scale, Drivers, and Limits of Representational Alignment Across Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14476"
-tags: ["NW-RSA", "CF-RSA", "表征对齐"]
+tags: ["表征对齐", "NW-RSA", "CF-RSA"]
 ---
 
 # Scale, Drivers, and Limits of Representational Alignment Across Large Language Models
 
-提出NW-RSA与CF-RSA方法，解析大语言模型表征对齐的尺度与语言属性，发现局部邻域分歧显著。
+提出邻域加权RSA与反事实RSA两种方法分析LLM表征对齐，发现粗粒度几何高度一致但局部邻域差异显著，逻辑辖域变化对对齐的削弱远大于句法或语篇结构变化。
 
 [阅读原文](https://arxiv.org/abs/2610.14476)
 

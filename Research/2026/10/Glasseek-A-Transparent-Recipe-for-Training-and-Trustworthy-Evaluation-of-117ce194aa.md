@@ -2,15 +2,15 @@
 title: "Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16998"
-tags: ["Glasseek", "深度搜索", "抗泄漏评测"]
+tags: ["Glasseek", "深度搜索", "CM-GSPO"]
 ---
 
 # Glasseek: A Transparent Recipe for Training and Trustworthy Evaluation of DeepSearch Agents
 
-提出Glasseek透明深度搜索框架，9B模型在多数深度研究基准上超越前沿专有智能体。
+提出全透明深度搜索框架Glasseek，含可验证轨迹构建、CM-GSPO训练与反泄漏评估插件，9B智能体在多数深度研究基准上超越前沿专有智能体。
 
 [阅读原文](https://arxiv.org/abs/2610.16998)
 

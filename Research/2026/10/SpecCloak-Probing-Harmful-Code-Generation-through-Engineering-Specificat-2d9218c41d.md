@@ -2,15 +2,15 @@
 title: "SpecCloak: Probing Harmful Code Generation through Engineering Specifications"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17907"
-tags: ["SpecCloak", "有害代码生成", "红队测试"]
+tags: ["SpecCloak", "有害代码生成", "红队"]
 ---
 
 # SpecCloak: Probing Harmful Code Generation through Engineering Specifications
 
-提出PseudoSpec和SpecCloak，通过工程规格提示降低模型拒答并实现有害代码生成攻击。
+提出PseudoSpec与SpecCloak黑盒红队框架，8个目标模型平均攻击成功率28.91%。
 
 [阅读原文](https://arxiv.org/abs/2610.17907)
 

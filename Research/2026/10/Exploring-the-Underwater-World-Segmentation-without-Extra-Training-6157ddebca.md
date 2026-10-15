@@ -2,15 +2,15 @@
 title: "Exploring the Underwater World Segmentation without Extra Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.07923"
-tags: ["AquaOV255", "水下分割", "免训练迁移"]
+tags: ["AquaOV255", "水下分割", "开放词汇"]
 ---
 
 # Exploring the Underwater World Segmentation without Extra Training
 
-发布首个大规模细粒度水下分割数据集AquaOV255与基准UOVSBench，提出免训练框架Earth2Ocean。
+发布首个大规模细粒度水下分割数据集AquaOV255及基准UOVSBench，并提出免训练框架Earth2Ocean。
 
 [阅读原文](https://arxiv.org/abs/2511.07923)
 

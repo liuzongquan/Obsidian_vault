@@ -2,15 +2,15 @@
 title: "Evaluating the Causal Faithfulness of SHAP as a Candidate Attribution Method for SAE Features"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17898"
 tags: ["SHAP", "SAE特征", "因果忠实性"]
 ---
 
 # Evaluating the Causal Faithfulness of SHAP as a Candidate Attribution Method for SAE Features
 
-评估SHAP对SAE特征的因果忠实性，发现归因方法间一致并不代表与因果效应一致。
+评估SHAP对SAE特征的因果忠实性，发现方法间一致性高但与真实因果效应吻合差。
 
 [阅读原文](https://arxiv.org/abs/2610.17898)
 

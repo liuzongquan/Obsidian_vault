@@ -2,15 +2,15 @@
 title: "4LC: 4D Latent Cache for Efficient Conditioning in Dynamic World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17625"
-tags: ["4LC", "4D潜缓存", "世界建模"]
+tags: ["4LC", "4D潜在缓存", "世界建模"]
 ---
 
 # 4LC: 4D Latent Cache for Efficient Conditioning in Dynamic World Modeling
 
-提出4LC四维潜缓存和4LC-Video，复用静态动态表示支持多视角视频生成与场景重访。
+提出4D潜在缓存4LC与4LC-Video，复用静态与动态内容表征，支撑相机控制与新视角合成等任务。
 
 [阅读原文](https://arxiv.org/abs/2610.17625)
 

@@ -3,14 +3,14 @@ title: "YOUDrive: Driving Style as a Composable Direction for End-to-End Autonom
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14802"
-tags: ["YOUDrive", "驾驶风格", "VLA规划"]
+tags: ["YOUDrive", "驾驶风格控制", "端到端自动驾驶"]
 ---
 
 # YOUDrive: Driving Style as a Composable Direction for End-to-End Autonomous Driving
 
-提出YOUDrive视觉-语言-动作规划器，通过任务向量实现可组合驾驶风格控制，NAVSIM上PDMS保持0.90以上。
+提出视觉-语言-动作规划器YOUDrive，通过任务向量实现可组合的连续驾驶风格控制，NAVSIM上PDMS达0.954。
 
 [阅读原文](https://arxiv.org/abs/2610.14802)
 

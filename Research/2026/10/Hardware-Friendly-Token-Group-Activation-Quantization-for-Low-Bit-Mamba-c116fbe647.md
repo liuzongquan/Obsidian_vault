@@ -3,14 +3,14 @@ title: "Hardware-Friendly Token-Group Activation Quantization for Low-Bit Mamba 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16261"
-tags: ["Mamba量化", "低比特PTQ", "超分辨率"]
+tags: ["Token组量化", "Mamba超分", "低比特"]
 ---
 
 # Hardware-Friendly Token-Group Activation Quantization for Low-Bit Mamba Super-Resolution
 
-提出Token-Group量化降低Mamba超分低比特PTQ误差，在Jetson Orin Nano上实现2.23倍加速。
+提出Token-Group激活量化与频率保持精炼，改善低比特Mamba超分辨率，Jetson上提速2.23倍。
 
 [阅读原文](https://arxiv.org/abs/2610.16261)
 

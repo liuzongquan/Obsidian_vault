@@ -2,15 +2,15 @@
 title: "REMORY: Learning Residual Memory for Context Compaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11287"
-tags: ["上下文压缩", "残差记忆", "REMORY"]
+tags: ["REMORY", "上下文压缩", "软记忆token"]
 ---
 
 # REMORY: Learning Residual Memory for Context Compaction
 
-提出REMORY，用有界软记忆token补充摘要，SummHay仅用5.2%输入位置接近全上下文。
+提出REMORY神经记忆网络，在摘要后追加有界软记忆token以逼近全历史续写，仅用5.2%输入位置即接近全上下文的联合得分。
 
 [阅读原文](https://arxiv.org/abs/2610.11287)
 

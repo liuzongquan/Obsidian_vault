@@ -2,15 +2,15 @@
 title: "VeriPIE: Checkable Query Plans and Evidence-Guided Selection for Text-to-SQL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17493"
 tags: ["VeriPIE", "Text-to-SQL", "Lean验证"]
 ---
 
 # VeriPIE: Checkable Query Plans and Evidence-Guided Selection for Text-to-SQL
 
-提出神经符号VeriPIE，用可检查查询计划与Lean验证提升Text-to-SQL可审查性。
+提出神经符号框架VeriPIE，用Lean校验查询计划，Spider测试套件准确率达72.05%。
 
 [阅读原文](https://arxiv.org/abs/2610.17493)
 

@@ -2,15 +2,15 @@
 title: "AlignPoison: Conditional Targeted Poisoning of Generative Recommenders via Decoding-Aligned Prefixes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14487"
-tags: ["AlignPoison", "推荐投毒", "前缀对齐"]
+tags: ["AlignPoison", "生成式推荐", "数据投毒"]
 ---
 
 # AlignPoison: Conditional Targeted Poisoning of Generative Recommenders via Decoding-Aligned Prefixes
 
-论文提出黑盒投毒框架AlignPoison，注入不到1%合成交互即可提升生成式推荐的目标推广，ASR最高提升16.3个百分点。
+论文研究生成式推荐模型的条件定向投毒，提出黑盒框架AlignPoison，注入不到1%交互即可显著提升目标推荐，ASR最高提升16.3个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.14487)
 

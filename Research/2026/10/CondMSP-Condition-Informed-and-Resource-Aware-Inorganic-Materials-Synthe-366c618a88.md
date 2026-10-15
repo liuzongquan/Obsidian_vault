@@ -2,15 +2,15 @@
 title: "CondMSP: Condition-Informed and Resource-Aware Inorganic Materials Synthesis Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15603"
-tags: ["CondMSP", "材料合成", "资源约束"]
+tags: ["CondMSP", "材料合成规划", "资源感知"]
 ---
 
 # CondMSP: Condition-Informed and Resource-Aware Inorganic Materials Synthesis Planning
 
-提出CondMSP条件感知资源约束无机材料合成规划，联合预测条件并优化炉次分配，参考配方恢复率提升至40%。
+提出执行感知的无机材料合成规划框架，将条件预测用于路线生成与炉次资源分配。
 
 [阅读原文](https://arxiv.org/abs/2610.15603)
 

@@ -2,15 +2,15 @@
 title: "One Skill Too Many: How Co-Installed Skills Conflict in Coding Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11647"
-tags: ["技能冲突", "编码智能体", "SKILL.md"]
+tags: ["Agent Skills", "技能冲突", "编码智能体"]
 ---
 
 # One Skill Too Many: How Co-Installed Skills Conflict in Coding Agents
 
-研究编码Agent中相似技能共装冲突，发现近四分之一技能存在同职竞争。
+首次实证研究编码智能体技能的共装冲突：近四分之一已安装技能存在功能重复项，五分之一的运行被相似技能抢占并丢失超三分之一专属核心功能。
 
 [阅读原文](https://arxiv.org/abs/2610.11647)
 

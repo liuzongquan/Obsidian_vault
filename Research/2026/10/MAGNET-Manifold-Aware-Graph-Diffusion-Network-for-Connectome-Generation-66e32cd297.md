@@ -2,15 +2,15 @@
 title: "MAGNET: Manifold-Aware Graph Diffusion Network for Connectome Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17014"
-tags: ["MAGNET", "连接组生成", "流形感知"]
+tags: ["MAGNET", "脑连接组生成", "流形扩散"]
 ---
 
 # MAGNET: Manifold-Aware Graph Diffusion Network for Connectome Generation
 
-提出MAGNET流形感知图扩散网络，生成有效功能连接组，类别条件保真度提升7-21%。
+提出MAGNET流形感知图扩散网络生成功能性脑连接组，类别条件保真度提升7-21%。
 
 [阅读原文](https://arxiv.org/abs/2610.17014)
 

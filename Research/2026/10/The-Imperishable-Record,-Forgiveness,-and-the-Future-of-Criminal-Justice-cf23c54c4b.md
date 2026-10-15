@@ -2,15 +2,15 @@
 title: "The Imperishable Record, Forgiveness, and the Future of Criminal Justice"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15499"
-tags: ["数字记录", "刑事司法", "被遗忘权"]
+tags: ["AI伦理", "永久数据记录", "刑事司法"]
 ---
 
 # The Imperishable Record, Forgiveness, and the Future of Criminal Justice
 
-从黑格尔与阿伦特视角讨论数字记录的永久性如何威胁宽恕，提出保持未完成的权利。
+从黑格尔与阿伦特出发讨论数字记录永久保留对宽恕可能性的威胁，提出"保持未完成的权利"及其四项子权利。
 
 [阅读原文](https://arxiv.org/abs/2610.15499)
 

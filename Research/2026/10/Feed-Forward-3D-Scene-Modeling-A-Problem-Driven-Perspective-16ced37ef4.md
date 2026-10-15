@@ -2,15 +2,15 @@
 title: "Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.14025"
-tags: ["前馈3D重建", "综述", "分类法"]
+tags: ["前馈3D重建", "综述", "模型设计"]
 ---
 
 # Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective
 
-综述前馈3D场景建模，提出以模型设计为中心的五问题分类法，涵盖特征增强、几何感知、效率、增强和时序建模并梳理基准与应用。
+综述前馈3D场景建模，提出以模型设计为中心的五类问题分类体系并整理基准与应用。
 
 [阅读原文](https://arxiv.org/abs/2604.14025)
 

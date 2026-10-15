@@ -2,15 +2,15 @@
 title: "WorkRover: Scaling Long-Horizon Cowork Agent Training Via Recursive Environment Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18067"
-tags: ["WorkRover", "Cowork Agent", "环境进化"]
+tags: ["WorkRover", "环境演化", "长时程智能体"]
 ---
 
 # WorkRover: Scaling Long-Horizon Cowork Agent Training Via Recursive Environment Evolution
 
-提出WorkRover递归环境进化框架训练长时程协作Agent，JobBench提升26.27点。
+提出WorkRover框架，通过递归环境演化训练长时程协作智能体，JobBench提升26.27点。
 
 [阅读原文](https://arxiv.org/abs/2610.18067)
 

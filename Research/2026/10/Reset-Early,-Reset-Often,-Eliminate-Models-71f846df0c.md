@@ -2,15 +2,15 @@
 title: "Reset Early, Reset Often, Eliminate Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18204"
-tags: ["SATResetCoP", "连接表证明", "TPTP"]
+tags: ["SATResetCoP", "tableau证明器", "TPTP"]
 ---
 
 # Reset Early, Reset Often, Eliminate Models
 
-提出SATResetCoP，放弃对无产出的tableau回溯而开新表以更快积累地面子句，在TPTP上比基线提升54%，MPTP2078上求解616题。
+提出SATResetCoP不回退而重启tableau以积累地面子句，TPTP上较基线提升54%。
 
 [阅读原文](https://arxiv.org/abs/2610.18204)
 

@@ -2,15 +2,15 @@
 title: "Cowork-Gym: Synthesizing Interactive Work Environments at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17670"
-tags: ["Cowork-Gym", "环境合成", "Qwen"]
+tags: ["Cowork-Gym", "协作环境", "Qwen后训练"]
 ---
 
 # Cowork-Gym: Synthesizing Interactive Work Environments at Scale
 
-提出Cowork-Gym合成64.9K交互工作环境，后训练Qwen模型六基准平均提升8.7点。
+提出Cowork-Gym合成框架，通过构建-执行-修订循环生成6.49万环境，后训练的9B/27B/35B模型平均提升8.7/6.4/4.1分。
 
 [阅读原文](https://arxiv.org/abs/2610.17670)
 

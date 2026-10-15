@@ -2,15 +2,15 @@
 title: "Geometric Calibration of Supervised Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18634"
-tags: ["SPACE", "几何校准", "SFT更新"]
+tags: ["SPACE", "谱子空间投影", "SFT校准"]
 ---
 
 # Geometric Calibration of Supervised Fine-Tuning
 
-提出SPACE，无数据无训练地选择性回退SFT更新在主特征子空间的分量，缓解域外能力退化并提升域内性能。
+提出免训练后处理方法SPACE，选择性地将SFT更新在主成分子空间上回退，缓解域外能力退化并提升域内表现。
 
 [阅读原文](https://arxiv.org/abs/2610.18634)
 

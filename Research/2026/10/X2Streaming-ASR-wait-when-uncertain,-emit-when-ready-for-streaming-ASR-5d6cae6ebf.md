@@ -2,15 +2,15 @@
 title: "X2Streaming-ASR: wait when uncertain, emit when ready for streaming ASR"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.08672"
-tags: ["流式ASR", "提交策略", "低延迟"]
+tags: ["X2Streaming-ASR", "流式ASR", "提交延迟"]
 ---
 
 # X2Streaming-ASR: wait when uncertain, emit when ready for streaming ASR
 
-提出X2Streaming-ASR三阶段训练，在十个中英文测试集上取得最低平均提交延迟。
+提出X2Streaming-ASR，分解何时提交与提交什么，在中英文十个测试集上实现最低提交延迟。
 
 [阅读原文](https://arxiv.org/abs/2609.08672)
 

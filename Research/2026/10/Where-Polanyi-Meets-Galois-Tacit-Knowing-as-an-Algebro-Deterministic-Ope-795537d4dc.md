@@ -2,15 +2,15 @@
 title: "Where Polanyi Meets Galois: Tacit Knowing as an Algebro-Deterministic Operation, Toward Re-rooting AI-Generated Science"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16102"
-tags: ["Polanyi", "缄默知识", "超维记忆"]
+tags: ["Polanyi", "超维记忆", "VaCoAl"]
 ---
 
 # Where Polanyi Meets Galois: Tacit Knowing as an Algebro-Deterministic Operation, Toward Re-rooting AI-Generated Science
 
-将缄默知识建模为VaCoAl超维记忆的操作区间，讨论AI生成科学难以被follow-up的根源。
+提出以VaCoAl代数确定性超维记忆建模默会知识，并讨论AI生成科学的可审计路径。
 
 [阅读原文](https://arxiv.org/abs/2610.16102)
 

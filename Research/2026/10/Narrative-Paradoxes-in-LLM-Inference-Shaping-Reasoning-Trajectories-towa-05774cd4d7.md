@@ -3,14 +3,14 @@ title: "Narrative Paradoxes in LLM Inference: Shaping Reasoning Trajectories tow
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16312"
-tags: ["PDRA", "推理安全", "越狱攻击"]
+tags: ["PDRA", "叙事悖论", "推理攻击"]
 ---
 
 # Narrative Paradoxes in LLM Inference: Shaping Reasoning Trajectories toward Misalignment
 
-提出PDRA悖论驱动推理攻击，通过三段分析引导模型产生有害内容并抑制拒答表征。
+提出PDRA利用叙事悖论编程有害推理轨迹，在多种LLM上取得高攻击成功率并抑制拒绝表征。
 
 [阅读原文](https://arxiv.org/abs/2610.16312)
 

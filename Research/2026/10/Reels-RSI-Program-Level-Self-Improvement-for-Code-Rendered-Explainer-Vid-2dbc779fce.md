@@ -2,15 +2,15 @@
 title: "Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14495"
-tags: ["Reels-RSI", "解释视频", "程序级自改进"]
+tags: ["Reels-RSI", "程序级自改进", "解释视频"]
 ---
 
 # Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer Videos
 
-论文提出开源卷轴导演Reels-RSI，将解释视频视为可读可测的程序，在111个视频上研究程序级自改进与规则记忆机制。
+论文提出程序级自改进的解说视频导演系统Reels-RSI，将复盘发现编译为可单元测试的规则，111个视频实验显示规则能捕获早先潜伏缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.14495)
 

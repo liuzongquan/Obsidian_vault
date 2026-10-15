@@ -2,15 +2,15 @@
 title: "COSI-Lab: Conference Living Lab for Modeling Multi-Perspective Multimodal Social Intention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28649"
-tags: ["COSI-Lab", "多模态数据集", "社会意图"]
+tags: ["COSI-Lab", "多模态数据集", "社交意图"]
 ---
 
 # COSI-Lab: Conference Living Lab for Modeling Multi-Perspective Multimodal Social Intention
 
-发布COSI-Lab多模态多传感器数据集，记录32位学者在国际会议中的真实社交互动，用于表观意图推断任务。
+发布COSI-Lab，一个真实学术会议的多模态多传感器数据集，用于建模多视角社交意图推断。
 
 [阅读原文](https://arxiv.org/abs/2607.28649)
 

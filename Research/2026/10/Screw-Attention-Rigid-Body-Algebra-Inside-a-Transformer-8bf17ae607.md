@@ -2,15 +2,15 @@
 title: "Screw Attention: Rigid-Body Algebra Inside a Transformer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.00904"
-tags: ["螺旋注意力", "刚体代数", "等变性"]
+tags: ["Screw Attention", "刚体代数", "LIBERO-Spatial"]
 ---
 
 # Screw Attention: Rigid-Body Algebra Inside a Transformer
 
-提出Screw Attention，在注意力中引入刚体螺旋变换，16k参数策略在LIBERO-Spatial达97.3%。
+提出Screw Attention，将token间关系建模为空间变换并沿关系传递消息，16k参数策略在LIBERO-Spatial达97.3%成功率，且对坐标系约定变化鲁棒。
 
 [阅读原文](https://arxiv.org/abs/2610.00904)
 

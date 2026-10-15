@@ -2,15 +2,15 @@
 title: "DSABench: Benchmarking Source Discovery, Coordination, and Execution for Multi-Database Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14700"
-tags: ["DSABench", "多数据库", "路由与执行"]
+tags: ["DSABench", "多数据库智能体", "基准"]
 ---
 
 # DSABench: Benchmarking Source Discovery, Coordination, and Execution for Multi-Database Agents
 
-论文提出DSABench，用815个任务联合评测智能体的数据源发现、协调与执行，加一次澄清后最佳配置成功率16.99%。
+发布DSABench基准，评估多数据库智能体的源发现、协调与执行能力。
 
 [阅读原文](https://arxiv.org/abs/2610.14700)
 

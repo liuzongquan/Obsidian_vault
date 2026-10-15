@@ -2,15 +2,15 @@
 title: "GameSmith: Scaling Zero-Sum Self-Play with Synthesised Games"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13995"
-tags: ["自博弈", "零和博弈", "CRAB"]
+tags: ["GameSmith", "零和自博弈", "可验证奖励"]
 ---
 
 # GameSmith: Scaling Zero-Sum Self-Play with Synthesised Games
 
-提出GameSmith，用LLM在固定模板内合成并验证博弈以扩展自博弈规模，蒸馏加CRAB自博弈RL使Qwen3-4B的13基准平均pass@1从45.5升至64.9。
+提出GameSmith合成零和游戏并扩展优势估计，Qwen3-4B-Base自博弈后13基准平均pass@1达64.9。
 
 [阅读原文](https://arxiv.org/abs/2610.13995)
 

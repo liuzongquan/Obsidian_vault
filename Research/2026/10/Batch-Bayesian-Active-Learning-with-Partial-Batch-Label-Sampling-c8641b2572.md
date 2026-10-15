@@ -2,15 +2,15 @@
 title: "Batch Bayesian Active Learning with Partial Batch Label Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.09877"
-tags: ["ParBaLS", "批量主动学习", "EPIG"]
+tags: ["ParBaLS", "贝叶斯主动学习", "EPIG"]
 ---
 
 # Batch Bayesian Active Learning with Partial Batch Label Sampling
 
-提出部分批量标签采样ParBaLS，将EPIG扩展到批量主动学习并取得更优性能。
+扩展贝叶斯决策理论推导部分批量标签采样ParBaLS，用于EPIG批量主动学习并提升性能。
 
 [阅读原文](https://arxiv.org/abs/2510.09877)
 

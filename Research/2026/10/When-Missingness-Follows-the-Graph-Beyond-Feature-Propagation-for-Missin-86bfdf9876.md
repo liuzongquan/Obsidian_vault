@@ -3,14 +3,14 @@ title: "When Missingness Follows the Graph: Beyond Feature Propagation for Missi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18113"
 tags: ["PEMix", "图神经网络", "缺失特征"]
 ---
 
 # When Missingness Follows the Graph: Beyond Feature Propagation for Missing Features
 
-提出图结构掩码依赖设定并设计PEMix，用全局结构表示推断不完整节点特征，在图结构化缺失下比传播式方法更稳健。
+提出PEMix用全局结构表征条件化不完整节点特征，在图结构缺失下保持稳健。
 
 [阅读原文](https://arxiv.org/abs/2610.18113)
 

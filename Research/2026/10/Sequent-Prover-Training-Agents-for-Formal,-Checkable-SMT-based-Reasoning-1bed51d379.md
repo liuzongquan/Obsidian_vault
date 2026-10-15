@@ -3,14 +3,14 @@ title: "Sequent-Prover: Training Agents for Formal, Checkable SMT-based Reasonin
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15258"
-tags: ["Sequent-Prover", "SMT-LIB", "形式推理"]
+tags: ["Sequent-Prover", "SMT-LIB", "Z3"]
 ---
 
 # Sequent-Prover: Training Agents for Formal, Checkable SMT-based Reasoning
 
-提出Sequent-Prover智能体家族，用SMT-LIB草稿本和Z3验证，4B模型准确率从85.6%升至97.0%，减少SMT调用。
+提出在SMT-LIB草稿板上推理的智能体Sequent-Prover，后训练将4B模型准确率从85.6%提升至97.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.15258)
 

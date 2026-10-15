@@ -2,15 +2,15 @@
 title: "Why Software Engineering Is Indispensable in the Age of Coding Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.10226"
-tags: ["软件工程", "编码智能体", "观点论文"]
+tags: ["软件工程", "编码智能体", "立场论文"]
 ---
 
 # Why Software Engineering Is Indispensable in the Age of Coding Agents
 
-论证LLM三大结构性缺陷使软件工程与软件工程师在编码Agent时代更不可或缺。
+立场论文论证LLM的概率生成、不可知与无状态三种结构性缺陷使软件工程与软件工程师在编码智能体时代更为必要而非被取代。
 
 [阅读原文](https://arxiv.org/abs/2610.10226)
 

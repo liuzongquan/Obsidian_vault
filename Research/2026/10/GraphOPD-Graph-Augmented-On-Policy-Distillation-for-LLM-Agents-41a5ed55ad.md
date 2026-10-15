@@ -3,14 +3,14 @@ title: "GraphOPD: Graph-Augmented On-Policy Distillation for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.08959"
-tags: ["图增强", "策略蒸馏", "LLM Agent"]
+tags: ["GraphOPD", "在策略蒸馏", "LLM智能体"]
 ---
 
 # GraphOPD: Graph-Augmented On-Policy Distillation for LLM Agents
 
-提出GraphOPD，用依赖图结构信用增强策略蒸馏，ALFWorld等基准超最强基线5.8个点。
+提出GraphOPD，从环境状态变化记录构建步骤依赖图并以随机游走稳态分布打分，融合散度信号生成轨迹相对掩码，在ALFWorld等基准最高提升5.8个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.08959)
 

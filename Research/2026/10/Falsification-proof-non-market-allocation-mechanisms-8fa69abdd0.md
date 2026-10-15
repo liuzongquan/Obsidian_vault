@@ -2,15 +2,15 @@
 title: "Falsification-proof non-market allocation mechanisms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18625"
-tags: ["防伪造机制", "资源分配", "机制设计"]
+tags: ["反证伪机制", "资源分配", "机制设计"]
 ---
 
 # Falsification-proof non-market allocation mechanisms
 
-研究可被操纵特征下的非市场资源分配，刻画在广泛伪造技术下的最优防伪造规则并给出使规则解决无约束规划者问题的诚实条件。
+刻画多种伪造技术下的最优防伪机制，给出诚实性条件，使机制同时最大化配置剩余与代理人福利。
 
 [阅读原文](https://arxiv.org/abs/2610.18625)
 

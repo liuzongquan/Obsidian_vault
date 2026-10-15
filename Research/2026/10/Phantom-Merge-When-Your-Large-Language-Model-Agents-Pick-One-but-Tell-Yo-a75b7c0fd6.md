@@ -2,15 +2,15 @@
 title: "Phantom Merge: When Your Large Language Model Agents Pick One but Tell You About Another"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16141"
-tags: ["幻影合并", "实体绑定", "AGR校正"]
+tags: ["Phantom Merge", "实体绑定", "LLM智能体"]
 ---
 
 # Phantom Merge: When Your Large Language Model Agents Pick One but Tell You About Another
 
-发现LLM智能体实体-证据绑定失败Phantom Merge，提出AGR/FAC将轨迹级PM从51.4%降至6.2%。
+识别LLM智能体中的实体-证据绑定失败Phantom Merge，提出检测与校正使轨迹错误从51.4%降至6.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.16141)
 

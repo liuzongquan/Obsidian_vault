@@ -2,15 +2,15 @@
 title: "GREAT-ESDD: Graph Edge Attention Network for Effectively Steered Delivery Decisions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14792"
-tags: ["GREAT-ESDD", "动态定价", "车辆路径"]
+tags: ["GREAT-ESDD", "配送决策", "图注意力"]
 ---
 
 # GREAT-ESDD: Graph Edge Attention Network for Effectively Steered Delivery Decisions
 
-论文提出基于图边注意力网络的神经CVRP求解器与动态定价路由框架，引导用户选择户外配送，利润提升约11%。
+提出GREAT-ESDD图边注意力框架，动态定价与路径规划使利润提升约11%。
 
 [阅读原文](https://arxiv.org/abs/2610.14792)
 

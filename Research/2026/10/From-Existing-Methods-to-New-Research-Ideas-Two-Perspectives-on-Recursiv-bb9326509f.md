@@ -2,15 +2,15 @@
 title: "From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14625"
-tags: ["递归自改进", "分类体系", "综述"]
+tags: ["递归自我改进", "统一分类法", "设计维度"]
 ---
 
 # From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement
 
-论文提出含9个设计维度的递归自改进统一分类体系，并梳理RSI方法与评测基准以启发新研究思路。
+综述递归自我改进方法，提出含九个设计维度的统一分类法并梳理基准。
 
 [阅读原文](https://arxiv.org/abs/2610.14625)
 

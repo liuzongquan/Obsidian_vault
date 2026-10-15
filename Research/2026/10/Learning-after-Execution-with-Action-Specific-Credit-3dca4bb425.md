@@ -2,15 +2,15 @@
 title: "Learning after Execution with Action-Specific Credit"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14573"
-tags: ["执行后学习", "信用分配", "Image-to-TikZ"]
+tags: ["执行后学习", "动作特定信用", "Image-to-TikZ"]
 ---
 
 # Learning after Execution with Action-Specific Credit
 
-论文提出执行后学习与动作专属信用分配，在Image-to-TikZ上单次渲染成功率92.70%，高于持续单阶段GRPO的88.25%。
+论文提出动作特定信用的执行后学习，在Image-to-TikZ的945个样本上单次渲染成功率达92.70%，高于持续单阶段GRPO的88.25%。
 
 [阅读原文](https://arxiv.org/abs/2610.14573)
 

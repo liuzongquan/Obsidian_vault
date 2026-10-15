@@ -2,15 +2,15 @@
 title: "EvoCowork: A Benchmark for Real-World Office Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14828"
-tags: ["EvoCowork", "办公任务", "harness自改进"]
+tags: ["EvoCowork", "办公任务基准", "自改进智能体"]
 ---
 
 # EvoCowork: A Benchmark for Real-World Office Tasks
 
-论文提出EvoCowork，含240个办公任务评测harness级递归自改进，发现单模态增益难以迁移到跨办公工作流。
+提出EvoCowork办公任务基准，揭示反馈任务增益难以迁移至跨办公流程。
 
 [阅读原文](https://arxiv.org/abs/2610.14828)
 

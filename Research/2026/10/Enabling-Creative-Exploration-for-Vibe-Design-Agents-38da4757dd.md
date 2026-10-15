@@ -2,15 +2,15 @@
 title: "Enabling Creative Exploration for Vibe Design Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.15078"
-tags: ["Vibe设计", "探索控制", "主题采样"]
+tags: ["Vibe设计", "创意探索", "主题采样"]
 ---
 
 # Enabling Creative Exploration for Vibe Design Agents
 
-提出在实现前显式进行设计探索的推理架构，将主题采样覆盖从1项扩至近3项并提升渲染多样性。
+提出推理架构在实现前显式进行设计探索，主题采样将选择覆盖从1种扩至近3种，在线研究覆盖339万任务。
 
 [阅读原文](https://arxiv.org/abs/2609.15078)
 

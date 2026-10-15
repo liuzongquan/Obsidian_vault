@@ -2,15 +2,15 @@
 title: "Growing to See: Efficient Pretraining of Self-Supervised Vision Transformers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16817"
-tags: ["渐进深度增长", "自监督ViT", "预训练"]
+tags: ["渐进深度生长", "自监督ViT", "MAE"]
 ---
 
 # Growing to See: Efficient Pretraining of Self-Supervised Vision Transformers
 
-系统研究渐进深度增长在MAE和DINOv3中的效果，减少13.9-24.8%训练FLOPs并提升下游性能。
+研究MAE与DINOv3的渐进深度生长，训练FLOPs减少13.9-24.8%，ImageNet线性探针最高提升3.36个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.16817)
 

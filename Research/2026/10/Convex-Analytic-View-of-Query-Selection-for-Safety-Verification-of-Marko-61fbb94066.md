@@ -2,15 +2,15 @@
 title: "Convex-Analytic View of Query Selection for Safety Verification of Markov Decision Processes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17541"
 tags: ["MDP安全验证", "查询选择", "凸分析"]
 ---
 
 # Convex-Analytic View of Query Selection for Safety Verification of Markov Decision Processes
 
-从凸分析视角统一MDP安全验证中的查询选择规则，并按误差单位生成新规则。
+提出统一框架，用选定误差单位度量违反程度并生成新的查询选择规则以验证MDP安全性。
 
 [阅读原文](https://arxiv.org/abs/2610.17541)
 

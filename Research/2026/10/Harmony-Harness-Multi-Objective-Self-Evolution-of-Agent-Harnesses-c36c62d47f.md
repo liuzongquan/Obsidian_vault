@@ -2,15 +2,15 @@
 title: "Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15150"
-tags: ["Harmony", "多目标进化", "Agent演化"]
+tags: ["Harmony Harness", "智能体框架进化", "多目标"]
 ---
 
 # Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses
 
-提出Harmony Harness，用分解式多目标进化搜索和因子化演化算子进行组合式harness演化，两个基准提升超10%。
+提出Harmony Harness多目标组合式智能体框架进化，在两个基准上提升超10%。
 
 [阅读原文](https://arxiv.org/abs/2610.15150)
 

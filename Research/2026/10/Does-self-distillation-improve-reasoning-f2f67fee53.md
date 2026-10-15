@@ -2,15 +2,15 @@
 title: "Does self-distillation improve reasoning?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18613"
-tags: ["自蒸馏", "推理提升", "SDPO复现"]
+tags: ["自蒸馏", "SDPO", "推理能力"]
 ---
 
 # Does self-distillation improve reasoning?
 
-重新评估SDPO与OPSD两种自蒸馏方法，发现其收益难以泛化到未见问题，主要来自过拟合或迁移已有推理行为，且梯度与策略梯度对齐较弱。
+重新审视自蒸馏方法SDPO与OPSD，发现其收益无法稳定泛化到未见问题，多由过拟合或已有推理行为转移解释。
 
 [阅读原文](https://arxiv.org/abs/2610.18613)
 

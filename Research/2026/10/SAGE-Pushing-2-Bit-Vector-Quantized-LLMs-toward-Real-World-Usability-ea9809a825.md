@@ -2,15 +2,15 @@
 title: "SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14745"
-tags: ["SAGE", "2比特量化", "矢量量化"]
+tags: ["SAGE", "2比特量化", "向量量化"]
 ---
 
 # SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability
 
-论文提出SAGE权重矢量量化，通过能量分层分组与自适应比特分配，在2比特设置下达SOTA，Qwen3-30B-A3B保留95.3%分数。
+提出SAGE分组与比特分配方法，Qwen3-30B-A3B在2比特下保留95.3%性能。
 
 [阅读原文](https://arxiv.org/abs/2610.14745)
 

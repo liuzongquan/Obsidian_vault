@@ -2,15 +2,15 @@
 title: "AeroChem: Closed-loop Physics-Informed State Space Modeling for Long-term Chemically-Reactive Air Quality Forecasting--Extended Version"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16630"
-tags: ["AeroChem", "空气质量预报", "物理信息"]
+tags: ["AeroChem", "空气质量", "状态空间"]
 ---
 
 # AeroChem: Closed-loop Physics-Informed State Space Modeling for Long-term Chemically-Reactive Air Quality Forecasting--Extended Version
 
-提出AeroChem闭环物理信息状态空间框架，结合UDE和Mamba分支，提升长期空气质量预报稳定性。
+AeroChem用闭环物理信息状态空间框架结合UDE与Mamba分支，改善长期空气质量预测稳定性。
 
 [阅读原文](https://arxiv.org/abs/2610.16630)
 

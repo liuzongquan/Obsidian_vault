@@ -2,15 +2,15 @@
 title: "Uncertainty Evaluation: Bridging Machine Learning and Measurement Science"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18066"
 tags: ["不确定性评估", "测量科学", "GUM"]
 ---
 
 # Uncertainty Evaluation: Bridging Machine Learning and Measurement Science
 
-探讨机器学习不确定性评估与测量科学的类比，指出aleatoric与epistemic二分法依赖模型，主张采用计量学式的系统化不确定性传播框架。
+论文类比测量科学的GUM框架，主张系统识别与传播不确定性贡献来评估ML预测可信度。
 
 [阅读原文](https://arxiv.org/abs/2610.18066)
 

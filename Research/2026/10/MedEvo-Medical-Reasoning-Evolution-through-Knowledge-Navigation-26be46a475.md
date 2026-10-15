@@ -2,15 +2,15 @@
 title: "MedEvo: Medical Reasoning Evolution through Knowledge Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17690"
-tags: ["MedEvo", "医学推理", "知识导航"]
+tags: ["MedEvo", "医学推理", "失败轨迹修复"]
 ---
 
 # MedEvo: Medical Reasoning Evolution through Knowledge Navigation
 
-提出MedEvo用医学知识导航失败轨迹修复与数据选择，Qwen3.5-9B七基准均值升至69.12%。
+提出MedEvo用医学知识导航轨迹修复与数据选择，仅SFT即将Qwen3.5-9B七基准均值从65.57%提升至69.12%。
 
 [阅读原文](https://arxiv.org/abs/2610.17690)
 

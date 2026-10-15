@@ -2,15 +2,15 @@
 title: "Identification of Entailment and Contradiction Relations for Natural Language Argumentation: A Neurosymbolic Approach"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2405.01259"
-tags: ["AMR", "自然语言推理", "SAT求解"]
+tags: ["AMR图", "文本蕴含", "SAT求解"]
 ---
 
 # Identification of Entailment and Contradiction Relations for Natural Language Argumentation: A Neurosymbolic Approach
 
-将自然语言论证转为AMR与命题逻辑，用SAT求解器识别蕴涵和矛盾关系。
+提出神经符号方法，将文本转为AMR图再译为命题逻辑并用SAT求解，配合松弛方法在三个RTE数据集上表现良好且可解释。
 
 [阅读原文](https://arxiv.org/abs/2405.01259)
 

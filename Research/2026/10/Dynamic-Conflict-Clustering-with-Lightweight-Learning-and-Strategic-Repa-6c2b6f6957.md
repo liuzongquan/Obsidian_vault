@@ -2,15 +2,15 @@
 title: "Dynamic Conflict Clustering with Lightweight Learning and Strategic Repair for Distributed Constraint Satisfaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15658"
-tags: ["DCC-Incomplete", "DCSP", "冲突聚类"]
+tags: ["DCC-Incomplete", "分布式约束满足", "冲突聚类"]
 ---
 
 # Dynamic Conflict Clustering with Lightweight Learning and Strategic Repair for Distributed Constraint Satisfaction
 
-DCC-Incomplete结合冲突聚类与记忆引导重启，将图着色成功率从37.5%提升至61.11%。
+提出修复式求解器DCC-Incomplete，通过冲突聚类与记忆引导重启将图着色基准成功率从37.5%提升至61.11%。
 
 [阅读原文](https://arxiv.org/abs/2610.15658)
 

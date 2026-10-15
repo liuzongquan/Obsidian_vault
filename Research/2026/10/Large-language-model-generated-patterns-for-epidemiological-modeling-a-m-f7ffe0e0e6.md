@@ -2,15 +2,15 @@
 title: "Large language model-generated patterns for epidemiological modeling: a multi-benchmark evaluation framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15994"
-tags: ["流行病建模", "LLM生成", "行为模式"]
+tags: ["流行病建模", "LLM生成模式", "HCV"]
 ---
 
 # Large language model-generated patterns for epidemiological modeling: a multi-benchmark evaluation framework
 
-评估LLM生成行为模式用于流行病建模，与文献关联方向恢复46-68%，需更系统评估后再纳入传播模型。
+评估LLM生成行为模式用于流行病建模，发现与外部基准部分一致但知识探针一致性更高。
 
 [阅读原文](https://arxiv.org/abs/2610.15994)
 

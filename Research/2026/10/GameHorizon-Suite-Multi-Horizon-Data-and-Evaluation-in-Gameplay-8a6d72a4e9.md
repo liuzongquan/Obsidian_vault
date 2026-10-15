@@ -2,15 +2,15 @@
 title: "GameHorizon Suite: Multi-Horizon Data and Evaluation in Gameplay"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.25001"
-tags: ["游戏评测", "GameHorizon", "多时间尺度"]
+tags: ["GameHorizon", "游戏基准", "多时间跨度"]
 ---
 
 # GameHorizon Suite: Multi-Horizon Data and Evaluation in Gameplay
 
-发布GameHorizon套件，含5000小时21款游戏数据与基准，评测47个模型超百万次调用。
+发布GameHorizon游戏数据与评测套件，含5000小时21款游戏数据与离线/在线基准，评测47个模型。
 
 [阅读原文](https://arxiv.org/abs/2609.25001)
 

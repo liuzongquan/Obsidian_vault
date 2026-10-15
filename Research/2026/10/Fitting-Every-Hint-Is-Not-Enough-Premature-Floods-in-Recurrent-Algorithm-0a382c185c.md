@@ -2,15 +2,15 @@
 title: "Fitting Every Hint Is Not Enough: Premature Floods in Recurrent Algorithmic Reasoners"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14982"
-tags: ["早泛洪", "循环推理器", "BFS"]
+tags: ["循环推理器", "过早泛洪", "BFS"]
 ---
 
 # Fitting Every Hint Is Not Enough: Premature Floods in Recurrent Algorithmic Reasoners
 
-研究循环算法推理器在深图上的早泛洪失败，发现即使拟合所有训练提示，输入分布尾部或聚合方式可导致错误。
+研究循环算法推理器在深层图上的过早泛洪现象，指出拟合全部训练提示仍会失败并提出审计与深图测试建议。
 
 [阅读原文](https://arxiv.org/abs/2610.14982)
 

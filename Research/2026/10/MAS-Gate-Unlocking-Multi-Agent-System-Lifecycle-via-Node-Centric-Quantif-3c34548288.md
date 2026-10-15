@@ -2,15 +2,15 @@
 title: "MAS-Gate: Unlocking Multi-Agent System Lifecycle via Node-Centric Quantification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17613"
-tags: ["MAS-Gate", "多智能体", "节点量化"]
+tags: ["MAS-Gate", "多智能体系统", "节点量化"]
 ---
 
 # MAS-Gate: Unlocking Multi-Agent System Lifecycle via Node-Centric Quantification
 
-提出MAS-Gate节点中心量化方法，统一多智能体系统生命周期的编排、干预与归因。
+提出以节点为中心的统一量化MAS-Gate，覆盖设计时编排、运行时干预与事后归因，改善工作流构建、动态编辑与错误定位。
 
 [阅读原文](https://arxiv.org/abs/2610.17613)
 

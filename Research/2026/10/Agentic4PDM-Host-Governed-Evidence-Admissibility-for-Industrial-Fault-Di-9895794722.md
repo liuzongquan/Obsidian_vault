@@ -2,15 +2,15 @@
 title: "Agentic4PDM: Host-Governed Evidence Admissibility for Industrial Fault Diagnosis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17786"
-tags: ["Agentic4PDM", "故障诊断", "证据准入"]
+tags: ["Agentic4PDM", "工业故障诊断", "证据准入"]
 ---
 
 # Agentic4PDM: Host-Governed Evidence Admissibility for Industrial Fault Diagnosis
 
-提出Agentic4PDM框架，分离自适应调查与证据使用控制，用于工业故障诊断。
+提出Agentic4PDM框架，用宿主控制器约束证据使用，实现免训练的工业故障诊断。
 
 [阅读原文](https://arxiv.org/abs/2610.17786)
 

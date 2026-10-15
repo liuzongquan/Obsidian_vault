@@ -2,15 +2,15 @@
 title: "Improving Heart-Focused Medical Question Answering in LLMs via Variance-Aware Rubric Rewards with GRPO"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.05174"
-tags: ["GRPO", "医学问答", "规则奖励"]
+tags: ["GRPO", "医学问答", "方差感知奖励"]
 ---
 
 # Improving Heart-Focused Medical Question Answering in LLMs via Variance-Aware Rubric Rewards with GRPO
 
-用方差感知的规则奖励做GRPO微调心脏医学问答，准确率从0.362升至0.502，接近GPT-OSS-120B。
+研究方差感知rubric奖励与GRPO用于心脏医学问答，将Qwen3-14B准确率从0.362提升至0.502。
 
 [阅读原文](https://arxiv.org/abs/2606.05174)
 

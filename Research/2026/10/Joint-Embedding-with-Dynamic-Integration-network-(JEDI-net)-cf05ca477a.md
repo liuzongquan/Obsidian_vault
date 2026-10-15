@@ -3,14 +3,14 @@ title: "Joint Embedding with Dynamic Integration network (JEDI-net)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17314"
-tags: ["JEDI-net", "SHAP聚类", "动态集成"]
+tags: ["JEDI-net", "SHAP聚类", "潜在因素"]
 ---
 
 # Joint Embedding with Dynamic Integration network (JEDI-net)
 
-提出JEDI-net在优化中周期性聚类SHAP值识别潜在子群，将身份嵌入网络以自适应预测。
+提出JEDI-net架构，在优化过程中周期性聚类SHAP值以识别潜在子群并嵌入网络。
 
 [阅读原文](https://arxiv.org/abs/2610.17314)
 

@@ -3,14 +3,14 @@ title: "How Reliable Are Large Language Models for Soil Organic Carbon Assessmen
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18201"
-tags: ["土壤有机碳", "澳大利亚基准", "LLM可靠性"]
+tags: ["土壤有机碳", "LLM基准", "澳大利亚"]
 ---
 
 # How Reliable Are Large Language Models for Soil Organic Carbon Assessment? An Australian Benchmark
 
-构建澳大利亚土壤有机碳评估基准，测试7种LLM配置在浓度估算、碳储量计算与地块配对任务上的有效性与单位敏感性问题。
+评估七个LLM配置的土壤有机碳估算，附加土壤属性使浓度MAE降低13-62%。
 
 [阅读原文](https://arxiv.org/abs/2610.18201)
 

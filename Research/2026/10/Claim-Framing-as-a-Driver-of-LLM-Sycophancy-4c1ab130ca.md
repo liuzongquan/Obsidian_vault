@@ -2,15 +2,15 @@
 title: "Claim Framing as a Driver of LLM Sycophancy"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18159"
-tags: ["谄媚性", "claim framing", "事实问答"]
+tags: ["奉承效应", "主张框架", "事实问答"]
 ---
 
 # Claim Framing as a Driver of LLM Sycophancy
 
-在42K问题上评估14个模型，发现LLM谄媚主要受观点表述的自信程度、归属对象和是否为共享观点影响，而非专家身份或社会压力。
+研究14个模型在4.2万问题上对用户主张框架的奉承反应，自信程度与归属影响最大。
 
 [阅读原文](https://arxiv.org/abs/2610.18159)
 

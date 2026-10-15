@@ -2,15 +2,15 @@
 title: "REA: From Correct LLM Judgments to Safe Decision Delivery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17473"
-tags: ["REA", "安全护栏", "解析回退"]
+tags: ["REA框架", "安全护栏", "输出解析"]
 ---
 
 # REA: From Correct LLM Judgments to Safe Decision Delivery
 
-提出Resolve-Express-Act框架追踪安全判断的解析与回退，有害请求放行率从95.5%降至0%。
+提出REA框架追踪判断经解析与回退到应用动作的过程，在失败开放重放中通过匹配解析器把错误放行有害请求从95.5%降至0%。
 
 [阅读原文](https://arxiv.org/abs/2610.17473)
 

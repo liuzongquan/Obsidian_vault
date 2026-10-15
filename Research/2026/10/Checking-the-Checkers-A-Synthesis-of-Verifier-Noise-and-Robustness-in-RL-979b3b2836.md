@@ -2,15 +2,15 @@
 title: "Checking the Checkers: A Synthesis of Verifier Noise and Robustness in RLVR"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17824"
-tags: ["RLVR", "验证器噪声", "鲁棒性"]
+tags: ["RLVR", "验证器噪声", "综述"]
 ---
 
 # Checking the Checkers: A Synthesis of Verifier Noise and Robustness in RLVR
 
-综述58项研究，分析RLVR中验证器噪声与鲁棒性，提出统一报告协议。
+综述58项研究，分析RLVR中验证器错误的类型、对训练的影响及各类缓解方法。
 
 [阅读原文](https://arxiv.org/abs/2610.17824)
 

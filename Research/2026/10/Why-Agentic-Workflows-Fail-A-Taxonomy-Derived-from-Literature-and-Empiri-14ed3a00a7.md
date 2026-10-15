@@ -3,14 +3,14 @@ title: "Why Agentic Workflows Fail: A Taxonomy Derived from Literature and Empir
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17418"
-tags: ["智能体工作流", "失败分类", "可靠性"]
+tags: ["智能体工作流失败", "分类法", "归因"]
 ---
 
 # Why Agentic Workflows Fail: A Taxonomy Derived from Literature and Empirical Data
 
-提出智能体工作流失败来源感知分类法，基于文献和GitHub数据定位失败阶段和能力。
+基于文献与GitHub数据提出智能体工作流失败的来源感知分类法，指出迭代执行与驱动是主要热点。
 
 [阅读原文](https://arxiv.org/abs/2610.17418)
 

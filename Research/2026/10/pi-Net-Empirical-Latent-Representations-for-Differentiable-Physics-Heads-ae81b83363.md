@@ -2,15 +2,15 @@
 title: "pi-Net: Empirical Latent Representations for Differentiable Physics Heads in Data-Scarce Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16504"
-tags: ["pi-Net", "物理信息", "潜变量模型"]
+tags: ["pi-Net", "物理信息", "潜变量"]
 ---
 
 # pi-Net: Empirical Latent Representations for Differentiable Physics Heads in Data-Scarce Systems
 
-提出pi-Net物理信息潜变量模型，在数据稀缺的GMAW案例中仅用60样本达到R2=0.864。
+pi-Net结合量纲分析编码器与可微物理头，在仅60个GMAW样本下取得R² 0.864。
 
 [阅读原文](https://arxiv.org/abs/2610.16504)
 

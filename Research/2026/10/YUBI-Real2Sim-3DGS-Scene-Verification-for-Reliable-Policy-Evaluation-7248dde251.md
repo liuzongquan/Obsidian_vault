@@ -2,15 +2,15 @@
 title: "YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17521"
-tags: ["YUBI-Real2Sim", "3DGS", "VLA策略评估"]
+tags: ["YUBI-Real2Sim", "3DGS", "策略评估"]
 ---
 
 # YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation
 
-提出基于3DGS的Real2Sim框架，用双鱼眼腕部视角评估VLA策略并分析重建伪影影响。
+提出YUBI-Real2Sim框架，评估3DGS重建质量对VLA策略真实到仿真评估可靠性的影响。
 
 [阅读原文](https://arxiv.org/abs/2610.17521)
 

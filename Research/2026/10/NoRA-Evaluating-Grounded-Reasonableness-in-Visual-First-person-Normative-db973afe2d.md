@@ -2,15 +2,15 @@
 title: "NoRA: Evaluating Grounded Reasonableness in Visual First-person Normative Action Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.04806"
-tags: ["NoRA", "规范推理", "多模态基准"]
+tags: ["NoRA", "规范行动推理", "视觉第一人称"]
 ---
 
 # NoRA: Evaluating Grounded Reasonableness in Visual First-person Normative Action Reasoning
 
-发布NoRA基准，含1420段第一人称视频，要求模型自行生成并论证合理的下一步规范行动。
+提出NoRA视觉第一人称视频基准，要求模型生成候选行动并通过事实-理由-行动图论证合理性。
 
 [阅读原文](https://arxiv.org/abs/2606.04806)
 

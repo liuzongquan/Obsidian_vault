@@ -2,15 +2,15 @@
 title: "Compositional Concepts Erasing: Disentangling Object-Style via Domain Manifold Unlearning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14514"
 tags: ["DMU", "概念擦除", "扩散模型"]
 ---
 
 # Compositional Concepts Erasing: Disentangling Object-Style via Domain Manifold Unlearning
 
-提出域流形遗忘DMU，用EMA特征代理解耦物体-风格组合概念擦除，缓解批量与顺序遗忘。
+提出域流形遗忘DMU，用EMA更新的特征代理表示保留目标对象方向，可选择性遗忘特定对象的域成分，在批量与顺序组合遗忘场景中显著缓解灾难性遗忘。
 
 [阅读原文](https://arxiv.org/abs/2610.14514)
 

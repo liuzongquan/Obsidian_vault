@@ -2,15 +2,15 @@
 title: "Phone Segmentation and Recognition through Phonological Activation Mapping"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.09020"
-tags: ["音素分割", "语音自监督", "特征映射"]
+tags: ["SPAM", "音素分割", "自监督语音"]
 ---
 
 # Phone Segmentation and Recognition through Phonological Activation Mapping
 
-提出基于语音自监督模型的音素激活映射SPAM，配轻量无梯度预测头，少量标注即可分割与识别音素。
+提出SPAM方法，利用自监督语音模型表示映射音系特征，轻量预测头实现音素分割与识别。
 
 [阅读原文](https://arxiv.org/abs/2607.09020)
 

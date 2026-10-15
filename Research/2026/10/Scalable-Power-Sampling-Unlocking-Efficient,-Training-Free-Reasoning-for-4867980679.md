@@ -2,15 +2,15 @@
 title: "Scalable Power Sampling: Unlocking Efficient, Training-Free Reasoning for LLMs via Distribution Sharpening"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 87
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.21590"
-tags: ["Power Sampling", "免训练推理", "10倍加速"]
+tags: ["幂分布采样", "免训练推理", "分布锐化"]
 ---
 
 # Scalable Power Sampling: Unlocking Efficient, Training-Free Reasoning for LLMs via Distribution Sharpening
 
-提出免训练、免验证器的分布锐化采样方法，在数学QA代码任务匹配GRPO并将推理延迟降低超10倍。
+提出免训练免验证器的自回归分布锐化算法，性能匹敌GRPO且推理延迟比MCMC低10倍以上。
 
 [阅读原文](https://arxiv.org/abs/2601.21590)
 

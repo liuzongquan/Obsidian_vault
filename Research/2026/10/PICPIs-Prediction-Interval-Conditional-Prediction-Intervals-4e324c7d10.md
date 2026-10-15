@@ -2,15 +2,15 @@
 title: "PICPIs: Prediction-Interval-Conditional Prediction Intervals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.25388"
-tags: ["共形预测", "条件区间", "不确定性"]
+tags: ["PICPIs", "保形预测", "预测区间"]
 ---
 
 # PICPIs: Prediction-Interval-Conditional Prediction Intervals
 
-提出PICPIs自洽预测区间框架，在预测值分层上给出局部校准保证。
+提出PICPIs，以自洽条件给出预测值条件化区间，在保形预测框架下提供可解释的局部校准。
 
 [阅读原文](https://arxiv.org/abs/2609.25388)
 

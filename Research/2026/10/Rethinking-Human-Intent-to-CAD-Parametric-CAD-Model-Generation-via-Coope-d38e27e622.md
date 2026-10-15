@@ -3,14 +3,14 @@ title: "Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Coop
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15681"
-tags: ["HiCAD", "CAD生成", "强化学习"]
+tags: ["HiCAD", "参数化CAD生成", "空间强化学习"]
 ---
 
 # Rethinking Human Intent-to-CAD: Parametric CAD Model Generation via Cooperative Multi-Task Alignment and Spatial-Aware Reinforcement Learning
 
-提出HiCAD数据集与两阶段框架，将手绘草图与文本意图直接映射为参数化CAD代码。
+构建手绘草图、文本与参数化CAD代码对齐数据集HiCAD，提出协同多任务对齐与空间强化学习两阶段框架。
 
 [阅读原文](https://arxiv.org/abs/2610.15681)
 

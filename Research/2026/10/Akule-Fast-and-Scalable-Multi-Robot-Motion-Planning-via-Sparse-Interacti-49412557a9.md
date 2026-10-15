@@ -2,15 +2,15 @@
 title: "Akule: Fast and Scalable Multi-Robot Motion Planning via Sparse Interaction Diffusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14248"
-tags: ["多机器人", "运动规划", "扩散模型"]
+tags: ["Akule", "多机器人规划", "稀疏交互扩散"]
 ---
 
 # Akule: Fast and Scalable Multi-Robot Motion Planning via Sparse Interaction Diffusion
 
-提出稀疏交互扩散框架Akule，分解配对校正、上下文选择与组合模块，实现最高25倍的整体规划加速并支持256个机器人规划。
+提出Akule稀疏交互扩散框架，用成对修正模型、上下文选择器与组合器扩展冻结单机器人先验，在多机器人规划基准上取得最高25倍完整规划器加速并支持至256台机器人。
 
 [阅读原文](https://arxiv.org/abs/2610.14248)
 

@@ -2,15 +2,15 @@
 title: "GLST: Global-Local Spatio-Temporal Memory Decomposition Framework for Online Chained-Goal Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17927"
-tags: ["GLST", "链式目标导航", "时空记忆"]
+tags: ["GLST", "链式目标导航", "记忆分解"]
 ---
 
 # GLST: Global-Local Spatio-Temporal Memory Decomposition Framework for Online Chained-Goal Navigation
 
-GLST分解全局局部时空记忆，结合目标条件奖励，提升在线链式目标导航表现。
+提出GLST全局-局部时空记忆分解框架，提升在线链式目标导航并在Spot上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.17927)
 

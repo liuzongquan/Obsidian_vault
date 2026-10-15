@@ -2,15 +2,15 @@
 title: "Structure Liberates: How Constrained Sensemaking Produces More Novel Research Output"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.00557"
-tags: ["SciSense", "科研智能体", "Hindsight轨迹"]
+tags: ["SciSense", "研究创意生成", "感知构建"]
 ---
 
 # Structure Liberates: How Constrained Sensemaking Produces More Novel Research Output
 
-提出SciSense框架将科研构思建模为八阶段认知过程，构建12万条引用条件轨迹并蒸馏3B-70B模型，发现Hindsight训练提升轨迹质量并产生更新颖输出。
+提出SciSense框架与12万条研究轨迹数据集，训练3B-70B感知构建模型以提升LLM科研创意新颖性。
 
 [阅读原文](https://arxiv.org/abs/2605.00557)
 

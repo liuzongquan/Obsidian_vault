@@ -2,15 +2,15 @@
 title: "The Token Games: Evaluating Language Model Reasoning with Puzzle Duels"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.17831"
-tags: ["Token Games", "谜题对决", "Elo"]
+tags: ["Token Games", "谜题对决", "Elo评分"]
 ---
 
 # The Token Games: Evaluating Language Model Reasoning with Puzzle Duels
 
-提出模型互相出题的Token Games评测框架，以低成本复现前沿模型排名。
+提出The Token Games评测框架，让模型互相出编程谜题并进行两两对决计算Elo，10个前沿模型排名与HLE接近且成本低于200美元。
 
 [阅读原文](https://arxiv.org/abs/2602.17831)
 

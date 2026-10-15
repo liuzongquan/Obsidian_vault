@@ -2,15 +2,15 @@
 title: "SpecForge: Recursive Self-Improvement for Coding Agents via Behavioral Specifications"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15708"
-tags: ["SpecForge", "编码Agent", "行为规范"]
+tags: ["SpecForge", "编码智能体", "行为规范"]
 ---
 
 # SpecForge: Recursive Self-Improvement for Coding Agents via Behavioral Specifications
 
-提出SpecForge多前沿树搜索框架，通过行为规范递归自改进编码Agent，DevEval+上Claude-4.5达94.9%解决率。
+提出SpecForge多前沿树搜索，通过行为规范递归改进编码智能体，DevEval+解决率94.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.15708)
 

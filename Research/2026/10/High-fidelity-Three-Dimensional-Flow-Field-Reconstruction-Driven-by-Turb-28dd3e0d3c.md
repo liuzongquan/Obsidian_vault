@@ -2,15 +2,15 @@
 title: "High-fidelity Three-Dimensional Flow Field Reconstruction Driven by Turbulent Fluid Dynamics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18045"
-tags: ["神经算子", "三维流场重建", "状态空间模型"]
+tags: ["湍流重建", "神经算子", "状态空间"]
 ---
 
 # High-fidelity Three-Dimensional Flow Field Reconstruction Driven by Turbulent Fluid Dynamics
 
-提出湍流感知框架，用多尺度神经算子加状态空间模型重建三维流场，并引入Navier-Stokes残差与专家混合约束。
+提出湍流感知三维流场重建框架，耦合多尺度神经算子与状态空间模型并加NS残差约束。
 
 [阅读原文](https://arxiv.org/abs/2610.18045)
 

@@ -2,15 +2,15 @@
 title: "ChronoScribe: Semantic-Numerical Specialization for Instruction-Driven Time Series Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16345"
 tags: ["ChronoScribe", "时间序列预测", "语义数值分工"]
 ---
 
 # ChronoScribe: Semantic-Numerical Specialization for Instruction-Driven Time Series Forecasting
 
-提出ChronoScribe语义-数值分工框架，让LLM负责配置而TSFM负责数值预测，误差显著低于直接LLM。
+提出ChronoScribe让LLM负责解释配置、冻结TSFM负责数值预测，在30个数据集上误差最低。
 
 [阅读原文](https://arxiv.org/abs/2610.16345)
 

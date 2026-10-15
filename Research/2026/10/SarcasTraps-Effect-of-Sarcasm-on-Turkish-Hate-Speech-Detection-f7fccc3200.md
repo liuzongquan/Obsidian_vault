@@ -2,15 +2,15 @@
 title: "SarcasTraps: Effect of Sarcasm on Turkish Hate Speech Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16957"
-tags: ["SarcasTraps", "讽刺检测", "土耳其语仇恨言论"]
+tags: ["讽刺语", "土耳其语", "仇恨言论"]
 ---
 
 # SarcasTraps: Effect of Sarcasm on Turkish Hate Speech Detection
 
-构建土耳其语讽刺仇恨言论测试集SarcasTraps，发现微调编码器与零样本LLM均受讽刺影响。
+发布SarcasTraps测试集，发现讽刺显著降低微调编码器对土耳其语仇恨言论的召回，零样本LLM精确率下降。
 
 [阅读原文](https://arxiv.org/abs/2610.16957)
 

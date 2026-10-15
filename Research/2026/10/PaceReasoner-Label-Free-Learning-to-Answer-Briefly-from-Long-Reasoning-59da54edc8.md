@@ -2,15 +2,15 @@
 title: "PaceReasoner: Label-Free Learning to Answer Briefly from Long Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17900"
-tags: ["PaceReasoner", "简短推理", "无标签学习"]
+tags: ["PaceReasoner", "免标注", "短推理"]
 ---
 
 # PaceReasoner: Label-Free Learning to Answer Briefly from Long Reasoning
 
-提出PaceReasoner无标签测试时RL框架，用长推理提升短模式准确率7.4-13.5点。
+提出无标注测试时强化学习框架PaceReasoner，平均短模式准确率提升7.4-13.5点，每答少于25个推理token。
 
 [阅读原文](https://arxiv.org/abs/2610.17900)
 

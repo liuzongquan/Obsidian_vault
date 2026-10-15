@@ -2,15 +2,15 @@
 title: "Instruction-Tuned Language Models Cannot Sample from Distributions They Can Describe"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.25292"
-tags: ["硅采样", "KNOWS/DOES", "PPA"]
+tags: ["硅采样", "知识行为分离", "PPA"]
 ---
 
 # Instruction-Tuned Language Models Cannot Sample from Distributions They Can Describe
 
-发现指令微调模型无法从分布中采样而坍缩为单一输出，提出PPA将模拟调查误差降低21%。
+发现指令微调模型无法从可描述分布中采样，提出Prompt-Perturbed Argyle将调查误差降低21%。
 
 [阅读原文](https://arxiv.org/abs/2607.25292)
 

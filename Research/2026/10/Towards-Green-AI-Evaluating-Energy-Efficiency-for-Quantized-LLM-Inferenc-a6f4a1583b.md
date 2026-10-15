@@ -2,15 +2,15 @@
 title: "Towards Green AI: Evaluating Energy Efficiency for Quantized LLM Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17531"
-tags: ["量化推理", "能耗评估", "Green AI"]
+tags: ["量化推理", "能耗效率", "绿色AI"]
 ---
 
 # Towards Green AI: Evaluating Energy Efficiency for Quantized LLM Inference
 
-统一评估多类权重量化LLM推理的能耗，发现短输出和融合int8内核可显著节能。
+首次统一评估10种权重量化策略在四种GPU上的能耗，融合核int8实现最高4倍节能。
 
 [阅读原文](https://arxiv.org/abs/2610.17531)
 

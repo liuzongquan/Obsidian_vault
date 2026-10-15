@@ -3,14 +3,14 @@ title: "The Silent Failures in Agentic Data Science"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14115"
-tags: ["Agentic数据科学", "失败模式", "数据泄漏"]
+tags: ["Agentic DS", "数据泄漏", "失败模式"]
 ---
 
 # The Silent Failures in Agentic Data Science
 
-论文在220个数据科学任务上分析智能体失败模式，发现多数方案至少含一种方法学失败，且数据泄漏与预测性能正相关。
+论文分析220个数据科学任务，发现多数agentic数据科学方案至少存在一种方法论失败模式，数据泄漏与预测性能正相关。
 
 [阅读原文](https://arxiv.org/abs/2610.14115)
 

@@ -2,15 +2,15 @@
 title: "Correct Choices, Failed Sequences: Choice2Seq Benchmarks Correctness Retention Across Output Interfaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16191"
-tags: ["Choice2Seq", "序列构建", "正确性保持"]
+tags: ["Choice2Seq", "选择与构造", "正确性保持"]
 ---
 
 # Correct Choices, Failed Sequences: Choice2Seq Benchmarks Correctness Retention Across Output Interfaces
 
-提出Choice2Seq诊断基准，衡量模型在序列构建中保持已正确选择答案的能力。
+提出Choice2Seq诊断基准，发现模型能正确选择答案却难以通过序列构造保持正确性。
 
 [阅读原文](https://arxiv.org/abs/2610.16191)
 

@@ -2,15 +2,15 @@
 title: "D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17124"
-tags: ["D2", "全双工语音", "语音语言模型"]
+tags: ["D2", "全双工语音", "Qwen3-Omni"]
 ---
 
 # D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones
 
-提出D2框架将半双工语音模型转为全双工，Qwen3-Omni-D2实现99.2%轮流成功和70.1 VoiceBench分。
+提出D2框架将半双工语音模型转为全双工，Qwen3-Omni-D2达成99.2%轮次切换与70.1 VoiceBench分数。
 
 [阅读原文](https://arxiv.org/abs/2610.17124)
 

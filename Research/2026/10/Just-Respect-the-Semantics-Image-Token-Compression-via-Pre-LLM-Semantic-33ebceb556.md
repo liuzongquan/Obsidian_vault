@@ -3,14 +3,14 @@ title: "Just Respect the Semantics: Image-Token Compression via Pre-LLM Semantic
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18690"
-tags: ["Varest", "图像token压缩", "语义分辨率"]
+tags: ["Varest", "图像token压缩", "变分辨率"]
 ---
 
 # Just Respect the Semantics: Image-Token Compression via Pre-LLM Semantic Variable-Resolution Tokenization and In-LLM Relevance Pruning
 
-提出Varest，按语义可变分辨率合并图像token并用学习到的REL寄存器剪枝，仅保留约5.56%的原始图像token即保留86.10%-92.33%性能。
+提出图像token压缩方法Varest，按语义区域变分辨率合并并用[REL]寄存器剪枝，仅用5.56% token保留86%-92%性能。
 
 [阅读原文](https://arxiv.org/abs/2610.18690)
 

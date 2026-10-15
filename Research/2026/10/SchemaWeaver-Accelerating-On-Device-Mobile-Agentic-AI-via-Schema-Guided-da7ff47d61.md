@@ -2,15 +2,15 @@
 title: "SchemaWeaver: Accelerating On-Device Mobile Agentic AI via Schema-Guided Parallel LLM Decoding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17436"
-tags: ["SchemaWeaver", "移动端", "并行解码"]
+tags: ["SchemaWeaver", "端侧智能体", "并行解码"]
 ---
 
 # SchemaWeaver: Accelerating On-Device Mobile Agentic AI via Schema-Guided Parallel LLM Decoding
 
-提出SchemaWeaver在移动端对LLM工具调用模式引导并行解码，延迟最高降低3.9倍。
+提出SchemaWeaver在端侧LLM工具调用的解码阶段做模式引导并行解码，无需训练即可将工具调用延迟最高降低3.9倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17436)
 

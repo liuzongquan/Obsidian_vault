@@ -2,15 +2,15 @@
 title: "Router Sensitivity Under Lightweight Fine-Tuning Identifies Prunable Experts in Mixture-of-Experts Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07890"
-tags: ["MoE剪枝", "路由敏感度", "Mixtral"]
+tags: ["路由器敏感度", "MoE剪枝", "Mixtral"]
 ---
 
 # Router Sensitivity Under Lightweight Fine-Tuning Identifies Prunable Experts in Mixture-of-Experts Models
 
-仅用路由LoRA微调即可识别可剪枝专家，Mixtral上剪掉半数专家内存降49%、延迟降37%。
+发现轻量适配下路由器敏感度可识别MoE可剪枝专家，Mixtral半专家剪枝后保留27.5% MMLU-Pro并降内存49%。
 
 [阅读原文](https://arxiv.org/abs/2608.07890)
 

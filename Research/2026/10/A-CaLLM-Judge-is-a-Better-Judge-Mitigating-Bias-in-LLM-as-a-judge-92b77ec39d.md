@@ -2,15 +2,15 @@
 title: "A CaLLM Judge is a Better Judge: Mitigating Bias in LLM-as-a-judge"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18108"
-tags: ["CaLLM", "LLM裁判", "多校准"]
+tags: ["CaLLM", "LLM法官", "多校准"]
 ---
 
 # A CaLLM Judge is a Better Judge: Mitigating Bias in LLM-as-a-judge
 
-提出CaLLM事后多校准框架，可同时约束LLM裁判的多类偏见，并在配对偏好基准上降低校准误差同时提升预测性能。
+提出CaLLM后处理框架对LLM法官做多校准，同时约束多种偏差并提升预测性能。
 
 [阅读原文](https://arxiv.org/abs/2610.18108)
 

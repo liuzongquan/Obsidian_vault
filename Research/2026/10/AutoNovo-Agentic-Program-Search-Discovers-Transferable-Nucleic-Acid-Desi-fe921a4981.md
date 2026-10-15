@@ -3,14 +3,14 @@ title: "AutoNovo: Agentic Program Search Discovers Transferable Nucleic Acid Des
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16232"
-tags: ["AutoNovo", "核酸设计", "程序搜索"]
+tags: ["AutoNovo", "核酸设计", "智能体搜索"]
 ---
 
 # AutoNovo: Agentic Program Search Discovers Transferable Nucleic Acid Design Algorithms
 
-AutoNovo用智能体程序搜索发现核酸设计器，在3个DNA任务与6个迁移任务上最优。
+AutoNovo用智能体程序搜索发现核酸设计算法，在3/3 DNA设计任务和6/6迁移任务上表现最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.16232)
 

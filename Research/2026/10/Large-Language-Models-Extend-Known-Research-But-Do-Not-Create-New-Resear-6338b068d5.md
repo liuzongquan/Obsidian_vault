@@ -2,15 +2,15 @@
 title: "Large Language Models Extend Known Research But Do Not Create New Research Directions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17439"
-tags: ["科学假设", "LLM创新", "正交新颖度"]
+tags: ["科学假设", "正交新颖度", "ONS"]
 ---
 
 # Large Language Models Extend Known Research But Do Not Create New Research Directions
 
-分析2690万篇论文与8模型假设，发现LLM生成更远但方向新颖性低15-23%。
+在2690万篇论文与八模型生成的52万余假设上提出正交新颖度指标，发现LLM想法距离更远但方向新颖度低15-23%。
 
 [阅读原文](https://arxiv.org/abs/2610.17439)
 

@@ -2,15 +2,15 @@
 title: "MERIT: Multimodal Evidence Reasoning over Image Tables"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17937"
-tags: ["MERIT", "图像表格", "多模态推理"]
+tags: ["MERIT", "图像表格推理", "多模态证据"]
 ---
 
 # MERIT: Multimodal Evidence Reasoning over Image Tables
 
-MERIT三阶段框架在表格图像上学习证据推理，适配编码器并联合SFT与RL优化。
+提出MERIT三阶段框架，通过表格编码适配与强化学习提升图像表格问答与事实验证。
 
 [阅读原文](https://arxiv.org/abs/2610.17937)
 

@@ -2,15 +2,15 @@
 title: "Misaligned Clinical Risk Classification and Cost Asymmetry in Open-Weight Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.23999"
-tags: ["临床风险", "成本权衡", "开源模型"]
+tags: ["临床风险", "成本不对称", "开源LLM"]
 ---
 
 # Misaligned Clinical Risk Classification and Cost Asymmetry in Open-Weight Large Language Models
 
-研究四个开源模型如何权衡临床风险与成本，发现其编码信息但难做成本正确决策。
+研究四个开源LLM如何整合临床风险与成本权衡，发现其编码信息但不能可靠做出cost-correct决策。
 
 [阅读原文](https://arxiv.org/abs/2609.23999)
 

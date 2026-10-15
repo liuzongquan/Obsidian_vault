@@ -2,15 +2,15 @@
 title: "Benchmarking Quantum Kernel SVMs for Credit Card Fraud Detection: Performance Realities Under NISQ Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17027"
-tags: ["量子核SVM", "信用卡欺诈", "NISQ"]
+tags: ["量子核SVM", "信用欺诈", "NISQ"]
 ---
 
 # Benchmarking Quantum Kernel SVMs for Credit Card Fraud Detection: Performance Realities Under NISQ Constraints
 
-在NISQ约束下基准测试量子核SVM信用卡欺诈检测，物理硬件因门误差PR-AUC降至0.62。
+在配对条件下基准测试三种量子编码的QSVM，最佳量子PR-AUC为0.730，物理硬件因门误差进一步降至0.62。
 
 [阅读原文](https://arxiv.org/abs/2610.17027)
 

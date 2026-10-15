@@ -2,15 +2,15 @@
 title: "MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28103"
-tags: ["MIND", "记忆注入", "信息瓶颈"]
+tags: ["MIND", "记忆注入防御", "信息瓶颈"]
 ---
 
 # MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck
 
-提出MIND轻量防御框架，用意图感知信息瓶颈检测被投毒记忆，ReAct-StrategyQA上ASR降低约58%。
+提出MIND轻量防御框架，用意图感知信息瓶颈检测记忆注入，ReAct-StrategyQA上ASR降低58.1%。
 
 [阅读原文](https://arxiv.org/abs/2607.28103)
 

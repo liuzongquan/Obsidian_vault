@@ -3,14 +3,14 @@ title: "Clean: Second-order LLM Training at Linear Memory Cost via Nystr{\\\"o}m
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 85
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04204"
-tags: ["二阶优化", "Nyström", "显存优化"]
+tags: ["Clean", "Nyström草图", "二阶优化器"]
 ---
 
 # Clean: Second-order LLM Training at Linear Memory Cost via Nystr{\"o}m Sketching
 
-提出Clean优化器，用Nyström草图把二阶优化显存降到线性，单张80GB GPU可预训练13B模型。
+提出Clean二阶优化器，用随机Nyström方法将SOAP预条件子内存由二次降至线性，比AdamW快26%达同等性能，并可在单张80GB GPU预训练13B模型。
 
 [阅读原文](https://arxiv.org/abs/2610.04204)
 

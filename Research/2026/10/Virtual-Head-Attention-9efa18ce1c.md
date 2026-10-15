@@ -2,15 +2,15 @@
 title: "Virtual Head Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17959"
-tags: ["虚拟头注意力", "KV缓存", "长上下文"]
+tags: ["Virtual Head Attention", "KV缓存", "GQA"]
 ---
 
 # Virtual Head Attention
 
-提出Virtual Head Attention，用Q Premix和Linear Postmix同时降低KV缓存并提升长上下文质量。
+提出VHA注意力机制，四个规模上均超GQA且KV缓存较GQA-8减少4倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17959)
 

@@ -2,15 +2,15 @@
 title: "SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27786"
-tags: ["SPARK", "RAG", "参数知识"]
+tags: ["SPARK", "RAG忠实性", "参数知识控制"]
 ---
 
 # SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation
 
-提出SPARK，用轻量参与策略动态调控FFN参数知识贡献，仅增0.01%可训练参数即提升RAG忠实度。
+提出SPARK将参数知识控制建模为潜在参与策略学习，仅增0.01%参数提升RAG忠实性。
 
 [阅读原文](https://arxiv.org/abs/2606.27786)
 

@@ -2,15 +2,15 @@
 title: "Mitigating Black-Box Score-Based Query Attacks via Gradient Confusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17382"
-tags: ["GCD", "黑盒攻击防御", "梯度混淆"]
+tags: ["GCD", "黑盒对抗攻击", "梯度混淆"]
 ---
 
 # Mitigating Black-Box Score-Based Query Attacks via Gradient Confusion
 
-提出GCD梯度混淆防御，确定性扭曲返回概率向量，在不降干净精度下实现最先进鲁棒性。
+提出梯度混淆防御GCD，确定性地塑造返回给攻击者的概率向量，在CIFAR-10与ImageNet上零精度损失。
 
 [阅读原文](https://arxiv.org/abs/2610.17382)
 

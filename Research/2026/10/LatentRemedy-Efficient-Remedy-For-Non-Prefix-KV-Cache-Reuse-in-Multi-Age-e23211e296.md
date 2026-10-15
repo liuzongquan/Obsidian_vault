@@ -2,15 +2,15 @@
 title: "LatentRemedy: Efficient Remedy For Non-Prefix KV Cache Reuse in Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18014"
 tags: ["LatentRemedy", "KV缓存复用", "多智能体"]
 ---
 
 # LatentRemedy: Efficient Remedy For Non-Prefix KV Cache Reuse in Multi-Agent Systems
 
-LatentRemedy用任务条件潜token修复非前缀KV缓存复用，在冲突任务上保持TTFT接近直接复用。
+提出LatentRemedy用任务条件隐token修复非前缀KV复用，冲突任务下优于现有基线。
 
 [阅读原文](https://arxiv.org/abs/2610.18014)
 

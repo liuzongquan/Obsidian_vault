@@ -3,14 +3,14 @@ title: "When Does Compensating Inherited Quantization Error Help? Mean-Square Gu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16020"
-tags: ["逐层量化", "补偿误差", "均方保证"]
+tags: ["后训练量化", "误差补偿", "均方保证"]
 ---
 
 # When Does Compensating Inherited Quantization Error Help? Mean-Square Guarantees for Layer-Wise Quantization and Their Limits
 
-分析逐层后训练量化补偿误差的均方保证与失效边界，指出已有通用保证不成立。
+分析逐层量化误差补偿的均方保证条件，指出已发表的通用保证不成立，并在两个8B模型4比特上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.16020)
 

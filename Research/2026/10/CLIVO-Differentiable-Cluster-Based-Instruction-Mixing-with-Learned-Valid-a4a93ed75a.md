@@ -2,15 +2,15 @@
 title: "CLIVO: Differentiable Cluster-Based Instruction Mixing with Learned Validation Objectives"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16876"
 tags: ["CLIVO", "指令混合", "可微搜索"]
 ---
 
 # CLIVO: Differentiable Cluster-Based Instruction Mixing with Learned Validation Objectives
 
-提出CLIVO可微聚类指令混合框架，用8M池中10万指令达到全量97.2%的性能。
+提出CLIVO目标感知指令选择框架，从800万池中选10万条指令即达全量97.2%的四目标平均分。
 
 [阅读原文](https://arxiv.org/abs/2610.16876)
 

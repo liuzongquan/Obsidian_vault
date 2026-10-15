@@ -2,15 +2,15 @@
 title: "VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.20055"
-tags: ["VERGE", "SMT求解", "LLM推理验证"]
+tags: ["VERGE", "SMT求解器", "神经符号"]
 ---
 
 # VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning
 
-提出VERGE神经符号框架，结合LLM与SMT求解器迭代验证修正推理，在GPT-OSS-120B上平均提升18.7%。
+提出神经符号框架VERGE，用SMT求解器迭代校验与修正LLM推理，GPT-OSS-120B平均提升18.7%。
 
 [阅读原文](https://arxiv.org/abs/2601.20055)
 

@@ -2,15 +2,15 @@
 title: "Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18356"
-tags: ["Urbex", "城市场景3D定位", "空间搜索"]
+tags: ["Urbex", "城市级3D", "空间定位"]
 ---
 
 # Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes
 
-提出Urbex，将城市级3D定位建模为VLM主动空间搜索并用强化学习优化工具使用策略，在CityRefer上取得最佳Hit@1与IoU且速度更快。
+提出Urbex将城市级3D定位建模为主动空间搜索，CityRefer上Hit@1与IoU最佳且更快。
 
 [阅读原文](https://arxiv.org/abs/2610.18356)
 

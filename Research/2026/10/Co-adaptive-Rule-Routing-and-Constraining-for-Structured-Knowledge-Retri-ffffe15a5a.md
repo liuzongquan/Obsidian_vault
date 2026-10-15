@@ -2,15 +2,15 @@
 title: "Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14465"
-tags: ["CoRE", "规则路由", "结构化检索"]
+tags: ["CoRE", "规则路由", "结构化知识检索"]
 ---
 
 # Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval
 
-提出CoRE，联合学习查询规则路由与规则约束检索，无需预定义查询-规则对，在STaRK-QA上有效。
+提出CoRE协同自适应规则路由与约束检索，无需预定义查询-规则对，在STaRK-QA的科学发现、生物医学推理与电商知识管理任务上有效，消融显示协同适应路由与检索的收益。
 
 [阅读原文](https://arxiv.org/abs/2610.14465)
 

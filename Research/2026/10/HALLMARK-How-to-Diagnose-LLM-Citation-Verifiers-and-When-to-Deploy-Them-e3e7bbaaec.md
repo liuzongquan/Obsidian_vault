@@ -2,15 +2,15 @@
 title: "HALLMARK: How to Diagnose LLM Citation Verifiers and When to Deploy Them"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.18360"
-tags: ["HALLMARK", "引用验证", "幻觉检测"]
+tags: ["HALLMARK", "引文幻觉", "验证器"]
 ---
 
 # HALLMARK: How to Diagnose LLM Citation Verifiers and When to Deploy Them
 
-发布HALLMARK引用幻觉基准，含14类幻觉的2526条BibTeX，评估规则与LLM引用验证器的误报与召回。
+提出HALLMARK幻觉基准(2526条BibTeX、14种类型)，评测LLM引文验证器的漏检与误报及部署边界。
 
 [阅读原文](https://arxiv.org/abs/2607.18360)
 

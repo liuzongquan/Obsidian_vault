@@ -2,15 +2,15 @@
 title: "Transparency as Answerability: Role-Dependent Information Flow Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16887"
-tags: ["透明度", "信息流网络", "可答性"]
+tags: ["透明度", "可回答性", "信息流"]
 ---
 
 # Transparency as Answerability: Role-Dependent Information Flow Modeling
 
-提出以信息流网络建模透明度，将可答性定义为系统对利益相关者问题的可解答条件。
+把AI系统透明度形式化为利益相关者合法问题可被回答的关系，用信息流网络建模并在某公共部门招聘工具上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.16887)
 

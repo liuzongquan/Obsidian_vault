@@ -2,15 +2,15 @@
 title: "Call-Chain-Aware LLM-Based Test Generation for Java Projects"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.22046"
-tags: ["CAT", "调用链感知", "Java测试生成"]
+tags: ["CAT", "单元测试生成", "调用链"]
 ---
 
 # Call-Chain-Aware LLM-Based Test Generation for Java Projects
 
-提出调用链感知的LLM测试生成方法CAT，建模调用者-被调用者、构造器和依赖关系并支持迭代修复，在Defects4J上覆盖率与变异分数显著提升。
+提出调用链感知的LLM测试生成方法CAT，在Defects4J上较PANTA提升覆盖率与变异分数。
 
 [阅读原文](https://arxiv.org/abs/2604.22046)
 

@@ -2,15 +2,15 @@
 title: "Efficient Multi-Agent Reasoning via Confidence-Guided Adaptive Debate"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16343"
-tags: ["LASE", "多智能体辩论", "自适应交互"]
+tags: ["LASE", "多智能体辩论", "自适应辩论"]
 ---
 
 # Efficient Multi-Agent Reasoning via Confidence-Guided Adaptive Debate
 
-提出LASE领导者-支持者多智能体辩论框架，以接近单智能体成本达到多智能体性能。
+提出LASE领导者自适应结构化交互框架，仅在非中性区间启用辩论，以近单智能体成本达多智能体性能。
 
 [阅读原文](https://arxiv.org/abs/2610.16343)
 

@@ -2,15 +2,15 @@
 title: "SkillEval: Decomposing Agent Skill Quality into Interpretable Signals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.06891"
-tags: ["SkillEval", "技能评估", "SKILL.md"]
+tags: ["SkillEval", "技能质量评估", "SKILL.md"]
 ---
 
 # SkillEval: Decomposing Agent Skill Quality into Interpretable Signals
 
-提出文档级技能评估框架SkillEval，为每项属性输出可解释分数并指导技能的定向修订。
+提出SkillEval文档级技能评估框架，为SKILL.md各属性输出可解释分数并降低无关特征影响。
 
 [阅读原文](https://arxiv.org/abs/2608.06891)
 

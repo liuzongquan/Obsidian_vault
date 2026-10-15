@@ -2,15 +2,15 @@
 title: "Safety for Whom? Benchmarking Understanding Beyond Refusal in Egocentric Multimodal Assistants"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17728"
-tags: ["STOU", "多模态安全", "第一人称"]
+tags: ["STOU", "第一人称多模态", "安全基准"]
 ---
 
 # Safety for Whom? Benchmarking Understanding Beyond Refusal in Egocentric Multimodal Assistants
 
-发布STOU基准评估第一人称多模态助手安全，发现拒绝率无法证明助手安全。
+发布STOU基准，用2902条第一视角查询区分危害对象，发现模型常识别风险仍照做。
 
 [阅读原文](https://arxiv.org/abs/2610.17728)
 

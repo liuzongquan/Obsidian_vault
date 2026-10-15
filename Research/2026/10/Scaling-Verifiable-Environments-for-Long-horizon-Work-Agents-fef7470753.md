@@ -2,15 +2,15 @@
 title: "Scaling Verifiable Environments for Long-horizon Work Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04906"
-tags: ["工作智能体", "可验证环境", "WorkForge"]
+tags: ["WorkForge", "工作智能体", "可验证环境"]
 ---
 
 # Scaling Verifiable Environments for Long-horizon Work Agents
 
-提出WorkForge合成可验证工作智能体环境，构建1.67万环境并将GDPVal从45.5提升到73.6。
+提出WorkForge，从真实资源合成可验证工作智能体环境，构建覆盖40个专业领域的16.7K环境，使Qwen3.5-35B的GDPVal由45.5提升至73.6。
 
 [阅读原文](https://arxiv.org/abs/2610.04906)
 

@@ -2,15 +2,15 @@
 title: "Beyond Single-Pathogen Forecasts: Predicting Shared Respiratory Hospital Burden from Influenza, COVID-19, and RSV"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16074"
-tags: ["呼吸道预测", "住院负担", "多病原"]
+tags: ["呼吸道预测", "住院负担", "流感COVID-RSV"]
 ---
 
 # Beyond Single-Pathogen Forecasts: Predicting Shared Respiratory Hospital Burden from Influenza, COVID-19, and RSV
 
-比较独立病原预测求和与直接预测合并住院负担，直接合并模型在所有预测周有更高一致性和更低MAE。
+比较分病原体求和与直接预测合并呼吸道住院负担，发现合并模型在四周内更准确。
 
 [阅读原文](https://arxiv.org/abs/2610.16074)
 

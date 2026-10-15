@@ -2,15 +2,15 @@
 title: "Verifier-Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17609"
-tags: ["UCoE", "验证器", "自改进"]
+tags: ["UCoE", "验证器进化", "免训练自改进"]
 ---
 
 # Verifier-Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks
 
-提出Unified Co-Evolution方法，无训练协同进化验证器程序与智能体harness状态。
+提出统一共同进化UCoE，在参数冻结下同时进化可执行验证器程序与Harness状态，在六个开放任务基准上平均偏好率59.00%。
 
 [阅读原文](https://arxiv.org/abs/2610.17609)
 

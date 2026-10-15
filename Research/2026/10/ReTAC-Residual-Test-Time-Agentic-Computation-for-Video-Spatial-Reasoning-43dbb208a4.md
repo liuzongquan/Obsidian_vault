@@ -2,15 +2,15 @@
 title: "ReTAC: Residual Test-Time Agentic Computation for Video Spatial Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16315"
 tags: ["ReTAC", "视频空间推理", "残差计算"]
 ---
 
 # ReTAC: Residual Test-Time Agentic Computation for Video Spatial Reasoning
 
-提出ReTAC无训练多智能体框架，将额外计算残差化分配以提升视频空间推理性能。
+提出ReTAC残差测试时智能体计算框架，仅对未解决需求分配计算，在视频空间推理基准上最优。
 
 [阅读原文](https://arxiv.org/abs/2610.16315)
 

@@ -2,15 +2,15 @@
 title: "Beyond Reward Engineering: A Data Recipe for Long-Context Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18831"
 tags: ["长上下文RL", "数据配方", "GRPO"]
 ---
 
 # Beyond Reward Engineering: A Data Recipe for Long-Context Reinforcement Learning
 
-提出以数据为中心的长上下文RL配方，三类任务约14K样本，在七个基准平均提升3.2-7.2分并迁移到智能体任务。
+提出面向长上下文推理的数据配方，用约14K样本和GRPO在三个模型上平均提升3.2-7.2分。
 
 [阅读原文](https://arxiv.org/abs/2606.18831)
 

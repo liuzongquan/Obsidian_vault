@@ -2,15 +2,15 @@
 title: "Relational Semantic Grounding for Test-Time Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14721"
-tags: ["SEGA", "测试时发现", "语义接地"]
+tags: ["SEGA", "测试时发现", "语义锚定"]
 ---
 
 # Relational Semantic Grounding for Test-Time Discovery
 
-论文提出SEGA框架，用LLM生成属性描述并做关系语义接地，将测试时发现的匿名簇转化为可解释语义概念。
+提出SEGA框架，用LLM属性描述与关系语义锚定实现可解释的测试时类发现。
 
 [阅读原文](https://arxiv.org/abs/2610.14721)
 

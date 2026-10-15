@@ -2,15 +2,15 @@
 title: "Boosting the Learning for Ranking Patterns"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16511"
-tags: ["模式挖掘", "AHP", "主动学习"]
+tags: ["模式排序", "AHP", "主动学习"]
 ---
 
 # Boosting the Learning for Ranking Patterns
 
-将模式排序学习建模为多准则决策问题，用AHP与主动学习减少用户查询并保持排序质量。
+提出将模式排序函数学习建模为多准则决策，使用AHP与主动学习减少用户查询并保持排序质量。
 
 [阅读原文](https://arxiv.org/abs/2610.16511)
 

@@ -2,15 +2,15 @@
 title: "Do you \"see\" what I \"see\"? A Multi-panel Visual Question Answer Dataset for Large Language Model Chart Analysis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14173"
-tags: ["图表问答", "VQA数据集", "多面板图"]
+tags: ["多面板VQA", "图表理解", "LMM评测"]
 ---
 
 # Do you "see" what I "see"? A Multi-panel Visual Question Answer Dataset for Large Language Model Chart Analysis
 
-构建多面板科学图表VQA数据集与四层描述任务，发现LMM准确率随面板数、图形元素与问题难度上升而下降，并给出成本-性能分析。
+构建多面板科学图表视觉问答数据集与四层任务模型，发现随面板数、元素数与问题难度增加LMM准确率下降，并给出成本相对性能的分析与开源代码数据。
 
 [阅读原文](https://arxiv.org/abs/2610.14173)
 

@@ -2,15 +2,15 @@
 title: "Beyond Single-Model Optimization: Preserving Plasticity in Continual Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.15414"
-tags: ["持续强化学习", "策略可塑性", "TeLAPA"]
+tags: ["TeLAPA", "持续强化学习", "策略档案"]
 ---
 
 # Beyond Single-Model Optimization: Preserving Plasticity in Continual Reinforcement Learning
 
-提出TeLAPA框架，将行为多样策略邻域组织为按任务档案并维护共享潜在空间，在MiniGrid持续RL中更快恢复能力并保留更高性能。
+提出TeLAPA框架，用按任务组织的策略邻域档案替代单模型保持，提升持续RL的可塑性与复用。
 
 [阅读原文](https://arxiv.org/abs/2604.15414)
 

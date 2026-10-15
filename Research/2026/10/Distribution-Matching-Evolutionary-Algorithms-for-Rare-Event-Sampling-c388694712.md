@@ -2,15 +2,15 @@
 title: "Distribution Matching Evolutionary Algorithms for Rare Event Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.03833"
-tags: ["分布匹配", "进化算法", "稀有事件"]
+tags: ["分布匹配进化算法", "稀有事件采样", "MCMC"]
 ---
 
 # Distribution Matching Evolutionary Algorithms for Rare Event Sampling
 
-把多种进化算法解释为近似MCMC，提出分布匹配进化算法提升稀有事件采样效率。
+将多种进化算法解释为近似MCMC，提出无需更新权重的分布匹配进化算法DME，在需要大量采样才能求解的问题上样本效率更高。
 
 [阅读原文](https://arxiv.org/abs/2610.03833)
 

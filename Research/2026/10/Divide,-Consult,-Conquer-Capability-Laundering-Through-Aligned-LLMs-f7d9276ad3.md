@@ -2,15 +2,15 @@
 title: "Divide, Consult, Conquer: Capability Laundering Through Aligned LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.15383"
-tags: ["能力洗白", "对齐绕过", "安全攻击"]
+tags: ["能力洗白", "对齐LLM", "安全防御"]
 ---
 
 # Divide, Consult, Conquer: Capability Laundering Through Aligned LLMs
 
-提出能力洗白攻击：弱模型把有害任务拆成子问题分别咨询强对齐模型再本地合成。
+揭示能力洗白攻击：弱模型拆分有害任务逐一咨询强对齐模型再本地合成，绕过现行安全防御。
 
 [阅读原文](https://arxiv.org/abs/2609.15383)
 

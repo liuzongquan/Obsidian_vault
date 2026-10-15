@@ -2,15 +2,15 @@
 title: "RES-MR: Risk-Aware Reasoning for Explainable and Safe Medication Recommendation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14474"
-tags: ["RES-MR", "用药推荐", "可解释性"]
+tags: ["RES-MR", "用药推荐", "风险感知"]
 ---
 
 # RES-MR: Risk-Aware Reasoning for Explainable and Safe Medication Recommendation
 
-提出RES-MR风险感知推理框架，用LLM两阶段训练实现可解释安全用药推荐，在准确率、安全和可解释性上超越基线。
+提出风险感知用药推荐框架RES-MR，两阶段训练先蒸馏可解释临床推理再以解耦药物因子做风险边界校准与奖励塑形，基准上在准确率、安全性与可解释性上优于SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.14474)
 

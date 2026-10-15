@@ -2,15 +2,15 @@
 title: "CMP: Robust Whole-Body Tracking for Loco-Manipulation via Competence Manifold Projection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.07457"
 tags: ["CMP", "全身跟踪", "OOD鲁棒性"]
 ---
 
 # CMP: Robust Whole-Body Tracking for Loco-Manipulation via Competence Manifold Projection
 
-提出Competence Manifold Projection，通过帧级安全方案和同构潜在空间防御OOD输入，在腿足移动操作中典型OOD场景存活率提升最多10倍且跟踪退化低于10%。
+提出能力流形投影CMP，在典型OOD场景下将存活率提升最多10倍且跟踪性能下降不足10%。
 
 [阅读原文](https://arxiv.org/abs/2604.07457)
 

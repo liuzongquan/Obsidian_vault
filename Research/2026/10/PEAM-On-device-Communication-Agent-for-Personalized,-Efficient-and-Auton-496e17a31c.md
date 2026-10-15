@@ -2,15 +2,15 @@
 title: "PEAM: On-device Communication Agent for Personalized, Efficient and Autonomous Mobile Network Configuration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14855"
-tags: ["PEAM", "端侧LLM", "网络配置"]
+tags: ["PEAM", "端侧智能体", "网络配置"]
 ---
 
 # PEAM: On-device Communication Agent for Personalized, Efficient and Autonomous Mobile Network Configuration
 
-论文提出端侧LLM通信智能体PEAM，在设备空闲时批量生成个性化网络配置规则，基于微调4B模型达成99.13%正确配置决策。
+提出PEAM端侧LLM通信智能体，基于4B模型实现99.13%网络配置决策正确率。
 
 [阅读原文](https://arxiv.org/abs/2610.14855)
 

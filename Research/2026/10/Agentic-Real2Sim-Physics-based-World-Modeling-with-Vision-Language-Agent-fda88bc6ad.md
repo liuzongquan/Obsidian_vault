@@ -3,14 +3,14 @@ title: "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agen
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19190"
-tags: ["Real2Sim", "视觉语言智能体", "物理仿真"]
+tags: ["Agentic Real2Sim", "世界建模", "视觉语言智能体"]
 ---
 
 # Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents
 
-提出Agentic Real2Sim，用视觉语言智能体把真实交互录像转为可仿真数字孪生，并支持策略微调与评估。
+提出Agentic Real2Sim，用视觉语言智能体将真实交互录像转为可仿真场景并支持策略微调与评估。
 
 [阅读原文](https://arxiv.org/abs/2607.19190)
 

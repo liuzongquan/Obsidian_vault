@@ -2,15 +2,15 @@
 title: "OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16219"
-tags: ["OneShot", "异常检测", "检测器加权"]
+tags: ["OneShot", "时间序列异常", "检测器加权"]
 ---
 
 # OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection
 
-提出ONESHOT用单个已确认异常对检测器池加权，在225个序列上超越最佳单一检测器。
+提出OneShot用单个已确认异常为检测器池加权，在152个单变量和73个多变量序列上超过基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16219)
 

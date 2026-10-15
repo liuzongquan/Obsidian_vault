@@ -2,15 +2,15 @@
 title: "Mixing Regularization for Average-Reward $Q$-Learning and $Q$-Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14988"
-tags: ["平均奖励RL", "Q学习", "混合正则"]
+tags: ["平均奖励Q学习", "混合正则化", "有限时间分析"]
 ---
 
 # Mixing Regularization for Average-Reward $Q$-Learning and $Q$-Planning
 
-研究平均奖励Q学习与Q规划，通过对混合策略正则化控制收缩与探索，给出有限时间分析和新速率。
+在平均奖励设定下通过对混合策略正则化控制收缩与探索，给出Q学习与Q-planning的有限时间分析。
 
 [阅读原文](https://arxiv.org/abs/2610.14988)
 

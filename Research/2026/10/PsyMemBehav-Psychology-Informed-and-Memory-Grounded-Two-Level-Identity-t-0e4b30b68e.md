@@ -2,15 +2,15 @@
 title: "PsyMemBehav: Psychology-Informed and Memory-Grounded Two-Level Identity-to-Action Reasoning for Social-Media Behavior Simulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14570"
-tags: ["PsyMemBehav", "社交媒体模拟", "用户建模"]
+tags: ["PsyMemBehav", "社交媒体模拟", "身份到行为"]
 ---
 
 # PsyMemBehav: Psychology-Informed and Memory-Grounded Two-Level Identity-to-Action Reasoning for Social-Media Behavior Simulation
 
-论文提出PsyMemBehav，基于5862名真实用户557万行为构建基准，用心理学画像与检索记忆做两级身份到行为推理。
+论文提出心理学启发与记忆接地的两级身份到行为推理框架，基于557万条真实用户行为建模，27B模型在12项指标中11项居首。
 
 [阅读原文](https://arxiv.org/abs/2610.14570)
 

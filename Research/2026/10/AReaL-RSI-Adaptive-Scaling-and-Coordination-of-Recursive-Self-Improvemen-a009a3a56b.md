@@ -2,15 +2,15 @@
 title: "AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18083"
-tags: ["AReaL-RSI", "递归自改进", "研究团队"]
+tags: ["AReaL-RSI", "递归自改进", "智能体团队"]
 ---
 
 # AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement
 
-提出AReaL-RSI框架组织持久研究团队智能体，KernelBench加速提升32.2-36.8%。
+提出AReaL-RSI框架组织持续研究智能体团队，KernelBench平均加速提升32.2-36.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.18083)
 

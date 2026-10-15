@@ -2,15 +2,15 @@
 title: "Accuracy and Uncertainty in Machine Deception Detection (Research White Paper)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15314"
-tags: ["欺骗检测", "不确定性", "Liars' Bench"]
+tags: ["机器欺骗检测", "不确定性校准", "白皮书"]
 ---
 
 # Accuracy and Uncertainty in Machine Deception Detection (Research White Paper)
 
-提出Machine Deception Detector，读取LLM所有层并校准阈值，用集成估计欺骗分数不确定性，测试Liars' Bench。
+提出Machine Deception Detector白皮书，逐层读取LLM激活并集成校准阈值，在Liars' Bench上评估欺骗检测。
 
 [阅读原文](https://arxiv.org/abs/2610.15314)
 

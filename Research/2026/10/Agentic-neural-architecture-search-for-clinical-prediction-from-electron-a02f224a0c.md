@@ -2,15 +2,15 @@
 title: "Agentic neural architecture search for clinical prediction from electronic health records: Cross-hospital knowledge transfer and computational efficiency"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.21712"
-tags: ["ATHENA", "架构搜索", "EHR"]
+tags: ["ATHENA", "神经架构搜索", "EHR预测"]
 ---
 
 # Agentic neural architecture search for clinical prediction from electronic health records: Cross-hospital knowledge transfer and computational efficiency
 
-提出知识引导的智能体架构搜索ATHENA，用共享超网与跨院先验在12项站点评测中9项领先基线。
+提出ATHENA智能体神经架构搜索框架，在12项医院-任务评估中9项显著超四个基线。
 
 [阅读原文](https://arxiv.org/abs/2608.21712)
 

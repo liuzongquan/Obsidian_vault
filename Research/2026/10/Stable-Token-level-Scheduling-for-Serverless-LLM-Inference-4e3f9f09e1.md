@@ -2,15 +2,15 @@
 title: "Stable Token-level Scheduling for Serverless LLM Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17689"
-tags: ["TWP", "无服务器推理", "调度"]
+tags: ["TWP", "无服务器推理", "Token级调度"]
 ---
 
 # Stable Token-level Scheduling for Serverless LLM Inference
 
-提出Token Window Pacing闭环调度框架优化无服务器LLM推理，吞吐提升最高45%。
+提出Token Window Pacing闭环调度框架，在Token级而非批次级调控请求准入，吞吐较ServerlessLLM最高提升45%。
 
 [阅读原文](https://arxiv.org/abs/2610.17689)
 

@@ -2,15 +2,15 @@
 title: "Rethinking Activation Functions: Reducing Bias Can Improve Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14500"
 tags: ["激活偏置", "激活函数", "学习动态"]
 ---
 
 # Rethinking Activation Functions: Reducing Bias Can Improve Learning
 
-研究发现激活偏置加速初期损失下降但导致过冲，降低偏置可获更低最终损失，大模型上趋势一致。
+研究激活偏置对学习动态的影响，发现其加速初期损失下降但伴随过冲与非平滑轨迹，减小激活偏置虽减慢初期学习却获得更低最终损失，在较大视觉与语言模型上呈类似规律。
 
 [阅读原文](https://arxiv.org/abs/2610.14500)
 

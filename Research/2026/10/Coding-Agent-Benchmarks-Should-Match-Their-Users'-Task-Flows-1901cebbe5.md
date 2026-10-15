@@ -3,14 +3,14 @@ title: "Coding-Agent Benchmarks Should Match Their Users' Task Flows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09633"
-tags: ["编码智能体", "基准评测", "任务流"]
+tags: ["SWE-TaskFlow", "编码智能体基准", "任务流"]
 ---
 
 # Coding-Agent Benchmarks Should Match Their Users' Task Flows
 
-分析4782条真实IDE编码Agent会话，提出SWE-TaskFlow校准基准任务流。
+分析IDE中4782个真实软件工程师智能体会话，指出公开交互语料的任务流分布各异，并提出SWE-TaskFlow把issue类基准对齐目标任务流。
 
 [阅读原文](https://arxiv.org/abs/2610.09633)
 

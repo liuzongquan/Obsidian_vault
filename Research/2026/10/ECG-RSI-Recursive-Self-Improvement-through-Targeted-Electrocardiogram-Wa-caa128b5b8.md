@@ -2,15 +2,15 @@
 title: "ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17718"
-tags: ["ECG-RSI", "递归自改进", "心电图"]
+tags: ["ECG-RSI", "递归自改进", "心电波形"]
 ---
 
 # ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution
 
-提出ECG-RSI递归自改进框架，三轮将Qwen3.5-35B问答准确率从34.57%升至56.04%。
+提出ECG-RSI递归自改进框架，三轮迭代把Qwen3.5-35B-A3B七基准平均问答准确率从34.57%升至56.04%。
 
 [阅读原文](https://arxiv.org/abs/2610.17718)
 

@@ -2,15 +2,15 @@
 title: "Unconstrained CTI-REALM with Open-Weights"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14180"
-tags: ["CTI-REALM", "开放权重", "安全智能体"]
+tags: ["CTI-REALM", "开源权重", "Agent评测"]
 ---
 
 # Unconstrained CTI-REALM with Open-Weights
 
-论文在CTI-REALM评测26个模型，发现给足轮次时开放权重模型可匹敌最强闭源模型且成本不足十分之一。
+论文在CTI-REALM上评测26个模型，发现给足轮次时开源权重模型可以不到闭源模型十分之一的成本达到同等水平。
 
 [阅读原文](https://arxiv.org/abs/2610.14180)
 

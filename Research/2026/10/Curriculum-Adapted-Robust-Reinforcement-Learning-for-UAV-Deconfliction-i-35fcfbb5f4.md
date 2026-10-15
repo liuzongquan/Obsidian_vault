@@ -2,15 +2,15 @@
 title: "Curriculum-Adapted Robust Reinforcement Learning for UAV Deconfliction in Adversarial Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.21129"
-tags: ["课程强化学习", "无人机去冲突", "GNSS欺骗"]
+tags: ["UAV避障", "课程强化学习", "GNSS欺骗"]
 ---
 
 # Curriculum-Adapted Robust Reinforcement Learning for UAV Deconfliction in Adversarial Environments
 
-提出课程引导的鲁棒强化学习框架，在未见GNSS欺骗攻击下实现约99%至100%任务成功率。
+提出课程引导的鲁棒RL框架应对GNSS欺骗，固定欺骗下任务成功率99-100%，基线仅20-24%。
 
 [阅读原文](https://arxiv.org/abs/2506.21129)
 

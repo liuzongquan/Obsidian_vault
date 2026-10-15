@@ -2,15 +2,15 @@
 title: "A Survey of Secure Retrieval-Augmented Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.08304"
-tags: ["安全RAG", "SLOT分类", "攻击与防御"]
+tags: ["RAG安全", "SLOT分类", "综述"]
 ---
 
 # A Survey of Secure Retrieval-Augmented Generation
 
-系统综述135篇RAG安全研究，提出SLOT分类法并揭示目标、阶段和信号三类错配，发布机器可读标签。
+系统梳理135项RAG安全研究，提出SLOT分类体系并指出目标、阶段与信号三类错配。
 
 [阅读原文](https://arxiv.org/abs/2604.08304)
 

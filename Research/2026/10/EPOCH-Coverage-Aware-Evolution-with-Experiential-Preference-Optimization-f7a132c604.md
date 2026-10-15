@@ -2,15 +2,15 @@
 title: "EPOCH: Coverage-Aware Evolution with Experiential Preference Optimization for LLM-based Automated Heuristic Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17379"
-tags: ["EPOCH", "自动启发式设计", "DPO"]
+tags: ["EPOCH", "自动启发式设计", "经验偏好优化"]
 ---
 
 # EPOCH: Coverage-Aware Evolution with Experiential Preference Optimization for LLM-based Automated Heuristic Design
 
-提出EPOCH以实例覆盖为目标进化搜索并微调LLM生成器，用于组合优化启发式设计。
+提出以实例覆盖为搜索目标的EPOCH框架，通过经验偏好优化与反思自蒸馏让生成器内化反馈，在组合优化问题上超越基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17379)
 

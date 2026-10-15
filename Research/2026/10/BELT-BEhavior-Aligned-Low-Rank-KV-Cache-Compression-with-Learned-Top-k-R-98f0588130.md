@@ -2,15 +2,15 @@
 title: "BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17966"
-tags: ["BELT", "KV缓存压缩", "低秩压缩"]
+tags: ["BELT", "KV缓存压缩", "低秩"]
 ---
 
 # BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation
 
-BELT以注意力分布为目标压缩KV缓存，LongBench最高超强基线23.3分，端到端提速3.3倍。
+提出BELT低秩KV缓存压缩，最高压70%，LongBench超最强基线23.3分。
 
 [阅读原文](https://arxiv.org/abs/2610.17966)
 

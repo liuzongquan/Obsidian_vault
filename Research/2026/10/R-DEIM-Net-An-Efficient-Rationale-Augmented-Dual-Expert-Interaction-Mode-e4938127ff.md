@@ -2,15 +2,15 @@
 title: "R-DEIM Net: An Efficient Rationale-Augmented Dual-Expert Interaction Model for Paraphrase Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.30100"
-tags: ["复述检测", "双专家", "T5解码"]
+tags: ["R-DEIM Net", "释义检测", "理由生成"]
 ---
 
 # R-DEIM Net: An Efficient Rationale-Augmented Dual-Expert Interaction Model for Paraphrase Detection
 
-提出76M参数双专家复述检测模型，Quora上准确率90.07%，并生成可读理由。
+提出R-DEIM Net双专家释义检测模型，76M参数在Quora Question Pairs上达90.07%准确率并生成理由。
 
 [阅读原文](https://arxiv.org/abs/2609.30100)
 

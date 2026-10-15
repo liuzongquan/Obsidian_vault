@@ -2,15 +2,15 @@
 title: "Towards Resilience: Slice-Driven Orchestration of Mobile IoMT in 6G-Edge-Continuum"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17296"
-tags: ["IoMT", "6G", "网络切片"]
+tags: ["IoMT编排", "6G边缘", "网络切片"]
 ---
 
 # Towards Resilience: Slice-Driven Orchestration of Mobile IoMT in 6G-Edge-Continuum
 
-提出资源切片自适应编排框架，整合5G网络切片与移动性感知卸载提升IoMT服务质量。
+提出融合5G网络切片、资源感知编排与移动性感知卸载的IoMT自适应编排框架，仿真显示降低请求阻塞并提升用户接受度。
 
 [阅读原文](https://arxiv.org/abs/2610.17296)
 

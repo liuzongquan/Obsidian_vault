@@ -2,15 +2,15 @@
 title: "OpenVTON-Bench: A Large-Scale High-Resolution Benchmark for Controllable Virtual Try-On Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.22725"
-tags: ["VTON基准", "虚拟试穿", "10万图像对"]
+tags: ["虚拟试穿", "OpenVTON", "评测基准"]
 ---
 
 # OpenVTON-Bench: A Large-Scale High-Resolution Benchmark for Controllable Virtual Try-On Evaluation
 
-提出约10万高分辨率图像对的虚拟试穿基准OpenVTON-Bench及五维评估协议和多尺度表示指标。
+发布约10万对高分辨率图像的虚拟试穿基准OpenVTON-Bench，并提出五维多模态评测协议。
 
 [阅读原文](https://arxiv.org/abs/2601.22725)
 

@@ -2,15 +2,15 @@
 title: "Real2SAM2Real: Generative 3D Caches as Complementary Context for Video Diffusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00299"
-tags: ["Real2SAM2Real", "3D缓存", "视频扩散"]
+tags: ["Real2SAM2Real", "视频扩散", "3D缓存"]
 ---
 
 # Real2SAM2Real: Generative 3D Caches as Complementary Context for Video Diffusion
 
-提出Real2SAM2Real，用生成式3D前景缓存指导视频扩散，实现解耦的相机与多实例运动控制。
+提出Real2SAM2Real用生成式3D缓存为视频扩散提供互补上下文，实现解耦相机与多实例运动控制。
 
 [阅读原文](https://arxiv.org/abs/2606.00299)
 

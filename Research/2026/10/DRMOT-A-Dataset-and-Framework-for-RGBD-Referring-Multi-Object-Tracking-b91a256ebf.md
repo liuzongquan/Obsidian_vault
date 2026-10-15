@@ -2,15 +2,15 @@
 title: "DRMOT: A Dataset and Framework for RGBD Referring Multi-Object Tracking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.04692"
-tags: ["DRMOT", "RGB-D跟踪", "DRSet数据集"]
+tags: ["DRMOT", "RGB-D跟踪", "多目标跟踪"]
 ---
 
 # DRMOT: A Dataset and Framework for RGBD Referring Multi-Object Tracking
 
-构建RGB-D指代多目标跟踪数据集DRSet并提出DRTrack框架，利用几何感知GRPO微调MLLM进行空间语义跟踪。
+构建RGB-D指代多目标跟踪数据集DRSet并提出DRTrack框架，缓解2D投影歧义。
 
 [阅读原文](https://arxiv.org/abs/2602.04692)
 

@@ -2,15 +2,15 @@
 title: "Beyond Bias Scores: Answerability Confounds in Activation Steering with Gradient-Constrained Direction Design (GCD)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17641"
-tags: ["BBQ", "激活引导", "答案率"]
+tags: ["GCD", "激活引导", "可回答性偏差"]
 ---
 
 # Beyond Bias Scores: Answerability Confounds in Activation Steering with Gradient-Constrained Direction Design (GCD)
 
-揭示偏见评分中answerability混淆，提出梯度约束方向设计GCD降低答案率失真14倍。
+在BBQ上揭示偏见分数混淆可回答性与偏好，提出梯度约束方向设计GCD，将答案率扭曲降低14倍并带来更大偏好改变。
 
 [阅读原文](https://arxiv.org/abs/2610.17641)
 

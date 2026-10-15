@@ -2,15 +2,15 @@
 title: "Revealing the Gap in Human and VLM Scene Description through Counterfactual Semantic Saliency"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.13047"
-tags: ["CSS指标", "VLM对齐", "场景描述"]
+tags: ["反事实语义显著性", "VLM评测", "场景描述"]
 ---
 
 # Revealing the Gap in Human and VLM Scene Description through Counterfactual Semantic Saliency
 
-提出反事实语义显著性CSS，通过因果消融量化物体重要性，发现VLM相对人类过度依赖大物体、中心物体和高显著性物体。
+提出黑盒反事实语义显著性框架，发现VLM在场景描述中比人类更依赖大物体、中心物体和高显著物体。
 
 [阅读原文](https://arxiv.org/abs/2605.13047)
 

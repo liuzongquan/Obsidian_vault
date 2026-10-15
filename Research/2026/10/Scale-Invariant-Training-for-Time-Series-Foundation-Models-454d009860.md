@@ -2,15 +2,15 @@
 title: "Scale-Invariant Training for Time Series Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.07324"
-tags: ["时间序列", "尺度不变", "预训练"]
+tags: ["ScaleIn", "时间序列基础模型", "缩放污染"]
 ---
 
 # Scale-Invariant Training for Time Series Foundation Models
 
-证明逆归一化会引入尺度污染训练，提出尺度不变损失，24项对比中MASE全部下降。
+指出ReVIN等仿射缩放导致缩放污染训练，证明在缩放目标上计算损失可实现尺度不变训练，使24组架构-基准比较的MASE平均降低18.8%与21.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.07324)
 

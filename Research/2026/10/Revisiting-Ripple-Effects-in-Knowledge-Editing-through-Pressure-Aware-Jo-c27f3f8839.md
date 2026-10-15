@@ -2,15 +2,15 @@
 title: "Revisiting Ripple Effects in Knowledge Editing through Pressure-Aware Joint Neighborhood Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.01610"
-tags: ["JNO", "知识编辑", "涟漪效应"]
+tags: ["知识编辑", "涟漪效应", "JNO"]
 ---
 
 # Revisiting Ripple Effects in Knowledge Editing through Pressure-Aware Joint Neighborhood Optimization
 
-提出联合邻域优化JNO，同时处理知识编辑的可编辑侧协调与保留侧泄漏。
+提出联合邻域优化JNO，在RippleEdits上同时改善传播与保持指标至少7.0%。
 
 [阅读原文](https://arxiv.org/abs/2606.01610)
 

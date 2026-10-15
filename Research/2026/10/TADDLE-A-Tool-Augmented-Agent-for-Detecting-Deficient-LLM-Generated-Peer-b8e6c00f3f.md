@@ -3,14 +3,14 @@ title: "TADDLE: A Tool-Augmented Agent for Detecting Deficient LLM-Generated Pee
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.26911"
-tags: ["TADDLE", "LLM审稿缺陷", "工具增强Agent"]
+tags: ["TADDLE", "LLM审稿缺陷", "ICLR 2025"]
 ---
 
 # TADDLE: A Tool-Augmented Agent for Detecting Deficient LLM-Generated Peer Reviews
 
-提出TADDLE工具增强Agent检测LLM生成同行评审中的缺陷，并发布专家标注基准。
+提出TADDLE工具增强智能体检测LLM生成审稿缺陷，并发布1800条ICLR 2025审稿专家标注基准。
 
 [阅读原文](https://arxiv.org/abs/2605.26911)
 

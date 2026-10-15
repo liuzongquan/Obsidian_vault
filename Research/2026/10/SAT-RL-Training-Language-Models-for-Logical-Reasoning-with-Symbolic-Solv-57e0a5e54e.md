@@ -2,15 +2,15 @@
 title: "SAT-RL: Training Language Models for Logical Reasoning with Symbolic Solvers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14402"
-tags: ["SAT-RL", "符号求解器", "强化学习"]
+tags: ["SAT-RL", "Z3求解器", "强化学习"]
 ---
 
 # SAT-RL: Training Language Models for Logical Reasoning with Symbolic Solvers
 
-论文提出SAT-RL，通过多轮工具调用让LLM与Z3等符号求解器交互，用可验证合成数据与求解器奖励提升逻辑推理。
+论文提出SAT-RL，用可验证合成数据与求解器接地强化学习训练LLM多轮调用符号求解器，提升域内外逻辑推理。
 
 [阅读原文](https://arxiv.org/abs/2610.14402)
 

@@ -2,15 +2,15 @@
 title: "$\\alpha$-TCAV: A Unified Framework for Testing with Concept Activation Vectors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.15688"
 tags: ["α-TCAV", "概念激活向量", "可解释性"]
 ---
 
 # $\alpha$-TCAV: A Unified Framework for Testing with Concept Activation Vectors
 
-提出α-TCAV参数化统一框架，用平滑函数替代不连续指示函数，分析TCAV分数分布并给出原则性参数选择，挑战多CAV采样预算拆分实践。
+分析CAV随机性并提出参数化统一框架α-TCAV，用平滑函数替代不连续指示函数提升TCAV稳定性。
 
 [阅读原文](https://arxiv.org/abs/2605.15688)
 

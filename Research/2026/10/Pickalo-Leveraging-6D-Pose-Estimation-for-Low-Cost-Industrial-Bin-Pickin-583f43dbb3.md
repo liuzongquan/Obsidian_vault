@@ -2,15 +2,15 @@
 title: "Pickalo: Leveraging 6D Pose Estimation for Low-Cost Industrial Bin Picking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.04690"
-tags: ["Pickalo", "6D位姿估计", "料箱抓取"]
+tags: ["Pickalo", "6D位姿", "料箱抓取"]
 ---
 
 # Pickalo: Leveraging 6D Pose Estimation for Low-Cost Industrial Bin Picking
 
-提出基于低成本硬件的模块化6D位姿料箱抓取管线Pickalo，在UR5e上实现最高600次/小时平均抓取，成功率96-99%。
+提出基于低成本硬件的6D位姿料箱抓取流程Pickalo，抓取成功率96-99%，每小时最多600次。
 
 [阅读原文](https://arxiv.org/abs/2604.04690)
 

@@ -3,14 +3,14 @@ title: "GUIDE: Computationally Augmented Consensus for Trustworthy Clinical Prac
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16108"
-tags: ["GUIDE", "临床指南", "专家共识"]
+tags: ["GUIDE", "临床指南", "多智能体"]
 ---
 
 # GUIDE: Computationally Augmented Consensus for Trustworthy Clinical Practice Guidelines
 
-提出多智能体协同指南生成系统GUIDE，在12个NICE数据集上实现88.85%文献召回并减少专家工作量。
+提出多智能体指南生成系统GUIDE，在NICE眼科数据集上实现高文献召回且减少专家工作量。
 
 [阅读原文](https://arxiv.org/abs/2610.16108)
 

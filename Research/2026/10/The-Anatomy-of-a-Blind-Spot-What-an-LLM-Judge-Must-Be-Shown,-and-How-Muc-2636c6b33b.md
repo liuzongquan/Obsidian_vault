@@ -3,14 +3,14 @@ title: "The Anatomy of a Blind Spot: What an LLM Judge Must Be Shown, and How Mu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15938"
-tags: ["LLM Judge", "评估盲点", "上下文"]
+tags: ["LLM Judge", "盲点分析", "评估设计"]
 ---
 
 # The Anatomy of a Blind Spot: What an LLM Judge Must Be Shown, and How Much
 
-研究LLM裁判必须看到什么信息，发现展示内容比裁判模型本身更重要，缺失约束会持续损害指令遵循。
+研究LLM评审需要看到什么材料才可靠，发现展示内容比评审模型选择更影响评估效果。
 
 [阅读原文](https://arxiv.org/abs/2610.15938)
 

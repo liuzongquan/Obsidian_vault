@@ -3,14 +3,14 @@ title: "Beyond Policy Support: Interaction Constrained Offline Reinforcement Lea
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09763"
-tags: ["离线RL", "自动驾驶", "分布偏移"]
+tags: ["ICDP", "离线强化学习", "交互分布偏移"]
 ---
 
 # Beyond Policy Support: Interaction Constrained Offline Reinforcement Learning for Autonomous Driving
 
-提出ICDP框架显式约束交互级分布偏移，提升nuPlan等交互关键场景表现。
+提出交互约束驾驶策略ICDP，将联合支持退化分解为自车支持与残差交互支持并用对比密度比估计，在nuPlan与真实卡车实验的交互关键场景中提升表现。
 
 [阅读原文](https://arxiv.org/abs/2610.09763)
 

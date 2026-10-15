@@ -2,15 +2,15 @@
 title: "RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.22027"
 tags: ["RARM", "进度奖励", "机器人操作"]
 ---
 
 # RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation
 
-提出参考锚定的奖励模型RARM，用单次成功示范生成密集进度奖励，在长时程操作任务上提升显著。
+提出参考锚定奖励模型RARM，将单次成功演示转为稠密进度奖励，在长时程操作任务上提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2606.22027)
 

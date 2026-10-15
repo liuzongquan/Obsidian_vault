@@ -2,15 +2,15 @@
 title: "Gen Through the Lens: Camera-Controllable Video Generation via Cross-Coordinate Conditioning Fusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15900"
-tags: ["相机控制", "视频生成", "坐标融合"]
+tags: ["视频生成", "相机可控", "坐标系融合"]
 ---
 
 # Gen Through the Lens: Camera-Controllable Video Generation via Cross-Coordinate Conditioning Fusion
 
-提出跨坐标条件融合框架，在相机、世界、物体三个坐标系分解并融合控制信号生成视频。
+提出Gen Through the Lens框架，融合相机、世界、物体三坐标系实现可控图像到视频生成。
 
 [阅读原文](https://arxiv.org/abs/2610.15900)
 

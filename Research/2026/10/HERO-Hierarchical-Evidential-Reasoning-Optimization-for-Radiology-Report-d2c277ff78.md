@@ -2,15 +2,15 @@
 title: "HERO: Hierarchical Evidential Reasoning Optimization for Radiology Report Generation via Reason-then-Summarize"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.03321"
-tags: ["HERO", "放射报告生成", "分层优化"]
+tags: ["HERO", "放射报告生成", "GRPO"]
 ---
 
 # HERO: Hierarchical Evidential Reasoning Optimization for Radiology Report Generation via Reason-then-Summarize
 
-提出HERO分层推理优化框架，在MIMIC-CXR与IU-Xray上取得SOTA临床效果并减少幻觉。
+提出分层推理优化HERO，按段/词/完成三个粒度优化奖励，在MIMIC-CXR等上达SOTA并减少幻觉。
 
 [阅读原文](https://arxiv.org/abs/2601.03321)
 

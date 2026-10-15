@@ -2,15 +2,15 @@
 title: "SafeBranch: Branch-Pair Safety Alignment for Embodied Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.19729"
-tags: ["SafeBranch", "具身安全", "分支对"]
+tags: ["SafeBranch", "具身安全", "分支对对齐"]
 ---
 
 # SafeBranch: Branch-Pair Safety Alignment for Embodied Agents
 
-提出SafeBranch用环境回滚构造分支对做安全对齐，在未见过物体变体上安全成功数提升约十倍。
+提出SafeBranch用环境回滚构造分支对进行安全对齐，在IS-Bench等上安全成功约为未训练基线十倍。
 
 [阅读原文](https://arxiv.org/abs/2608.19729)
 

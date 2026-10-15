@@ -2,15 +2,15 @@
 title: "SkillForgeBench: Evaluating Agent Reliability Grounded in Agent Skill Specifications"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14918"
-tags: ["SkillForgeBench", "智能体可靠性", "严格完成率"]
+tags: ["SkillForgeBench", "智能体技能", "可靠性评测"]
 ---
 
 # SkillForgeBench: Evaluating Agent Reliability Grounded in Agent Skill Specifications
 
-论文提出SkillForgeBench，含842个沙盒任务，揭示严格完成率仅12.6%–40.9%，远低于单项评分通过率70.0%–85.7%。
+提出SkillForgeBench，用技能规范生成842个沙盒任务严格评测智能体可靠性。
 
 [阅读原文](https://arxiv.org/abs/2610.14918)
 

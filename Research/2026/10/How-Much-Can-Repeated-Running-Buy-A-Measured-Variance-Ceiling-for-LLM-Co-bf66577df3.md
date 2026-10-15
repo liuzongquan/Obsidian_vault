@@ -3,14 +3,14 @@ title: "How Much Can Repeated Running Buy? A Measured Variance Ceiling for LLM C
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00920"
-tags: ["LLM评测方差", "重复运行", "方差上限"]
+tags: ["LLM评估", "方差上限", "重复运行"]
 ---
 
 # How Much Can Repeated Running Buy? A Measured Variance Ceiling for LLM Code Evaluation
 
-用15840次判分实验分离LLM代码评测的随机与问题集方差，指出重复运行最多降低23%置信区间。
+用16模型99题测量LLM代码评估方差，提出重复运行方差上限，指出重复主要价值在识别而非精度。
 
 [阅读原文](https://arxiv.org/abs/2606.00920)
 

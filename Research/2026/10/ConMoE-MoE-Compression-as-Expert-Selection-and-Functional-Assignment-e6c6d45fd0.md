@@ -2,15 +2,15 @@
 title: "ConMoE: MoE Compression as Expert Selection and Functional Assignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.29350"
-tags: ["ConMoE", "MoE压缩", "专家分配"]
+tags: ["ConMoE", "MoE压缩", "专家选择"]
 ---
 
 # ConMoE: MoE Compression as Expert Selection and Functional Assignment
 
-提出ConMoE将MoE压缩分解为专家池构建与功能分配，降低显存并提升准确率。
+提出ConMoE将MoE压缩解耦为专家池构建与功能分配，50%保留率下峰值显存降低29.6%至48.4%。
 
 [阅读原文](https://arxiv.org/abs/2605.29350)
 

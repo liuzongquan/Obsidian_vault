@@ -2,15 +2,15 @@
 title: "Integrating AIRL-Based Reward Estimation into a Control Method Using Fuzzy Inference and Policy Gradient"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14723"
 tags: ["AIRL", "模糊推理", "策略梯度"]
 ---
 
 # Integrating AIRL-Based Reward Estimation into a Control Method Using Fuzzy Inference and Policy Gradient
 
-提出将AIRL奖励估计与模糊推理策略梯度结合的控制方法，在车速控制仿真中稳定高效学习并具泛化性。
+提出将基于AIRL的奖励估计集成到模糊推理与策略梯度控制方法中，以基础模型策略为生成器、隶属函数集为判别器代价函数，在车辆速度控制仿真中稳定高效地学到高泛化策略。
 
 [阅读原文](https://arxiv.org/abs/2610.14723)
 

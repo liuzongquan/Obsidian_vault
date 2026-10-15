@@ -2,15 +2,15 @@
 title: "VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16441"
-tags: ["VisExMEM", "可解释评估", "视觉证据"]
+tags: ["VisExMEM", "可解释评测", "AGITA-Bench"]
 ---
 
 # VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric
 
-提出VisExMEM可解释图像文本评估器，分解原子声明并定位视觉证据，9B模型超越VQAScore 11.7分。
+VisExMEM将描述拆为原子主张并定位视觉证据逐条验证，9B模型超VQAScore 11.7分，并发布AGITA-Bench。
 
 [阅读原文](https://arxiv.org/abs/2610.16441)
 

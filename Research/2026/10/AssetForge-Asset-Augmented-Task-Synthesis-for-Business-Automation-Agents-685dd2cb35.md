@@ -2,15 +2,15 @@
 title: "AssetForge: Asset-Augmented Task Synthesis for Business Automation Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18330"
-tags: ["AssetForge", "业务自动化", "任务合成"]
+tags: ["AssetForge", "任务合成", "业务自动化"]
 ---
 
 # AssetForge: Asset-Augmented Task Synthesis for Business Automation Agents
 
-提出AssetForge资产增强任务构建管线，微调Qwen3.6-35B在AutomationBench达41.17%。
+提出资产增强任务合成管线AssetForge，微调Qwen3.6达41.17%严格pass@1，为基线4.4倍。
 
 [阅读原文](https://arxiv.org/abs/2610.18330)
 

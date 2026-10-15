@@ -2,15 +2,15 @@
 title: "EmoXpt: Analyzing Emotional Variances in Human Comments and LLM-Generated Responses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2501.06597"
-tags: ["情感分析", "ChatGPT", "推文"]
+tags: ["EmoXpt", "情感分析", "ChatGPT回复"]
 ---
 
 # EmoXpt: Analyzing Emotional Variances in Human Comments and LLM-Generated Responses
 
-提出EmoXpt情感分析框架，对比人类推文与ChatGPT回应的情感差异，发现LLM生成回应更连贯且更趋正面。
+提出EmoXpt情感分析框架，比较人类对生成式AI推文的情感与ChatGPT回复的情感差异。
 
 [阅读原文](https://arxiv.org/abs/2501.06597)
 

@@ -2,15 +2,15 @@
 title: "RespFocus: Learning Temporal Evidence for Weakly Supervised Respiratory Sound Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15702"
 tags: ["RespFocus", "呼吸音分类", "多示例学习"]
 ---
 
 # RespFocus: Learning Temporal Evidence for Weakly Supervised Respiratory Sound Classification
 
-RespFocus用弱监督多示例学习提取呼吸音时间证据，在ICBHI 2017上达69.55%四分类得分。
+提出弱监督呼吸音分类框架RespFocus，并在ICBHI 2017与新建儿科队列PedResp2026上分别取得69.55%与72.91%。
 
 [阅读原文](https://arxiv.org/abs/2610.15702)
 

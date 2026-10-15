@@ -2,15 +2,15 @@
 title: "TabMosaic: Unified In-Context Diffusion for Tabular Generative Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15699"
 tags: ["TabMosaic", "表格生成", "上下文扩散"]
 ---
 
 # TabMosaic: Unified In-Context Diffusion for Tabular Generative Tasks
 
-TabMosaic统一上下文扩散建模任意目标单元格联合分布，在48张真实表上排名第一。
+提出统一上下文扩散模型TabMosaic，在48张真实表格的全部生成任务上排名第一，超越20个基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15699)
 

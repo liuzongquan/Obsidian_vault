@@ -2,15 +2,15 @@
 title: "MoMaTune: Model, Match, Then Tune Language Models for Numerical Records"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15235"
 tags: ["MoMaTune", "数值记录", "后训练"]
 ---
 
 # MoMaTune: Model, Match, Then Tune Language Models for Numerical Records
 
-提出MoMaTune两阶段后训练，用无标签记录密集预测和同记录一致性对齐，提升数值字段表示与下游预测。
+提出MoMaTune两阶段后训练，通过稠密建模与同记录一致性改善数值记录任务。
 
 [阅读原文](https://arxiv.org/abs/2610.15235)
 

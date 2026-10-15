@@ -2,15 +2,15 @@
 title: "UA-Bench: Benchmarking Large Audio-Language Models on Underwater Acoustic Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16942"
-tags: ["UA-Bench", "水下声学", "音频语言模型"]
+tags: ["UA-Bench", "水声识别", "音频语言模型"]
 ---
 
 # UA-Bench: Benchmarking Large Audio-Language Models on Underwater Acoustic Recognition
 
-提出首个水下声学识别基准UA-Bench，九个开源LALM叶片准确率仅2.0%-13.1%。
+发布首个水下声学识别基准UA-Bench，9个开源音频语言模型叶子准确率仅2.0%-13.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.16942)
 

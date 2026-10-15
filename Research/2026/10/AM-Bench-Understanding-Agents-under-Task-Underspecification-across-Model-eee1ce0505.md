@@ -2,15 +2,15 @@
 title: "AM-Bench: Understanding Agents under Task Underspecification across Models and Harnesses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18090"
-tags: ["AM-Bench", "任务欠规范", "Agent"]
+tags: ["AM-Bench", "任务欠规约", "模型与框架"]
 ---
 
 # AM-Bench: Understanding Agents under Task Underspecification across Models and Harnesses
 
-发布AM-Bench基准研究任务欠规范下模型与harness表现，2万余次运行揭示执行缺陷。
+发布AM-Bench基准，跨五模型四框架两万余次运行，测试智能体在模糊或不完整任务下的表现。
 
 [阅读原文](https://arxiv.org/abs/2610.18090)
 

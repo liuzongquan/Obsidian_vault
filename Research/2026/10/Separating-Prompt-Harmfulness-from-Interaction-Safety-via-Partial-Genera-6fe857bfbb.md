@@ -2,15 +2,15 @@
 title: "Separating Prompt Harmfulness from Interaction Safety via Partial Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16761"
-tags: ["部分生成", "交互安全", "危害分类"]
+tags: ["部分生成", "交互安全", "护栏"]
 ---
 
 # Separating Prompt Harmfulness from Interaction Safety via Partial Generation
 
-研究提示有害性与交互安全性的分离，发现部分响应即可高精度预测响应级危害。
+构建41944条提示-响应对数据集，证明提示有害性与交互安全不同（标签一致率仅50.46%），约三分之一响应Token即可恢复接近全响应的AUPRC。
 
 [阅读原文](https://arxiv.org/abs/2610.16761)
 

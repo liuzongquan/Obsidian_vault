@@ -3,14 +3,14 @@ title: "Structure vs. Chain-of-Thought: Evaluating LLM Criteria Extraction for D
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.39049"
 tags: ["抑郁严重度", "标准抽取", "PHQ-9"]
 ---
 
 # Structure vs. Chain-of-Thought: Evaluating LLM Criteria Extraction for Depression Severity
 
-比较LLM直接打分与标准抽取两种抑郁严重度评估方式，发现标准抽取并未显著占优。
+在两个Reddit语料与三个LLM上比较标准抽取与思维链评估抑郁严重度，发现抽取增益依赖阈值拟合，且抽取方法在多数比较中更易漏检重症帖子。
 
 [阅读原文](https://arxiv.org/abs/2609.39049)
 

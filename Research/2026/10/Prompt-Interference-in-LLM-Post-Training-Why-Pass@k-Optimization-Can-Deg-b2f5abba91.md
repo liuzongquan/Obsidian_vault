@@ -2,15 +2,15 @@
 title: "Prompt Interference in LLM Post-Training: Why Pass@k Optimization Can Degrade Pass@1"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.21189"
-tags: ["Prompt干扰", "Pass@k", "梯度冲突"]
+tags: ["Pass@k", "提示干扰", "梯度冲突"]
 ---
 
 # Prompt Interference in LLM Post-Training: Why Pass@k Optimization Can Degrade Pass@1
 
-理论刻画pass@k优化因提示干扰导致梯度冲突、降低pass@1的机制，并在数学推理和代码任务实验验证。
+理论刻画pass@k策略优化因提示干扰产生梯度冲突而降低pass@1的机理，并在数理与代码任务上验证。
 
 [阅读原文](https://arxiv.org/abs/2602.21189)
 

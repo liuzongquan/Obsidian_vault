@@ -2,15 +2,15 @@
 title: "The Tokens Strike Back: Safety-Aware Denoising with Directional Embedding-based Revision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17636"
-tags: ["SADDER", "扩散模型安全", "去噪"]
+tags: ["SADDER", "文本扩散", "安全去噪"]
 ---
 
 # The Tokens Strike Back: Safety-Aware Denoising with Directional Embedding-based Revision
 
-提出SADDER在嵌入空间引导文本扩散模型安全去噪，改善安全性与生成质量权衡。
+提出SADDER，用嵌入空间安全信号门控SAD更新规则，在掩码与均匀态扩散模型上平衡安全与质量。
 
 [阅读原文](https://arxiv.org/abs/2610.17636)
 

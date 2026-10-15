@@ -3,14 +3,14 @@ title: "WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Qu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16927"
-tags: ["WeFair", "查询改写", "短视频搜索"]
+tags: ["WeFair", "查询改写", "微信短视频"]
 ---
 
 # WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Query Rewriting in Short-Video Search
 
-提出WeFair从人类反馈对齐个性化查询改写，在微信短视频搜索A/B中提升有效点击查询率1.576%。
+提出WeFair基于人类反馈的保真对齐个性化查询改写，微信短视频搜索A/B中有效点击查询率相对提升1.576%。
 
 [阅读原文](https://arxiv.org/abs/2610.16927)
 

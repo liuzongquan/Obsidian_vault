@@ -2,15 +2,15 @@
 title: "A Decade in a Day: Synthesizing Agent-Native Interfaces from Human-Oriented Software Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15765"
-tags: ["DeskIF-Bench", "Agent原生界面", "ANIS"]
+tags: ["ANIS", "智能体原生接口", "桌面软件"]
 ---
 
 # A Decade in a Day: Synthesizing Agent-Native Interfaces from Human-Oriented Software Evolution
 
-提出DeskIF-Bench并开发ANIS框架合成Agent原生接口，token用量降约73%。
+提出从已安装应用能力合成智能体原生接口的ANIS框架，原子接口提升成功率3.8个百分点并减少约73%在线token。
 
 [阅读原文](https://arxiv.org/abs/2610.15765)
 

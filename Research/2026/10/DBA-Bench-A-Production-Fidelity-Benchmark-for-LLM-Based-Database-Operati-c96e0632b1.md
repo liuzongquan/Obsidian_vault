@@ -2,15 +2,15 @@
 title: "DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.22165"
-tags: ["DBA-Bench", "数据库智能体", "PostgreSQL"]
+tags: ["DBA-Bench", "数据库智能体", "TiDB"]
 ---
 
 # DBA-Bench: A Production-Fidelity Benchmark for LLM-Based Database Operations Agents
 
-发布DBA-Bench数据库运维智能体基准，在实时PostgreSQL与TiDB上评测，暴露诊断与安全修复之间的差距。
+提出DBA-Bench，在真实PostgreSQL与TiDB上以结果优先方式评测LLM数据库运维智能体，暴露诊断与安全执行差距。
 
 [阅读原文](https://arxiv.org/abs/2607.22165)
 

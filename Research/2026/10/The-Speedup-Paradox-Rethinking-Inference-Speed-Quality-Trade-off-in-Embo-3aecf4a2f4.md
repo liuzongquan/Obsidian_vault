@@ -2,15 +2,15 @@
 title: "The Speedup Paradox: Rethinking Inference Speed-Quality Trade-off in Embodied Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.28529"
-tags: ["TISED", "推理加速", "具身任务"]
+tags: ["TISED", "具身推理", "速度悖论"]
 ---
 
 # The Speedup Paradox: Rethinking Inference Speed-Quality Trade-off in Embodied Tasks
 
-提出TISED框架分解有损推理优化在具身任务中的影响，揭示加速有时延长总耗时、适度轻量化反提升成功率等悖论。
+提出TISED框架分解具身任务推理加速效应，发现静态任务可能变慢而动态任务适度有损反而提成功率。
 
 [阅读原文](https://arxiv.org/abs/2606.28529)
 

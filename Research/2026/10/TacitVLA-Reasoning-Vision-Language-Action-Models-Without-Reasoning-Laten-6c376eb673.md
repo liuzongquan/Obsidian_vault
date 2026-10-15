@@ -2,15 +2,15 @@
 title: "TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17540"
-tags: ["TacitVLA", "VLA", "推理延迟"]
+tags: ["TacitVLA", "无推理延迟", "视觉动作模型"]
 ---
 
 # TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency
 
-提出TacitVLA使动作专家不等待推理文本，延迟降低3.4倍，多基准刷新SOTA。
+提出TacitVLA让动作专家不依赖当前推理文本，在四个基准上以最高3.4倍更低延迟匹敌显式推理版本，RoboMME Counting达82.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.17540)
 

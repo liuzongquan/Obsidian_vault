@@ -2,15 +2,15 @@
 title: "Multi-Horizon Explainable Queue Forecasting and Resource-Aware Decision Support for Intelligent Border Control Using LightGBM"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15930"
-tags: ["LightGBM", "边境排队", "预测"]
+tags: ["LightGBM", "边境管控", "队列预测"]
 ---
 
 # Multi-Horizon Explainable Queue Forecasting and Resource-Aware Decision Support for Intelligent Border Control Using LightGBM
 
-提出基于LightGBM的多时间跨度边境排队预测与决策支持，生成15到120分钟等待时间预测和资源建议。
+提出基于LightGBM的多时间跨度边境队列预测与资源决策支持框架，并给出合成数据基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15930)
 

@@ -2,15 +2,15 @@
 title: "DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18862"
-tags: ["DoubtLess", "对比解码", "CoT压缩"]
+tags: ["DoubtLess", "对比解码", "推理压缩"]
 ---
 
 # DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning
 
-提出无需训练的对比解码DoubtLess，缩短推理链31%且保持精度。
+提出免训练解码方法DoubtLess，由小模型简洁与冗长提示的logit差指导大模型，将Qwen3-32B思维链缩短31%且精度不变。
 
 [阅读原文](https://arxiv.org/abs/2610.18862)
 

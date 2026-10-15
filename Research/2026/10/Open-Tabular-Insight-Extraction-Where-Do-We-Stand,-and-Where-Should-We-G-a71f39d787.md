@@ -2,15 +2,15 @@
 title: "Open Tabular Insight Extraction: Where Do We Stand, and Where Should We Go?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.07629"
-tags: ["表格问答", "text-to-SQL", "OpenTI"]
+tags: ["OpenTI", "表格洞察", "综述"]
 ---
 
 # Open Tabular Insight Extraction: Where Do We Stand, and Where Should We Go?
 
-系统梳理开放表格洞察抽取框架，指出当前系统与基准难以覆盖端到端需求。
+综述开放式表格洞察提取(OpenTI)，发现现有系统未覆盖端到端范围、基准不适配开放设定。
 
 [阅读原文](https://arxiv.org/abs/2609.07629)
 

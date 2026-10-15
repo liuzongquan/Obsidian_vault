@@ -2,15 +2,15 @@
 title: "Humans vs. Machines: A Comparison With AI Agents in Software Reverse Engineering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14960"
-tags: ["逆向工程", "Agent工作流", "贪心获取"]
+tags: ["软件逆向工程", "GPT-5.5 Pro", "智能体对比"]
 ---
 
 # Humans vs. Machines: A Comparison With AI Agents in Software Reverse Engineering
 
-比较人类与LLM Agent软件逆向工程，强Agent达人类竞争水平但采用贪心获取，上下文窗口在真实二进制上易饱和。
+对比人类与九种LLM逆向二进制的能力，GPT-5.5 Pro、Claude Opus 4.8、Kimi K3达到人类水平，但存在贪心抓取与上下文饱和问题。
 
 [阅读原文](https://arxiv.org/abs/2610.14960)
 

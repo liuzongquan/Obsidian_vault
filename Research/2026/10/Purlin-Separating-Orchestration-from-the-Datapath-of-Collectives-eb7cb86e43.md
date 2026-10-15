@@ -2,15 +2,15 @@
 title: "Purlin: Separating Orchestration from the Datapath of Collectives"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36954"
-tags: ["集合通信", "SGLang", "GPU推理"]
+tags: ["Purlin", "集合通信", "SGLang"]
 ---
 
 # Purlin: Separating Orchestration from the Datapath of Collectives
 
-提出Purlin分离集合通信的编排与数据通路，七种集合操作延迟最高加速5.14倍。
+提出Purlin分布式集合通信框架，将语义、编排与数据路径解耦，在A100/H200/B200上延迟最高提速5.14倍，集成SGLang后LLM服务吞吐平均提升1.13倍。
 
 [阅读原文](https://arxiv.org/abs/2609.36954)
 

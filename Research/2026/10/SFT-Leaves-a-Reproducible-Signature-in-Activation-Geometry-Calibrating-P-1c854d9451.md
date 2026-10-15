@@ -2,15 +2,15 @@
 title: "SFT Leaves a Reproducible Signature in Activation Geometry: Calibrating Post-Training Interpretability Against Run-to-Run Noise"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17093"
-tags: ["SFT特征", "激活几何", "可复现性"]
+tags: ["SFT签名", "激活几何", "可解释性"]
 ---
 
 # SFT Leaves a Reproducible Signature in Activation Geometry: Calibrating Post-Training Interpretability Against Run-to-Run Noise
 
-研究发现LoRA-SFT在Qwen3-1.7B激活几何上留下远超运行间噪声的可复现位移特征。
+在Qwen3-1.7B共激活图上发现LoRA-SFT留下可复现签名，位移超出四次独立重跑均值17.8个成对距离标准差，并在Llama-3.1-8B复现。
 
 [阅读原文](https://arxiv.org/abs/2610.17093)
 

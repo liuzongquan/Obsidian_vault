@@ -2,15 +2,15 @@
 title: "InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15032"
-tags: ["InCLAD", "持续学习", "异常检测"]
+tags: ["持续学习基准", "工业异常检测", "InCLAD"]
 ---
 
 # InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection
 
-提出InCLAD持续学习基准，将工业视觉异常检测建模为任务增量问题，覆盖随机、易到难等场景及多数据集。
+提出工业视觉异常检测持续学习基准InCLAD，涵盖跨组件与跨数据集的任务增量半监督场景。
 
 [阅读原文](https://arxiv.org/abs/2610.15032)
 

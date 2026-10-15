@@ -2,15 +2,15 @@
 title: "Boosting Transferable Adversarial Attacks against Deep Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06083"
-tags: ["强化学习攻击", "黑盒迁移", "DRL"]
+tags: ["DRL对抗攻击", "迁移攻击", "轨迹级优化"]
 ---
 
 # Boosting Transferable Adversarial Attacks against Deep Reinforcement Learning
 
-研究深度强化学习的迁移黑盒攻击，提出基于轨迹级优化的攻击方法。
+研究深度强化学习的迁移式黑盒攻击，发现移植图像分类攻击仅与同预算随机噪声相当，提出的轨迹级攻击在CartPole-v1上优于逐步攻击。
 
 [阅读原文](https://arxiv.org/abs/2610.06083)
 

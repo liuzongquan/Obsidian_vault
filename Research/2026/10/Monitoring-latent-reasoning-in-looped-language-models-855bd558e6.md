@@ -2,15 +2,15 @@
 title: "Monitoring latent reasoning in looped language models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18127"
-tags: ["循环语言模型", "机制可解释性", "安全"]
+tags: ["循环语言模型", "机械可解释性", "潜推理"]
 ---
 
 # Monitoring latent reasoning in looped language models
 
-构建五种视角检查协议分析八个循环语言模型，区分carry循环与re-read循环。
+构建五种视角的检查协议，分析四个家族八个循环语言模型的潜推理与提示扰动稳定性。
 
 [阅读原文](https://arxiv.org/abs/2610.18127)
 

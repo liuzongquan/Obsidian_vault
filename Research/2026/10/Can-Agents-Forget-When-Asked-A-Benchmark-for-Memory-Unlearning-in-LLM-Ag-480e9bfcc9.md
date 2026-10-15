@@ -2,15 +2,15 @@
 title: "Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18052"
-tags: ["Bemula", "记忆遗忘", "Agent"]
+tags: ["Bemula", "记忆遗忘", "智能体"]
 ---
 
 # Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents
 
-发布首个记忆遗忘基准Bemula，测试发现所有记忆系统端到端通过率不超过1.5%。
+发布首个记忆遗忘基准Bemula，测试六种记忆系统，无一能通过超过1.5%的遗忘请求。
 
 [阅读原文](https://arxiv.org/abs/2610.18052)
 

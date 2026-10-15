@@ -2,15 +2,15 @@
 title: "Learning Shortest Paths with Generative Flow Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.01786"
-tags: ["GFlowNets", "最短路径", "魔方"]
+tags: ["GFlowNet", "最短路径", "魔方"]
 ---
 
 # Learning Shortest Paths with Generative Flow Networks
 
-证明总流量最小时GFlowNets前向/后向策略沿最短路径遍历，提出流正则化方法用于排列环境和魔方求解。
+证明最小化总流量的GFlowNet策略仅沿最短路径遍历，并将其用于图寻路与魔方求解。
 
 [阅读原文](https://arxiv.org/abs/2603.01786)
 

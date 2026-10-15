@@ -2,15 +2,15 @@
 title: "When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15459"
-tags: ["LLM-MAS", "通信故障", "拓扑韧性"]
+tags: ["多智能体通信故障", "LLM-MAS", "容错拓扑"]
 ---
 
 # When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems
 
-大规模实证研究LLM多智能体通信故障传播，扁平拓扑成功率达53%远高于顺序结构的3.3%。
+大规模实证研究LLM多智能体系统的通信故障，3万余次执行显示扁平拓扑容错性远高于顺序与层级拓扑。
 
 [阅读原文](https://arxiv.org/abs/2610.15459)
 

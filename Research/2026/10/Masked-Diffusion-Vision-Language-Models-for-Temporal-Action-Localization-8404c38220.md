@@ -2,22 +2,22 @@
 title: "Masked Diffusion Vision-Language Models for Temporal Action Localization"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.29858"
-tags: ["MDVLM-TAL", "时序动作定位", "掩码扩散"]
+tags: ["MDVLM-TAL", "掩码扩散", "时序动作定位"]
 ---
 
 # Masked Diffusion Vision-Language Models for Temporal Action Localization
 
-将掩码扩散视觉语言模型用于时序动作定位，通过计划训练与IoU奖励改进边界。
+将掩码扩散视觉语言模型用于时序动作定位，提出边界感知掩码的计划训练目标与步骤级IoU奖励，在ActivityNet与THUMOS-14上优于自回归基线。
 
 [阅读原文](https://arxiv.org/abs/2605.29858)
 
 ## 内容
 
-arXiv:2605.29858v2 Announce Type: replace
+arXiv:2605.29858v3 Announce Type: replace
 Abstract: Temporal action localization (TAL) requires recognizing the target event and localizing its start and end times precisely in untrimmed videos. Recent vision-language formulations improve semantic reasoning and support language-conditioned outputs, but their autoregressive decoders still generate tokens from left to right, preventing later semantic evidence from revising earlier timestamp predictions.
 We adapt masked diffusion vision-language models (MDVLMs) to TAL so that semantic tokens and boundary tokens remain editable throughout iterative denoising with bidirectional attention, allowing temporal boundaries and semantic content to be refined jointly.
 Direct adaptation, however, creates two TAL-specific mismatches: standard masked diffusion training corrupts all positions uniformly at random, but the time tokens are more reliable when enough semantic context is available; and token-level cross-entropy does not reflect temporal IoU. To address these mismatches, we introduce a Planned Training Objective that uses boundary-aware masking and step-weighted reconstruction to rehearse the late recovery of time tokens, together with a Step-Level IoU Reward that provides overlap-aware supervision during denoising. A standard sequence-level cross-entropy term provides the base reconstruction signal.
-Experiments on ActivityNet-RTL, ActivityNet-1.3, and THUMOS-14 show that MDVLM-TAL improves both temporal reasoning and boundary localization over autoregressive vision-language baselines, with especially strong gains under stricter temporal IoU criteria. The source code is available at \link{https://github.com/ycwfs/MDVLM-TAL}.
+Experiments on ActivityNet-RTL, ActivityNet-1.3, and THUMOS-14 show that MDVLM-TAL improves both temporal reasoning and boundary localization over autoregressive vision-language baselines, with especially strong gains under stricter temporal IoU criteria. The source code is available at https://github.com/ycwfs/MDVLM-TAL .

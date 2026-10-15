@@ -2,15 +2,15 @@
 title: "WorkBorne: Discovering Agentic Tasks from Real-World Artifact Transitions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14915"
-tags: ["WorkBorne", "任务合成", "终端智能体"]
+tags: ["WorkBorne", "智能体任务合成", "工件转换"]
 ---
 
 # WorkBorne: Discovering Agentic Tasks from Real-World Artifact Transitions
 
-论文提出WorkBorne以工件转换为原语合成智能体任务，构建7882环境与15485轨迹，Terminal-Bench 2.1提升至61.8%。
+提出WorkBorne以工件转换为原语合成智能体任务，Terminal-Bench 2.1提升至61.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.14915)
 

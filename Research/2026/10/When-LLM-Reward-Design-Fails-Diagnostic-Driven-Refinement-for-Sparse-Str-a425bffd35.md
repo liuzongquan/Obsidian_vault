@@ -2,15 +2,15 @@
 title: "When LLM Reward Design Fails: Diagnostic-Driven Refinement for Sparse Structured RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.28918"
-tags: ["奖励设计", "诊断驱动改进", "MiniGrid"]
+tags: ["奖励设计", "诊断驱动", "稀疏结构化RL"]
 ---
 
 # When LLM Reward Design Fails: Diagnostic-Driven Refinement for Sparse Structured RL
 
-研究LLM生成奖励函数在稀疏结构化RL中的失败模式，提出诊断驱动迭代改进，将DoorKey-8x8成功率从2.3%提升至97.6%，KeyCorridor从31.2%到86.7%。
+研究LLM奖励设计失败模式，提出诊断驱动迭代优化，在MiniGrid稀疏结构化任务上大幅提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2605.28918)
 

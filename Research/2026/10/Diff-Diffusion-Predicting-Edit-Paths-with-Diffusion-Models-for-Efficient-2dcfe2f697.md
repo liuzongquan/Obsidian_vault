@@ -3,14 +3,14 @@ title: "Diff Diffusion: Predicting Edit Paths with Diffusion Models for Efficien
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17831"
-tags: ["代码编辑扩散", "并行解码", "推理加速"]
+tags: ["Diff Diffusion", "代码编辑", "扩散LLM"]
 ---
 
 # Diff Diffusion: Predicting Edit Paths with Diffusion Models for Efficient Code Editing
 
-Diff Diffusion以扩散式编辑路径预测代码修改，公开基准推理快2.78倍，生产P50延迟降39%。
+提出Diff Diffusion按编辑路径生成代码，推理快2.78倍，生产环境P50延迟降39%。
 
 [阅读原文](https://arxiv.org/abs/2610.17831)
 

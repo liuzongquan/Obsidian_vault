@@ -2,15 +2,15 @@
 title: "HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.08158"
 tags: ["HIMMEL", "长视频理解", "运动编码"]
 ---
 
 # HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding
 
-提出HIMMEL分层视频语言框架，用压缩域三流适配器编码运动证据，在Video-MME上比32帧密集基线提升2.3个百分点且上下文token少3.6倍。
+提出分层交错多流运动编码框架HIMMEL，在Video-MME上以更少token超越密集32帧基线。
 
 [阅读原文](https://arxiv.org/abs/2605.08158)
 

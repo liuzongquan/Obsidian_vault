@@ -3,14 +3,14 @@ title: "Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time S
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18583"
-tags: ["测试时扩展", "成对比较", "PGLA"]
+tags: ["PGLA", "成对比较", "测试时扩展"]
 ---
 
 # Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling
 
-提出成对引导的logit调整PGLA，用支持不同答案的路径间成对置信比较补偿投票支持不足，在10个基准7个模型上验证有效。
+提出成对引导logit调整PGLA，用支持不同答案路径的成对置信比较修正投票排序。
 
 [阅读原文](https://arxiv.org/abs/2610.18583)
 

@@ -2,15 +2,15 @@
 title: "UniW(A)M: A Unified Mixture-of-Experts Framework for World and World-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18697"
 tags: ["UniW(A)M", "混合专家", "世界动作模型"]
 ---
 
 # UniW(A)M: A Unified Mixture-of-Experts Framework for World and World-Action Models
 
-提出UniW(A)M专家混合框架统一世界模型与世界动作模型，共享专家捕获通用动力学，在LIBERO、RoboTwin 2.0与真机任务上平均成功率88.3%对基线76.7%。
+提出统一世界模型与世界-动作模型的混合专家框架UniW(A)M，真机平均成功率88.3%，并将域外成功率从63.3%提至76.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.18697)
 

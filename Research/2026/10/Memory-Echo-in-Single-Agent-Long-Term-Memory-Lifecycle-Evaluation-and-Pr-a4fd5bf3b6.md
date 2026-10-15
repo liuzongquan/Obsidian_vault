@@ -2,15 +2,15 @@
 title: "Memory Echo in Single-Agent Long-Term Memory: Lifecycle Evaluation and Provenance-Guided Mitigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17763"
-tags: ["Memory Echo", "长期记忆", "FPA"]
+tags: ["记忆回声", "MEchoBench", "FPA框架"]
 ---
 
 # Memory Echo in Single-Agent Long-Term Memory: Lifecycle Evaluation and Provenance-Guided Mitigation
 
-定义记忆回声现象并发布MEchoBench，FPA框架将准确率提升至0.92。
+定义智能体长期记忆的记忆回声现象，FPA框架将准确率从0.825提升至0.920。
 
 [阅读原文](https://arxiv.org/abs/2610.17763)
 

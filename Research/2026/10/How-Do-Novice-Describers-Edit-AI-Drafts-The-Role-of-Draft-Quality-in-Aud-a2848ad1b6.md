@@ -2,15 +2,15 @@
 title: "How Do Novice Describers Edit AI Drafts? The Role of Draft Quality in Audio Description Authoring"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.05348"
-tags: ["音频描述", "AI草稿", "人机编辑"]
+tags: ["音频描述", "AI草稿编辑", "GenAD"]
 ---
 
 # How Do Novice Describers Edit AI Drafts? The Role of Draft Quality in Audio Description Authoring
 
-通过GenAD和RefineAD研究新手编辑不同质量AI草稿的过程，发现高质量草稿将完成时间减半并降低认知负荷，低质草稿收益有限。
+通过GenAD和RefineAD研究AI草稿质量如何影响新手音频描述编辑，发现高质量草稿可显著降低认知负荷。
 
 [阅读原文](https://arxiv.org/abs/2605.05348)
 

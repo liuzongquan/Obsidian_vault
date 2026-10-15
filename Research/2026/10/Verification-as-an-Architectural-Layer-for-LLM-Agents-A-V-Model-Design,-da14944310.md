@@ -2,15 +2,15 @@
 title: "Verification as an Architectural Layer for LLM Agents: A V-Model Design, and a Pilot Study of Its Deterministic Core"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.31937"
-tags: ["验证层", "LLM Agent", "V模型"]
+tags: ["V模型验证", "LLM智能体", "确定性门控"]
 ---
 
 # Verification as an Architectural Layer for LLM Agents: A V-Model Design, and a Pilot Study of Its Deterministic Core
 
-把验证作为LLM Agent架构层，借鉴V模型，在MuSiQue四跳任务上验证可使Agent正确弃答。
+借鉴软件工程V模型，把验证作为LLM智能体的架构层，在MuSiQue四跳任务上验证配置显著优于未验证。
 
 [阅读原文](https://arxiv.org/abs/2609.31937)
 

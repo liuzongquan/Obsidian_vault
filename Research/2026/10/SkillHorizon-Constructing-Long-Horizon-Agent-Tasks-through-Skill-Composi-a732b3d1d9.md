@@ -2,15 +2,15 @@
 title: "SkillHorizon: Constructing Long-Horizon Agent Tasks through Skill Composition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14966"
 tags: ["SkillHorizon", "长程任务", "技能组合"]
 ---
 
 # SkillHorizon: Constructing Long-Horizon Agent Tasks through Skill Composition
 
-论文提出SkillHorizon基准，通过技能组合构建7类商业环境1050个长程任务，本地目标完成率随负载从90.4%降至46.8%。
+提出SkillHorizon通过技能组合构建长程任务，1050个任务揭示工作负载增大性能下降。
 
 [阅读原文](https://arxiv.org/abs/2610.14966)
 

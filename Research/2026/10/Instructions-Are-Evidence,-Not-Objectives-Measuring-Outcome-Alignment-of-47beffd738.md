@@ -2,15 +2,15 @@
 title: "Instructions Are Evidence, Not Objectives: Measuring Outcome Alignment of Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17757"
-tags: ["结果对齐", "TiGanEval", "软件工程"]
+tags: ["TiGanEval", "结果对齐", "需求推断"]
 ---
 
 # Instructions Are Evidence, Not Objectives: Measuring Outcome Alignment of Agents
 
-提出结果对齐能力并构建TiGanEval基准，八前沿模型从完整规范到部分指令成功率下降53-67点。
+提出结果对齐概念与TiGanEval基准，八个前沿模型从完整规格转向部分指令时成功率下降53-67点。
 
 [阅读原文](https://arxiv.org/abs/2610.17757)
 

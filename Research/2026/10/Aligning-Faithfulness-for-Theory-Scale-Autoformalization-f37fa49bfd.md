@@ -2,15 +2,15 @@
 title: "Aligning Faithfulness for Theory-Scale Autoformalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18498"
-tags: ["FaithAlign", "自动形式化", "忠实性评估"]
+tags: ["FaithAlign", "自动形式化", "忠实性评测"]
 ---
 
 # Aligning Faithfulness for Theory-Scale Autoformalization
 
-将忠实性评估形式化为上下文感知的先对齐后标注问题，并发布含460项、4982条短语级链接的FaithAlign基准，最强模型缺陷F1为47.8%。
+将忠实性评估形式化为上下文感知对齐标注问题，发布460项、4982条短语级链接的FaithAlign基准。
 
 [阅读原文](https://arxiv.org/abs/2610.18498)
 

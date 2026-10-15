@@ -2,15 +2,15 @@
 title: "LASER: Defeasible Certificate Search for Long-Range Protocol Dependencies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14552"
-tags: ["LASER", "协议依赖", "证书搜索"]
+tags: ["LASER", "协议依赖", "可证搜索"]
 ---
 
 # LASER: Defeasible Certificate Search for Long-Range Protocol Dependencies
 
-提出LASER证明携带式搜索方法，恢复稀疏可废止协议依赖，在BehaviorCheck上提升Joint Edge+Proof并减少误发现。
+提出带证明的搜索方法LASER，将缺失支撑与未决更正表示为显式义务并搜索类型化证据路径，在91个BehaviorCheck族上联合边与证明指标提升且误发现减少2-3倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14552)
 

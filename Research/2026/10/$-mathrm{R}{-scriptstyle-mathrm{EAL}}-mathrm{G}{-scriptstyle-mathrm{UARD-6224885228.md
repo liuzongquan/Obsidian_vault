@@ -3,14 +3,14 @@ title: "$\\mathrm{R}{\\scriptstyle\\mathrm{EAL}}\\mathrm{G}{\\scriptstyle\\mathr
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03838"
 tags: ["REALGUARD", "潜在推理", "安全护栏"]
 ---
 
 # $\mathrm{R}{\scriptstyle\mathrm{EAL}}\mathrm{G}{\scriptstyle\mathrm{UARD}}$: Reliable, Efficient, and Auditable LLM Safeguards via Latent Reasoning
 
-提出REALGUARD将安全推理与理由生成解耦，F1最高提升1.76点、推理token减少超166倍。
+提出REALGUARD通过潜在推理解耦安全决策与理由生成，F1超GuardReasoner达1.76点，推理token降166.7倍。
 
 [阅读原文](https://arxiv.org/abs/2608.03838)
 

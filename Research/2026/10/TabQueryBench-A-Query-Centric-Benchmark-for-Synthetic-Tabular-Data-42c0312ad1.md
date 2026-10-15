@@ -2,15 +2,15 @@
 title: "TabQueryBench: A Query-Centric Benchmark for Synthetic Tabular Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.03926"
-tags: ["TabQueryBench", "合成数据", "SQL查询"]
+tags: ["TabQueryBench", "合成表格数据", "SQL查询"]
 ---
 
 # TabQueryBench: A Query-Centric Benchmark for Synthetic Tabular Data
 
-发布以查询为中心的表数据合成基准TabQueryBench，最强模型查询保真度仅0.76，远低于真实数据。
+提出TabQueryBench，以SQL查询为中心评测合成表格数据，最强模型查询保真度仅0.76远低于真实数据。
 
 [阅读原文](https://arxiv.org/abs/2607.03926)
 

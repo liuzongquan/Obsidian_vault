@@ -2,15 +2,15 @@
 title: "Forecasting Brain Tracer Distribution from Pre-Contrast MRI: A Comparison of Direct Regression and Flow Matching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.22377"
-tags: ["脑部MRI", "示踪剂预测", "流匹配"]
+tags: ["脑示踪剂", "流匹配", "MRI预测"]
 ---
 
 # Forecasting Brain Tracer Distribution from Pre-Contrast MRI: A Comparison of Direct Regression and Flow Matching
 
-比较直接回归与流匹配，从无造影MRI预测脑内示踪剂分布，直接回归误差更低。
+比较直接回归与流匹配从平扫MRI预测脑内示踪剂分布，直接回归更准，生成模型未带来增益。
 
 [阅读原文](https://arxiv.org/abs/2609.22377)
 

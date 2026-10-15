@@ -3,14 +3,14 @@ title: "Need or Reputation? Region, National Income, and Academic Status in LLM 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.05178"
-tags: ["LLM把关", "区域偏见", "学术地位"]
+tags: ["门控决策", "地域偏见", "学术资历"]
 ---
 
 # Need or Reputation? Region, National Income, and Academic Status in LLM Gatekeeping Decisions
 
-用受控模拟研究LLM把关决策，发现大模型偏好全球南方与低收入国家申请者，小开源模型则相反。
+用受控模拟研究LLM导师在科研资源门控决策中的地域与学术资历偏好，大模型偏向低收入国家申请者。
 
 [阅读原文](https://arxiv.org/abs/2608.05178)
 

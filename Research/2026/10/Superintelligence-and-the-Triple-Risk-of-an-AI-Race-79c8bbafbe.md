@@ -2,15 +2,15 @@
 title: "Superintelligence and the Triple Risk of an AI Race"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17085"
-tags: ["超级智能", "AI竞赛", "安全风险"]
+tags: ["AI军备竞赛", "超级智能", "三重风险"]
 ---
 
 # Superintelligence and the Triple Risk of an AI Race
 
-论文分析AGI竞赛的三重风险：被超越、引发战争、失去控制，呼吁优先AI安全合作。
+分析AGI竞赛的三重风险，认为美国应优先推进AI安全并避免引发全人类皆输的竞赛。
 
 [阅读原文](https://arxiv.org/abs/2610.17085)
 

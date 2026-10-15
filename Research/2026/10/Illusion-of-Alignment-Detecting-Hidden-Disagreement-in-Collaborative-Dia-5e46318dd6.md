@@ -2,15 +2,15 @@
 title: "Illusion of Alignment: Detecting Hidden Disagreement in Collaborative Dialogue"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.08210"
-tags: ["对齐错觉", "IoA-Suite", "隐藏分歧"]
+tags: ["对齐幻觉", "IoA-Suite", "IoA-Prober-8B"]
 ---
 
 # Illusion of Alignment: Detecting Hidden Disagreement in Collaborative Dialogue
 
-定义「对齐错觉」并构建IoA-Suite，训练IoA-Prober-8B识别对话中参与者未言明的分歧。
+提出IoA-Suite检测协作对话中的隐藏分歧，最佳模型F1仅49.5%，IoA-Prober-8B在18场真实会议中平均发现2.89个未言明分歧。
 
 [阅读原文](https://arxiv.org/abs/2608.08210)
 

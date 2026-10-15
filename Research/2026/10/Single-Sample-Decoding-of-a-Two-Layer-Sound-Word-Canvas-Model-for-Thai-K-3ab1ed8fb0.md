@@ -2,15 +2,15 @@
 title: "Single-Sample Decoding of a Two-Layer Sound-Word Canvas Model for Thai Klon Pad"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14980"
-tags: ["Klon Pad", "掩码语言模型", "单样本解码"]
+tags: ["泰语诗歌生成", "掩码语言模型", "声词画布"]
 ---
 
 # Single-Sample Decoding of a Two-Layer Sound-Word Canvas Model for Thai Klon Pad
 
-基于WangchanBERTa的双层音词画布模型生成泰语Klon Pad诗，单样本解码在78个主题上形式与整洁度接近人类。
+提出两层声词画布模型生成泰语Klon Pad诗，70.5%通过形式与主题联合判定。
 
 [阅读原文](https://arxiv.org/abs/2610.14980)
 

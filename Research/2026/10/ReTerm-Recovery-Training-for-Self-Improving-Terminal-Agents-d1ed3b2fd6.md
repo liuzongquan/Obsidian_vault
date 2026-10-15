@@ -3,14 +3,14 @@ title: "ReTerm: Recovery Training for Self-Improving Terminal Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18484"
-tags: ["终端智能体", "自恢复", "ReTerm-10K"]
+tags: ["ReTerm", "终端智能体", "故障恢复"]
 ---
 
 # ReTerm: Recovery Training for Self-Improving Terminal Agents
 
-提出ReTerm，通过失败恢复示范SFT与在线RL让终端智能体自我改进，ReTerm-9B在Terminal-Bench 2.0的Pass@1达34.8%，较基座提升14.6点。
+提出自改进终端智能体ReTerm，用自身失败恢复经验训练，Terminal-Bench 2.0达34.8% Pass@1。
 
 [阅读原文](https://arxiv.org/abs/2610.18484)
 

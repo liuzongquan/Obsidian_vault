@@ -2,15 +2,15 @@
 title: "HelpMeOut: A Neuropsychology-Grounded Benchmark for Error-Aware Monitoring of Household Task Execution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17694"
-tags: ["HelpMeOut", "错误监测", "家务任务"]
+tags: ["HelpMeOut", "家务任务", "错误监测"]
 ---
 
 # HelpMeOut: A Neuropsychology-Grounded Benchmark for Error-Aware Monitoring of Household Task Execution
 
-发布HelpMeOut基准，含两万配对家务活动片段，评估智能体对九类执行错误的监测能力。
+提出HelpMeOut具身基准，含两万配对活动片段与九类神经心理学错误，现有监测方法表现不佳。
 
 [阅读原文](https://arxiv.org/abs/2610.17694)
 

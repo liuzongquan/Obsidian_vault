@@ -3,14 +3,14 @@ title: "PID-Gated Continual Prompt Adaptation Under Noisy Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16129"
 tags: ["PID门控", "提示适应", "噪声反馈"]
 ---
 
 # PID-Gated Continual Prompt Adaptation Under Noisy Feedback
 
-借鉴PID控制引入轻量门控，在噪声反馈下调度提示更新，改善性能与编辑调用预算的权衡。
+提出受PID启发的门控机制调度提示更新，在漂移任务和噪声反馈下取得更优性能与调用预算权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.16129)
 

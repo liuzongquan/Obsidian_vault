@@ -2,15 +2,15 @@
 title: "Decoupling Knowledge Forgetting and Refusal Learning in MLLM Unlearning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14605"
-tags: ["FASD", "多模态遗忘", "诚实无知"]
+tags: ["多模态遗忘", "FASD", "拒绝学习"]
 ---
 
 # Decoupling Knowledge Forgetting and Refusal Learning in MLLM Unlearning
 
-论文提出遗忘感知自蒸馏FASD，分离行为与知识通道以实现诚实无知，避免confabulation与仅学会拒绝。
+论文指出多模态遗忘评测会掩盖虚构与仅改行为不改知识两类失败，提出Forget-Aware Self-Distillation以达成诚实的无知。
 
 [阅读原文](https://arxiv.org/abs/2610.14605)
 

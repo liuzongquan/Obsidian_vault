@@ -2,15 +2,15 @@
 title: "PhyAVBench: A Challenging Audio Physics-Sensitivity Benchmark for Physically Grounded Text-to-Audio-Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.23994"
-tags: ["PhyAVBench", "音频物理敏感性", "T2AV生成"]
+tags: ["PhyAVBench", "音频物理", "T2AV生成"]
 ---
 
 # PhyAVBench: A Challenging Audio Physics-Sensitivity Benchmark for Physically Grounded Text-to-Audio-Video Generation
 
-提出首个评测文生音视频音频物理接地能力的基准PhyAVBench，含11,605个有声视频。
+提出首个评测T2AV等模型音频物理合理性的基准，含11605段视频与对比物理响应分数指标。
 
 [阅读原文](https://arxiv.org/abs/2512.23994)
 

@@ -2,15 +2,15 @@
 title: "ParallelWorld: Test-Time Scaling for Agentic Embodied Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.22971"
-tags: ["测试时扩展", "具身推理", "前瞻模拟"]
+tags: ["测试时扩展", "具身推理", "ESI-Bench"]
 ---
 
 # ParallelWorld: Test-Time Scaling for Agentic Embodied Reasoning
 
-提出ParallelWorld自适应测试时扩展框架，并行模拟动作后果并在ESI-Bench与LIBERO-Pro上取得提升。
+提出ParallelWorld自适应时域测试时扩展，在ESI-Bench与LIBERO-Pro上通过前瞻模拟提升规划效果。
 
 [阅读原文](https://arxiv.org/abs/2608.22971)
 

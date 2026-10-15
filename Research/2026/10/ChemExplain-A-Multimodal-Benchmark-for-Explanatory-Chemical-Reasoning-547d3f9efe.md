@@ -2,15 +2,15 @@
 title: "ChemExplain: A Multimodal Benchmark for Explanatory Chemical Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17183"
-tags: ["ChemExplain", "化学推理", "解释归因"]
+tags: ["ChemExplain", "化学解释", "多模态基准"]
 ---
 
 # ChemExplain: A Multimodal Benchmark for Explanatory Chemical Reasoning
 
-提出ChemExplain化学解释推理多模态基准，最强模型准确率78.6%，归因失败是主要错误。
+发布ChemExplain化学解释性推理基准，含1180道来自383篇论文的多选题，最强模型准确率78.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.17183)
 

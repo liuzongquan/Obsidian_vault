@@ -2,15 +2,15 @@
 title: "RL Post-Training Diffusion Language Models Along Their Own Generation Paths"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17266"
 tags: ["PACT", "扩散语言模型", "RL后训练"]
 ---
 
 # RL Post-Training Diffusion Language Models Along Their Own Generation Paths
 
-提出PACT方法解决扩散语言模型RL后训练轨迹盲问题，LLaDA-8B四任务平均提升3.7点。
+提出PACT沿自身生成路径对扩散语言模型做RL后训练，LLaDA-8B-Instruct在GSM8K提升9.9分、Sudoku提升72.6分。
 
 [阅读原文](https://arxiv.org/abs/2610.17266)
 

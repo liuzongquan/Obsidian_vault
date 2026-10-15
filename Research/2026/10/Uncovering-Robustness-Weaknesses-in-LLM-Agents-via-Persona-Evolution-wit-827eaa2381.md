@@ -2,15 +2,15 @@
 title: "Uncovering Robustness Weaknesses in LLM Agents via Persona Evolution with Task-Integrity Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16155"
-tags: ["TIPER", "人设演化", "Agent鲁棒性"]
+tags: ["TIPER", "人格演化", "鲁棒性评估"]
 ---
 
 # Uncovering Robustness Weaknesses in LLM Agents via Persona Evolution with Task-Integrity Constraints
 
-提出TIPER在任务完整性约束下演化人设，暴露交互智能体在GPT-5.4等设置下的鲁棒性弱点。
+提出TIPER在保持任务完整性下演化用户人格，揭示交互式智能体鲁棒性弱点，平均降22.9点。
 
 [阅读原文](https://arxiv.org/abs/2610.16155)
 

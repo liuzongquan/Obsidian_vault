@@ -2,15 +2,15 @@
 title: "BridgeCodec: Mamba Enhanced Neural Audio Codec with Schr\\\"odinger Bridge at Low Bitrate"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15453"
-tags: ["BridgeCodec", "神经音频编解码", "Mamba"]
+tags: ["BridgeCodec", "神经音频编解码", "薛定谔桥"]
 ---
 
 # BridgeCodec: Mamba Enhanced Neural Audio Codec with Schr\"odinger Bridge at Low Bitrate
 
-BridgeCodec用薛定谔桥与Mamba U-Net在异构编解码器间转换隐表示，实现1kbps跨码率重建。
+提出BridgeCodec用薛定谔桥实现异构编解码器潜表征翻译，1kbps超低码率下将8kHz编码器桥接到48kHz解码器。
 
 [阅读原文](https://arxiv.org/abs/2610.15453)
 

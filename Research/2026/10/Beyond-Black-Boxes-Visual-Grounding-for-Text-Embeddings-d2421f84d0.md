@@ -2,15 +2,15 @@
 title: "Beyond Black Boxes: Visual Grounding for Text Embeddings"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18047"
-tags: ["文本嵌入", "草图表示", "信息检索"]
+tags: ["文本嵌入", "草图可视化", "信息检索"]
 ---
 
 # Beyond Black Boxes: Visual Grounding for Text Embeddings
 
-提出基于草图的视觉接地框架将文本表示转为地形草图，与SBERT级联提升检索。
+提出将文本嵌入转为视觉地形草图的框架，探索AI可解释性与检索，与SBERT级联优于单独SBERT。
 
 [阅读原文](https://arxiv.org/abs/2610.18047)
 

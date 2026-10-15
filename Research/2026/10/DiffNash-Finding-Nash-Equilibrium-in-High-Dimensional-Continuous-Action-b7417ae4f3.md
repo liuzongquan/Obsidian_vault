@@ -2,15 +2,15 @@
 title: "DiffNash: Finding Nash Equilibrium in High-Dimensional Continuous Action Spaces with Diffusion Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15932"
-tags: ["DiffNash", "纳什均衡", "扩散策略"]
+tags: ["DiffNash", "扩散策略", "纳什均衡"]
 ---
 
 # DiffNash: Finding Nash Equilibrium in High-Dimensional Continuous Action Spaces with Diffusion Policies
 
-DiffNash用扩散策略求解高维连续博弈均衡，将纳什间隙较最强基线降低35.6%和24.7%。
+DiffNash用扩散策略求高维连续博弈纳什均衡，Nash gap较最强基线降35.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.15932)
 

@@ -2,15 +2,15 @@
 title: "A dataset of formalised theorem statements from the Annals of Mathematics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18301"
-tags: ["AnnalsChallenge", "Lean 4", "形式化数学"]
+tags: ["Lean 4", "形式化定理", "数学数据集"]
 ---
 
 # A dataset of formalised theorem statements from the Annals of Mathematics
 
-发布AnnalsChallenge数据集，50个Annals of Mathematics论文主定理的Lean 4手动形式化声明。
+发布AnnalsChallenge数据集，含50条Annals of Mathematics论文主定理的Lean 4手工形式化陈述。
 
 [阅读原文](https://arxiv.org/abs/2610.18301)
 

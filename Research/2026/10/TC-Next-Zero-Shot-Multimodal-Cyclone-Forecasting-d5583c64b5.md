@@ -2,15 +2,15 @@
 title: "TC-Next: Zero-Shot Multimodal Cyclone Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.02085"
-tags: ["热带气旋", "零样本预测", "多模态预报"]
+tags: ["TC-Next", "台风预报", "GraphCast"]
 ---
 
 # TC-Next: Zero-Shot Multimodal Cyclone Forecasting
 
-提出TC-Next多模态气旋预报模型，仅训练西太平洋GraphCast数据，轨迹误差降15-44%。
+提出TC-Next多模态台风预报模型，基于基础模型大气场与卫星影像，零样本迁移优于专用追踪器。
 
 [阅读原文](https://arxiv.org/abs/2609.02085)
 

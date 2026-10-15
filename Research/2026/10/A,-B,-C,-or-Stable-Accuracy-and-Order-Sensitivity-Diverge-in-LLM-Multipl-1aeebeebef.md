@@ -2,15 +2,15 @@
 title: "A, B, C, or Stable? Accuracy and Order Sensitivity Diverge in LLM Multiple-Choice Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.11947"
-tags: ["选择题评测", "顺序敏感", "MCQ"]
+tags: ["多选题评测", "顺序敏感性", "翻转率"]
 ---
 
 # A, B, C, or Stable? Accuracy and Order Sensitivity Diverge in LLM Multiple-Choice Evaluation
 
-在MMLU与ARC上测量四个模型的顺序敏感性，发现准确率与顺序稳定性并不同步。
+在MMLU与ARC上发现准确率与顺序敏感性并不同步，建议同时报告翻转率与RStd。
 
 [阅读原文](https://arxiv.org/abs/2608.11947)
 

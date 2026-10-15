@@ -2,15 +2,15 @@
 title: "bharatSetu: a 1M x 22 bridge for indic translation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15705"
-tags: ["BharatSetu", "印度语言", "平行语料"]
+tags: ["BharatSetu", "印度语言翻译", "行对齐语料"]
 ---
 
 # bharatSetu: a 1M x 22 bridge for indic translation
 
-发布BharatSetu 1M行对齐表，覆盖22种印度语言共2166万译格，未做人工校验。
+发布含98.4万英文句、覆盖22种印度语言的行对齐机器翻译语料BharatSetu，可组合出506个翻译方向。
 
 [阅读原文](https://arxiv.org/abs/2610.15705)
 

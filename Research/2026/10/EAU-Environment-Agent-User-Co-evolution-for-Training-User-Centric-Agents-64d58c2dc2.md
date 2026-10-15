@@ -3,14 +3,14 @@ title: "EAU: Environment-Agent-User Co-evolution for Training User-Centric Agent
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16523"
-tags: ["EAU", "协同演化", "多轮RL"]
+tags: ["EAU", "环境-智能体-用户", "协同进化"]
 ---
 
 # EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents
 
-提出EAU环境-智能体-用户协同演化框架，多轮交互任务评分提升14.7-15.0%。
+提出EAU元智能体框架实现环境、智能体与用户协同进化，多轮RL总分提升14.7-15.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.16523)
 

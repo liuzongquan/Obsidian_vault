@@ -2,15 +2,15 @@
 title: "Output Discipline Sets the Floor: A Falsification-Guided, Model-Agnostic Agent Protocol for Auditable Hypothesis-Driven Decision Making"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18298"
-tags: ["输出纪律", "可审计决策", "中医辨证"]
+tags: ["输出纪律", "证伪协议", "可审计决策"]
 ---
 
 # Output Discipline Sets the Floor: A Falsification-Guided, Model-Agnostic Agent Protocol for Auditable Hypothesis-Driven Decision Making
 
-提出模型无关的假设驱动决策Agent协议，输出纪律决定下限，能力决定上限。
+提出模型无关的五阶段闭环智能体协议，用候选×证据矩阵证伪，验证输出纪律是主要瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2610.18298)
 

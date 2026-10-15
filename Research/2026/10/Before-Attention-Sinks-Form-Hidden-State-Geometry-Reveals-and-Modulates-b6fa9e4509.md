@@ -2,15 +2,15 @@
 title: "Before Attention Sinks Form: Hidden-State Geometry Reveals and Modulates Their Formation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16745"
-tags: ["注意力汇", "隐藏状态几何", "Qwen2.5"]
+tags: ["注意力汇", "隐状态几何", "可解释性"]
 ---
 
 # Before Attention Sinks Form: Hidden-State Geometry Reveals and Modulates Their Formation
 
-发现注意力汇形成前隐藏状态出现谱重组，扰动该几何可因果改变后续汇形成。
+发现注意力汇形成前2-3层隐状态出现谱重组，直接扰动奇异值可因果改变后续汇的形成。
 
 [阅读原文](https://arxiv.org/abs/2610.16745)
 

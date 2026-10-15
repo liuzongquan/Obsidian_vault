@@ -2,15 +2,15 @@
 title: "PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16480"
-tags: ["PXRD-Bench", "晶体结构", "Bragglite"]
+tags: ["PXRD-Bench", "晶体结构解析", "Bragglite"]
 ---
 
 # PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?
 
-提出PXRD-Bench与Bragglite模型，在实验粉末衍射结构解析上Top-1匹配率44.2%。
+发布PXRD-Bench基准与Bragglite模型，推动从粉末衍射确定晶体结构，实验RRUFF Top-1达44.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.16480)
 

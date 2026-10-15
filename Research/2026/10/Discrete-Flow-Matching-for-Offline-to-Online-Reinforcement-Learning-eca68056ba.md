@@ -2,15 +2,15 @@
 title: "Discrete Flow Matching for Offline-to-Online Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.12379"
 tags: ["DRIFT", "离散流匹配", "离线到在线RL"]
 ---
 
 # Discrete Flow Matching for Offline-to-Online Reinforcement Learning
 
-提出DRIFT用优势加权离散流匹配在CTMC策略上在线微调，并加路径空间惩罚，在MinAtar和Jericho上超过在线基线及预训练语言模型基线。
+提出DRIFT用优势加权离散流匹配在线微调离线CTMC策略，在MinAtar宏动作游戏中提升回报。
 
 [阅读原文](https://arxiv.org/abs/2605.12379)
 

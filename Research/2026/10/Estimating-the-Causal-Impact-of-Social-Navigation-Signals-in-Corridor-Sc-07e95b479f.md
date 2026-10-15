@@ -2,15 +2,15 @@
 title: "Estimating the Causal Impact of Social Navigation Signals in Corridor Scenarios"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16411"
 tags: ["社交导航", "因果推断", "人机交互"]
 ---
 
 # Estimating the Causal Impact of Social Navigation Signals in Corridor Scenarios
 
-用因果DAG估计走廊场景社交导航信号的干预效应，发现观测分析会得出相反结论。
+用因果DAG估计走廊场景社交导航信号的干预效应，发现观测分析会错误得出信号有害的结论。
 
 [阅读原文](https://arxiv.org/abs/2610.16411)
 

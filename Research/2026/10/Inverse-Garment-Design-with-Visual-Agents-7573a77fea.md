@@ -2,15 +2,15 @@
 title: "Inverse Garment Design with Visual Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15582"
-tags: ["DressAgent", "服装设计", "视觉Agent"]
+tags: ["DressAgent", "逆服装设计", "视觉智能体"]
 ---
 
 # Inverse Garment Design with Visual Agents
 
-提出DressAgent分层智能体系统，从单图重建多层可仿真服装缝纫纸样，结合模拟闭环精修超越前馈方法。
+提出层级视觉智能体DressAgent，从单图重建多层3D服装缝纫样板，性能大幅优于前馈方法。
 
 [阅读原文](https://arxiv.org/abs/2610.15582)
 

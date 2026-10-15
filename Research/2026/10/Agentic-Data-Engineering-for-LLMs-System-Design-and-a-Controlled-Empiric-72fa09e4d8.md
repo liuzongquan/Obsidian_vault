@@ -2,15 +2,15 @@
 title: "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14238"
-tags: ["数据工程", "AI4AI", "智能体"]
+tags: ["智能体数据工程", "AI4AI", "课程学习"]
 ---
 
 # Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study
 
-提出ADE框架，让智能体用累积实验反馈迭代数据工程策略，在AIME25 Pass@32绝对提升13.34%，四个留出基准平均提升5.85%。
+提出智能体数据工程ADE框架，让智能体依据累积实验反馈选择或组合数据策略，在数学与代码数据选择、奖励设计与课程学习四项任务中最高较通用基线提升13.34个百分点AIME25 Pass@32。
 
 [阅读原文](https://arxiv.org/abs/2610.14238)
 

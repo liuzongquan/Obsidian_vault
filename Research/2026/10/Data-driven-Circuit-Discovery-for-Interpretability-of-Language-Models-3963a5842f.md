@@ -2,15 +2,15 @@
 title: "Data-driven Circuit Discovery for Interpretability of Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.09129"
-tags: ["DCD", "电路发现", "机制可解释性"]
+tags: ["电路发现", "机制可解释性", "DCD-Cluster"]
 ---
 
 # Data-driven Circuit Discovery for Interpretability of Language Models
 
-提出数据驱动电路发现DCD，通过聚类归因模式应对任务内机制多样性。
+提出数据驱动电路发现DCD，通过聚类归因模式处理任务内机制多样性，在四个任务三个模型上验证。
 
 [阅读原文](https://arxiv.org/abs/2605.09129)
 

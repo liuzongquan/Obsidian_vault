@@ -2,15 +2,15 @@
 title: "Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17816"
-tags: ["EC2-Bench", "边缘云协作", "LLM Agent"]
+tags: ["EC2-Bench", "边云协同", "长时程智能体"]
 ---
 
 # Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution
 
-发布EC2-Bench基准，系统研究长时程智能体执行中的边缘-云协作。
+发布EC2-Bench基准，系统研究长时程智能体执行中边云协同的性能、资源与隐私权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.17816)
 

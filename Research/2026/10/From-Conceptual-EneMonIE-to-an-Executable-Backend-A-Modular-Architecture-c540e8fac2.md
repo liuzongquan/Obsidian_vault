@@ -2,15 +2,15 @@
 title: "From Conceptual EneMonIE to an Executable Backend: A Modular Architecture for Energy Information Extractionand Grounded Question Answering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 68
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17243"
-tags: ["EneMonIE", "能源信息抽取", "问答系统"]
+tags: ["EneMonIE", "能源信息抽取", "问答"]
 ---
 
 # From Conceptual EneMonIE to an Executable Backend: A Modular Architecture for Energy Information Extractionand Grounded Question Answering
 
-将EneMonIE概念流水线实现为模块化可执行后端，支持能源信息抽取和基于证据的问答。
+将EneMonIE概念设计实现为模块化可执行后端，支持能源信息抽取与三条接地问答路径。
 
 [阅读原文](https://arxiv.org/abs/2610.17243)
 

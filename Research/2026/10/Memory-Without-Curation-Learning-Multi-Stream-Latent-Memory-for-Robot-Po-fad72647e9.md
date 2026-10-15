@@ -2,15 +2,15 @@
 title: "Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14406"
-tags: ["IMPRINT", "多流记忆", "VLA"]
+tags: ["IMPRINT", "潜记忆", "VLA"]
 ---
 
 # Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies
 
-提出IMPRINT多流潜在记忆框架，为VLA策略压缩观测、动作和本体感受流，真实与仿真任务成功率至少提升26%。
+提出策略无关的潜记忆框架IMPRINT，多流压缩并在推理时增量更新，两阶段训练避免捷径学习，在仿真与真实记忆任务上较基础VLA平均成功率提升至少26%且延迟最低。
 
 [阅读原文](https://arxiv.org/abs/2610.14406)
 

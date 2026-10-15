@@ -2,15 +2,15 @@
 title: "Secure Speculative Decoding for Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.08678"
-tags: ["投机解码", "安全对齐", "SecureSD"]
+tags: ["SecureSD", "推测解码", "越狱攻击"]
 ---
 
 # Secure Speculative Decoding for Large Language Models
 
-首次系统研究投机解码的安全性，提出SecureSD对早期草稿token更严格验证。
+首次系统研究推测解码的安全影响，发现效率提升伴随不成比例的安全下降，并提出SecureSD对早期草稿token施加更严格验证以提升安全性。
 
 [阅读原文](https://arxiv.org/abs/2610.08678)
 

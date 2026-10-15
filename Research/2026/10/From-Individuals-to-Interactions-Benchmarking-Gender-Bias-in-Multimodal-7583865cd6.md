@@ -2,15 +2,15 @@
 title: "From Individuals to Interactions: Benchmarking Gender Bias in Multimodal Large Language Models from the Lens of Social Relationship"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.23101"
-tags: ["Genres基准", "性别偏见", "多模态LLM"]
+tags: ["Genres", "性别偏见", "多模态叙事"]
 ---
 
 # From Individuals to Interactions: Benchmarking Gender Bias in Multimodal Large Language Models from the Lens of Social Relationship
 
-提出Genres基准，从社会关系视角评测多模态LLM在叙事生成中的性别偏见。
+构建Genres基准，含1440组多模态叙事对，评估MLLM在社会关系中的性别偏见。
 
 [阅读原文](https://arxiv.org/abs/2506.23101)
 

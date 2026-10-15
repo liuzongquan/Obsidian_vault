@@ -2,15 +2,15 @@
 title: "HGA-Quant: Heterogeneity-Aware Quantization for AutoRegressive Visual Generation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15297"
 tags: ["HGA-Quant", "ARVG量化", "W4A5.6"]
 ---
 
 # HGA-Quant: Heterogeneity-Aware Quantization for AutoRegressive Visual Generation Models
 
-提出HGA-Quant训练后量化框架，用尾部感知初始化和粗细粒度激活精度调度，使ARVG在W4A5.6接近全精度。
+提出面向自回归视觉生成模型的免训练后量化框架HGA-Quant，在Infinity上以W4A5.6接近全精度生成质量。
 
 [阅读原文](https://arxiv.org/abs/2610.15297)
 

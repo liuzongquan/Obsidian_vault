@@ -2,15 +2,15 @@
 title: "PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.12113"
-tags: ["PR-MaGIC", "上下文分割", "提示细化"]
+tags: ["PR-MaGIC", "上下文分割", "提示精炼"]
 ---
 
 # PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation
 
-提出免训练测试时框架PR-MaGIC，利用SAM掩码解码器梯度流细化上下文分割提示，在多个基准持续提升分割质量。
+提出免训练测试时提示精炼框架PR-MaGIC，利用SAM掩码解码器梯度流改进上下文分割质量。
 
 [阅读原文](https://arxiv.org/abs/2604.12113)
 

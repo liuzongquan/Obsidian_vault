@@ -2,15 +2,15 @@
 title: "Process Advantage Signal Shaping: Advantage Construction for Process-Supervised Reinforcement Learning in LLM Reasoners"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29296"
 tags: ["PASS", "过程监督", "GRPO"]
 ---
 
 # Process Advantage Signal Shaping: Advantage Construction for Process-Supervised Reinforcement Learning in LLM Reasoners
 
-提出过程优势信号塑形PASS，改进GRPO中密集过程奖励的优势构造。
+提出PASS构建过程监督优势信号，在七个数学基准上比仅结果GRPO提升pass@1达4.62分并缩短响应约2%。
 
 [阅读原文](https://arxiv.org/abs/2606.29296)
 

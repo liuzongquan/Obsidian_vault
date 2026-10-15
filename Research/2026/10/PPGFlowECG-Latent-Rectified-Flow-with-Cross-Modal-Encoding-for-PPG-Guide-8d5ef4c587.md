@@ -2,15 +2,15 @@
 title: "PPGFlowECG: Latent Rectified Flow with Cross-Modal Encoding for PPG-Guided ECG Generation and Cardiovascular Disease Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.19774"
-tags: ["PPGFlowECG", "PPG生成ECG", "心血管检测"]
+tags: ["PPGFlowECG", "心电生成", "整流流"]
 ---
 
 # PPGFlowECG: Latent Rectified Flow with Cross-Modal Encoding for PPG-Guided ECG Generation and Cardiovascular Disease Detection
 
-提出两阶段框架PPGFlowECG，在共享隐空间对齐PPG与ECG并用整流流合成ECG，提升下游诊断。
+提出两阶段框架PPGFlowECG，对齐PPG与ECG潜空间后用整流流生成心电，提升合成保真度与诊断价值。
 
 [阅读原文](https://arxiv.org/abs/2509.19774)
 

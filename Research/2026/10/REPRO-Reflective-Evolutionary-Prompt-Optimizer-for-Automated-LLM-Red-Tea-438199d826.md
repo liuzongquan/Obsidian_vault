@@ -3,14 +3,14 @@ title: "REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Te
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15513"
-tags: ["REPRO", "红队攻击", "进化优化"]
+tags: ["REPRO", "红队测试", "进化提示优化"]
 ---
 
 # REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming
 
-REPRO纯黑盒进化式提示优化，单卡7B模型驱动在36个目标模型上达100%单轮攻击成功率。
+提出纯黑盒红队框架REPRO，用7B反思模型驱动进化优化，在36个目标模型上单轮达到100%攻击成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.15513)
 

@@ -2,15 +2,15 @@
 title: "Avoiding What Your Teacher Already Knows: Entity Familiarity for Deep-Search Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16251"
-tags: ["SEF", "深度搜索蒸馏", "实体熟悉度"]
+tags: ["实体熟悉度", "深度搜索蒸馏", "SEF"]
 ---
 
 # Avoiding What Your Teacher Already Knows: Entity Familiarity for Deep-Search Distillation
 
-用自报告实体熟悉度门控深度搜索蒸馏数据，将Qwen3.8-27B准确率从44.1%提至66.41%。
+提出SEF轻量门控信号筛选训练实体，蒸馏后使Qwen3.8-27B准确率从44.10%提升至66.41%。
 
 [阅读原文](https://arxiv.org/abs/2610.16251)
 

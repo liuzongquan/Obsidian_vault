@@ -2,15 +2,15 @@
 title: "Beyond Cultural Persona Bias: Response Geometry as a Measure for Language Models and People"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.02368"
-tags: ["文化人格", "响应几何", "LLM评测"]
+tags: ["响应几何", "文化人格偏差", "DeepSeek-V3"]
 ---
 
 # Beyond Cultural Persona Bias: Response Geometry as a Measure for Language Models and People
 
-提出用响应几何（维度相关矩阵）衡量文化人格偏差，发现SPD特征能预测人类复杂行为而大五人格不能。
+研究文化人格提示偏差，用响应几何(SPD矩阵)度量LLM与人类问卷行为，发现其隐含可预测个体信息。
 
 [阅读原文](https://arxiv.org/abs/2607.02368)
 

@@ -2,15 +2,15 @@
 title: "Last Secure Code Benchmark: Is the Code You Vibe Secure?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14766"
-tags: ["安全代码基准", "Vibe Coding", "CWE"]
+tags: ["安全代码基准", "vibe coding", "CWE"]
 ---
 
 # Last Secure Code Benchmark: Is the Code You Vibe Secure?
 
-提出Last Secure Code Benchmark，150个真实漏洞450任务评估编码Agent，最强模型仅25.1%任务同时功能与安全。
+提出Last Secure Code Benchmark，基于150个真实漏洞构建450项七语言任务，覆盖24个CWE，评测六个前沿智能体功能性通过率73.6-91.3%，但最强模型仅25.1%任务同时功能与安全。
 
 [阅读原文](https://arxiv.org/abs/2610.14766)
 

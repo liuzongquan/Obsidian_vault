@@ -3,14 +3,14 @@ title: "One Distribution, Two Channels: Coverage-Calibrated KV Retention and Com
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.02235"
-tags: ["KV缓存", "覆盖校准", "长上下文"]
+tags: ["CORE", "KV缓存压缩", "覆盖校准"]
 ---
 
 # One Distribution, Two Channels: Coverage-Calibrated KV Retention and Compensation
 
-提出CORE校准KV缓存保留与补偿，90%压缩下比最强RULER基线高3.78分。
+提出CORE，用查询效用与对数行列式覆盖的离线分配同时驱动KV保留与逐出质量重分配，90%压缩下较RULER最强基线最高提升3.78分。
 
 [阅读原文](https://arxiv.org/abs/2610.02235)
 

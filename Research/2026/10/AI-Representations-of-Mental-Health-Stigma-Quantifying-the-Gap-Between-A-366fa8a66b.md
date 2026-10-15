@@ -2,15 +2,15 @@
 title: "AI Representations of Mental Health Stigma: Quantifying the Gap Between AI Estimations and Human Perceptions Across Gender Groups Using GPT-Based LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16042"
-tags: ["GPT-4", "心理健康偏见", "性别差异"]
+tags: ["心理健康污名", "GPT-5", "性别差异"]
 ---
 
 # AI Representations of Mental Health Stigma: Quantifying the Gap Between AI Estimations and Human Perceptions Across Gender Groups Using GPT-Based LLMs
 
-对比GPT-4/5与7.6万人真实数据，发现模型系统性低估个人与感知污名、高估自我污名。
+比较GPT-4/GPT-5与76406名真实人群在心理健康污名上的性别差异，发现模型系统性高估自我污名。
 
 [阅读原文](https://arxiv.org/abs/2610.16042)
 

@@ -3,14 +3,14 @@ title: "CoverSynth: Coverage-Guided Generation of Retrieval Evaluation Sets"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15409"
-tags: ["CoverSynth", "检索评估", "覆盖度"]
+tags: ["CoverSynth", "检索评测集", "覆盖引导"]
 ---
 
 # CoverSynth: Coverage-Guided Generation of Retrieval Evaluation Sets
 
-提出CoverSynth覆盖引导生成检索评估集，在五个企业语料上暴露未见过失败模式并提升模型对比区分度。
+提出CoverSynth覆盖引导生成检索评测集，揭示企业检索系统的失败模式。
 
 [阅读原文](https://arxiv.org/abs/2610.15409)
 

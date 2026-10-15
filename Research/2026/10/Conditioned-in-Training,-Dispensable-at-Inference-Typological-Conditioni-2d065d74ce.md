@@ -3,14 +3,14 @@ title: "Conditioned in Training, Dispensable at Inference: Typological Condition
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16026"
-tags: ["TypoCast", "类型学条件", "语音翻译"]
+tags: ["TypoCast", "语音翻译", "类型学条件"]
 ---
 
 # Conditioned in Training, Dispensable at Inference: Typological Conditioning for Multilingual Speech Translation
 
-提出TypoCast前端以源语言类型学轮廓为条件，通过层次语言编码和双路专家适配器提升多语言语音翻译，在CVSS-C上超越S2ST-Omni且仅228M可训练参数。
+提出TypoCast用语言类型学轮廓而非语言标签做条件，在多语言语音翻译上超越身份条件基线。
 
 [阅读原文](https://arxiv.org/abs/2605.16026)
 

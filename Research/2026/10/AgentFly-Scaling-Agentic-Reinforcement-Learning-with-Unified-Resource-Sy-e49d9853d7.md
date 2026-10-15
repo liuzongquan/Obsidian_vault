@@ -2,15 +2,15 @@
 title: "AgentFly: Scaling Agentic Reinforcement Learning with Unified Resource System"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.14897"
 tags: ["AgentFly", "Agentic RL", "资源调度"]
 ---
 
 # AgentFly: Scaling Agentic Reinforcement Learning with Unified Resource System
 
-提出统一资源层的Agentic RL框架AgentFly，支持多环境工具复用与异步背压。
+提出统一资源层的agentic RL框架AgentFly，四层设计管理沙箱、模型服务与外部API的生命周期，并给出跨框架吞吐对比。
 
 [阅读原文](https://arxiv.org/abs/2507.14897)
 

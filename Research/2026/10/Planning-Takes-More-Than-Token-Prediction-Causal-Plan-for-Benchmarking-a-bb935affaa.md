@@ -2,15 +2,15 @@
 title: "Planning Takes More Than Token Prediction: Causal Plan for Benchmarking and Building Physically Grounded Embodied Reasoners"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.01810"
-tags: ["CausalPlan", "具身推理", "因果规划"]
+tags: ["Causal-Plan", "物理因果推理", "Qwen3-VL-8B"]
 ---
 
 # Planning Takes More Than Token Prediction: Causal Plan for Benchmarking and Building Physically Grounded Embodied Reasoners
 
-发布Causal-Plan-Bench与Causal-Plan-1M，推动具身模型从token预测转向物理因果推理。
+提出Causal-Plan-Bench与百万级语料，训练Causal Planner使Qwen3-VL-8B得分从33.23升至45.28。
 
 [阅读原文](https://arxiv.org/abs/2606.01810)
 

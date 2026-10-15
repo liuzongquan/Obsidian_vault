@@ -2,15 +2,15 @@
 title: "G$^2$WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16558"
 tags: ["G2WAM", "图像目标导航", "世界动作模型"]
 ---
 
 # G$^2$WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation
 
-提出G2WAM几何接地世界动作模型，图像目标导航成功率从54%升至63%。
+提出几何锚定的世界动作模型G2WAM，在潜空间联合预测状态与动作，闭环导航成功率从54%升至63%。
 
 [阅读原文](https://arxiv.org/abs/2610.16558)
 

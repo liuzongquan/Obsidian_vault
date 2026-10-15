@@ -2,15 +2,15 @@
 title: "Generating Synthetic Doctor-Patient Conversations for Long-form Audio Summarization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.06138"
-tags: ["合成医患对话", "长音频摘要", "SOAP笔记"]
+tags: ["医患对话", "长音频摘要", "合成数据"]
 ---
 
 # Generating Synthetic Doctor-Patient Conversations for Long-form Audio Summarization
 
-提出合成数据生成管线生成首诊医患对话及SOAP笔记任务，发布8800段对话和1300小时音频，发现级联方法仍显著优于端到端模型。
+提出合成数据生成流程并发布8800段医患对话与1300小时音频，用于长上下文音频摘要训练与评测。
 
 [阅读原文](https://arxiv.org/abs/2604.06138)
 

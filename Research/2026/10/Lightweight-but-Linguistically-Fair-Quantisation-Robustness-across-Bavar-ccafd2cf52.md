@@ -2,15 +2,15 @@
 title: "Lightweight but Linguistically Fair? Quantisation Robustness across Bavarian, German, and English"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18343"
-tags: ["量化鲁棒性", "巴伐利亚语", "多语言公平"]
+tags: ["量化鲁棒性", "巴伐利亚语", "多语言"]
 ---
 
 # Lightweight but Linguistically Fair? Quantisation Robustness across Bavarian, German, and English
 
-基于BAVGROUND基准比较14个7B-10B模型在巴伐利亚语、德语、英语上的量化鲁棒性，发现8-bit GPTQ接近BF16，4-bit量化明显不稳定。
+研究7B-10B模型量化对巴伐利亚语、德语与英语的影响，4bit降低约1.4-1.5个百分点精度。
 
 [阅读原文](https://arxiv.org/abs/2610.18343)
 

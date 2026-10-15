@@ -3,14 +3,14 @@ title: "Size Generalization for Diffusion Routing Solvers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17192"
-tags: ["ResizeCO", "扩散路由求解", "规模泛化"]
+tags: ["ResizeCO", "扩散路由求解", "TSP 万节点"]
 ---
 
 # Size Generalization for Diffusion Routing Solvers
 
-提出ResizeCO无标签规模泛化方法，用强化学习适配扩散路由求解器至万节点TSP/CVRP。
+提出免标签尺寸泛化的ResizeCO，用GRPO适配小规模训练的扩散模型并结合GPU束搜索k-opt，在万节点TSP/CVRP上取得新SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.17192)
 

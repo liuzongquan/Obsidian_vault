@@ -3,14 +3,14 @@ title: "H-DDCM: Hadamard Codebooks for Fast Generative Image and Video Compressi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18125"
-tags: ["H-DDCM", "Hadamard码本", "视频压缩"]
+tags: ["H-DDCM", "哈达玛码本", "生成式压缩"]
 ---
 
 # H-DDCM: Hadamard Codebooks for Fast Generative Image and Video Compression
 
-提出H-DDCM，用隐式随机Hadamard字典替代高斯码本，实现O(d log d)投影与O(d)内存的免训练图像与视频生成式压缩。
+提出H-DDCM用隐式随机哈达玛字典替代高斯码本，降低内存计算并支持视频流式压缩。
 
 [阅读原文](https://arxiv.org/abs/2610.18125)
 

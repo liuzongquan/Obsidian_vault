@@ -3,14 +3,14 @@ title: "Embedding Information in Policy Randomness: Distribution-Preserving Impl
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15976"
-tags: ["PRAM", "策略水印", "信息嵌入"]
+tags: ["PRAM", "策略水印", "隐信道"]
 ---
 
 # Embedding Information in Policy Randomness: Distribution-Preserving Implicit Communication in MDPs
 
-提出后验匹配随机调制PRAM，在不改变策略动作分布前提下向行为中嵌入可解码信息。
+提出PRAM编码方案，在不改变策略动作分布的前提下将信息嵌入随机动作，实现水印与溯源。
 
 [阅读原文](https://arxiv.org/abs/2610.15976)
 

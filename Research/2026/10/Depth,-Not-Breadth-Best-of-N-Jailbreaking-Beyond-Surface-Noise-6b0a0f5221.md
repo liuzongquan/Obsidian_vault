@@ -2,15 +2,15 @@
 title: "Depth, Not Breadth: Best-of-N Jailbreaking Beyond Surface Noise"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.26639"
-tags: ["Best-of-N", "越狱攻击", "SAGE防御"]
+tags: ["Best-of-N越狱", "SAGE", "结构化编码"]
 ---
 
 # Depth, Not Breadth: Best-of-N Jailbreaking Beyond Surface Noise
 
-研究在结构编码上做Best-of-N越狱，深度编码比表面变异更有效，并给出不要将筛查与生成融合的架构建议。
+研究最佳N越狱，发现对结构化编码做best-of-N可大幅提升攻击成功率，揭示筛选与生成融合的设计缺陷。
 
 [阅读原文](https://arxiv.org/abs/2607.26639)
 

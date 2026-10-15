@@ -2,15 +2,15 @@
 title: "AphaVoice: Text-to-Speech Model for Aphasia Patient Simulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14479"
-tags: ["AphaVoice", "失语症", "语音合成"]
+tags: ["AphaVoice", "失语症语音", "文本转语音"]
 ---
 
 # AphaVoice: Text-to-Speech Model for Aphasia Patient Simulation
 
-提出AphaVoice文本转语音框架，合成高度逼真失语症语音，在时间指标和说话人身份保持上优于现有模型。
+提出AphaVoice文本转语音框架，专门合成高度真实的失语症语音，在时间指标上优于现有TTS并保持说话人身份，通过潜空间偏移支持多说话人且不牺牲音素真实性。
 
 [阅读原文](https://arxiv.org/abs/2610.14479)
 

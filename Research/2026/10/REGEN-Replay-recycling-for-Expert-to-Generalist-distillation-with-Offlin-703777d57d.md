@@ -2,15 +2,15 @@
 title: "REGEN: Replay-recycling for Expert-to-Generalist distillation with Offline Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19450"
-tags: ["REGEN", "离线RL", "知识蒸馏"]
+tags: ["REGEN", "离线RL", "蒸馏"]
 ---
 
 # REGEN: Replay-recycling for Expert-to-Generalist distillation with Offline Reinforcement Learning
 
-提出REGEN，通过回收多教师RL训练的replay memory用离线RL训练通才模型，以更低成本匹配MOPD精度。
+提出REGEN，回收专家RL回放经验用离线RL训练通用模型，在数学、代码与指令跟随上以更低成本匹配MOPD。
 
 [阅读原文](https://arxiv.org/abs/2607.19450)
 

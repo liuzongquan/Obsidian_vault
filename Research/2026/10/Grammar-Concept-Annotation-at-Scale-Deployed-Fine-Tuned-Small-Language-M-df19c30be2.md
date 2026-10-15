@@ -2,15 +2,15 @@
 title: "Grammar Concept Annotation at Scale: Deployed Fine-Tuned Small Language Models Outperform Prompted Frontier Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.10827"
-tags: ["语法标注", "小模型微调", "Qwen3.5"]
+tags: ["语法标注", "Qwen3.5小模型", "微调SLM"]
 ---
 
 # Grammar Concept Annotation at Scale: Deployed Fine-Tuned Small Language Models Outperform Prompted Frontier Models
 
-微调Qwen3.5小模型做语法概念标注，0.8B模型精度超前沿模型且服务成本降16倍。
+用教师生成监督微调Qwen3.5小模型后部署0.8B语法标注模型，精确率与召回超过提示式GPT-5.4/5.6 Sol，服务成本降低约16倍，学习者参与度提升15.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.10827)
 

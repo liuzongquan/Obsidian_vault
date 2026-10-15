@@ -2,15 +2,15 @@
 title: "LoopQuant: Accurate and Efficient Post-Training Quantization for Looped Transformers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16368"
-tags: ["LoopQuant", "循环Transformer", "后训练量化"]
+tags: ["LoopQuant", "训练后量化", "LoopLM"]
 ---
 
 # LoopQuant: Accurate and Efficient Post-Training Quantization for Looped Transformers
 
-LoopQuant面向循环语言模型的后训练量化，W4A4下超越W4A8基线并减内存65.3%。
+LoopQuant针对循环Transformer做循环感知PTQ，W4A4下内存减少65.3%并获1.7倍解码加速。
 
 [阅读原文](https://arxiv.org/abs/2610.16368)
 

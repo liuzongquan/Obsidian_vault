@@ -2,15 +2,15 @@
 title: "SEAR: Self-Evolving Agentic Robotics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18792"
 tags: ["SEAR", "自进化机器人", "Agent基准"]
 ---
 
 # SEAR: Self-Evolving Agentic Robotics
 
-提出自我进化智能体机器人框架与基准SEAR，在7个前沿模型、330个仿真与5个物理任务上发现学习曲线取决于时间预算与任务难度，控制代码可跨任务迁移。
+提出自进化智能体机器人框架与基准SEAR，跨7个前沿语言模型、330个仿真与5个真实任务，发现控制代码与共享例程可跨任务迁移。
 
 [阅读原文](https://arxiv.org/abs/2610.18792)
 

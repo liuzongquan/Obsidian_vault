@@ -2,15 +2,15 @@
 title: "Interactive 4D Volumetric Liquid Forecasting under Moving-Solid Interaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16167"
-tags: ["4D流体预测", "移动固体", "TIDES"]
+tags: ["4D液体预测", "TIDE/TIDES", "移动固体"]
 ---
 
 # Interactive 4D Volumetric Liquid Forecasting under Moving-Solid Interaction
 
-提出交互式4D体积液体预测任务及TIDE/TIDES框架，在移动固体条件下长期预测取得最佳性能。
+提出移动固体交互下的4D体积液体预测任务与TIDE/TIDES框架，长时程预测表现最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.16167)
 

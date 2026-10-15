@@ -3,14 +3,14 @@ title: "Learning to Detect Shifts in Unstructured Data Streams via Monitoring-by
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17399"
-tags: ["监测下注", "分布偏移", "e-detector"]
+tags: ["分布漂移检测", "赌注检验", "监控"]
 ---
 
 # Learning to Detect Shifts in Unstructured Data Streams via Monitoring-by-Betting
 
-提出监测下注框架，用渐近e-detector自适应检测非结构化数据流分布偏移，更快更可解释。
+将序贯变点检测重构为赌注博弈，提出渐近e检测器，30样本校准集即可有效控制误报。
 
 [阅读原文](https://arxiv.org/abs/2610.17399)
 

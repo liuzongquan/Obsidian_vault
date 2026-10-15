@@ -2,15 +2,15 @@
 title: "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.32032"
-tags: ["RLMF", "元认知", "不确定性表达"]
+tags: ["RLMF", "元认知反馈", "忠实校准"]
 ---
 
 # Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs
 
-提出元认知反馈强化学习RLMF，提升LLM置信度校准的忠实性，较标准RL提升最多63%。
+提出RLMF，用元认知反馈强化学习校准LLM不确定性表达，忠实校准达SOTA且优于标准RL最多63%。
 
 [阅读原文](https://arxiv.org/abs/2606.32032)
 

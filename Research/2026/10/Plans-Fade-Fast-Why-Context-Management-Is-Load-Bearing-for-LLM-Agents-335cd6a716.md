@@ -3,14 +3,14 @@ title: "Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.22953"
-tags: ["上下文管理", "回放配对", "ALFWorld"]
+tags: ["上下文管理", "重放配对", "ALFWorld"]
 ---
 
 # Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents
 
-用回放配对研究LLM Agent对计划交换的依赖，发现计划影响快速衰减，上下文策略应保留更多任务状态。
+用重放配对比对有无计划交换的隐藏状态，发现ALFWorld中计划影响从首次动作到第二次下降4.1倍。
 
 [阅读原文](https://arxiv.org/abs/2606.22953)
 

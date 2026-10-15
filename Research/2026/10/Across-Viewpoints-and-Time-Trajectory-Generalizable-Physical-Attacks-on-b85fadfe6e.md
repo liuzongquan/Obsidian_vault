@@ -2,15 +2,15 @@
 title: "Across Viewpoints and Time: Trajectory-Generalizable Physical Attacks on World Models and Video Understanding Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15343"
-tags: ["TARA", "对抗纹理", "世界模型攻击"]
+tags: ["TARA攻击", "物理对抗纹理", "世界模型"]
 ---
 
 # Across Viewpoints and Time: Trajectory-Generalizable Physical Attacks on World Models and Video Understanding Models
 
-提出TARA轨迹感知攻击，单一可打印纹理可在多视角下持续欺骗世界模型与视频模型。
+提出轨迹感知对抗对齐与精炼攻击TARA，单一可打印纹理可持续欺骗世界模型与视频理解模型。
 
 [阅读原文](https://arxiv.org/abs/2610.15343)
 

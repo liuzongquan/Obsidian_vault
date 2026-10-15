@@ -2,15 +2,15 @@
 title: "Beyond Gate Weights: Decision-Level Interpretation of Radiomics-Image Feature Fusion for RCC Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14152"
-tags: ["特征融合", "门控权重", "可解释性"]
+tags: ["门控权重", "决策级解释", "RCC分类"]
 ---
 
 # Beyond Gate Weights: Decision-Level Interpretation of Radiomics-Image Feature Fusion for RCC Classification
 
-在肾细胞癌分类模型中区分门控系数与决策级分支贡献，发现结构影像组学权重0.823而有效影像组学主导仅0.148，二者应分开解读。
+在3D MedVAE-放射组学模型中分解二分类logit，发现平均结构放射组学权重0.823但有效支配度仅0.148，指出结构门控权重与决策级分支贡献应分别解释。
 
 [阅读原文](https://arxiv.org/abs/2610.14152)
 

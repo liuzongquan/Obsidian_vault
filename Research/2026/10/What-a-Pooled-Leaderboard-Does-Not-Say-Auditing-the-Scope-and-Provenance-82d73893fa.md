@@ -2,15 +2,15 @@
 title: "What a Pooled Leaderboard Does Not Say: Auditing the Scope and Provenance of Method Comparisons in Microservice RCA Benchmarks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29159"
-tags: ["微服务RCA", "基准审计", "可复现性"]
+tags: ["微服务根因分析", "基准审计", "OpenRCA"]
 ---
 
 # What a Pooled Leaderboard Does Not Say: Auditing the Scope and Provenance of Method Comparisons in Microservice RCA Benchmarks
 
-审计微服务根因分析基准的比较范围与来源，发现池化排名和实现细节会反转结论。
+审计OpenRCA等三个微服务根因分析基准，发现汇总排名掩盖子系统差异，23篇论文均未发布逐例输出。
 
 [阅读原文](https://arxiv.org/abs/2606.29159)
 

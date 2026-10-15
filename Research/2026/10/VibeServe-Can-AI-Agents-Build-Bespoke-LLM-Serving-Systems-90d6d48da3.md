@@ -2,15 +2,15 @@
 title: "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.06068"
-tags: ["VibeServe", "LLM服务系统", "代码生成"]
+tags: ["VibeServe", "LLM服务系统", "goodput"]
 ---
 
 # VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?
 
-提出VibeServe让编码Agent端到端生成定制LLM服务栈，部分场景优于vLLM/SGLang。
+提出VibeServe让编码智能体端到端生成定制LLM服务栈，在397B MoE上goodput达调优SGLang的2.3倍。
 
 [阅读原文](https://arxiv.org/abs/2605.06068)
 

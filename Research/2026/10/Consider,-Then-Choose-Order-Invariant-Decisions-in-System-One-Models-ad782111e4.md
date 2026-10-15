@@ -2,15 +2,15 @@
 title: "Consider, Then Choose: Order-Invariant Decisions in System One Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18233"
-tags: ["Runoff", "顺序不变", "选择问题"]
+tags: ["Runoff", "顺序不变", "System One"]
 ---
 
 # Consider, Then Choose: Order-Invariant Decisions in System One Models
 
-提出Runoff方法使System One模型选择问题答案不依赖选项顺序，两遍前向即可。
+提出免训练两遍推理方法Runoff，消除选项顺序对System One模型选择答案的影响。
 
 [阅读原文](https://arxiv.org/abs/2610.18233)
 

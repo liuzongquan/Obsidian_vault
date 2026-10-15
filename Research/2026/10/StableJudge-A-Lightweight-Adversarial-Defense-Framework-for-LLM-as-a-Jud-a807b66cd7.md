@@ -2,15 +2,15 @@
 title: "StableJudge: A Lightweight Adversarial Defense Framework for LLM-as-a-Judge"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16814"
-tags: ["StableJudge", "LLM评审", "提示注入防御"]
+tags: ["StableJudge", "提示注入", "LLM评审"]
 ---
 
 # StableJudge: A Lightweight Adversarial Defense Framework for LLM-as-a-Judge
 
-提出StableJudge轻量防御框架，用0.13B哨兵模型净化注入，提升LLM评审鲁棒性。
+StableJudge用0.13B哨兵模型定位并净化被评测内容中的注入片段，提升对抗下的分数恢复能力。
 
 [阅读原文](https://arxiv.org/abs/2610.16814)
 

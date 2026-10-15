@@ -2,15 +2,15 @@
 title: "When Agents Talk, Secrets Travel: Topology-Driven Leakage and Recipient-Conditioned Sanitization in Multi-Agent LLM Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16039"
-tags: ["RECONS", "多智能体", "隐私泄露"]
+tags: ["多智能体泄漏", "拓扑", "RECONS"]
 ---
 
 # When Agents Talk, Secrets Travel: Topology-Driven Leakage and Recipient-Conditioned Sanitization in Multi-Agent LLM Systems
 
-研究多智能体通信拓扑导致的隐私泄露，RECONS将残余泄露从96.7%降至29.25%。
+研究485个多智能体LLM场景，发现拓扑显著改变信息泄露路径，RECONS将残余泄露从96.7%降至29.25%。
 
 [阅读原文](https://arxiv.org/abs/2610.16039)
 

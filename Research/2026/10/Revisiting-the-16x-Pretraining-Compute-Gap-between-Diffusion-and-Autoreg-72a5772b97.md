@@ -2,15 +2,15 @@
 title: "Revisiting the 16x Pretraining Compute Gap between Diffusion and Autoregressive Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17590"
-tags: ["扩散语言模型", "预训练算力", "缩放定律"]
+tags: ["扩散语言模型", "预训练算力", "缩放律"]
 ---
 
 # Revisiting the 16x Pretraining Compute Gap between Diffusion and Autoregressive Language Models
 
-重新审视扩散与自回归语言模型预训练算力差距，发现16倍说法高估，可降至3.0倍。
+重估扩散与自回归语言模型预训练算力差距，采用精确似然与块扩散后差距由16x降至最低3.0x。
 
 [阅读原文](https://arxiv.org/abs/2610.17590)
 

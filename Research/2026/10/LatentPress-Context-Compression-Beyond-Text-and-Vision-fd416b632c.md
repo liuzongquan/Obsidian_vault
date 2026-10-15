@@ -2,15 +2,15 @@
 title: "LatentPress: Context Compression Beyond Text and Vision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.01507"
 tags: ["LatentPress", "上下文压缩", "记忆token"]
 ---
 
 # LatentPress: Context Compression Beyond Text and Vision
 
-提出LatentPress，把历史写成连续记忆token供冻结解码器直读，7.7倍压缩下准确率0.504。
+提出LatentPress，用连续记忆token压缩上下文供冻结解码器直读，7.7倍压缩下准确率超未压缩证据。
 
 [阅读原文](https://arxiv.org/abs/2609.01507)
 

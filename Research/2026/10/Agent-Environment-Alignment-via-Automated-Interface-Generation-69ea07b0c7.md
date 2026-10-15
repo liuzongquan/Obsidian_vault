@@ -2,15 +2,15 @@
 title: "Agent-Environment Alignment via Automated Interface Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2505.21055"
-tags: ["ALIGN", "Agent环境对齐", "接口生成"]
+tags: ["ALIGN", "接口生成", "智能体对齐"]
 ---
 
 # Agent-Environment Alignment via Automated Interface Generation
 
-提出ALIGN自动生成增强接口缓解Agent-环境错配，在ALFWorld提升成功率。
+提出自动对齐接口生成框架ALIGN，通过丰富静态信息与逐步观测缓解智能体-环境错配，在ALFWorld成功率提升最多45.67%。
 
 [阅读原文](https://arxiv.org/abs/2505.21055)
 

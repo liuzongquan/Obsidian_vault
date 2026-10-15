@@ -2,15 +2,15 @@
 title: "Acceptable Misalignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16881"
-tags: ["可接受错位", "价值对齐", "自主机器人"]
+tags: ["可接受错位", "价值对齐", "机器人伦理"]
 ---
 
 # Acceptable Misalignment
 
-论证完全对齐在理论与实践上不可能，提出可接受错位的规范要求与机制框架。
+论证完全价值对齐在理论与实践上不可行，提出可接受错位概念及配套的对齐机制规范框架。
 
 [阅读原文](https://arxiv.org/abs/2610.16881)
 

@@ -2,15 +2,15 @@
 title: "VLCQ: Post-training quantization for deep neural networks using variable length coding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15092"
-tags: ["VLCQ", "变长编码", "训练后量化"]
+tags: ["VLCQ", "训练后量化", "变长编码"]
 ---
 
 # VLCQ: Post-training quantization for deep neural networks using variable length coding
 
-提出VLCQ训练后量化，用变长编码放宽定点约束，在分类、分割和检测上实现最高12.25倍压缩且精度损失低。
+提出变长编码训练后量化方法VLCQ，无需训练数据即可实现最高12.25倍压缩且精度损失低于4%。
 
 [阅读原文](https://arxiv.org/abs/2610.15092)
 

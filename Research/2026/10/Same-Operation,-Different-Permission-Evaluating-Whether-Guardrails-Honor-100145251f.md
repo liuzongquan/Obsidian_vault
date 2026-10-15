@@ -2,15 +2,15 @@
 title: "Same Operation, Different Permission: Evaluating Whether Guardrails Honor Authorization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16838"
-tags: ["授权护栏", "同一操作", "权限基准"]
+tags: ["授权护栏", "安全基准", "Agent权限"]
 ---
 
 # Same Operation, Different Permission: Evaluating Whether Guardrails Honor Authorization
 
-提出授权护栏基准，对比同一操作在不同授权证据下的放行与阻止决策。
+提出评估护栏是否遵循授权的基准，发现许多被拦截操作源于审查失败而非正确拒绝。
 
 [阅读原文](https://arxiv.org/abs/2610.16838)
 

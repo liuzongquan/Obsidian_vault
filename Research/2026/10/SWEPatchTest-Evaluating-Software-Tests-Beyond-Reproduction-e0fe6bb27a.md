@@ -2,15 +2,15 @@
 title: "SWEPatchTest: Evaluating Software Tests Beyond Reproduction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18004"
-tags: ["SWEPatchTest", "测试生成", "代码智能体"]
+tags: ["SWEPatchTest", "测试生成", "补丁判别"]
 ---
 
 # SWEPatchTest: Evaluating Software Tests Beyond Reproduction
 
-发布SWEPatchTest基准，联合评估测试复现、接受正确补丁和拒绝错误补丁，最佳JVR仅9.21%。
+发布619任务测试生成基准，最佳配置联合验证率仅9.21%，验证分数可提升SFT效果。
 
 [阅读原文](https://arxiv.org/abs/2610.18004)
 

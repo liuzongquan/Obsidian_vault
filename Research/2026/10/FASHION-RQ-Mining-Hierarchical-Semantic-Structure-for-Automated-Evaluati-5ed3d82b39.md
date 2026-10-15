@@ -2,15 +2,15 @@
 title: "FASHION-RQ: Mining Hierarchical Semantic Structure for Automated Evaluation of Fashion Retrieval"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17841"
 tags: ["FASHION-RQ", "时尚检索", "RQ-VAE"]
 ---
 
 # FASHION-RQ: Mining Hierarchical Semantic Structure for Automated Evaluation of Fashion Retrieval
 
-FASHION-RQ利用RQ-VAE层次语义自动构建时尚检索基准，含四类评估任务。
+提出FASHION-RQ框架，用RQ-VAE层次结构自动生成时尚检索基准与查询集。
 
 [阅读原文](https://arxiv.org/abs/2610.17841)
 

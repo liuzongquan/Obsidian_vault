@@ -2,15 +2,15 @@
 title: "DyJR: Preserving Diversity in Reinforcement Learning with Verifiable Rewards via Dynamic Jensen-Shannon Replay"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.16157"
-tags: ["DyJR", "经验回放", "策略可塑性"]
+tags: ["DyJR", "GRPO", "经验回放"]
 ---
 
 # DyJR: Preserving Diversity in Reinforcement Learning with Verifiable Rewards via Dynamic Jensen-Shannon Replay
 
-提出动态Jensen-Shannon回放DyJR，用时间敏感动态缓冲和JS散度正则保持RLVR策略可塑性，在数学推理、Text-to-SQL和代码基准优于GRPO。
+提出动态JS回放正则DyJR，用时间敏感缓冲与JS散度正则缓解GRPO策略过度集中，在推理与代码任务上优于基线。
 
 [阅读原文](https://arxiv.org/abs/2603.16157)
 

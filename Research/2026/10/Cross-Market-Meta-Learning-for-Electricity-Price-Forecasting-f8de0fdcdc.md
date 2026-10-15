@@ -2,15 +2,15 @@
 title: "Cross-Market Meta-Learning for Electricity Price Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17387"
-tags: ["MetaGrid", "电价预测", "元学习"]
+tags: ["电价预测", "元学习", "MetaGrid"]
 ---
 
 # Cross-Market Meta-Learning for Electricity Price Forecasting
 
-提出MetaGrid拓扑感知Transformer跨市场元训练，在五个美国ISO上平均MAE比最佳基线低3.1%。
+提出拓扑感知Transformer MetaGrid，跨市场元训练，在五个美国ISO基准上平均MAE最低。
 
 [阅读原文](https://arxiv.org/abs/2610.17387)
 

@@ -2,15 +2,15 @@
 title: "Active Inference as a Convex Markov Decision Process"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.20152"
-tags: ["主动推理", "凸MDP", "自由能"]
+tags: ["主动推断", "凸MDP", "期望自由能"]
 ---
 
 # Active Inference as a Convex Markov Decision Process
 
-将主动推理的期望自由能最小化在闭环控制下表述为凸马尔可夫决策过程，并揭示其与表演式RL的结构联系。
+将主动推断的期望自由能最小化表述为凸MDP，揭示其与现代RL和优化理论的联系。
 
 [阅读原文](https://arxiv.org/abs/2607.20152)
 

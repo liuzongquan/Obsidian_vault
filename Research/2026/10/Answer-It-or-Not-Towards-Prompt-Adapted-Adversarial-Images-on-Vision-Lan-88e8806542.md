@@ -2,15 +2,15 @@
 title: "Answer It or Not? Towards Prompt-Adapted Adversarial Images on Vision Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16622"
 tags: ["ProAda", "对抗图像", "视觉隐私"]
 ---
 
 # Answer It or Not? Towards Prompt-Adapted Adversarial Images on Vision Language Models
 
-提出ProAda提示自适应对抗图像，可拒绝90%有害提示同时允许90%合法提示。
+ProAda生成提示自适应对抗图像，可拒绝超90%有害提问同时允许超90%合法提问。
 
 [阅读原文](https://arxiv.org/abs/2610.16622)
 

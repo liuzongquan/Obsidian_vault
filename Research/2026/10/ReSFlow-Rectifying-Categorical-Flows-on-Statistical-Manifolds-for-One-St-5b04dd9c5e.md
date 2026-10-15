@@ -2,15 +2,15 @@
 title: "ReSFlow: Rectifying Categorical Flows on Statistical Manifolds for One-Step Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13225"
-tags: ["ReSFlow", "单步生成", "统计流形"]
+tags: ["ReSFlow", "统计流形", "单步生成"]
 ---
 
 # ReSFlow: Rectifying Categorical Flows on Statistical Manifolds for One-Step Generation
 
-提出ReSFlow在统计流形上矫正流轨迹逼近测地线，实现离散数据单步生成。
+提出ReSFlow，在统计流形上显式学习测地轨迹并整流，理论保证先验到目标分布的轨迹逼近测地线，实现离散数据的一步生成。
 
 [阅读原文](https://arxiv.org/abs/2610.13225)
 

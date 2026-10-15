@@ -2,15 +2,15 @@
 title: "ARMED: Adaptive Retrieval-Augmented Medication Recommendation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16440"
-tags: ["ARMED", "临床RAG", "药物推荐"]
+tags: ["ARMED", "药物推荐", "自适应检索"]
 ---
 
 # ARMED: Adaptive Retrieval-Augmented Medication Recommendation
 
-提出ARMED自适应临床RAG框架，动态扩展检索并过滤证据，在MIMIC-IV上提升药物推荐质量。
+ARMED按检索充分性动态扩展RAG并加相关性门控，在MIMIC-IV上超越固定检索基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16440)
 

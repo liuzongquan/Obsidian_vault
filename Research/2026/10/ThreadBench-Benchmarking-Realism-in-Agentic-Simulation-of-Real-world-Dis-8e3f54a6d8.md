@@ -2,15 +2,15 @@
 title: "ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.14715"
-tags: ["ThreadBench", "智能体仿真", "Reddit讨论"]
+tags: ["ThreadBench", "Reddit模拟", "智能体仿真"]
 ---
 
 # ThreadBench: Benchmarking Realism in Agentic Simulation of Real-world Discussions
 
-发布ThreadBench，用9817个Reddit帖子评测智能体讨论仿真的真实性，ThreadPDG通过率达58-100%。
+提出ThreadBench基准与ThreadPDG框架，评估LLM智能体模拟Reddit讨论的真实性，通过率58-100%。
 
 [阅读原文](https://arxiv.org/abs/2606.14715)
 

@@ -2,15 +2,15 @@
 title: "Seamless Deployment of Machine Learning Inference at the Far Edge: An Empirical AWS IoT Greengrass Architecture for Industrial Predictive Maintenance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14815"
-tags: ["Greengrass", "边缘推理", "预测维护"]
+tags: ["AWS IoT Greengrass", "边缘推理", "预测性维护"]
 ---
 
 # Seamless Deployment of Machine Learning Inference at the Far Edge: An Empirical AWS IoT Greengrass Architecture for Industrial Predictive Maintenance
 
-提出基于AWS IoT Greengrass v2的混合云边架构，边缘推理降低带宽86.8%、延迟256倍，F1保持0.84。
+在AWS IoT Greengrass v2上部署云边混合预测性维护架构，云端带宽减少86.8%，决策延迟降低256倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14815)
 

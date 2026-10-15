@@ -2,15 +2,15 @@
 title: "CoMIC: Collaborative Memory and Insights Circulation for Long-Horizon LLM Agents in Web Cloud-Edge Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00756"
 tags: ["CoMIC", "云边协同", "长期记忆"]
 ---
 
 # CoMIC: Collaborative Memory and Insights Circulation for Long-Horizon LLM Agents in Web Cloud-Edge Systems
 
-提出CoMIC云边框架，通过云端反思与跨Agent经验流通提升边缘Web Agent表现。
+提出CoMIC云边框架，边缘智能体本地执行、云端异步反思并回传跨智能体经验，无需更新参数。
 
 [阅读原文](https://arxiv.org/abs/2606.00756)
 

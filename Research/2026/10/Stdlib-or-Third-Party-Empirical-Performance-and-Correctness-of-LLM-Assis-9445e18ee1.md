@@ -3,14 +3,14 @@ title: "Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.21405"
-tags: ["零依赖Python", "LLM辅助开发", "性能基准"]
+tags: ["零依赖Python", "LLM辅助开发", "性能对比"]
 ---
 
 # Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries
 
-构建44个stdlib-only Python模块并对比参考库，发现多数性能相当、减少38个传递依赖和体积，LLM辅助开发中规范完整性比模型能力更能预测成功。
+研究LLM辅助的零依赖Python库，44个模块基准显示多数达到性能持平，但C扩展计算存在明显悬崖。
 
 [阅读原文](https://arxiv.org/abs/2605.21405)
 

@@ -3,14 +3,14 @@ title: "BehaviorFormer: Discovering Behavioral Patterns via Clusterable Next-Tok
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 75
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16322"
-tags: ["BehaviorFormer", "行为聚类", "Minecraft"]
+tags: ["行为聚类", "Minecraft", "下一token预测"]
 ---
 
 # BehaviorFormer: Discovering Behavioral Patterns via Clusterable Next-Token Prediction
 
-BehaviorFormer结合DCSS深度聚类发现Minecraft中23种可泛化行为模式。
+BehaviorFormer将下一token预测Transformer与深度聚类结合，在Minecraft中发现23种可解释行为模式。
 
 [阅读原文](https://arxiv.org/abs/2610.16322)
 

@@ -2,15 +2,15 @@
 title: "Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16145"
-tags: ["Pollard", "执行树", "Agent重放"]
+tags: ["Pollard", "语义执行树", "Agent控制"]
 ---
 
 # Pollard: Governed Semantic Execution Trees for Framework-Independent AI Agent Control and Replay
 
-提出Pollard运行时，用受治理语义执行树统一Agent执行、治理与可验证重放。
+提出框架无关运行时Pollard，用受治理语义执行树统一Agent执行、治理与可验证回放。
 
 [阅读原文](https://arxiv.org/abs/2610.16145)
 

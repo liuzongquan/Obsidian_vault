@@ -3,14 +3,14 @@ title: "StartLux-Decision: AutoThink Decision Models with Reinforcement Learning
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17309"
 tags: ["StartLux-Decision", "决策模型", "校准推理"]
 ---
 
 # StartLux-Decision: AutoThink Decision Models with Reinforcement Learning for Calibrated Deliberative Decisions
 
-提出StartLux-Decision决策模型系列，AutoThink自适应推理，27B模型在Decision Index达73.4。
+提出0.8B至27B决策模型StartLux-Decision与RLCD²训练法，27B AutoThink模型达73.4分。
 
 [阅读原文](https://arxiv.org/abs/2610.17309)
 

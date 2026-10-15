@@ -2,15 +2,15 @@
 title: "Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18684"
-tags: ["个人智能体", "记忆", "Grounding Layer"]
+tags: ["接地意识", "个人智能体", "记忆"]
 ---
 
 # Knowing the User Is Not Knowing What We Established: Grounding Awareness in Personal Agents
 
-提出Grounding Awareness基准，发现记忆强不等于能区分已接受与未确认提议，并提供免训练的Grounding Layer显著改善智能体行为。
+提出接地意识概念与基准，发现记忆强不等于能区分已接受与未确认安排，并给出免训练防护层。
 
 [阅读原文](https://arxiv.org/abs/2610.18684)
 

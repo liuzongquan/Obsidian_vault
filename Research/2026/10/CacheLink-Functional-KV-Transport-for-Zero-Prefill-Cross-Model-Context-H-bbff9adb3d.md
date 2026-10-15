@@ -2,15 +2,15 @@
 title: "CacheLink: Functional KV Transport for Zero-Prefill Cross-Model Context Handoff"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15509"
 tags: ["CacheLink", "KV传输", "零预填充"]
 ---
 
 # CacheLink: Functional KV Transport for Zero-Prefill Cross-Model Context Handoff
 
-CacheLink学习耦合K/V校正实现跨模型零预填充上下文移交，32K上下文延迟降最多7.27倍。
+提出CacheLink通过接收端行为学习耦合K/V校正，实现零预填充跨模型上下文交接，32K上下文下交接延迟最多降低7.27倍。
 
 [阅读原文](https://arxiv.org/abs/2610.15509)
 

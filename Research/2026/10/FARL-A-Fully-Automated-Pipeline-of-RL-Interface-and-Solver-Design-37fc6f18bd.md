@@ -2,15 +2,15 @@
 title: "FARL: A Fully Automated Pipeline of RL Interface and Solver Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15691"
-tags: ["FARL", "自动化RL", "接口设计"]
+tags: ["FARL", "自动化RL设计", "Adroit Hand"]
 ---
 
 # FARL: A Fully Automated Pipeline of RL Interface and Solver Design
 
-提出FARL全自动强化学习框架，联合搜索观测、奖励程序、算法和训练设置，在Adroit Hand Relocate达97.1%成功率。
+提出FARL自动联合搜索观测、奖励、算法与训练配置，在Adroit Hand上达到97.1%成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.15691)
 

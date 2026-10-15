@@ -2,15 +2,15 @@
 title: "Have You Been Convinced? A Neuro-symbolic Argumentation Reasoning Approach to Detecting Persuasiveness in ChangeMyView Discussions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15091"
 tags: ["NARS", "论证推理", "ChangeMyView"]
 ---
 
 # Have You Been Convinced? A Neuro-symbolic Argumentation Reasoning Approach to Detecting Persuasiveness in ChangeMyView Discussions
 
-提出神经符号论证推理系统NARS，在ChangeMyView讨论中检测说服力，F1=0.57、AUC=0.56，优于零样本LLM。
+提出神经符号论证推理系统NARS，通过逐步论证语义在CMV讨论中检测说服力，F1为0.57。
 
 [阅读原文](https://arxiv.org/abs/2610.15091)
 

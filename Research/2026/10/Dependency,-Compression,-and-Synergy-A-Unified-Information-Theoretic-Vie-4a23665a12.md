@@ -2,15 +2,15 @@
 title: "Dependency, Compression, and Synergy: A Unified Information-Theoretic View of Multimodal Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.14421"
-tags: ["多模态", "信息论", "综述"]
+tags: ["多模态信息论", "PID", "综述"]
 ---
 
 # Dependency, Compression, and Synergy: A Unified Information-Theoretic View of Multimodal Learning
 
-综述170项研究，用互信息、信息瓶颈与部分信息分解统一视角组织多模态学习，并提出广义多模态信息拉格朗日量与待建方法族。
+综述170项研究，用互信息、信息瓶颈与部分信息分解统一视角解读多模态学习的依赖、压缩与协同。
 
 [阅读原文](https://arxiv.org/abs/2609.14421)
 

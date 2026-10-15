@@ -2,15 +2,15 @@
 title: "LifelongCrossNav: Persistent 3D Semantic Memory for Cross-Floor Multi-Object Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07079"
-tags: ["跨楼层导航", "3D语义记忆", "多目标导航"]
+tags: ["LifelongCrossNav", "3D语义记忆", "跨楼层导航"]
 ---
 
 # LifelongCrossNav: Persistent 3D Semantic Memory for Cross-Floor Multi-Object Navigation
 
-提出跨楼层多目标导航框架，用持久3D语义体素记忆复用地图，并发布HM3D-MFMON基准。
+提出LifelongCrossNav，用持久3D语义体素记忆支持跨楼层多目标导航，并发布HM3D-MFMON基准。
 
 [阅读原文](https://arxiv.org/abs/2608.07079)
 

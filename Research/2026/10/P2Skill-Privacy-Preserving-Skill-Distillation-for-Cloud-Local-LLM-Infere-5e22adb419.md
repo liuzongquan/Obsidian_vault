@@ -2,15 +2,15 @@
 title: "P2Skill: Privacy Preserving Skill Distillation for Cloud-Local LLM Inference Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.14094"
-tags: ["隐私保护", "技能蒸馏", "云端推理"]
+tags: ["P2Skill", "隐私保护", "技能蒸馏"]
 ---
 
 # P2Skill: Privacy Preserving Skill Distillation for Cloud-Local LLM Inference Systems
 
-提出P2Skill，本地小模型自主执行四项技能，减少上传云端PII且保持回答质量。
+提出P2Skill，本地小模型自主执行技能以蒸馏云端能力并减少PII外发，无需隐私微调。
 
 [阅读原文](https://arxiv.org/abs/2608.14094)
 

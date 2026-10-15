@@ -2,15 +2,15 @@
 title: "Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.01008"
-tags: ["属性遗忘", "AMU-Bench", "CLRP"]
+tags: ["AMU-Bench", "属性遗忘", "多模态遗忘"]
 ---
 
 # Toward Fine-Grained Forgetting:Attribute Unlearning for Multimodal Large Language Models
 
-提出属性级多模态遗忘基准AMU-Bench与免训练框架CLRP，5%遗忘率下目标属性准确率降至4%。
+提出属性级MLLM遗忘任务与AMU-Bench，CLRP在5%遗忘率下将目标属性准确率从20%降至4%。
 
 [阅读原文](https://arxiv.org/abs/2608.01008)
 

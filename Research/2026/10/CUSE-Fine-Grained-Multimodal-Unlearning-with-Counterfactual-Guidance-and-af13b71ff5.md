@@ -2,15 +2,15 @@
 title: "CUSE: Fine-Grained Multimodal Unlearning with Counterfactual Guidance and On-Policy Self-Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14763"
-tags: ["CUSE", "多模态遗忘", "反事实"]
+tags: ["CUSE", "多模态遗忘", "自蒸馏"]
 ---
 
 # CUSE: Fine-Grained Multimodal Unlearning with Counterfactual Guidance and On-Policy Self-Distillation
 
-论文提出CUSE反事实引导的在线自蒸馏遗忘框架，在MLLMU-Bench上遗忘集ROUGE-L降低33.6%且保留集提升1.2%。
+提出CUSE反事实引导在线自蒸馏，实现多模态大模型细粒度遗忘与保留。
 
 [阅读原文](https://arxiv.org/abs/2610.14763)
 

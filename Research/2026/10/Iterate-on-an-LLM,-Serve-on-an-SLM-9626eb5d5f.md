@@ -2,15 +2,15 @@
 title: "Iterate on an LLM, Serve on an SLM"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14576"
-tags: ["SLM蒸馏", "LoRA", "生产行为"]
+tags: ["SLM蒸馏", "LoRA", "Qwen3-8B"]
 ---
 
 # Iterate on an LLM, Serve on an SLM
 
-论文提出先在前沿LLM上打磨行为再将其真实生产行为蒸馏进小模型，LoRA调优Qwen3-8B与教师一致率0.913且延迟降低约2.5倍。
+论文提出先在前沿模型上迭代行为再蒸馏到小模型，LoRA微调Qwen3-8B在1.16万条生产决策上达0.913一致率，延迟降约2.5倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14576)
 

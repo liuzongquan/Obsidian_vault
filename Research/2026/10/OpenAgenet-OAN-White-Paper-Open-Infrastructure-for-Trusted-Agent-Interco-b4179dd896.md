@@ -3,14 +3,14 @@ title: "OpenAgenet / OAN White Paper: Open Infrastructure for Trusted Agent Inte
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.03161"
 tags: ["OAN", "智能体互联", "信任层"]
 ---
 
 # OpenAgenet / OAN White Paper: Open Infrastructure for Trusted Agent Interconnection
 
-发布OpenAgenet白皮书，提出协议中立的智能体互联信任层，涵盖身份、治理、发现与可信调用。
+发布OpenAgenet白皮书，提出协议中立的智能体互联信任层，支持身份、治理、发现与可信调用。
 
 [阅读原文](https://arxiv.org/abs/2606.03161)
 

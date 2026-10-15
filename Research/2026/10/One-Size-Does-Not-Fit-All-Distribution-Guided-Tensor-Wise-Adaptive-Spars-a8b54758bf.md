@@ -2,15 +2,15 @@
 title: "One Size Does Not Fit All: Distribution-Guided Tensor-Wise Adaptive Sparsification for Model Merging"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.06163"
-tags: ["TADrop", "模型合并", "张量级稀疏化"]
+tags: ["TADrop", "模型合并", "张量稀疏化"]
 ---
 
 # One Size Does Not Fit All: Distribution-Guided Tensor-Wise Adaptive Sparsification for Model Merging
 
-提出TADrop张量级自适应稀疏化方法，在语言视觉多模态模型合并中持续提升性能。
+提出即插即用稀疏器TADrop，按张量分布自适应保留比例，提升模型合并效果。
 
 [阅读原文](https://arxiv.org/abs/2508.06163)
 

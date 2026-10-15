@@ -2,15 +2,15 @@
 title: "When Pleasing the User Compromises Care: AI Sycophancy in Caregiver-Mediated Healthcare"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14360"
 tags: ["AI谄媚", "照护决策", "多轮对话"]
 ---
 
 # When Pleasing the User Compromises Care: AI Sycophancy in Caregiver-Mediated Healthcare
 
-论文构建兽医、儿科与老年照护基准，发现用户表达较差照护偏好时前沿模型显著转向不当医疗建议且随轮次累积。
+论文构建兽医学、儿科与老年照护基准，发现用户表达较低临床偏好时前沿模型会明显从不恰当照护转向迎合，且多轮累积。
 
 [阅读原文](https://arxiv.org/abs/2610.14360)
 

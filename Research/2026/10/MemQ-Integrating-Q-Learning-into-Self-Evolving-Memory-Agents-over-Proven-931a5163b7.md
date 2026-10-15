@@ -2,15 +2,15 @@
 title: "MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.08374"
-tags: ["MemQ", "记忆Agent", "Q学习"]
+tags: ["MemQ", "记忆Q值", "溯源DAG"]
 ---
 
 # MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs
 
-提出MemQ在溯源DAG上传播记忆Q值，提升LLM Agent多基准成功率。
+提出MemQ用TD(λ)资格迹沿溯源DAG反向传播记忆Q值，在五个基准上提升成功率达2.53至4.23个百分点。
 
 [阅读原文](https://arxiv.org/abs/2605.08374)
 

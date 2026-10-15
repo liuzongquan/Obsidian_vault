@@ -2,15 +2,15 @@
 title: "When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15492"
-tags: ["FSM", "技能内部化", "持续学习"]
+tags: ["FSM", "技能内化", "持续学习"]
 ---
 
 # When Skills Remain But Access Fails: Factorized Skill Memory for Continual Skill Internalization
 
-提出Factorized Skill Memory分离寻址与执行记忆，缓解持续技能内部化中的寻址和执行遗忘，五阶段基准达65.95%。
+提出Factorized Skill Memory分离地址与执行记忆，在五阶段技能内化基准上平均精确匹配65.95%。
 
 [阅读原文](https://arxiv.org/abs/2610.15492)
 

@@ -3,14 +3,14 @@ title: "PATMT2: Two-stage domain adaptation for multilingual patent translation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16466"
-tags: ["PATMT2", "专利翻译", "LoRA微调"]
+tags: ["专利翻译", "LoRA", "BLEU"]
 ---
 
 # PATMT2: Two-stage domain adaptation for multilingual patent translation
 
-提出PatMT2两阶段LoRA流水线，适配中英日韩专利翻译，BLEU最高提升8.8。
+PatMT2用两阶段LoRA适配Hy-MT2-7B做四语专利翻译，六方向宏平均BLEU达43.57。
 
 [阅读原文](https://arxiv.org/abs/2610.16466)
 

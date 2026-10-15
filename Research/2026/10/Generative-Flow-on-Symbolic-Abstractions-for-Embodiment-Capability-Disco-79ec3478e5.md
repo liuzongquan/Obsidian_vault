@@ -2,15 +2,15 @@
 title: "Generative Flow on Symbolic Abstractions for Embodiment Capability Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17174"
-tags: ["FOSA", "生成流网络", "机器人技能发现"]
+tags: ["FOSA", "生成流", "机器人能力发现"]
 ---
 
 # Generative Flow on Symbolic Abstractions for Embodiment Capability Discovery
 
-提出FOSA用生成流网络构建符号任务骨架，发现机器人能力前沿任务并提升长时任务性能。
+提出符号抽象生成流FOSA，通过生成可执行任务骨架发现机器人本体特定能力边界。
 
 [阅读原文](https://arxiv.org/abs/2610.17174)
 

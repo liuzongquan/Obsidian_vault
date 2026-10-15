@@ -2,15 +2,15 @@
 title: "Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17902"
-tags: ["InstructBLIP", "可回答性", "视觉依赖"]
+tags: ["InstructBLIP", "可回答性", "VQA"]
 ---
 
 # Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP
 
-系统评估冻结InstructBLIP多种可回答性信号，发现视觉依赖和不确定性都不是可靠代理。
+系统评估冻结InstructBLIP的可回答性信号，AUROC多在0.50-0.54，视觉依赖非可靠代理。
 
 [阅读原文](https://arxiv.org/abs/2610.17902)
 

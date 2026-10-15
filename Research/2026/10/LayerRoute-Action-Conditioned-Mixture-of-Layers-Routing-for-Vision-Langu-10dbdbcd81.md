@@ -2,15 +2,15 @@
 title: "LayerRoute: Action-Conditioned Mixture-of-Layers Routing for Vision-Language-Action Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.06079"
-tags: ["LayerRoute", "VLA", "层混合路由"]
+tags: ["LayerRoute", "VLA策略", "LIBERO Long"]
 ---
 
 # LayerRoute: Action-Conditioned Mixture-of-Layers Routing for Vision-Language-Action Policies
 
-提出动作条件化的VLM层混合路由LayerRoute，LIBERO Long最高提升7.2且参数增加不足4%。
+提出LayerRoute动作条件表示路由接口，动态混合VLM层表示并重用动作状态，LIBERO Long最高提升7.2分。
 
 [阅读原文](https://arxiv.org/abs/2609.06079)
 

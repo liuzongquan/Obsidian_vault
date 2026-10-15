@@ -2,15 +2,15 @@
 title: "Back to the Future: Reverse-Consequence Modeling for Long-Horizon Particle Dynamics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18168"
-tags: ["ReStep", "反向后果建模", "粒子动力学"]
+tags: ["ReStep", "逆向预测", "长时程动力学"]
 ---
 
 # Back to the Future: Reverse-Consequence Modeling for Long-Horizon Particle Dynamics
 
-提出ReStep反向后果建模范式，先预测末态再生成中间轨迹，缓解长时程漂移。
+提出ReStep逆后果建模，先预测终态再生成目标条件轨迹，缓解长时程累积误差。
 
 [阅读原文](https://arxiv.org/abs/2610.18168)
 

@@ -2,15 +2,15 @@
 title: "Stochastic Grouping Conformal Prediction for Effective Subgroup Reliability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11957"
-tags: ["共形预测", "子群覆盖", "不确定性"]
+tags: ["共形预测", "子群可靠性", "随机分组"]
 ---
 
 # Stochastic Grouping Conformal Prediction for Effective Subgroup Reliability
 
-提出随机分组共形预测SGCP，在保持覆盖保证的同时减少子群覆盖差距。
+提出随机分组共形预测SGCP，学习随机分组映射让样本借用校准行为相似样本的信息，在保持覆盖保证的同时缩小亚群覆盖差距。
 
 [阅读原文](https://arxiv.org/abs/2610.11957)
 

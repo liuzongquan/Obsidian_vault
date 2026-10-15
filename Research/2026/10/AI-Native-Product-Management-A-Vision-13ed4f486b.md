@@ -2,15 +2,15 @@
 title: "AI-Native Product Management: A Vision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14823"
-tags: ["AI产品管理", "人机协作", "愿景"]
+tags: ["AI原生产品管理", "人机协作", "愿景论文"]
 ---
 
 # AI-Native Product Management: A Vision
 
-提出AI原生产品管理愿景，将AI作为持续参与者覆盖感知、探索、决策、实现与学习，并给出六项原则。
+提出AI原生产品管理愿景，主张AI成为产品工作的持续参与者，并给出六项原则与运营模型。
 
 [阅读原文](https://arxiv.org/abs/2610.14823)
 

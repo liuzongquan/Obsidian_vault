@@ -2,15 +2,15 @@
 title: "Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17767"
-tags: ["RPO", "自适应思考", "根token策略"]
+tags: ["RPO", "自适应推理", "根token"]
 ---
 
 # Efficiently Learning To Reason or Not to Reason: Root-token Policy Optimization for Adaptive Thinking
 
-RPO仅训练根token决定是否推理，用群相对奖励实现自适应思考，训练算力约2%。
+提出RPO仅训练根token实现自适应思考，训练算力约为此前自适应推理方法的2%。
 
 [阅读原文](https://arxiv.org/abs/2610.17767)
 

@@ -2,15 +2,15 @@
 title: "CHEAR: Confusion-Hierarchy Evidence-Aware Reasoning for Cost-Efficient Human Activity Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15298"
-tags: ["CHEAR", "活动识别", "证据推理"]
+tags: ["CHEAR", "活动识别", "混淆层级"]
 ---
 
 # CHEAR: Confusion-Hierarchy Evidence-Aware Reasoning for Cost-Efficient Human Activity Recognition
 
-提出CHEAR混淆层级证据推理，离线构建活动层级与活动对知识，跨受试者平均准确率86.79%，token用量降85%。
+提出CHEAR混淆层级证据推理，跨被试准确率86.79%且token用量降85.15%。
 
 [阅读原文](https://arxiv.org/abs/2610.15298)
 

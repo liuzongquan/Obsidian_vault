@@ -3,14 +3,14 @@ title: "CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cry
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16449"
-tags: ["CryptoFlowBench", "多跳推理", "区块链追踪"]
+tags: ["资金追踪基准", "多跳追踪", "ChainSleuth"]
 ---
 
 # CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing
 
-提出CryptoFlowBench基准和ChainSleuth图工具增强智能体，用于加密货币资金多跳追踪。
+发布加密货币资金追踪基准CryptoFlowBench并提出图工具增强智能体ChainSleuth，在多跳任务上提升明显。
 
 [阅读原文](https://arxiv.org/abs/2610.16449)
 

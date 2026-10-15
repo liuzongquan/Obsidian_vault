@@ -2,15 +2,15 @@
 title: "Mechanistic Knobs in LLMs: Retrieving and Steering High-Order Semantic Features via Sparse Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.02978"
-tags: ["稀疏自编码器", "特征引导", "大五人格"]
+tags: ["稀疏自编码器", "激活引导", "大五人格"]
 ---
 
 # Mechanistic Knobs in LLMs: Retrieving and Steering High-Order Semantic Features via Sparse Autoencoders
 
-提出基于SAE的对比特征检索框架，实现LLM高阶语义特征的双向精准引导。
+提出基于稀疏自编码器的特征检索与引导框架，以大五人格为例实现模型行为的双向精确调控。
 
 [阅读原文](https://arxiv.org/abs/2601.02978)
 

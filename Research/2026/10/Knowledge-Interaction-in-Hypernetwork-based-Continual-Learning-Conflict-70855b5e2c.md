@@ -2,15 +2,15 @@
 title: "Knowledge Interaction in Hypernetwork-based Continual Learning: Conflict and Composition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15677"
 tags: ["超网络", "持续学习", "知识冲突"]
 ---
 
 # Knowledge Interaction in Hypernetwork-based Continual Learning: Conflict and Composition
 
-研究超网络持续学习中基础模型、适配器与上下文的知识交互，发现知识冲突时模型优先跟随上下文且多跳组合失败。
+研究超网络持续学习中的知识冲突与多跳组合，发现模型更依赖上下文位置而非内容。
 
 [阅读原文](https://arxiv.org/abs/2610.15677)
 

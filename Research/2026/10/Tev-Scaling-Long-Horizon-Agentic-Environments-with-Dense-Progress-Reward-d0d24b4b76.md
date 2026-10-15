@@ -2,15 +2,15 @@
 title: "Tev: Scaling Long-Horizon Agentic Environments with Dense Progress Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 88
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18868"
-tags: ["Tev-Gym", "长时程Agent", "密集奖励"]
+tags: ["Tev-27B", "长程智能体", "密集进度奖励"]
 ---
 
 # Tev: Scaling Long-Horizon Agentic Environments with Dense Progress Rewards
 
-发布Tev-Gym长时程Agent训练数据集与PPRS奖励，训练Tev-27B在ALE-CM等基准表现强。
+发布含1170个可验证环境的Tev-Gym长程智能体数据集与进度势奖励塑形方法，训练出Tev-27B在ALE-CM等任务上大幅提升。
 
 [阅读原文](https://arxiv.org/abs/2610.18868)
 

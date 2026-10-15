@@ -3,14 +3,14 @@ title: "Coding LLMs Can Be Harnessed to Learn Interpretable Models from Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14006"
-tags: ["可解释模型", "规则学习", "编码智能体"]
+tags: ["可解释分类器", "编程智能体", "规则学习"]
 ---
 
 # Coding LLMs Can Be Harnessed to Learn Interpretable Models from Data
 
-提出简单harness反复提示编码LLM逐条生成规则，在表格数据尤其是小训练集上优于最先进规则学习器，并在文本任务上大幅领先。
+提出用编码LLM反复生成规则集下一条规则的简易框架，在表格数据上常优于先进规则学习方法，文本任务大幅领先，并引入构造可解释分类器的新基准类别。
 
 [阅读原文](https://arxiv.org/abs/2610.14006)
 

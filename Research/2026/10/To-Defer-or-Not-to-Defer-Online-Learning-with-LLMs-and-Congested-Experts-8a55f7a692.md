@@ -2,15 +2,15 @@
 title: "To Defer or Not to Defer? Online Learning with LLMs and Congested Experts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15128"
-tags: ["KL-PBD", "LLM委托", "专家拥塞"]
+tags: ["KL-PBD", "专家延迟", "在线学习"]
 ---
 
 # To Defer or Not to Defer? Online Learning with LLMs and Congested Experts
 
-提出KL-PBD在线学习算法，在专家容量受限和反馈延迟下决定LLM答案是否委托，给出O(K log T)等遗憾界。
+将LLM与拥堵专家协作建模为在线序贯决策问题，提出KL-PBD算法并给出O(K log T)与Õ(√KT)的regret保证。
 
 [阅读原文](https://arxiv.org/abs/2610.15128)
 

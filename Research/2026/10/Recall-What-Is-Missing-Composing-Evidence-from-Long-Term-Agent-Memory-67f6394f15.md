@@ -2,15 +2,15 @@
 title: "Recall What Is Missing: Composing Evidence from Long-Term Agent Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15642"
 tags: ["MemPursuit", "长期记忆", "证据组合"]
 ---
 
 # Recall What Is Missing: Composing Evidence from Long-Term Agent Memory
 
-提出MemPursuit无训练长期记忆读取机制，用稀疏凸查询重构残差组合互补证据，LoCoMo准确率提升7.2点。
+提出无需训练的MemPursuit机制，通过查询重建残差组合长期记忆证据，LoCoMo准确率提升7.2点。
 
 [阅读原文](https://arxiv.org/abs/2610.15642)
 

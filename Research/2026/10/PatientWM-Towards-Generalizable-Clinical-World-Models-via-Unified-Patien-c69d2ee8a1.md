@@ -2,15 +2,15 @@
 title: "PatientWM: Towards Generalizable Clinical World Models via Unified Patient States"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17059"
-tags: ["PatientWM", "临床世界模型", "患者状态"]
+tags: ["PatientWM", "临床世界模型", "统一患者状态"]
 ---
 
 # PatientWM: Towards Generalizable Clinical World Models via Unified Patient States
 
-提出PatientWM统一患者状态的临床世界模型，在MIMIC等数据上支持预测、多步推演与规划。
+提出PatientWM临床世界模型，围绕统一患者状态与序列潜历史建模，在MIMIC-III/IV及三个外部数据集上取得更优预测与规划表现。
 
 [阅读原文](https://arxiv.org/abs/2610.17059)
 

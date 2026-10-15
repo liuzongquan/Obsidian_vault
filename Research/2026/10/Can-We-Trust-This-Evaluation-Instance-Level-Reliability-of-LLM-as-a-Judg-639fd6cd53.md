@@ -3,14 +3,14 @@ title: "Can We Trust This Evaluation? Instance-Level Reliability of LLM-as-a-Jud
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14029"
-tags: ["LLM评判", "评估可靠性", "不确定性"]
+tags: ["SCUR", "LLM裁判", "实例级可靠性"]
 ---
 
 # Can We Trust This Evaluation? Instance-Level Reliability of LLM-as-a-Judge
 
-提出无标签的SCUR方法，从评委面板行为估计单实例评估可靠性并给出风险分，在五个基准上有效识别其他方法盲区中的高共识风险项。
+提出无需标签的SCUR方法，基于裁判面板行为用隐测量模型导出不确定性、测量交叉熵与扰动敏感三信号，在五个基准上更有效识别高共识风险样本。
 
 [阅读原文](https://arxiv.org/abs/2610.14029)
 

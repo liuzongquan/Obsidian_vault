@@ -2,15 +2,15 @@
 title: "Compositional RL: Evaluating and Training LLMs for Collaborative Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17456"
-tags: ["组合式RL", "Shapley值", "多模型协作"]
+tags: ["Compositional RL", "协作推理", "Shapley值"]
 ---
 
 # Compositional RL: Evaluating and Training LLMs for Collaborative Reasoning
 
-提出组合强度与C-RL，训练模型在多模型协作系统中提升整体性能最多13.1分。
+用Shapley值定义模型组合强度并提出C-RL，在24个设置中21个产生最强协作者，平均提升4.0-5.4分。
 
 [阅读原文](https://arxiv.org/abs/2610.17456)
 

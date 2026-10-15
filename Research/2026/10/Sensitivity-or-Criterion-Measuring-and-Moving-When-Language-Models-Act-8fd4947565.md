@@ -2,15 +2,15 @@
 title: "Sensitivity or Criterion? Measuring and Moving When Language Models Act"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15415"
-tags: ["FlipAct", "工具调用", "信号检测论"]
+tags: ["FlipAct", "工具使用诊断", "信号检测论"]
 ---
 
 # Sensitivity or Criterion? Measuring and Moving When Language Models Act
 
-提出FlipAct诊断，用信号检测论分离模型识别行动依据的敏感度与判定标准。
+提出物理状态工具使用诊断FlipAct，分离敏感度与判定标准，发现多数模型对证据大小不敏感、倾向保守。
 
 [阅读原文](https://arxiv.org/abs/2610.15415)
 

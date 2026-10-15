@@ -3,14 +3,14 @@ title: "Known-Voice Cloning and the Limits of Personality Transfer for Character
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 75
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18669"
 tags: ["声音克隆", "人格迁移", "虚拟角色"]
 ---
 
 # Known-Voice Cloning and the Limits of Personality Transfer for Character Design
 
-通过两项研究检验克隆熟悉声音是否会把人格印象迁移到虚拟角色，发现证据有限，效应具有选择性且常受人工感与声画匹配度影响。
+两项研究检验克隆熟悉声音是否向虚拟角色迁移人格印象，发现效应选择性且有限，未出现整体人格重构。
 
 [阅读原文](https://arxiv.org/abs/2610.18669)
 

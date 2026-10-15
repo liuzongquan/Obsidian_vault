@@ -2,15 +2,15 @@
 title: "Energy-Efficient Deep Learning Without Backpropagation: A Rigorous Hardware-Validated Benchmarking Study of Forward-Only Algorithms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.01061"
-tags: ["Mono-Forward", "前向算法", "能耗基准"]
+tags: ["前向算法", "Mono-Forward", "能效基准"]
 ---
 
 # Energy-Efficient Deep Learning Without Backpropagation: A Rigorous Hardware-Validated Benchmarking Study of Forward-Only Algorithms
 
-硬件实测近千次运行发现Mono-Forward比反向传播省12.5%至19.9%能耗，其他前向算法反而更耗能。
+在A100上实测前向学习算法能耗，Mono-Forward比反向传播省能12.5-19.9%、省内存24.6-27.5%。
 
 [阅读原文](https://arxiv.org/abs/2511.01061)
 

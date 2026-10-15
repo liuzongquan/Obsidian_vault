@@ -3,14 +3,14 @@ title: "Learning When to Translate for Multilingual Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02465"
-tags: ["Luar", "多语言推理", "翻译选择"]
+tags: ["Luar", "多语言推理", "翻译调用"]
 ---
 
 # Learning When to Translate for Multilingual Reasoning
 
-提出Luar，用强化学习让推理模型仅在自身理解不可靠时调用翻译，Qwen3-4B平均准确率提升8.4个百分点。
+提出Luar框架训练推理模型在理解不可靠时选择性调用翻译，在低资源语言上显著超越GRPO。
 
 [阅读原文](https://arxiv.org/abs/2606.02465)
 

@@ -2,15 +2,15 @@
 title: "Cross-Stage Coherence in Hierarchical Driving VQA: A Consistency Protocol and Parameter-Efficient Gated Context Routing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.22560"
-tags: ["驾驶VQA", "跨阶段一致性", "门控上下文路由"]
+tags: ["驾驶VQA", "跨阶段一致性", "门控路由"]
 ---
 
 # Cross-Stage Coherence in Hierarchical Driving VQA: A Consistency Protocol and Parameter-Efficient Gated Context Routing
 
-研究DriveLM-nuScenes跨阶段上下文传递，提出隐式门控投影变体在仅更新约0.5%参数下降低规划阶段NLI矛盾34%并提升跨阶段蕴含50%。
+研究自动驾驶分层VQA跨阶段上下文传递，用显式提示和隐式门控投影降低规划阶段矛盾率。
 
 [阅读原文](https://arxiv.org/abs/2604.22560)
 

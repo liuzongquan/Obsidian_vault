@@ -2,15 +2,15 @@
 title: "RoboHarness: A Simple Harness Outperforms VLA and World Actions Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14018"
-tags: ["具身操作", "机器人harness", "VLA"]
+tags: ["RoboHarness", "VLA", "BEHAVIOR挑战赛"]
 ---
 
 # RoboHarness: A Simple Harness Outperforms VLA and World Actions Models
 
-提出RoboHarness，为LLM智能体提供视觉-几何控制面板直接调用具身任务，Qwen3.8-Flash-Next在BEHAVIOR Challenge 2025任务上超越最先进VLA模型。
+提出RoboHarness机器人执行框架，为LLM智能体提供视觉-几何控制面板，配合Qwen3.8-Flash-Next在BEHAVIOR Challenge 2025任务上超越先进VLA模型，将开源。
 
 [阅读原文](https://arxiv.org/abs/2610.14018)
 

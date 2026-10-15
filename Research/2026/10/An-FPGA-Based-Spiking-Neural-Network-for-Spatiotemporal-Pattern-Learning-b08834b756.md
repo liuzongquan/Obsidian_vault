@@ -2,15 +2,15 @@
 title: "An FPGA-Based Spiking Neural Network for Spatiotemporal Pattern Learning and Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17463"
-tags: ["脉冲神经网络", "FPGA", "时空模式"]
+tags: ["脉冲神经网络", "FPGA", "片上训练"]
 ---
 
 # An FPGA-Based Spiking Neural Network for Spatiotemporal Pattern Learning and Classification
 
-提出FPGA实现的多层脉冲神经网络，片上训练推理，吞吐比CPU/GPU高2.5-6倍。
+提出FPGA实现的多层脉冲神经网络，支持片上推理与训练，相比CPU/GPU吞吐提升2.5-6倍且每样本能耗低一个数量级。
 
 [阅读原文](https://arxiv.org/abs/2610.17463)
 

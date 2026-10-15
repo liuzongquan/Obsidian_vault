@@ -3,14 +3,14 @@ title: "SanSi: A Looped Typed Decision Model for System 1.5 Thinking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.07730"
-tags: ["循环决策", "SanSi", "类型化决策"]
+tags: ["SanSi", "循环决策模型", "System 1.5"]
 ---
 
 # SanSi: A Looped Typed Decision Model for System 1.5 Thinking
 
-提出SanSi循环类型化决策模型，10027项决策准确率72.0%。
+提出SanSi，把预训练循环语言模型转为类型化决策模型并对每轮循环用恰当评分规则训练，10027个测试决策上达72.0%准确率，作RL评判将生成器正确率由37%升至52%。
 
 [阅读原文](https://arxiv.org/abs/2610.07730)
 

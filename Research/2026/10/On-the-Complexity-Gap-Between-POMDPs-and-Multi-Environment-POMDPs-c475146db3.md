@@ -2,15 +2,15 @@
 title: "On the Complexity Gap Between POMDPs and Multi-Environment POMDPs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15010"
-tags: ["ME-POMDP", "PSPACE", "复杂度"]
+tags: ["POMDP", "复杂度", "多环境"]
 ---
 
 # On the Complexity Gap Between POMDPs and Multi-Environment POMDPs
 
-研究多环境POMDP的计算复杂度，证明多环境盲MDP等子类NP完全，多类问题保持PSPACE完全。
+研究多环境POMDP复杂度，证明多个子类保持NP、PSPACE或存在实数完备性。
 
 [阅读原文](https://arxiv.org/abs/2610.15010)
 

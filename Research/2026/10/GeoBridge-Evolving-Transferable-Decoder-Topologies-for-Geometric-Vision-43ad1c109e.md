@@ -2,15 +2,15 @@
 title: "GeoBridge: Evolving Transferable Decoder Topologies for Geometric Vision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15280"
-tags: ["GeoBridge", "解码器拓扑", "几何视觉"]
+tags: ["GeoBridge", "解码器拓扑搜索", "几何视觉"]
 ---
 
 # GeoBridge: Evolving Transferable Decoder Topologies for Geometric Vision
 
-提出GeoBridge进化框架搜索可迁移解码器拓扑，在深度估计、高斯重建和开放词汇分割中验证复用性。
+提出可迁移解码器拓扑进化框架GeoBridge，在深度估计、高斯重建与开放词汇分割上复用同一拓扑。
 
 [阅读原文](https://arxiv.org/abs/2610.15280)
 

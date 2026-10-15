@@ -2,15 +2,15 @@
 title: "STAIR (STructure Aware Information Retriever): A novel dataset and LLM based retriever for document structure augmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.03874"
-tags: ["STAIR", "目录结构检索", "SearchTome"]
+tags: ["STAIR", "目录检索", "SearchTome"]
 ---
 
 # STAIR (STructure Aware Information Retriever): A novel dataset and LLM based retriever for document structure augmentation
 
-提出基于目录结构的检索系统STAIR并发布SearchTome基准，Recall@1达82.6%超DSI与BM25。
+提出STAIR利用目录结构增强生成式检索，在SearchTome上Recall@1达82.6%超DSI的76.9%。
 
 [阅读原文](https://arxiv.org/abs/2609.03874)
 

@@ -2,15 +2,15 @@
 title: "The Geography of Algorithmic Judgment: LLM Intermediaries, Place Identity, and Racial Steering in Housing Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.06694"
-tags: ["住房搜索", "种族引导", "LLM审计"]
+tags: ["住房搜索", "种族引导", "LLM中介"]
 ---
 
 # The Geography of Algorithmic Judgment: LLM Intermediaries, Place Identity, and Racial Steering in Housing Search
 
-审计七个LLM在四座美国城市的住房推荐，发现种族引导是身份、偏好表达与空间逻辑交互的涌现行为。
+审计7个LLM在美国四城的住房搜索推荐，发现种族引导是模型解释许可下随用户身份变化的涌现行为。
 
 [阅读原文](https://arxiv.org/abs/2606.06694)
 

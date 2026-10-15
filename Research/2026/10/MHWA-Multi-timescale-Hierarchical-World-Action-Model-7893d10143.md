@@ -2,15 +2,15 @@
 title: "MHWA: Multi-timescale Hierarchical World-Action Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14727"
 tags: ["MHWA", "世界模型", "多时间尺度"]
 ---
 
 # MHWA: Multi-timescale Hierarchical World-Action Model
 
-论文提出MHWA多时间尺度分层世界-动作模型，用跨步高层上下文与路由门控降低漂移，Atari 14游戏IQM达0.884。
+提出MHWA多时间尺度世界-动作模型，14款Atari游戏HNS达0.884。
 
 [阅读原文](https://arxiv.org/abs/2610.14727)
 

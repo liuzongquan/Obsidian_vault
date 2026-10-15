@@ -3,14 +3,14 @@ title: "Compute-optimal data scaling for neural surrogates via multi-fidelity tr
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17221"
-tags: ["多保真训练", "神经代理", "PDE求解"]
+tags: ["多保真训练", "PDE代理模型", "数据缩放"]
 ---
 
 # Compute-optimal data scaling for neural surrogates via multi-fidelity training
 
-将神经代理训练形式化为数据量和保真度函数，多保真训练以最高6.3倍更少数据生成计算达到同等精度。
+将神经代理训练建模为数据量与保真度的联合优化，多保真训练最多节省6.3倍数据生成算力。
 
 [阅读原文](https://arxiv.org/abs/2610.17221)
 

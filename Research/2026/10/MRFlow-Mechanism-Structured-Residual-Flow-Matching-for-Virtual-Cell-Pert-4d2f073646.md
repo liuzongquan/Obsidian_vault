@@ -3,14 +3,14 @@ title: "MRFlow: Mechanism-Structured Residual Flow Matching for Virtual Cell Per
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13966"
-tags: ["虚拟细胞", "流匹配", "扰动预测"]
+tags: ["MRFlow", "虚拟细胞", "流匹配"]
 ---
 
 # MRFlow: Mechanism-Structured Residual Flow Matching for Virtual Cell Perturbation Prediction
 
-提出MRFlow，将虚拟细胞扰动预测建模为条件传输，用机制结构化仿射字典与谱控残差场，在八个基因与药物扰动基准上取得最高综合分。
+提出机制结构化残差流匹配MRFlow预测细胞扰动响应，在八个基因与药物扰动基准上综合得分最高。
 
 [阅读原文](https://arxiv.org/abs/2610.13966)
 

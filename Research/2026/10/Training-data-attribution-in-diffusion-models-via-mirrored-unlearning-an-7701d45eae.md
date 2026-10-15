@@ -2,15 +2,15 @@
 title: "Training data attribution in diffusion models via mirrored unlearning and noise-consistent skew"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17938"
 tags: ["MUCS", "训练数据归因", "扩散模型"]
 ---
 
 # Training data attribution in diffusion models via mirrored unlearning and noise-consistent skew
 
-提出MUCS方法，用有界镜像梯度上升微调第二模型并测量噪声一致偏斜，在三个数据集上大幅优于现有扩散模型训练数据归因方法。
+提出镜像遗忘与噪声一致偏斜的扩散模型训练数据归因方法MUCS，在三个数据集上大幅超越现有方法。
 
 [阅读原文](https://arxiv.org/abs/2605.17938)
 

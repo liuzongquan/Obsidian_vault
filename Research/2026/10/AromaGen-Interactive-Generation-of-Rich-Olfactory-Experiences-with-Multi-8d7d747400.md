@@ -2,15 +2,15 @@
 title: "AromaGen: Interactive Generation of Rich Olfactory Experiences with Multimodal Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.01650"
-tags: ["AromaGen", "嗅觉生成", "多模态语言模型"]
+tags: ["AromaGen", "嗅觉生成", "多模态模型"]
 ---
 
 # AromaGen: Interactive Generation of Rich Olfactory Experiences with Multimodal Language Models
 
-提出AromaGen 12通道可穿戴嗅觉系统，将自然语言映射为基础气味组合并支持反馈迭代，60人研究中对50种气味辨别高于随机，检索增强AI组合接近人类专家。
+提出12通道可穿戴嗅觉系统AromaGen，将自然语言映射为气味配方，60人研究显示可被显著辨识。
 
 [阅读原文](https://arxiv.org/abs/2604.01650)
 

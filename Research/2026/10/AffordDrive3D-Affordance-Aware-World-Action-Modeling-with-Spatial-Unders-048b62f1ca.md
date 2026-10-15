@@ -2,15 +2,15 @@
 title: "AffordDrive3D: Affordance-Aware World-Action Modeling with Spatial Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11060"
-tags: ["可行驶区域", "世界模型", "自动驾驶"]
+tags: ["AffordDrive3D", "可供性", "NAVSIM"]
 ---
 
 # AffordDrive3D: Affordance-Aware World-Action Modeling with Spatial Understanding
 
-提出AffordDrive3D联合建模可行驶区域与未来几何，NAVSIM上达91.3 PDMS。
+提出AffordDrive3D，在VLM骨架上联合预测可行驶区域、碰撞关键区域与未来几何，在NAVSIM上取得91.3 PDMS与89.9 EPDMS。
 
 [阅读原文](https://arxiv.org/abs/2610.11060)
 

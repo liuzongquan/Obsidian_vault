@@ -2,15 +2,15 @@
 title: "GesBench: When and Where Do Multimodal Language Models Perceive Social Meaning?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15129"
-tags: ["GesBench", "多模态LLM", "社会感知"]
+tags: ["GesBench", "社会感知", "多模态基准"]
 ---
 
 # GesBench: When and Where Do Multimodal Language Models Perceive Social Meaning?
 
-发布GesBench基准，用累积子话语片段和人类注视扰动评估多模态LLM何时何地形成社会意义感知，显示人机差距。
+提出GesBench基准，用累积片段与人类注视扰动评测多模态模型的社会意义感知时机。
 
 [阅读原文](https://arxiv.org/abs/2610.15129)
 

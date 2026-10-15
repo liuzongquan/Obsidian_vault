@@ -2,15 +2,15 @@
 title: "RIECNN: Real-Time Image Enhanced CNN for Traffic Sign Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15127"
 tags: ["RIECNN", "交通标志识别", "实时推理"]
 ---
 
 # RIECNN: Real-Time Image Enhanced CNN for Traffic Sign Recognition
 
-提出RIECNN实时图像增强CNN，在GTSRB等交通标志基准达99%以上准确率，单图预处理加推理不超1.3毫秒。
+提出实时图像增强CNN用于交通标志识别，在GTSRB等三个基准上准确率超99%，单图耗时不超过1.3毫秒。
 
 [阅读原文](https://arxiv.org/abs/2610.15127)
 

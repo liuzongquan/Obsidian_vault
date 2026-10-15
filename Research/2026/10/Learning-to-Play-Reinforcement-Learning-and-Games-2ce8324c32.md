@@ -3,14 +3,14 @@ title: "Learning to Play: Reinforcement Learning and Games"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17391"
 tags: ["强化学习", "博弈", "书籍"]
 ---
 
 # Learning to Play: Reinforcement Learning and Games
 
-一本系统讲解强化学习博弈方法的书籍，涵盖国际象棋、围棋、扑克等突破技术。
+一本系统讲解博弈中强化学习方法的书，涵盖规划、采样、深度函数近似与自对弈，附Python与Gym、TensorFlow示例。
 
 [阅读原文](https://arxiv.org/abs/2610.17391)
 

@@ -2,15 +2,15 @@
 title: "Proofs Without Nominals: G\\\"odel's Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36279"
-tags: ["Gödel本体论", "Isabelle", "模态逻辑"]
+tags: ["哥德尔本体论论证", "浅嵌入", "Isabelle/HOL"]
 ---
 
 # Proofs Without Nominals: G\"odel's Ontological Argument, its Shallow Embedding, and the Open Questions of the Monatshefte Notes
 
-用Isabelle/HOL与Lean 4检查Gödel本体论论证的浅层嵌入证明，结论不依赖名义词。
+在Isabelle/HOL与Lean 4中机器检查哥德尔本体论论证浅嵌入的294条证明，并通过限制合取公理重新解答Monatshefte笔记的三个开放问题。
 
 [阅读原文](https://arxiv.org/abs/2609.36279)
 

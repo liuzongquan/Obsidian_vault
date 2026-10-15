@@ -2,15 +2,15 @@
 title: "AI Model Design and Physician Liability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 71
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.13618"
-tags: ["医疗AI", "责任", "公平性"]
+tags: ["医生责任", "算法公平", "AI医疗"]
 ---
 
 # AI Model Design and Physician Liability
 
-建模AI责任对模型设计与医生使用决策的影响，发现责任上升会引发AI使用的非单调群体差异。
+分析美国反歧视规则下AI模型设计与医生使用决策，发现责任可能非单调地导致对弱势群体AI使用减少。
 
 [阅读原文](https://arxiv.org/abs/2608.13618)
 

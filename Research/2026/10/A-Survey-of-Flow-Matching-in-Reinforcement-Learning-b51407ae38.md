@@ -2,15 +2,15 @@
 title: "A Survey of Flow Matching in Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16275"
 tags: ["流匹配", "强化学习", "综述"]
 ---
 
 # A Survey of Flow Matching in Reinforcement Learning
 
-系统综述流匹配在强化学习中的应用，按目标分布与RL信号整合机制两大维度分类。
+系统综述流匹配在强化学习中的应用，按目标分布与RL信号整合方式分类并比较高斯与扩散基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16275)
 

@@ -2,15 +2,15 @@
 title: "Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.07368"
-tags: ["多智能体控制", "分布式攻击", "AI控制"]
+tags: ["多智能体AI控制", "FakeLab", "碎片化效应"]
 ---
 
 # Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors
 
-首次实证研究多智能体AI控制，在FakeLab上发现分布式攻击导致单实例监控出现碎片化失效。
+首次实证研究多智能体AI控制，提出FakeLab环境，发现随攻击智能体增多单智能体监控更易失效。
 
 [阅读原文](https://arxiv.org/abs/2607.07368)
 

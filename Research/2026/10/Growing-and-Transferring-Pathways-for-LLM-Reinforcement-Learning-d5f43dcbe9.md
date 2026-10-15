@@ -2,15 +2,15 @@
 title: "Growing and Transferring Pathways for LLM Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16489"
-tags: ["GrowRL", "强化学习", "路径迁移"]
+tags: ["GrowRL", "路径生长", "RL迁移"]
 ---
 
 # Growing and Transferring Pathways for LLM Reinforcement Learning
 
-提出GrowRL通过结构增长组织RL更新为可迁移计算路径，在五个骨干模型上提升数学推理。
+GrowRL冻结主干并新增注意力与前馈分支做RL，学到的路径可跨模型迁移，目标侧10步更新即接近100步效果。
 
 [阅读原文](https://arxiv.org/abs/2610.16489)
 

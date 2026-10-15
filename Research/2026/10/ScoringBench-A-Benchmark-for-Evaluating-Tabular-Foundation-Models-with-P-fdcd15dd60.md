@@ -2,15 +2,15 @@
 title: "ScoringBench: A Benchmark for Evaluating Tabular Foundation Models with Proper Scoring Rules"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.29928"
 tags: ["ScoringBench", "表格基础模型", "评分规则"]
 ---
 
 # ScoringBench: A Benchmark for Evaluating Tabular Foundation Models with Proper Scoring Rules
 
-发布ScoringBench，用proper scoring rules评估表格回归模型并揭示排名变化。
+提出ScoringBench，用CRPS等恰当评分规则在101个表格回归数据集上评测表格基础模型。
 
 [阅读原文](https://arxiv.org/abs/2603.29928)
 

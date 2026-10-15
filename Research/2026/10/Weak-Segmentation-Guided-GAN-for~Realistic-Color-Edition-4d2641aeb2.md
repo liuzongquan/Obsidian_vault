@@ -2,15 +2,15 @@
 title: "Weak Segmentation-Guided GAN for~Realistic Color Edition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16620"
-tags: ["GAN", "色彩编辑", "弱分割"]
+tags: ["色彩编辑", "GAN", "弱分割引导"]
 ---
 
 # Weak Segmentation-Guided GAN for~Realistic Color Edition
 
-提出弱分割引导GAN实现可控且逼真的图像色彩编辑，兼顾真实感与精确色彩控制。
+提出可接任意可微分分割模型的GAN架构，实现精确可控且真实的图像颜色编辑。
 
 [阅读原文](https://arxiv.org/abs/2610.16620)
 

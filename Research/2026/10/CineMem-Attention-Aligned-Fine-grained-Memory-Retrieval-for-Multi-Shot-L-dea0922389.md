@@ -2,15 +2,15 @@
 title: "CineMem: Attention-Aligned Fine-grained Memory Retrieval for Multi-Shot Long Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17926"
 tags: ["CineMem", "多镜头视频", "记忆检索"]
 ---
 
 # CineMem: Attention-Aligned Fine-grained Memory Retrieval for Multi-Shot Long Video Generation
 
-CineMem用在线聚类KV缓存和查询级检索，实现多镜头长视频生成的细粒度记忆检索。
+提出CineMem注意力对齐细粒度记忆检索框架，提升多镜头长视频生成一致性。
 
 [阅读原文](https://arxiv.org/abs/2610.17926)
 

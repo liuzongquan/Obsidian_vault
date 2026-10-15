@@ -2,15 +2,15 @@
 title: "Audit tools of the trade: Automated Auditor Elicitation Can Be Sensitive to the Context the Auditor Is Given"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16911"
-tags: ["自动审计", "审计员启发", "奖励黑客"]
+tags: ["自动审计器", "Petri工具", "奖励黑客"]
 ---
 
 # Audit tools of the trade: Automated Auditor Elicitation Can Be Sensitive to the Context the Auditor Is Given
 
-研究给自动审计员提供外部代码库或基准记录对其审计效果的影响，发现结果高度依赖配置。
+用Petri工具测试给自动审计器提供外部代码库与基准转录的影响，发现审计结果对配置高度敏感。
 
 [阅读原文](https://arxiv.org/abs/2610.16911)
 

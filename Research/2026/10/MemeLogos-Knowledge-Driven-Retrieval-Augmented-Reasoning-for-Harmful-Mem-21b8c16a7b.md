@@ -3,14 +3,14 @@ title: "MemeLogos: Knowledge-Driven Retrieval-Augmented Reasoning for Harmful Me
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15463"
-tags: ["MemeLogos", "有害模因", "知识图谱"]
+tags: ["MemeLogos", "有害梗图检测", "知识图谱"]
 ---
 
 # MemeLogos: Knowledge-Driven Retrieval-Augmented Reasoning for Harmful Meme Detection
 
-提出MemeLogos知识驱动检索增强推理框架，构建星形知识图并多阶段推理，提升有害模因检测与可解释性。
+提出MemeLogos知识驱动检索增强推理框架，用星形知识图谱提升有害梗图检测。
 
 [阅读原文](https://arxiv.org/abs/2610.15463)
 

@@ -2,15 +2,15 @@
 title: "Listen, Reason, and Segment: Aligning LALMs with Editorial Judgment for Media Chapterization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.16539"
-tags: ["音频分章", "AudioChaps", "GRPO"]
+tags: ["AudioChaps", "音频章节化", "GRPO"]
 ---
 
 # Listen, Reason, and Segment: Aligning LALMs with Editorial Judgment for Media Chapterization
 
-提出AudioChaps，用GRPO与CoT对齐音频大模型做章节切分，平均F1比最强基线高49点。
+提出AudioChaps，用GRPO与CoT对齐端到端LALM做音频章节化，平均F1较SOTA提升49分。
 
 [阅读原文](https://arxiv.org/abs/2608.16539)
 

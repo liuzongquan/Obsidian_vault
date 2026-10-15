@@ -2,15 +2,15 @@
 title: "Long-Horizon-Terminal-Bench 2.0: Automating Diverse Task Construction and Measuring Sustained Agent Progress"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14146"
-tags: ["LHTB 2.0", "终端智能体", "长程评测"]
+tags: ["LHTB 2.0", "长程Agent", "过程奖励"]
 ---
 
 # Long-Horizon-Terminal-Bench 2.0: Automating Diverse Task Construction and Measuring Sustained Agent Progress
 
-论文发布LHTB 2.0，含77个任务、13个领域，评测时延延长至3小时并每30分钟记录检查点，GPT-6-astra以0.69密集奖励领先。
+论文发布Long-Horizon-Terminal-Bench 2.0，含77个任务，评测显示密集进度评分能保留仅看最终状态时被丢弃的中间进展。
 
 [阅读原文](https://arxiv.org/abs/2610.14146)
 

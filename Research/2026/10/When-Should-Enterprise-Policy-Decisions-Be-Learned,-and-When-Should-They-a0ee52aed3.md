@@ -2,15 +2,15 @@
 title: "When Should Enterprise Policy Decisions Be Learned, and When Should They Be Reasoned?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17643"
-tags: ["企业Agent", "策略决策", "推理"]
+tags: ["企业策略决策", "推理增益", "JSON vs Token"]
 ---
 
 # When Should Enterprise Policy Decisions Be Learned, and When Should They Be Reasoned?
 
-研究企业策略决策何时该学习何时该推理，密封基准上推理带来17.3点准确率提升。
+在固定27B韩语企业模型上比较生成JSON与单约束Token以及是否先推理，密封基准上推理带来+17.3分精确动作增益。
 
 [阅读原文](https://arxiv.org/abs/2610.17643)
 

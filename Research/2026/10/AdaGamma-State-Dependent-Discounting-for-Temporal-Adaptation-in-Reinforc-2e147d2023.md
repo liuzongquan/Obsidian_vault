@@ -2,15 +2,15 @@
 title: "AdaGamma: State-Dependent Discounting for Temporal Adaptation in Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.06149"
-tags: ["AdaGamma", "状态相关折扣", "强化学习"]
+tags: ["AdaGamma", "折扣因子", "深度RL"]
 ---
 
 # AdaGamma: State-Dependent Discounting for Temporal Adaptation in Reinforcement Learning
 
-提出AdaGamma学习有界状态相关折扣函数并用回报一致性目标训练，在SAC/PPO中避免TD崩溃，在连续控制基准和京东物流四周在线A/B实验中取得显著收益。
+提出AdaGamma状态相关折扣框架，用回报一致性目标避免TD崩溃，并在京东物流A/B测试中验证增益。
 
 [阅读原文](https://arxiv.org/abs/2605.06149)
 

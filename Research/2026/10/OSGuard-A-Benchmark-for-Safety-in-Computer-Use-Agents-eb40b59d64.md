@@ -2,15 +2,15 @@
 title: "OSGuard: A Benchmark for Safety in Computer-Use Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.15034"
-tags: ["OSGuard", "计算机使用Agent", "安全护栏"]
+tags: ["OSGuard", "计算机使用智能体", "安全护栏"]
 ---
 
 # OSGuard: A Benchmark for Safety in Computer-Use Agents
 
-发布OSGuard双粒度基准，评估计算机使用Agent的预执行护栏与端到端安全性。
+提出OSGuard双粒度基准评测计算机使用智能体安全，最佳护栏准确率79.9%，风险增强任务不安全完成37.8%。
 
 [阅读原文](https://arxiv.org/abs/2606.15034)
 

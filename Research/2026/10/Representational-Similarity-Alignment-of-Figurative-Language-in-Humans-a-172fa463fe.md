@@ -2,15 +2,15 @@
 title: "Representational Similarity Alignment of Figurative Language in Humans and Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.09041"
-tags: ["比喻语言", "表征相似性", "LLM对齐"]
+tags: ["比喻语言", "表征相似性", "GPT-4"]
 ---
 
 # Representational Similarity Alignment of Figurative Language in Humans and Large Language Models
 
-比较人类与四个LLM对比喻语言六种语言特质的评分，发现表面一致但表征模式存在差异。
+对比人类与四个LLM对240句比喻语言评分，发现表层一致但表征模式存在差异且与模型规模无关。
 
 [阅读原文](https://arxiv.org/abs/2601.09041)
 

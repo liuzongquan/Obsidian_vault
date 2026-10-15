@@ -2,15 +2,15 @@
 title: "Data-Aware Model Merging in the Essential Subspace for Multi-Task Knowledge Aggregation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19164"
-tags: ["模型合并", "本质子空间", "多任务"]
+tags: ["模型合并", "本质子空间", "ESM"]
 ---
 
 # Data-Aware Model Merging in the Essential Subspace for Multi-Task Knowledge Aggregation
 
-提出本质子空间分解与合并ESD/ESM及ESM++，按输出偏移特征值加权并跨任务正交化以减少干扰。
+提出数据感知模型合并框架ESD/ESM，通过本质子空间分解与正交化减少多任务干扰。
 
 [阅读原文](https://arxiv.org/abs/2606.19164)
 

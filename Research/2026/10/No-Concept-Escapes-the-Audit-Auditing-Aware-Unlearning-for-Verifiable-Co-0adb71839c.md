@@ -2,15 +2,15 @@
 title: "No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.05401"
-tags: ["概念擦除", "扩散模型", "审计感知"]
+tags: ["AVCE", "概念擦除", "扩散模型"]
 ---
 
 # No Concept Escapes the Audit: Auditing-Aware Unlearning for Verifiable Concept Erasure in Diffusion Models
 
-提出AVCE审计感知遗忘框架，在SD v1.5、SDXL与Flux上把攻击成功率降低5.07倍。
+提出AVCE，在潜在空间审计概念嵌入邻域并闭式编辑注意力投影，在SD v1.5、SDXL与Flux 1.0上攻击成功率降低5.07倍、审计分提升3.84倍。
 
 [阅读原文](https://arxiv.org/abs/2610.05401)
 

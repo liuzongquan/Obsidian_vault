@@ -3,14 +3,14 @@ title: "LLM Value Functions for Credit Assignment in Agentic RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15840"
 tags: ["LVRL", "信用分配", "智能体RL"]
 ---
 
 # LLM Value Functions for Credit Assignment in Agentic RL
 
-LVRL用LLM估计策略感知状态价值做步级信用分配，AppWorld比GRPO提升最多13.6个点。
+提出LLM价值函数RL方法LVRL，无需训练独立critic即可实现步级信用分配，AppWorld与SWE-bench Verified上最多提升13.6与8.6个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.15840)
 

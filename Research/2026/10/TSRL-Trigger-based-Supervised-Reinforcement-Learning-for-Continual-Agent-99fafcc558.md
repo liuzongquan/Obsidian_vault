@@ -2,15 +2,15 @@
 title: "TSRL: Trigger-based Supervised Reinforcement Learning for Continual Agent Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17726"
-tags: ["TSRL", "持续学习", "监督强化学习"]
+tags: ["TSRL", "持续学习", "灾难性遗忘"]
 ---
 
 # TSRL: Trigger-based Supervised Reinforcement Learning for Continual Agent Training
 
-TSRL以RL为主干，仅在困难状态触发SFT，在多智能体基准上减少灾难性遗忘。
+提出基于触发的监督强化学习TSRL，仅在失败状态激活SFT，持续学习中比SFT->RL多保留9.6分能力。
 
 [阅读原文](https://arxiv.org/abs/2610.17726)
 

@@ -2,15 +2,15 @@
 title: "Stochastic CHAOS: Why Deterministic Inference Kills, and Distributional Variability Is the Heartbeat of Artifical Cognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.07239"
-tags: ["随机推理", "确定性推理", "LLM评估"]
+tags: ["确定性推理", "随机采样", "涌现能力"]
 ---
 
 # Stochastic CHAOS: Why Deterministic Inference Kills, and Distributional Variability Is the Heartbeat of Artifical Cognition
 
-立场论文主张LLM应保留随机性，认为确定性推理掩盖不确定性、涌现与安全风险。
+论文主张确定性推理会掩盖不确定性、削弱涌现能力与安全对齐，提出将分布变异性视为可测量可控信号。
 
 [阅读原文](https://arxiv.org/abs/2601.07239)
 

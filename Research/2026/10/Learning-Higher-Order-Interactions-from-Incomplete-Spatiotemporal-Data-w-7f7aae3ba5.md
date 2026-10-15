@@ -2,15 +2,15 @@
 title: "Learning Higher-Order Interactions from Incomplete Spatiotemporal Data with Mixtures of Hypergraph Laplacians"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17316"
-tags: ["超图拉普拉斯", "缺失时空数据", "交通重建"]
+tags: ["MoHL", "超图拉普拉斯", "时空插补"]
 ---
 
 # Learning Higher-Order Interactions from Incomplete Spatiotemporal Data with Mixtures of Hypergraph Laplacians
 
-提出超图拉普拉斯混合模型MoHL，从不完整时空数据学习分组关系结构并共享权重，在日级缺失下取得最低误差且参数量远小于深度插补器。
+提出超图拉普拉斯混合模型MoHL，直接从缺失时空数据学习高阶关系，在长间隙交通数据上误差最低。
 
 [阅读原文](https://arxiv.org/abs/2605.17316)
 

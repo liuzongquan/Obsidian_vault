@@ -2,15 +2,15 @@
 title: "On the Statistical Mechanics of Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17347"
-tags: ["统计力学", "注意力机制", "Hopfield模型"]
+tags: ["注意力统计力学", "Hopfield模型", "相变"]
 ---
 
 # On the Statistical Mechanics of Attention
 
-通过现代Hopfield模型重新审视注意力统计力学，识别玻璃态与鲁棒推理相之间的一阶相变。
+用现代Hopfield模型重访Transformer注意力统计力学，给出自由能形式与玻璃态/稳健推断相变阈值。
 
 [阅读原文](https://arxiv.org/abs/2610.17347)
 

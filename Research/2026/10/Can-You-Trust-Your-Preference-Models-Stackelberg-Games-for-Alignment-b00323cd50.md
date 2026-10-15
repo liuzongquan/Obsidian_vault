@@ -2,15 +2,15 @@
 title: "Can You Trust Your Preference Models? Stackelberg Games for Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15008"
-tags: ["Stackelberg", "偏好模型", "对齐"]
+tags: ["Stackelberg博弈", "偏好模型", "对齐"]
 ---
 
 # Can You Trust Your Preference Models? Stackelberg Games for Alignment
 
-将偏好模型对抗搜索建模为Stackelberg博弈，用集成分歧寻找可翻转比较，SMIDA算法提升对齐鲁棒性。
+将偏好模型误差搜索建模为Stackelberg博弈，提出SMIDA算法寻找易反转对比。
 
 [阅读原文](https://arxiv.org/abs/2610.15008)
 

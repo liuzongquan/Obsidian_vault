@@ -2,15 +2,15 @@
 title: "There are Levels to It: Red Teaming Dialogue With Hierarchical Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.04451"
 tags: ["红队测试", "分层强化学习", "多轮攻击"]
 ---
 
 # There are Levels to It: Red Teaming Dialogue With Hierarchical Reinforcement Learning
 
-提出分层强化学习红队框架，通过多轮策略交互最大化累积危害，达到新SOTA。
+将红队测试建模为MDP并用分层RL训练攻击智能体，实现多轮攻击新SOTA。
 
 [阅读原文](https://arxiv.org/abs/2508.04451)
 

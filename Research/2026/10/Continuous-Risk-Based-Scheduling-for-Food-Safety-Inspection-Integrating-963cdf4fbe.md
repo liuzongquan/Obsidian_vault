@@ -2,15 +2,15 @@
 title: "Continuous Risk-Based Scheduling for Food Safety Inspection: Integrating Historical Decay with Event-Driven Consumer Review Signals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15191"
-tags: ["CIR", "食品安全", "事件驱动"]
+tags: ["食品安全检查", "事件驱动调度", "评论信号"]
 ---
 
 # Continuous Risk-Based Scheduling for Food Safety Inspection: Integrating Historical Decay with Event-Driven Consumer Review Signals
 
-提出CIR事件驱动食品安全检查调度，结合历史衰减与消费者评论LLM分类，提前117天预测7/8鼠患关闭。
+提出CIR事件驱动食品安全检查调度，融合历史衰减与消费者评论信号提升检出。
 
 [阅读原文](https://arxiv.org/abs/2610.15191)
 

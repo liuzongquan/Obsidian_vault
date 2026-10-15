@@ -2,15 +2,15 @@
 title: "Discrete MeanFlow: One-Step Generation via Conditional Transition Kernels"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.12805"
-tags: ["MeanFlow", "一步生成", "CTMC"]
+tags: ["Discrete MeanFlow", "一步生成", "CTMC"]
 ---
 
 # Discrete MeanFlow: One-Step Generation via Conditional Transition Kernels
 
-提出离散MeanFlow有限状态生成框架，用条件转移核和平均离散速率实现单次前向生成，在精确有限状态马尔可夫链上验证高精度恢复解析真值。
+提出离散MeanFlow，用条件转移核实现有限状态空间的一步生成，并验证可恢复解析真值。
 
 [阅读原文](https://arxiv.org/abs/2605.12805)
 

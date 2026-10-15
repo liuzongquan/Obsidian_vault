@@ -3,14 +3,14 @@ title: "VH-GPO: Verified Handoff for LLM Agent Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14000"
-tags: ["智能体RL", "教师交接", "GRPO"]
+tags: ["VH-GPO", "GRPO", "ALFWorld"]
 ---
 
 # VH-GPO: Verified Handoff for LLM Agent Reinforcement Learning
 
-提出结果验证的师生交接VH-GPO，教师在修复失败后尽早交还控制权，Qwen2.5-1.5B在ALFWorld成功率从59.38%升至94.79%。
+提出VH-GPO，用验证过的师生交接点让学生重获控制，Qwen2.5-1.5B在ALFWorld成功率从59.38%升至94.79%，WebShop从71.62%升至77.34%。
 
 [阅读原文](https://arxiv.org/abs/2610.14000)
 

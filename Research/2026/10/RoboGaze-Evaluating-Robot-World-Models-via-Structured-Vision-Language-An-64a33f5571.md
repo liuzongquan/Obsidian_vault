@@ -2,15 +2,15 @@
 title: "RoboGaze: Evaluating Robot World Models via Structured Vision-Language Analysis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.28385"
-tags: ["RoboGaze", "世界模型评测", "VLM"]
+tags: ["RoboGaze", "机器人世界模型", "VLM评估"]
 ---
 
 # RoboGaze: Evaluating Robot World Models via Structured Vision-Language Analysis
 
-提出免训练多智能体VLM评测器RoboGaze及RoboGazeBench，可给出失败类型与时段的诊断报告。
+提出RoboGaze多智能体VLM评估器，对机器人世界模型生成视频输出可定位的诊断报告与失败类型。
 
 [阅读原文](https://arxiv.org/abs/2606.28385)
 

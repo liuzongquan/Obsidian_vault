@@ -2,15 +2,15 @@
 title: "ChunkAct: Action Chunking for Agentic Robotics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18874"
-tags: ["ChunkAct", "动作分块", "机器人Agent"]
+tags: ["ChunkAct", "动作分块", "智能体机器人"]
 ---
 
 # ChunkAct: Action Chunking for Agentic Robotics
 
-提出ChunkAct将动作分块引入机器人Agent，提升成功率并减少LLM调用。
+提出ChunkAct将动作分块引入智能体机器人，离线编译记忆为动作块，在LIBERO-Pro上成功率提升5点且LLM调用减少2.9倍。
 
 [阅读原文](https://arxiv.org/abs/2610.18874)
 

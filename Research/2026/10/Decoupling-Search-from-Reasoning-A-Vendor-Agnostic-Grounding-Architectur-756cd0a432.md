@@ -2,15 +2,15 @@
 title: "Decoupling Search from Reasoning: A Vendor-Agnostic Grounding Architecture for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18947"
-tags: ["DSG", "解耦搜索", "MCP网关"]
+tags: ["DSG", "搜索接地", "MCP网关"]
 ---
 
 # Decoupling Search from Reasoning: A Vendor-Agnostic Grounding Architecture for LLM Agents
 
-提出DSG将搜索grounding移出推理模型，降低搜索成本并保持准确率。
+提出DSG将搜索接地移出推理模型经MCP网关，SimpleQA准确率86.1%接近原生且搜索成本降91%。
 
 [阅读原文](https://arxiv.org/abs/2606.18947)
 

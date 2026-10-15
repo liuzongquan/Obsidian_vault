@@ -2,15 +2,15 @@
 title: "Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17832"
-tags: ["材料贝叶斯优化", "智能体", "能力编译"]
+tags: ["Agentic-MatriBO", "贝叶斯优化", "材料设计"]
 ---
 
 # Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design
 
-Agentic-MatriBO将贝叶斯优化组件能力编译，由语言策略提案并在材料化学任务取得最佳均值。
+提出能力编译式智能体贝叶斯优化框架，在四个材料化学候选池任务中端点质量最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.17832)
 

@@ -2,15 +2,15 @@
 title: "SeRV: Semantic-Aligned Residual Vector Quantization for American Sign Language Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05742"
-tags: ["手语生成", "RVQ", "ASL动作"]
+tags: ["SeRV", "美国手语", "残差向量量化"]
 ---
 
 # SeRV: Semantic-Aligned Residual Vector Quantization for American Sign Language Generation
 
-提出SeRV语义对齐RVQ分词器与分层GPT，用于ASL动作生成，优于六个基线。
+提出SeRV，语义对齐残差向量量化用于美国手语生成，在How2Sign与OpenASL上超越六个基线。
 
 [阅读原文](https://arxiv.org/abs/2609.05742)
 

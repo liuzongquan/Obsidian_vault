@@ -3,14 +3,14 @@ title: "Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam S
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15864"
-tags: ["Semantic ID", "多token预测", "推荐系统"]
+tags: ["Semantic ID", "多token预测", "LLM推荐"]
 ---
 
 # Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction
 
-工业级对比发现单头束搜索在多关键指标上优于多token预测，冷启动排序提升77%。
+在工业级推荐系统中对比单头自回归束搜索与多token预测，束搜索在排名与内容QA指标上更优且训练成本低2.6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.15864)
 

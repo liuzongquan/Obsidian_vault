@@ -2,15 +2,15 @@
 title: "Structural Chain-of-Thought: Reasoning with Executable Computational Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15107"
-tags: ["结构CoT", "计算图", "强化学习"]
+tags: ["结构思维链", "可执行计算图", "强化学习"]
 ---
 
 # Structural Chain-of-Thought: Reasoning with Executable Computational Graphs
 
-提出Structural Chain-of-Thought，让模型生成可执行计算图替代自由推理，图强化学习提升准确率并缩短生成长度5-6倍。
+提出结构思维链框架，生成可执行计算图并降低5-6倍生成长度且更忠实。
 
 [阅读原文](https://arxiv.org/abs/2610.15107)
 

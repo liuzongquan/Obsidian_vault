@@ -2,15 +2,15 @@
 title: "OctoLong: Mid-Training On Cross-Repository Code Contexts Enhances Long-Context Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.05141"
-tags: ["OctoLong", "长上下文", "代码上下文"]
+tags: ["OctoLong", "长上下文", "跨仓库代码"]
 ---
 
 # OctoLong: Mid-Training On Cross-Repository Code Contexts Enhances Long-Context Modeling
 
-提出OctoLong管线生成跨仓库代码上下文，仅替换12%语料即显著提升长程检索与仓库级代码理解。
+提出OctoLong跨仓库代码上下文管线，仅替换12%长上下文语料即提升长程检索、状态跟踪与仓库级代码理解。
 
 [阅读原文](https://arxiv.org/abs/2608.05141)
 

@@ -2,15 +2,15 @@
 title: "Governing Copyright Responsibly in the Era of Generative AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17002"
-tags: ["版权治理", "生成式AI", "政策分析"]
+tags: ["版权治理", "生成式AI", "责任分配"]
 ---
 
 # Governing Copyright Responsibly in the Era of Generative AI
 
-分析40份2019-2026年版权治理文件，指出现有框架未创建作者面归属义务，提出六项治理设计。
+编码40份2019-2026年立法与软法文件，分析生成式AI时代版权治理，提出六项工具治理设计。
 
 [阅读原文](https://arxiv.org/abs/2610.17002)
 

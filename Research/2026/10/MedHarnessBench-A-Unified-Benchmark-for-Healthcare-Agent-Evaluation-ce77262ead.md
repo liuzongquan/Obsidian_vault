@@ -2,15 +2,15 @@
 title: "MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15714"
-tags: ["MedHarness", "医疗Agent", "评估"]
+tags: ["MedHarness", "医疗智能体", "评估基准"]
 ---
 
 # MedHarnessBench: A Unified Benchmark for Healthcare Agent Evaluation
 
-发布MedHarnessBench，342个医疗Agent任务和七维过程评估，超16000次执行显示运行时支持提升任务与流程质量。
+发布医疗智能体评估基准MedHarnessBench，覆盖342个可执行任务与七维过程评估。
 
 [阅读原文](https://arxiv.org/abs/2610.15714)
 

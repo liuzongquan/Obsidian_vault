@@ -2,15 +2,15 @@
 title: "Multi-agent Undercover Gaming: Hallucination Removal via Counterfactual Test for Multimodal Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.11182"
-tags: ["MUG", "多智能体辩论", "幻觉检测"]
+tags: ["MUG协议", "多智能体辩论", "反事实测试"]
 ---
 
 # Multi-agent Undercover Gaming: Hallucination Removal via Counterfactual Test for Multimodal Reasoning
 
-受卧底游戏启发提出MUG协议，通过多模态反事实测试检测幻觉Agent。
+提出多智能体卧底游戏MUG协议，用多模态反事实测试识别幻觉智能体，将辩论从统计共识推进到事实验证。
 
 [阅读原文](https://arxiv.org/abs/2511.11182)
 

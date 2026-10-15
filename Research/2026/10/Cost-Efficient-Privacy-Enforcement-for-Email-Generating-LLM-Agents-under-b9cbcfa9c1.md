@@ -2,15 +2,15 @@
 title: "Cost-Efficient Privacy Enforcement for Email-Generating LLM Agents under Strategic Information Requests"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18007"
-tags: ["邮件智能体", "隐私保护", "本地重写"]
+tags: ["隐私保护", "邮件生成", "契约重写"]
 ---
 
 # Cost-Efficient Privacy Enforcement for Email-Generating LLM Agents under Strategic Information Requests
 
-提出本地合约条件重写，降低邮件生成LLM智能体泄露率并将检查器成本放大降至1.02倍。
+提出本地契约式改写，正常提示下泄露从11.41%降至4.03%，可用率升至92.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.18007)
 

@@ -2,15 +2,15 @@
 title: "GeoFix: Geometry Fixing for 4D Consistent Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14293"
-tags: ["4D生成", "几何一致性", "视频扩散"]
+tags: ["GeoFix", "4D生成", "几何一致性"]
 ---
 
 # GeoFix: Geometry Fixing for 4D Consistent Generation
 
-提出GeoFix，用单一几何奖励度量静态区域跨视角深度一致性并按重叠趋势校准，WorldScore 3D一致性提升39%、VBench质量分提升4%。
+提出GeoFix统一框架，用单一几何奖励度量静态区域跨视角深度一致性并按视场重叠校准，在训练与推理期奖励对齐中使WorldScore 3D一致性提升39%、VBench质量分提升4%。
 
 [阅读原文](https://arxiv.org/abs/2610.14293)
 

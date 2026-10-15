@@ -3,14 +3,14 @@ title: "DataEvolver: Automatic Data Preparation for Large Language Models throug
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.07001"
 tags: ["DataEvolver", "数据准备", "自进化"]
 ---
 
 # DataEvolver: Automatic Data Preparation for Large Language Models through Multi-Level Self-Evolving
 
-提出DataEvolver，通过算子与流水线两级自进化自动构建LLM数据准备流程，下游平均提升约10分。
+提出DataEvolver通过多级自进化自动构建LLM数据准备流水线，在七个基准上平均提升约10分。
 
 [阅读原文](https://arxiv.org/abs/2606.07001)
 

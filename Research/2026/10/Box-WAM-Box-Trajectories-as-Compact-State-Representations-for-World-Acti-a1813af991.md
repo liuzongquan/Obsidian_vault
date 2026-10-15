@@ -2,15 +2,15 @@
 title: "Box-WAM: Box Trajectories as Compact State Representations for World Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17526"
-tags: ["Box-WAM", "世界动作模型", "框轨迹"]
+tags: ["Box-WAM", "包围盒轨迹", "世界动作模型"]
 ---
 
 # Box-WAM: Box Trajectories as Compact State Representations for World Action Models
 
-Box-WAM用有向框轨迹替代稠密未来帧，作为紧凑状态表示提升机器人操作策略学习。
+提出BoxWAM，用时序包围盒轨迹替代稠密未来帧作为世界动作模型的紧凑状态表示。
 
 [阅读原文](https://arxiv.org/abs/2610.17526)
 

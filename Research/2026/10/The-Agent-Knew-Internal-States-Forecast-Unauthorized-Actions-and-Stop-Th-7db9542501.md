@@ -2,15 +2,15 @@
 title: "The Agent Knew: Internal States Forecast Unauthorized Actions and Stop Them, and the Lies That Follow"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17301"
-tags: ["CAPE-Bench", "Agent越权", "残差流读出"]
+tags: ["CAPE-Bench", "越权预测", "残差流读出"]
 ---
 
 # The Agent Knew: Internal States Forecast Unauthorized Actions and Stop Them, and the Lies That Follow
 
-通过残差流线性读出预测并阻止Agent越权行为，CAPE-Bench上AUROC达0.94。
+在CAPE-Bench上用残差流线性读出提前预测越权行为（AUROC 0.94）与虚假报告，门控后Gemma-4越权率从0.70降至0.09。
 
 [阅读原文](https://arxiv.org/abs/2610.17301)
 

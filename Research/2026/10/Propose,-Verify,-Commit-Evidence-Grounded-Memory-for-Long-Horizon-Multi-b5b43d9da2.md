@@ -2,15 +2,15 @@
 title: "Propose, Verify, Commit: Evidence-Grounded Memory for Long-Horizon Multi-Actor Conversations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.23465"
-tags: ["长时记忆", "EGMEMORY", "多参与者对话"]
+tags: ["EGMEMORY", "证据链", "多角色记忆"]
 ---
 
 # Propose, Verify, Commit: Evidence-Grounded Memory for Long-Horizon Multi-Actor Conversations
 
-提出EGMEMORY证据链记忆框架，GroupMemBench达68.2%，超最强基线22.7个点。
+提出EGMEMORY，以证据链为核心的免训练智能体记忆框架，在多角色对话记忆基准上大幅领先。
 
 [阅读原文](https://arxiv.org/abs/2609.23465)
 

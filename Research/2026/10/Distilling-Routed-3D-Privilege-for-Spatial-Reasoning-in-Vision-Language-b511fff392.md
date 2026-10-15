@@ -2,15 +2,15 @@
 title: "Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.12355"
-tags: ["空间推理", "3D特权蒸馏", "VLM"]
+tags: ["GPD", "空间推理", "几何特权蒸馏"]
 ---
 
 # Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models
 
-提出GPD把深度、语义与BEV线索作为特权蒸馏给教师，VSI-Bench达57.1。
+提出GPD几何特权蒸馏，将深度、语义与BEV线索按问题路由给教师并仅对错误轨迹施加特权KL，4B骨干在VSI-Bench达57.1。
 
 [阅读原文](https://arxiv.org/abs/2610.12355)
 

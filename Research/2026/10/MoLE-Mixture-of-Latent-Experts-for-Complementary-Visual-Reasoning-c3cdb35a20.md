@@ -2,15 +2,15 @@
 title: "MoLE: Mixture of Latent Experts for Complementary Visual Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.01917"
-tags: ["潜在专家", "视觉推理", "MoLE"]
+tags: ["MoLE", "潜在专家", "视觉推理"]
 ---
 
 # MoLE: Mixture of Latent Experts for Complementary Visual Reasoning
 
-提出MoLE潜在专家混合框架，五个视觉推理基准平均78.6分。
+提出MoLE潜在专家混合框架，隔离各潜在视觉专家的证据提取并由潜在摘要专家聚合互补表征，五个视觉推理基准平均得分78.6。
 
 [阅读原文](https://arxiv.org/abs/2610.01917)
 

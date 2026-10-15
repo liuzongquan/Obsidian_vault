@@ -2,15 +2,15 @@
 title: "SkillFusion: Towards Reliable Multi-Skill Composition for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15481"
-tags: ["SkillFusion", "技能组合", "LLM Agent"]
+tags: ["SkillFusion", "多技能组合", "LLM Agent"]
 ---
 
 # SkillFusion: Towards Reliable Multi-Skill Composition for LLM Agents
 
-提出SkillFusion离线编译器，用类型化约束和冲突消解合并多个技能，在三个Agent基准上成功率最高。
+SkillFusion用类型化约束编译合并LLM智能体技能，在多技能基准上成功率超未处理加载2.5倍。
 
 [阅读原文](https://arxiv.org/abs/2610.15481)
 

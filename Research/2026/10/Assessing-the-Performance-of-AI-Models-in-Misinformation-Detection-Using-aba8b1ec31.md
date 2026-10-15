@@ -2,15 +2,15 @@
 title: "Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17469"
-tags: ["虚假信息检测", "社会噪音", "RoBERTa"]
+tags: ["虚假信息检测", "社会噪声", "RoBERTa"]
 ---
 
 # Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs
 
-利用社会噪音构念评估六种文本模型和GNN，RoBERTa在推文虚假信息检测上达97.17%。
+用社会噪声构念评估六个文本模型与GNN的虚假信息检测，RoBERTa准确率达97.17%。
 
 [阅读原文](https://arxiv.org/abs/2610.17469)
 

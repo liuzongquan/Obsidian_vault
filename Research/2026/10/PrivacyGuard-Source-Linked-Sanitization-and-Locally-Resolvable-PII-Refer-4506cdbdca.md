@@ -3,14 +3,14 @@ title: "PrivacyGuard: Source-Linked Sanitization and Locally Resolvable PII Refe
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16778"
-tags: ["PrivacyGuard", "GUI智能体", "隐私保护"]
+tags: ["PrivacyGuard", "PII脱敏", "GUI智能体"]
 ---
 
 # PrivacyGuard: Source-Linked Sanitization and Locally Resolvable PII References for Cloud GUI Agents
 
-提出PrivacyGuard源链接净化和可本地解析PII引用，降低云GUI智能体源值泄漏33.55%-82.60%。
+PrivacyGuard用源链接脱敏与可本地解析引用降低云GUI智能体的PII泄露，泄漏减少33.55%-82.60%。
 
 [阅读原文](https://arxiv.org/abs/2610.16778)
 

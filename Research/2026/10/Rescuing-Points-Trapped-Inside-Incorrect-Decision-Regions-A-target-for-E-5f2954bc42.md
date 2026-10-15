@@ -2,15 +2,15 @@
 title: "Rescuing Points Trapped Inside Incorrect Decision Regions: A target for Evaluating and Improving Forward-Forward Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16347"
-tags: ["Forward-Forward", "边界邻近度", "表示学习"]
+tags: ["前向-前向", "BPI", "表征学习"]
 ---
 
 # Rescuing Points Trapped Inside Incorrect Decision Regions: A target for Evaluating and Improving Forward-Forward Learning
 
-提出边界邻近度指标BPI，发现初始误分类点越靠近决策边界越容易被Forward-Forward方法拯救。
+提出边界邻近指数BPI分析Forward-Forward学习，指出线性探针评估会高估随机初始化网络的贡献。
 
 [阅读原文](https://arxiv.org/abs/2610.16347)
 

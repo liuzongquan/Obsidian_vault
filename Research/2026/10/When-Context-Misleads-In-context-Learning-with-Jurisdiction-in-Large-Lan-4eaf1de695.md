@@ -2,15 +2,15 @@
 title: "When Context Misleads: In-context Learning with Jurisdiction in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.27603"
-tags: ["上下文权威", "J-ICL", "伪科学"]
+tags: ["J-ICL", "上下文权威", "FakeContextBench"]
 ---
 
 # When Context Misleads: In-context Learning with Jurisdiction in Large Language Models
 
-提出FakeContextBench与J-ICL，评测模型辨别上下文权威的能力，现实准确率提升9.2个点。
+提出Jurisdiction ICL后训练框架与FakeContextBench，让模型区分上下文权威，同时提升ICL与抗误导。
 
 [阅读原文](https://arxiv.org/abs/2609.27603)
 

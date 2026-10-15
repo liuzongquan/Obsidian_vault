@@ -2,15 +2,15 @@
 title: "Model-Based Online Decision Making via Generative Trajectory Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18677"
-tags: ["GTP", "生成式轨迹规划", "基于模型决策"]
+tags: ["生成轨迹规划", "扩散先验", "在线决策"]
 ---
 
 # Model-Based Online Decision Making via Generative Trajectory Planning
 
-提出生成式轨迹规划GTP，从扩散先验采样候选动作序列并用学习的动力学、奖励与价值模型精炼，在连续控制与长程操作任务上匹配或超过基线。
+提出生成轨迹规划GTP，从扩散先验采样候选动作序列并用学习到的动力学、奖励与价值模型精炼，在多任务上匹配或超过基线。
 
 [阅读原文](https://arxiv.org/abs/2610.18677)
 

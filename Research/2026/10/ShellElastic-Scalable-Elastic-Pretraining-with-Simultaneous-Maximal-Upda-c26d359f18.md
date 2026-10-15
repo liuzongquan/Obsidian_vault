@@ -2,15 +2,15 @@
 title: "ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15124"
-tags: ["ShellElastic", "弹性预训练", "μE"]
+tags: ["ShellElastic", "弹性预训练", "超参迁移"]
 ---
 
 # ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer
 
-提出ShellElastic弹性Transformer与μE参数化，一次训练产多个子网络，同时最大更新并支持超参迁移。
+提出ShellElastic弹性Transformer与MuE参数化扩展，单次训练产出的子网络在同等参数量下超越MatFormer基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15124)
 

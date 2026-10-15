@@ -2,15 +2,15 @@
 title: "Agentic Architect: An Agentic AI Framework for Architecture Design Exploration and Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.25083"
-tags: ["AgenticArch", "CPU微架构", "LLM代码演化"]
+tags: ["Agentic架构", "CPU微架构", "周期精确仿真"]
 ---
 
 # Agentic Architect: An Agentic AI Framework for Architecture Design Exploration and Optimization
 
-提出Agentic Architect，用LLM代码演化与周期精确仿真优化CPU微架构设计。
+提出Agentic Architect框架，用LLM智能体自动探索CPU微架构设计，进化预取器比SOTA额外提速6.7%。
 
 [阅读原文](https://arxiv.org/abs/2604.25083)
 

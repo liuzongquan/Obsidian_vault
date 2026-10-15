@@ -2,15 +2,15 @@
 title: "From Chasing Ghosts to Missed Attacks: Perspectives and Perceptions of SOC Practitioners on LLM Integration, Risks, and Readiness"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.00672"
-tags: ["SOC", "LLM集成", "安全运营"]
+tags: ["SOC从业者", "LLM集成", "访谈研究"]
 ---
 
 # From Chasing Ghosts to Missed Attacks: Perspectives and Perceptions of SOC Practitioners on LLM Integration, Risks, and Readiness
 
-对25位安全运营从业者做访谈，归纳15类LLM用例，指出高影响事件分析尚不可行且瓶颈在组织准备度。
+通过25场访谈研究SOC从业者对LLM集成的使用场景、风险感知与就绪度。
 
 [阅读原文](https://arxiv.org/abs/2608.00672)
 

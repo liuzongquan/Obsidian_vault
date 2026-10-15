@@ -2,15 +2,15 @@
 title: "Diffusion-Based Auctions for Multi-Winner Banner Ads"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14473"
-tags: ["扩散拍卖", "多赢家广告", "机制设计"]
+tags: ["扩散拍卖", "横幅广告", "机制设计"]
 ---
 
 # Diffusion-Based Auctions for Multi-Winner Banner Ads
 
-提出基于扩散模型的多赢家横幅广告拍卖框架，允许多个投标者共同影响广告图像，提升效率与激励兼容。
+提出基于扩散模型的横幅广告拍卖框架，允许多个投标者共同胜出并影响展示图像，评估显示相对单赢家规则效率提升、分配单调且近似激励相容。
 
 [阅读原文](https://arxiv.org/abs/2610.14473)
 

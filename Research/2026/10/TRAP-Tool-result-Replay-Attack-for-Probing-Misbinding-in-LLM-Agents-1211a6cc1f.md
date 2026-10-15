@@ -2,15 +2,15 @@
 title: "TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16333"
-tags: ["TRAP", "工具结果重放", "ReplayBench"]
+tags: ["TRAP", "工具结果重放", "Agent安全"]
 ---
 
 # TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents
 
-发现工具结果误绑定失败并构建ReplayBench，跨任务重放平均最终状态错误率达0.649。
+提出TRAP与ReplayBench研究LLM智能体工具结果错绑定，跨任务重放平均最终状态错误率0.649。
 
 [阅读原文](https://arxiv.org/abs/2610.16333)
 

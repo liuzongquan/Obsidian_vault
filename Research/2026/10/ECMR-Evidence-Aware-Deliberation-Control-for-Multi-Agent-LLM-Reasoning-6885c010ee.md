@@ -2,15 +2,15 @@
 title: "ECMR: Evidence-Aware Deliberation Control for Multi-Agent LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17869"
-tags: ["ECMR", "多智能体", "虚假共识"]
+tags: ["ECMR", "语义假共识", "证据感知"]
 ---
 
 # ECMR: Evidence-Aware Deliberation Control for Multi-Agent LLM Reasoning
 
-提出ECMR证据感知控制器，多智能体准确率从62.1%升至84.9%，降低虚假共识。
+提出证据感知控制器ECMR，将池化准确率从62.1%提至84.9%，假共识率从40.7%降至17.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.17869)
 

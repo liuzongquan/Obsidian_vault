@@ -2,15 +2,15 @@
 title: "Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18001"
 tags: ["PACS", "扩散语言模型", "SFT"]
 ---
 
 # Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models
 
-PACS根据模型可预测性选择可见画布并监督token，改善扩散语言模型SFT，最高提升12.84分。
+提出PACS按模型可预测性选择监督，推理与代码基准上最高提升12.84个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.18001)
 

@@ -3,14 +3,14 @@ title: "Nudge the Judge: Uncovering Program Decision Hijacking in Real-World Jev
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18612"
-tags: ["JevProbe", "决策劫持", "Agent安全"]
+tags: ["JevProbe", "决策劫持", "智能体安全"]
 ---
 
 # Nudge the Judge: Uncovering Program Decision Hijacking in Real-World Jev Applications
 
-提出JevProbe自动评估Jev应用中的程序决策劫持，在228个真实应用与2273个测试用例中81.5%出现决策翻转，其中98.6%可能导致下游安全影响。
+提出JevProbe框架评估Jev程序决策劫持风险，在228个应用、2273个测试中81.5%出现决策翻转，98.6%具下游安全影响。
 
 [阅读原文](https://arxiv.org/abs/2610.18612)
 

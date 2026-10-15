@@ -2,15 +2,15 @@
 title: "InfoVis: Unified Slide Image Generation and Editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16784"
-tags: ["InfoVis", "幻灯片生成", "图像编辑"]
+tags: ["InfoVis", "幻灯片生成", "幻灯片基准"]
 ---
 
 # InfoVis: Unified Slide Image Generation and Editing
 
-提出InfoVis统一幻灯片生成与编辑模型，在VisSlideBench上11项指标领先开源模型。
+InfoVis是统一9B幻灯片生成与编辑模型，在VisSlideBench十一项指标领先开源模型，总体7.94。
 
 [阅读原文](https://arxiv.org/abs/2610.16784)
 

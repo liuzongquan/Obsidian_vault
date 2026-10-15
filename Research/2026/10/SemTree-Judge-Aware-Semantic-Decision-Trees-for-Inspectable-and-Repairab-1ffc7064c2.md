@@ -2,15 +2,15 @@
 title: "SemTree: Judge-Aware Semantic Decision Trees for Inspectable and Repairable Rule Decisions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13999"
-tags: ["规则决策", "语义决策树", "可修复"]
+tags: ["SemTree", "语义决策树", "ShARC"]
 ---
 
 # SemTree: Judge-Aware Semantic Decision Trees for Inspectable and Repairable Rule Decisions
 
-提出SemTree，把规则决策表示为带显式判据的语义决策树，支持节点级修复，BANKING77准确率从82.04%提升至86.16%。
+提出SemTree语义决策树框架，节点为自然语言问题由可插拔语义裁判回答，在ShARC 8276例达67.70%准确率，节点级修复将BANKING77从82.04%提升至86.16%。
 
 [阅读原文](https://arxiv.org/abs/2610.13999)
 

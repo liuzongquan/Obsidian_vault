@@ -3,14 +3,14 @@ title: "When Agents Commit Too Soon: Diagnosing Premature Commitment in LLM Agen
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.22936"
-tags: ["过早收敛", "ReAct", "隐藏状态"]
+tags: ["表征承诺", "ReAct智能体", "HotpotQA"]
 ---
 
 # When Agents Commit Too Soon: Diagnosing Premature Commitment in LLM Agents
 
-提出表示承诺度量诊断LLM Agent过早收敛，并评估监控与干预效果。
+提出表征承诺度量智能体隐藏状态相似性，发现Llama-3.1-70B第4步相似度与轨迹变异性相关r=-0.35。
 
 [阅读原文](https://arxiv.org/abs/2606.22936)
 

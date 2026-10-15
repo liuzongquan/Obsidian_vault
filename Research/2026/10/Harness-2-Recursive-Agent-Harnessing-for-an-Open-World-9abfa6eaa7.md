@@ -2,15 +2,15 @@
 title: "Harness^2: Recursive Agent Harnessing for an Open World"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14224"
-tags: ["Harness^2", "递归自改进", "智能体框架"]
+tags: ["Harness^2", "递归自改进", "WorkBuddy-Bench"]
 ---
 
 # Harness^2: Recursive Agent Harnessing for an Open World
 
-论文提出Harness^2递归智能体框架，无需真值验证器即可在线改进harness并沉淀经验，WorkBuddy-Bench提升最高11.5分。
+论文提出双层递归的agent harness框架Harness^2，无需真值验证器即可改进当前任务并迁移经验，WorkBuddy-Bench最高提升11.5分。
 
 [阅读原文](https://arxiv.org/abs/2610.14224)
 

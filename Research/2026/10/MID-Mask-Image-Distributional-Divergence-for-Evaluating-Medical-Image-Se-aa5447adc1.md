@@ -2,15 +2,15 @@
 title: "MID: Mask-Image Distributional Divergence for Evaluating Medical Image Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17354"
-tags: ["MID", "医学图像分割", "分布评估"]
+tags: ["MID", "医学图像分割", "分布度量"]
 ---
 
 # MID: Mask-Image Distributional Divergence for Evaluating Medical Image Segmentation
 
-提出MID分布级评估指标，无需逐样本对应即可评估医学图像分割质量，检测分布偏移。
+提出分布级评估指标MID，无需样本级配对即可衡量图像-掩码联合分布一致性，覆盖13个数据集。
 
 [阅读原文](https://arxiv.org/abs/2610.17354)
 

@@ -2,15 +2,15 @@
 title: "LoOPSD: On-Policy Self-Distillation with Looped Teachers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18162"
-tags: ["LoOPSD", "自蒸馏", "层执行搜索"]
+tags: ["LoOPSD", "自蒸馏", "循环层"]
 ---
 
 # LoOPSD: On-Policy Self-Distillation with Looped Teachers
 
-提出LoOPSD，通过搜索层执行顺序构造更强教师再做同策略自蒸馏，GSM8K上把Qwen3-1.7B准确率从42.30%提升到79.61%。
+提出LoOPSD搜索层执行顺序构建更强教师，GSM8K上Qwen3-1.7B从42.30%升至79.61%。
 
 [阅读原文](https://arxiv.org/abs/2610.18162)
 

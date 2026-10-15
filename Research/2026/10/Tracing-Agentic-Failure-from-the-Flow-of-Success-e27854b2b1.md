@@ -2,15 +2,15 @@
 title: "Tracing Agentic Failure from the Flow of Success"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.12747"
-tags: ["OAT", "失败归因", "神经CDE"]
+tags: ["OAT", "失败归因", "神经微分方程"]
 ---
 
 # Tracing Agentic Failure from the Flow of Success
 
-提出OAT无监督失败归因方法，仅用成功轨迹训练并高效定位错误步骤。
+提出OAT用神经受控微分方程在成功轨迹上单类学习，失败归因比提示基线快200至5000倍且F1更高。
 
 [阅读原文](https://arxiv.org/abs/2607.12747)
 

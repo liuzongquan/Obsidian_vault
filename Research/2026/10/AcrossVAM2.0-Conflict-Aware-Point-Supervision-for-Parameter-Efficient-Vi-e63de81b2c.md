@@ -2,15 +2,15 @@
 title: "AcrossVAM2.0: Conflict-Aware Point Supervision for Parameter-Efficient Video Diffusion Adaptation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14693"
-tags: ["AcrossVAM2.0", "视频扩散", "点监督"]
+tags: ["AcrossVAM2.0", "视频扩散", "点对应"]
 ---
 
 # AcrossVAM2.0: Conflict-Aware Point Supervision for Parameter-Efficient Video Diffusion Adaptation
 
-论文提出AcrossVAM2.0，用置信加权轨迹头与非对称PCGrad缓解点对应与外观先验冲突，CoTracker3循环误差降低9.7%。
+提出AcrossVAM2.0冲突感知适配，在5.01B视频扩散模型上改善点对应一致性。
 
 [阅读原文](https://arxiv.org/abs/2610.14693)
 

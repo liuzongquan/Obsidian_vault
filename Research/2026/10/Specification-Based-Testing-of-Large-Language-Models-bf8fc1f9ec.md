@@ -2,15 +2,15 @@
 title: "Specification-Based Testing of Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14443"
-tags: ["LEST", "安全测试", "LLM评估"]
+tags: ["LEST", "规范驱动测试", "安全声明"]
 ---
 
 # Specification-Based Testing of Large Language Models
 
-提出LEST规格驱动测试框架，将系统卡安全声明转为黑盒测试，发现自动评估高估行为失败。
+提出LEST框架，把模型卡安全声明作为黑盒测试规范并变异提示寻找反例，56条声明中仅29条可提示测试、17条被基准提示覆盖，1836条变异提示人工确认仅19条为真失败。
 
 [阅读原文](https://arxiv.org/abs/2610.14443)
 

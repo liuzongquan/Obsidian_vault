@@ -2,15 +2,15 @@
 title: "Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14277"
-tags: ["Echo", "4比特通信", "张量并行"]
+tags: ["Echo", "4-bit通信", "张量并行"]
 ---
 
 # Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference
 
-论文提出Echo 4比特all-reduce，高精度求和并反馈误差使累积误差与深度无关，A100上比16比特NCCL快2.09倍。
+论文提出4位张量并行all-reduce方案Echo，误差随深度有界，在A100上比16位NCCL快2.09倍且精度损失小于0.4分。
 
 [阅读原文](https://arxiv.org/abs/2610.14277)
 

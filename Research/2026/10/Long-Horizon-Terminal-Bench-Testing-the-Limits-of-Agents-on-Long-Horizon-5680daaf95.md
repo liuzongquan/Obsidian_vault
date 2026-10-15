@@ -2,15 +2,15 @@
 title: "Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.08964"
-tags: ["长时程终端", "密集奖励", "Agent基准"]
+tags: ["长时程终端基准", "终端智能体", "密集奖励"]
 ---
 
 # Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading
 
-发布长时程终端任务基准，46个任务需数百步，最强模型pass@1仅15.2%。
+发布46项长时程终端任务基准，平均每任务消耗990万token，最强模型0.95阈值下pass@1仅15.2%。
 
 [阅读原文](https://arxiv.org/abs/2607.08964)
 

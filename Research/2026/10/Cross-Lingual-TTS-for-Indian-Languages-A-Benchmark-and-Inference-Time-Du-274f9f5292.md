@@ -2,15 +2,15 @@
 title: "Cross-Lingual TTS for Indian Languages: A Benchmark and Inference-Time Duration Estimation Strategies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14826"
 tags: ["跨语言TTS", "印度语言", "时长估计"]
 ---
 
 # Cross-Lingual TTS for Indian Languages: A Benchmark and Inference-Time Duration Estimation Strategies
 
-构建英语与九种印度语言跨语言TTS基准，提出推理时语言感知时长估计，改善自然度、可懂度与说话人相似度。
+构建覆盖英语与九种印度语言的跨语言TTS评测基准，提出无需重训的语言感知推理时长估计策略。
 
 [阅读原文](https://arxiv.org/abs/2610.14826)
 

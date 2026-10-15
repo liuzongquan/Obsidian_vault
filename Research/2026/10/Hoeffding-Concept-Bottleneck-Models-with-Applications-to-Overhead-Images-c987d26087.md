@@ -2,15 +2,15 @@
 title: "Hoeffding Concept Bottleneck Models with Applications to Overhead Images"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00082"
-tags: ["Hoeffding CBM", "概念瓶颈模型", "可解释性"]
+tags: ["HCBM", "概念瓶颈模型", "可解释性"]
 ---
 
 # Hoeffding Concept Bottleneck Models with Applications to Overhead Images
 
-提出Hoeffding概念瓶颈模型HCBM，用梯度提升树的Hoeffding函数分解实现非线性稀疏概念聚合，在分类和overhead图像目标检测中优于稀疏线性CBM。
+提出Hoeffding概念瓶颈模型HCBM，用梯度提升树函数分解实现非线性稀疏概念聚合与鲁棒预测。
 
 [阅读原文](https://arxiv.org/abs/2606.00082)
 

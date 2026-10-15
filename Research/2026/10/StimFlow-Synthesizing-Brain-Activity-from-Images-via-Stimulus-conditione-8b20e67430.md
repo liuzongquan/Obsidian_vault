@@ -3,14 +3,14 @@ title: "StimFlow: Synthesizing Brain Activity from Images via Stimulus-condition
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15341"
-tags: ["StimFlow", "fMRI生成", "流匹配"]
+tags: ["StimFlow", "fMRI合成", "流匹配"]
 ---
 
 # StimFlow: Synthesizing Brain Activity from Images via Stimulus-conditioned Flow Matching
 
-StimFlow用条件流匹配在体素空间直接合成fMRI响应，单样本达0.371体素相关。
+提出StimFlow在原生体素空间用条件流匹配合成fMRI响应，单样本皮尔逊相关达0.371。
 
 [阅读原文](https://arxiv.org/abs/2610.15341)
 

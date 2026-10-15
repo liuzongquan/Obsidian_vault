@@ -2,15 +2,15 @@
 title: "CTI2TTP: Evidence-Grounded TTP Extraction from Cyber Threat Intelligence via Diverge-then-Converge Verification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25836"
-tags: ["CTI2TTP", "TTP提取", "文档级抽取"]
+tags: ["CTI2TTP", "威胁情报", "ATT&CK"]
 ---
 
 # CTI2TTP: Evidence-Grounded TTP Extraction from Cyber Threat Intelligence via Diverge-then-Converge Verification
 
-提出CTI2TTP用先发散后收敛验证从威胁情报提取MITRE ATT&CK技术，在TRAM-Clean和CTI2TTP-Bench达76.48%和87.39%宏F1。
+提出CTI2TTP通过先发散后收敛验证从威胁情报中提取ATT&CK技术，在TRAM-Clean等基准上提升macro-F1。
 
 [阅读原文](https://arxiv.org/abs/2605.25836)
 

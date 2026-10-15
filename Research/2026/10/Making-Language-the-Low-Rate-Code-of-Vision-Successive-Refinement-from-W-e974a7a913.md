@@ -2,15 +2,15 @@
 title: "Making Language the Low-Rate Code of Vision: Successive Refinement from Words to Pixels"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16552"
-tags: ["RUNG", "视觉语言次序", "渐进细化"]
+tags: ["RUNG", "有序视觉码", "GenEval 0.88"]
 ---
 
 # Making Language the Low-Rate Code of Vision: Successive Refinement from Words to Pixels
 
-提出RUNG有序视觉码，按语言-像素渐进细化，GenEval从0.76升至0.83。
+提出RUNG有序视觉编码，用字幕阶梯监督前缀，前缀字幕信息提升2.9倍，RUNG-XL达0.88 GenEval。
 
 [阅读原文](https://arxiv.org/abs/2610.16552)
 

@@ -2,15 +2,15 @@
 title: "Cognifying Education: Mapping AI's transformative role in emotional, creative, and collaborative learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.25266"
-tags: ["AI教育", "情感学习", "整合综述"]
+tags: ["AI教育", "Cognifying", "人机协作"]
 ---
 
 # Cognifying Education: Mapping AI's transformative role in emotional, creative, and collaborative learning
 
-整合近期著作与实证，探讨AI在情感、创造与协作学习等七领域对教育的作用。
+结合多本AI著作与播客观点，探讨AI在情感、创造与协作学习等七个教育领域的作用。
 
 [阅读原文](https://arxiv.org/abs/2509.25266)
 

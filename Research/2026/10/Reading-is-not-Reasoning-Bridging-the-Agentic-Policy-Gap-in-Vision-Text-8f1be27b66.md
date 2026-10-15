@@ -2,15 +2,15 @@
 title: "Reading is not Reasoning: Bridging the Agentic Policy Gap in Vision-Text Compression"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.08960"
-tags: ["CAPS", "视觉压缩", "跨模态蒸馏"]
+tags: ["CAPS", "视觉文本压缩", "跨模态蒸馏"]
 ---
 
 # Reading is not Reasoning: Bridging the Agentic Policy Gap in Vision-Text Compression
 
-提出CAPS两阶段跨模态策略自蒸馏，弥补视觉历史压缩下的agent策略差距，记忆开销降低最多63%。
+提出CAPS跨模态策略自蒸馏，将文本历史策略迁移至视觉历史智能体，ALFWorld提升15.6个百分点且内存成本降63.3%。
 
 [阅读原文](https://arxiv.org/abs/2608.08960)
 

@@ -2,15 +2,15 @@
 title: "PrT-Flow: Probability-Tractable Flow Matching for Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17667"
-tags: ["PrT-Flow", "流匹配", "机器人策略"]
+tags: ["PrT-Flow", "流匹配", "概率密度"]
 ---
 
 # PrT-Flow: Probability-Tractable Flow Matching for Reinforcement Learning
 
-PrT-Flow实现可计算概率密度的流匹配策略，在Robomimic和OGBench上达96%成功率。
+提出可算概率密度的流匹配方法PrT-Flow，Robomimic Lift达96%成功率并支持SAC式训练。
 
 [阅读原文](https://arxiv.org/abs/2610.17667)
 

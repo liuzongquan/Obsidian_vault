@@ -2,15 +2,15 @@
 title: "Negative Advantages Is a Double-Edged Sword: Calibrating advantages in GRPO for Search Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.18235"
 tags: ["CalibAdv", "GRPO", "搜索智能体"]
 ---
 
 # Negative Advantages Is a Double-Edged Sword: Calibrating advantages in GRPO for Search Agents
 
-提出CalibAdv优势校准方法，细粒度降低过多负优势并重新平衡正负优势，在三个模型七个基准提升搜索智能体性能和训练稳定性。
+提出优势校准方法CalibAdv，细粒度下调过度负优势并重新平衡正负优势，提升搜索智能体性能与稳定性。
 
 [阅读原文](https://arxiv.org/abs/2604.18235)
 

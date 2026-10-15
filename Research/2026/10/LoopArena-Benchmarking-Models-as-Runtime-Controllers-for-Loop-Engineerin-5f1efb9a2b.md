@@ -2,15 +2,15 @@
 title: "LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.28281"
-tags: ["LoopArena", "循环工程", "控制器"]
+tags: ["LoopArena", "循环工程", "控制器评测"]
 ---
 
 # LoopArena: Benchmarking Models as Runtime Controllers for Loop Engineering
 
-提出LoopArena基准评估模型作为循环控制器指导编码agent，全任务最高严格成功率36.25%。
+提出LoopArena评测模型作为循环控制器指导编码智能体，最佳严格成功率36.25%，平均推理成本降低60.6%。
 
 [阅读原文](https://arxiv.org/abs/2608.28281)
 

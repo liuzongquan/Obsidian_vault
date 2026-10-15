@@ -2,15 +2,15 @@
 title: "SharedSAE: a unified sparse dictionary across u-net blocks and denoising time for diffusion models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13997"
-tags: ["稀疏自编码器", "扩散模型", "可解释性"]
+tags: ["SharedSAE", "稀疏自编码器", "SDXL"]
 ---
 
 # SharedSAE: a unified sparse dictionary across u-net blocks and denoising time for diffusion models
 
-提出SharedSAE，在SDXL四个U-Net注意力块与50个去噪步间共享单一稀疏字典，定位抑制特征使检测器阳性生成从139降至1。
+提出SharedSAE，在SDXL 1.0的四个U-Net块与全部50个去噪步间共享单一稀疏字典，可将I2P检测阳性生成从139降至1并追踪概念表征跨块迁移。
 
 [阅读原文](https://arxiv.org/abs/2610.13997)
 

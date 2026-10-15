@@ -2,15 +2,15 @@
 title: "UnSAMv2: Self-Supervised Learning Enables Segment Anything at Any Granularity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.13714"
 tags: ["UnSAMv2", "任意粒度分割", "自监督"]
 ---
 
 # UnSAMv2: Self-Supervised Learning Enables Segment Anything at Any Granularity
 
-提出UnSAMv2，仅用6K无标注图像实现任意粒度分割，1-IoU从58.0提升至73.1。
+提出UnSAMv2，仅用6K无标注图像和0.02%额外参数实现任意粒度分割，多项指标大幅提升。
 
 [阅读原文](https://arxiv.org/abs/2511.13714)
 

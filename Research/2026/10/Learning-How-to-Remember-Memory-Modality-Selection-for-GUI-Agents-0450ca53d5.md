@@ -2,15 +2,15 @@
 title: "Learning How to Remember: Memory Modality Selection for GUI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17928"
-tags: ["SwitchMem", "GUI Agent", "记忆模态"]
+tags: ["SwitchMem", "GUI智能体", "记忆模态"]
 ---
 
 # Learning How to Remember: Memory Modality Selection for GUI Agents
 
-提出SwitchMem路由框架动态选择文本或视觉记忆表示，发现记忆偏好强烈依赖步骤。
+发现GUI智能体记忆模态偏好随步骤变化，提出SwitchMem动态路由文本与视觉记忆。
 
 [阅读原文](https://arxiv.org/abs/2610.17928)
 

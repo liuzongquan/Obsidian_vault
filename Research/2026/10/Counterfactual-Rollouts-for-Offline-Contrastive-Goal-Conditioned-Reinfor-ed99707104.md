@@ -2,15 +2,15 @@
 title: "Counterfactual Rollouts for Offline Contrastive Goal-Conditioned Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14953"
-tags: ["CauCRL", "反事实轨迹", "离线RL"]
+tags: ["CauCRL", "反事实轨迹", "离线强化学习"]
 ---
 
 # Counterfactual Rollouts for Offline Contrastive Goal-Conditioned Reinforcement Learning
 
-提出CauCRL，用反事实转移和悲观rollout处理离线目标条件RL中的混杂，显著提升成功 rates。
+针对混淆马尔可夫决策过程提出反事实转移与CauCRL方法，在混淆目标到达任务上显著提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.14953)
 

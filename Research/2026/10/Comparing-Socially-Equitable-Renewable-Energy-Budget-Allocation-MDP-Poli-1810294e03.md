@@ -2,15 +2,15 @@
 title: "Comparing Socially-Equitable Renewable Energy Budget Allocation MDP Policies in Mature and Emerging Economies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.10201"
-tags: ["MDP政策", "可再生能源", "公平分配"]
+tags: ["能源预算MDP", "公平分配", "滚动视界"]
 ---
 
 # Comparing Socially-Equitable Renewable Energy Budget Allocation MDP Policies in Mature and Emerging Economies
 
-将公平的可再生能源预算分配建模为MDP，在美国城市与印尼西爪哇对比滚动时域值迭代策略的优势。
+将可再生能源预算分配建模为MDP，比较成熟与新兴经济体下公平政策，滚动视界值迭代策略占优。
 
 [阅读原文](https://arxiv.org/abs/2607.10201)
 

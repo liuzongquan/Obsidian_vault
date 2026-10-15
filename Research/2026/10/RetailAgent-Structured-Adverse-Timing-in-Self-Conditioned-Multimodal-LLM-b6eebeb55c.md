@@ -2,15 +2,15 @@
 title: "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.28399"
-tags: ["RetailAgent", "交易agent", "择时偏差"]
+tags: ["RetailAgent", "LLM交易智能体", "负面择时"]
 ---
 
 # RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents
 
-用RetailAgent框架发现LLM交易agent在日内股票决策中存在稳定的负向择时结构。
+提出RetailAgent研究LLM交易智能体，发现暴露匹配下存在持续负面择时，自撰记忆增强策略持续性。
 
 [阅读原文](https://arxiv.org/abs/2608.28399)
 

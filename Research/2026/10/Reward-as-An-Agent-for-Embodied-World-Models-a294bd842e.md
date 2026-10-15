@@ -2,15 +2,15 @@
 title: "Reward as An Agent for Embodied World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19990"
-tags: ["奖励Agent", "DynDiff-GRPO", "世界模型"]
+tags: ["DynDiff-GRPO", "具身世界模型", "奖励智能体"]
 ---
 
 # Reward as An Agent for Embodied World Models
 
-提出Agentic奖励框架与DynDiff-GRPO，在具身世界模型中扩大探索并缓解奖励攻击。
+提出奖励即智能体与DynDiff-GRPO，扩大探索并缓解奖励攻击，在多个开源世界模型上提升准确率。
 
 [阅读原文](https://arxiv.org/abs/2606.19990)
 

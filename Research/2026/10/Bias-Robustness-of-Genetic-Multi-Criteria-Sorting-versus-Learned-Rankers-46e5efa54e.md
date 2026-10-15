@@ -2,15 +2,15 @@
 title: "Bias Robustness of Genetic Multi-Criteria Sorting versus Learned Rankers under Proxy Skew and Label Contamination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14015"
-tags: ["学习排序", "代理偏斜", "遗传算法"]
+tags: ["遗传排序", "代理偏斜", "标签污染"]
 ---
 
 # Bias Robustness of Genetic Multi-Criteria Sorting versus Learned Rankers under Proxy Skew and Label Contamination
 
-比较无标签遗传多准则排序与有标签LTR模型，发现前者在代理特征偏斜与标签污染下排名-代理相关性更低、偏差与效用曲线保持平稳。
+在四个数据集上对比无标签遗传多准则排序与有监督LTR方法，代理偏斜下遗传方法排序相关性更低，标签污染下其偏差与效用曲线保持平稳而LightGBM/XGBoost上升。
 
 [阅读原文](https://arxiv.org/abs/2610.14015)
 

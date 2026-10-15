@@ -2,15 +2,15 @@
 title: "Structural Baselines Matter for Agent Failure Detection and Attribution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16661"
-tags: ["Agent失败检测", "结构性基线", "归因"]
+tags: ["Agent失败检测", "结构基线", "最后一步"]
 ---
 
 # Structural Baselines Matter for Agent Failure Detection and Attribution
 
-指出Agent失败检测与归因中的结构性基线问题，修正后部分方法增益消失。
+指出智能体失败检测与归因的性能多来自无模型的结构规律，修正基线后部分方法的增益消失。
 
 [阅读原文](https://arxiv.org/abs/2610.16661)
 

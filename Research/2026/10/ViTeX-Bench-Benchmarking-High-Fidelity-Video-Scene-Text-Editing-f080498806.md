@@ -2,15 +2,15 @@
 title: "ViTeX-Bench: Benchmarking High-Fidelity Video Scene Text Editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.40356"
-tags: ["视频文字编辑", "ViTeX-Bench", "基准"]
+tags: ["ViTeX-Bench", "视频文字编辑", "ViTeX-Edit-14B"]
 ---
 
 # ViTeX-Bench: Benchmarking High-Fidelity Video Scene Text Editing
 
-发布ViTeX-Bench视频场景文字编辑基准与ViTeX-Edit-14B参考模型。
+发布视频场景文字编辑基准ViTeX-Bench，含387段720p真实视频与13项指标，并开源参考编辑器ViTeX-Edit-14B，CharAcc达0.688。
 
 [阅读原文](https://arxiv.org/abs/2609.40356)
 

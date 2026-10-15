@@ -3,14 +3,14 @@ title: "OpenAgenet / OAN Yellow Paper: Technical Architecture for Trust-Governed
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.03163"
-tags: ["OAN", "技术架构", "身份发现"]
+tags: ["OAN", "技术架构", "资源发现"]
 ---
 
 # OpenAgenet / OAN Yellow Paper: Technical Architecture for Trust-Governed Resource Identity and Discovery
 
-OAN黄皮书详述其技术架构，包括did:oan身份对象、治理根生命周期与授权感知发现机制。
+发布OAN黄皮书，详述基于did:oan的资源身份、注册流程、授权感知发现与可信调用技术架构。
 
 [阅读原文](https://arxiv.org/abs/2606.03163)
 

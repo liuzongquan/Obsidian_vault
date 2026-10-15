@@ -3,14 +3,14 @@ title: "Large language models for partial differential equation workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03600"
-tags: ["PDE", "科学计算", "综述"]
+tags: ["偏微分方程", "LLM科学计算", "工作流"]
 ---
 
 # Large language models for partial differential equation workflows
 
-综述LLM辅助偏微分方程研究的发现、求解与优化三阶段，并讨论基准与验证方面的挑战。
+综述LLM辅助PDE研究，覆盖发现、求解与优化三阶段，讨论数学推理、领域后训练与主动实验设计挑战。
 
 [阅读原文](https://arxiv.org/abs/2608.03600)
 

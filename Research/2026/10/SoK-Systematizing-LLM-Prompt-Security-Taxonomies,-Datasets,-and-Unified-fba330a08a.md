@@ -2,15 +2,15 @@
 title: "SoK: Systematizing LLM Prompt Security: Taxonomies, Datasets, and Unified Evaluation of Attacks and Defenses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.15476"
-tags: ["提示安全", "越狱攻击", "统一评测"]
+tags: ["提示安全", "越狱攻击", "PromptSecurity"]
 ---
 
 # SoK: Systematizing LLM Prompt Security: Taxonomies, Datasets, and Unified Evaluation of Attacks and Defenses
 
-系统化272项研究，提出访问兼容评测协议与PromptSecurity平台，发布JailbreakDB等数据集。
+系统梳理272项研究构建越狱攻击/防御/漏洞分类，发布JailbreakDB等数据集与统一评测平台。
 
 [阅读原文](https://arxiv.org/abs/2510.15476)
 

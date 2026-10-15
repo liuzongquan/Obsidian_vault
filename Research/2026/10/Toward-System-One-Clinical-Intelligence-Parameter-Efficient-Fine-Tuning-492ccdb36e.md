@@ -2,15 +2,15 @@
 title: "Toward System One Clinical Intelligence: Parameter-Efficient Fine-Tuning and Counterfactual Explainability of Decision Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15029"
-tags: ["Clef-Flash", "QLoRA", "临床分诊"]
+tags: ["QLoRA", "决策基础模型", "症状分类"]
 ---
 
 # Toward System One Clinical Intelligence: Parameter-Efficient Fine-Tuning and Counterfactual Explainability of Decision Foundation Models
 
-用QLoRA适配9B决策基础模型Clef-Flash做24类疾病分类，准确率95.42%，单GPU推理低于80毫秒。
+用QLoRA微调9B决策模型Clef-Flash做24类疾病分类，准确率95.42%，推理耗时低于80毫秒。
 
 [阅读原文](https://arxiv.org/abs/2610.15029)
 

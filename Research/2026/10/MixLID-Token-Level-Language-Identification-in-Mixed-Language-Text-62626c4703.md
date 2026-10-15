@@ -2,15 +2,15 @@
 title: "MixLID: Token-Level Language Identification in Mixed-Language Text"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16601"
-tags: ["MixLID", "语言识别", "混合语言"]
+tags: ["MixLID", "语言识别", "码混文本"]
 ---
 
 # MixLID: Token-Level Language Identification in Mixed-Language Text
 
-提出MixLID token级语言识别模型，支持111种语言-文字组合，混合语言识别优于基线。
+MixLID支持111种语言-文字组合的token级语言识别，单语与混语基准均超基线并已开源。
 
 [阅读原文](https://arxiv.org/abs/2610.16601)
 

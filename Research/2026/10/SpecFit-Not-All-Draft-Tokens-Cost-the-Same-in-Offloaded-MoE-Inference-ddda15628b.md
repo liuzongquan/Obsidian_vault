@@ -2,15 +2,15 @@
 title: "SpecFit: Not All Draft Tokens Cost the Same in Offloaded MoE Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15417"
-tags: ["SpecFit", "MoE推理", "推测解码"]
+tags: ["SpecFit", "投机解码", "MoE推理"]
 ---
 
 # SpecFit: Not All Draft Tokens Cost the Same in Offloaded MoE Inference
 
-提出SpecFit，在MoE卸载推理中按预测吞吐选择验证草稿子树，比EAGLE-3快21.6%和7.0%。
+提出SpecFit按预测吞吐选择草稿子树，在卸载MoE推理中比EAGLE-3快21.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.15417)
 

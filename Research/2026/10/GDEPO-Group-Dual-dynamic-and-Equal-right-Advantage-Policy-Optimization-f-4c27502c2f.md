@@ -2,15 +2,15 @@
 title: "GDEPO: Group Dual-dynamic and Equal-right Advantage Policy Optimization for Sample-Efficient Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.06795"
-tags: ["GDEPO", "自动定理证明", "GRPO"]
+tags: ["GDEPO", "定理证明", "GRPO改进"]
 ---
 
 # GDEPO: Group Dual-dynamic and Equal-right Advantage Policy Optimization for Sample-Efficient Reinforcement Learning
 
-提出GDEPO改进GRPO，通过动态采样和等权优势提升自动定理证明训练效率。
+提出GDEPO，通过动态补充采样、等权优势与动态额外迭代三项机制提升自动定理证明中的数据利用与优化效率。
 
 [阅读原文](https://arxiv.org/abs/2601.06795)
 

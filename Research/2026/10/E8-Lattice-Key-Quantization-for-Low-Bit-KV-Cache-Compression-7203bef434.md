@@ -2,15 +2,15 @@
 title: "E8 Lattice Key Quantization for Low-Bit KV-Cache Compression"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15384"
-tags: ["E8格", "KV缓存压缩", "k2v2"]
+tags: ["E8格点量化", "KV缓存压缩", "k2v2"]
 ---
 
 # E8 Lattice Key Quantization for Low-Bit KV-Cache Compression
 
-用E8格矢量量化实现2比特键值KV压缩，约6倍压缩并保持近基线长上下文困惑度。
+提出基于E8格点向量量化的KV键量化方法，2-bit键值配置下实现约6倍压缩并保持近基线长上下文困惑度。
 
 [阅读原文](https://arxiv.org/abs/2610.15384)
 

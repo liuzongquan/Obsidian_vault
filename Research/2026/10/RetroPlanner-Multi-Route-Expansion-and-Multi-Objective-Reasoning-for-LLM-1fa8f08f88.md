@@ -2,15 +2,15 @@
 title: "RetroPlanner: Multi-Route Expansion and Multi-Objective Reasoning for LLM-Based Retrosynthesis Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16391"
 tags: ["RetroPlanner", "逆合成规划", "多路线"]
 ---
 
 # RetroPlanner: Multi-Route Expansion and Multi-Objective Reasoning for LLM-Based Retrosynthesis Planning
 
-提出RetroPlanner多路线扩展与多目标推理的逆合成规划器，提升路线质量与多样性。
+提出RetroPlanner通过多路线扩展与多目标推理改进LLM逆合成规划，恢复更多可行路线。
 
 [阅读原文](https://arxiv.org/abs/2610.16391)
 

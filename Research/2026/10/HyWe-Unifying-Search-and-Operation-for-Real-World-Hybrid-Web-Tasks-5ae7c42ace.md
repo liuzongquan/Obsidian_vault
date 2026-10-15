@@ -2,15 +2,15 @@
 title: "HyWe: Unifying Search and Operation for Real-World Hybrid Web Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16319"
-tags: ["HyWe-35B", "混合网页任务", "HyWeBench"]
+tags: ["HyWe", "混合Web任务", "搜索与操作"]
 ---
 
 # HyWe: Unifying Search and Operation for Real-World Hybrid Web Tasks
 
-提出HyWe统一搜索与操作的混合网页任务框架，HyWe-35B在HyWeBench上成功率47.0%。
+提出HyWe统一搜索与操作，训练HyWe-35B在HyWeBench达47.0%成功率，并降低动作成本。
 
 [阅读原文](https://arxiv.org/abs/2610.16319)
 

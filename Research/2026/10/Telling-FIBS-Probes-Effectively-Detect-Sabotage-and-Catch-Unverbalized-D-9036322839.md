@@ -2,15 +2,15 @@
 title: "Telling FIBS: Probes Effectively Detect Sabotage and Catch Unverbalized Deception"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.12445"
-tags: ["FIBS", "欺骗检测探针", "SHADE-Arena"]
+tags: ["FIBS", "欺骗探测", "线性探针"]
 ---
 
 # Telling FIBS: Probes Effectively Detect Sabotage and Catch Unverbalized Deception
 
-提出FIBS数据集与跨层跨token探针架构，白盒检测LLM欺骗在SHADE-Arena达98.4% AUROC。
+构建迄今最大欺骗数据集FIBS并提出跨层跨token聚合的探针架构，在SHADE-Arena达98.4% AUROC，区分模型真实隐藏目标的AUROC最高99.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.12445)
 

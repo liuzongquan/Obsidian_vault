@@ -2,15 +2,15 @@
 title: "SafeDSE: Joint Exploration of Safety Architecture Patterns, Mapping, and Scheduling for Dataflow Applications With Safety Arguments (Extended Version)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16213"
-tags: ["SafeDSE", "安全架构", "数据流"]
+tags: ["安全架构", "设计空间探索", "数据流"]
 ---
 
 # SafeDSE: Joint Exploration of Safety Architecture Patterns, Mapping, and Scheduling for Dataflow Applications With Safety Arguments (Extended Version)
 
-SafeDSE联合探索安全架构模式、映射与调度，并生成GSN安全论证证据。
+SafeDSE联合探索安全架构模式、映射与调度，并为每个解生成GSN安全论证证据。
 
 [阅读原文](https://arxiv.org/abs/2610.16213)
 

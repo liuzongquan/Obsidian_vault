@@ -2,15 +2,15 @@
 title: "Beyond the Verdict: Agentic Code Judging with Verifiable Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18760"
-tags: ["代码验证", "USACO-JUDGE", "ARBITER"]
+tags: ["ARBITER", "代码评判", "反例生成"]
 ---
 
 # Beyond the Verdict: Agentic Code Judging with Verifiable Feedback
 
-构建USACO-JUDGE并训练35B MoE智能体验证器ARBITER，错误程序反例成功率由40.61%升至62.67%，判题准确率达87.41%。
+训练35B MoE智能体验证器ARBITER，将USACO-JUDGE判定准确率从71.41%提至87.41%。
 
 [阅读原文](https://arxiv.org/abs/2610.18760)
 

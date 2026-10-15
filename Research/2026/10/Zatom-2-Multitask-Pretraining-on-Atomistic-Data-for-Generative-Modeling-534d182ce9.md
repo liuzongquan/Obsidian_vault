@@ -3,14 +3,14 @@ title: "Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11454"
-tags: ["原子建模", "多任务预训练", "Zatom-2"]
+tags: ["Zatom-2", "原子级生成", "多任务预训练"]
 ---
 
 # Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains
 
-提出Zatom-2，在约500万原子结构上多任务预训练，提升分子生成与蛋白质设计能力。
+提出Zatom-2原子级生成模型，在OMol25与OMat24约五百万结构上预训练，支持力条件与生成、结构预测任务，微调后蛋白质骨架可设计性由67.8%升至74.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.11454)
 

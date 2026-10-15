@@ -2,15 +2,15 @@
 title: "Self-Evolving Agent Harness"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18813"
-tags: ["Harness自进化", "PAC学习", "智能体框架"]
+tags: ["脚手架自演化", "HarnessRSI", "PAC学习"]
 ---
 
 # Self-Evolving Agent Harness
 
-形式化智能体脚手架自进化过程，给出期望泛化界、保留界与高概率准入规则，并讨论持续验证与安全问责影响。
+系统化智能体脚手架自演化框架，给出泛化界、保留界与高概率准入规则，并讨论安全与治理。
 
 [阅读原文](https://arxiv.org/abs/2610.18813)
 

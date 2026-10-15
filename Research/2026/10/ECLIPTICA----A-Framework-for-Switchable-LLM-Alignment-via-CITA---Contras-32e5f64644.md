@@ -2,15 +2,15 @@
 title: "ECLIPTICA -- A Framework for Switchable LLM Alignment via CITA - Contrastive Instruction-Tuned Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.06157"
-tags: ["ECLIPTICA", "可切换对齐", "CITA"]
+tags: ["ECLIPTICA", "CITA", "对齐切换"]
 ---
 
 # ECLIPTICA -- A Framework for Switchable LLM Alignment via CITA - Contrastive Instruction-Tuned Alignment
 
-提出ECLIPTICA框架，通过CITA实现运行时可控的LLM对齐切换，指令对齐效率达86.7%。
+提出ECLIPTICA与CITA实现运行时可控的指令驱动对齐，Llama-3.1-8B指令对齐效率达86.7%。
 
 [阅读原文](https://arxiv.org/abs/2601.06157)
 

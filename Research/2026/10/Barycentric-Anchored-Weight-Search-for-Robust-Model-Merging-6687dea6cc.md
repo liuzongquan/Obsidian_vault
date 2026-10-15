@@ -2,15 +2,15 @@
 title: "Barycentric Anchored Weight Search for Robust Model Merging"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14017"
-tags: ["模型合并", "分布偏移", "权重搜索"]
+tags: ["重心锚定搜索", "模型合并", "CLIP ViT-B/32"]
 ---
 
 # Barycentric Anchored Weight Search for Robust Model Merging
 
-提出重心锚定搜索，仅用两个微调检查点并在权重空间做无导数搜索，提升CLIP在ImageNet-A/R/Sketch上的OOD表现且保持ImageNet精度。
+提出重心锚定搜索的事后权重空间方法，仅用两个微调检查点并借助OOD验证反馈迭代调整合并，在CLIP ViT-B/32上提升ImageNet-A/R/Sketch表现且保持精度。
 
 [阅读原文](https://arxiv.org/abs/2610.14017)
 

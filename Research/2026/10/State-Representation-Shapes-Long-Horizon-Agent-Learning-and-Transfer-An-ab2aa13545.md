@@ -2,15 +2,15 @@
 title: "State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15407"
-tags: ["状态表示", "长时程Agent", "迁移"]
+tags: ["状态表示", "长程智能体", "迁移"]
 ---
 
 # State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study
 
-研究状态表示对长时程工具工作流学习与迁移的影响，发现紧凑状态训练适配器在视图切换时迁移不对称。
+实证研究状态表示对长程智能体学习与迁移的影响，发现表示敏感迁移瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2610.15407)
 

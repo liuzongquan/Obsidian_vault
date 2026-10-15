@@ -2,15 +2,15 @@
 title: "Not All Drift Is a Mechanism: Tracing Prompt Adaptation in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18412"
-tags: ["提示适配", "表征漂移", "MoE路由"]
+tags: ["提示适配", "表示漂移", "MoE路由"]
 ---
 
 # Not All Drift Is a Mechanism: Tracing Prompt Adaptation in LLMs
 
-分析离散提示优化、prompt tuning与prefix tuning如何改变稠密与MoE模型的计算，指出适配位置决定任务信息传递路径，MoE中专家路由模式也不同。
+研究离散提示优化、prompt tuning与prefix tuning对模型内部计算的影响，并提出区分漂移与因果使用。
 
 [阅读原文](https://arxiv.org/abs/2610.18412)
 

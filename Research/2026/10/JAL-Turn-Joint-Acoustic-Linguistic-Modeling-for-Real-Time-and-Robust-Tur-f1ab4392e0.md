@@ -2,15 +2,15 @@
 title: "JAL-Turn: Joint Acoustic-Linguistic Modeling for Real-Time and Robust Turn-Taking Detection in Full-Duplex Spoken Dialogue Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.26515"
-tags: ["JAL-Turn", "轮流检测", "全双工对话"]
+tags: ["JAL-Turn", "轮次检测", "全双工对话"]
 ---
 
 # JAL-Turn: Joint Acoustic-Linguistic Modeling for Real-Time and Robust Turn-Taking Detection in Full-Duplex Spoken Dialogue Systems
 
-提出轻量联合声学-语言建模框架JAL-Turn，用跨注意力融合预训练表示做实时轮次切换预测，在Easy-Turn、Smart-Turn及日语客服数据保持竞争准确率和实时性。
+提出轻量语音轮次检测框架JAL-Turn，交叉注意力融合声学与语言表征，共享冻结ASR编码器几乎不增延迟。
 
 [阅读原文](https://arxiv.org/abs/2603.26515)
 

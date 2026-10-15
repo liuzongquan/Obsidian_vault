@@ -2,15 +2,15 @@
 title: "What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18869"
-tags: ["AXIS-Bench", "VLA预训练", "演示质量"]
+tags: ["AXIS-Bench", "VLA预训练", "示范质量"]
 ---
 
 # What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study
 
-研究VLA预训练中演示质量的使用方式，并发布AXIS-Bench支持受控对比。
+系统比较VLA预训练中示范质量的加权、过滤与条件化用法，发布AXIS-Bench，真机实验中仿真预训练将成功率从9.6%提至31.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.18869)
 

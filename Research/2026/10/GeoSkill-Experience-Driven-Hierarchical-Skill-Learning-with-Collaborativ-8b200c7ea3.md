@@ -2,15 +2,15 @@
 title: "GeoSkill:Experience-Driven Hierarchical Skill Learning with Collaborative Revision forGeospatialAgents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.13667"
-tags: ["GeoSkill", "地理空间", "技能库"]
+tags: ["GeoSkill", "地理空间智能体", "技能库"]
 ---
 
 # GeoSkill:Experience-Driven Hierarchical Skill Learning with Collaborative Revision forGeospatialAgents
 
-提出GeoSkill分层技能学习框架与协同修订机制，将历史执行经验转为可复用的地理空间技能。
+提出GeoSkill经验驱动分层技能学习，用规划与工具技能库及协作修订，在地球基准上提升任务准确率。
 
 [阅读原文](https://arxiv.org/abs/2609.13667)
 

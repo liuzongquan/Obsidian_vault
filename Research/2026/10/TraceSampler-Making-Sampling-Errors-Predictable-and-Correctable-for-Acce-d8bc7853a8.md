@@ -2,15 +2,15 @@
 title: "TraceSampler: Making Sampling Errors Predictable and Correctable for Accelerated Generative Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14332"
-tags: ["TraceSampler", "扩散采样", "误差校正"]
+tags: ["TraceSampler", "采样误差校正", "Rectified Flow"]
 ---
 
 # TraceSampler: Making Sampling Errors Predictable and Correctable for Accelerated Generative Sampling
 
-提出TraceSampler后训练误差校正，10步采样将CIFAR-10轨迹MSE降90.5%，FID接近120步参考。
+提出TraceSampler后训练方法，将端点误差建模为样本特定预测问题并用两阶段学习残差校正，10步下CIFAR-10轨迹MSE降90.5%，SD3.5 Medium的ImageReward从0.752升至0.906。
 
 [阅读原文](https://arxiv.org/abs/2610.14332)
 

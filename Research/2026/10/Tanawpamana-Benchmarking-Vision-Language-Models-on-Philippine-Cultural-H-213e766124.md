@@ -2,15 +2,15 @@
 title: "Tanawpamana: Benchmarking Vision-Language Models on Philippine Cultural Heritage Sites"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17596"
-tags: ["Tanawpamana", "VLM基准", "文化遗产"]
+tags: ["Tanawpamana", "菲律宾遗产", "视觉语言模型"]
 ---
 
 # Tanawpamana: Benchmarking Vision-Language Models on Philippine Cultural Heritage Sites
 
-发布菲律宾文化遗产图像数据集与基准，评估七个VLM在细粒度识别和地理知识上的不足。
+发布菲律宾文化遗产数据集与4046项任务基准，评估7个视觉语言模型在细粒度识别上的不足。
 
 [阅读原文](https://arxiv.org/abs/2610.17596)
 

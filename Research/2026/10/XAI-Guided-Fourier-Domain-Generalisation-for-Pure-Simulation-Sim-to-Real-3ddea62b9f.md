@@ -2,15 +2,15 @@
 title: "XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16478"
-tags: ["XFD", "傅里叶域", "Sim-to-Real"]
+tags: ["XFD", "傅里叶域泛化", "Sim-to-Real"]
 ---
 
 # XAI-Guided Fourier Domain Generalisation for Pure-Simulation Sim-to-Real Deep Reinforcement Learning
 
-提出XAI引导的傅里叶域泛化XFD，纯仿真实现自动驾驶Sim-to-Real策略迁移。
+提出XAI引导的傅里叶域泛化框架XFD，在纯仿真Sim-to-Real强化学习中提升零样本部署表现。
 
 [阅读原文](https://arxiv.org/abs/2610.16478)
 

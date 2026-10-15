@@ -2,15 +2,15 @@
 title: "Are Multimodal Benchmarks Really Useful? Item-Level Multimodal Benchmark Diagnosis via Structure-Response Co-Calibration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14542"
-tags: ["基准诊断", "多模态", "SRCoD"]
+tags: ["SRCoD", "多模态基准", "结构响应校准"]
 ---
 
 # Are Multimodal Benchmarks Really Useful? Item-Level Multimodal Benchmark Diagnosis via Structure-Response Co-Calibration
 
-论文提出SRCoD结构与响应协同校准框架，对多模态基准做条目级模态依赖诊断，优于现有基准诊断方法。
+论文提出SRCoD结构-响应协同校准诊断框架，对多模态基准做条目级模态依赖诊断，优于现有基准诊断方法。
 
 [阅读原文](https://arxiv.org/abs/2610.14542)
 

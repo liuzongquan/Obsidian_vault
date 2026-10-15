@@ -2,15 +2,15 @@
 title: "Target-ESS Tempered Policy Optimization (TETPO): Smooth Variance Control via Bridge Importance Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14440"
-tags: ["TETPO", "重要性采样", "RL后训练"]
+tags: ["TETPO", "重要性采样", "异步RL"]
 ---
 
 # Target-ESS Tempered Policy Optimization (TETPO): Smooth Variance Control via Bridge Importance Sampling
 
-提出TETPO，用目标ESS温度化重要性权重控制异步RL方差，在数学推理高陈旧度下优于基线。
+提出Target-ESS缓释策略优化TETPO，用数据自适应指数对重要性权重幂次化以满足目标有效样本比例，权重离散度与梯度范数有确定性界，在高陈旧度数学推理基准上超越强基线。
 
 [阅读原文](https://arxiv.org/abs/2610.14440)
 

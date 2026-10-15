@@ -2,15 +2,15 @@
 title: "ConicFlow: constrained Inference-time optimal control for flow matching models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14307"
-tags: ["ConicFlow", "流匹配", "约束采样"]
+tags: ["ConicFlow", "流匹配", "滚动时域控制"]
 ---
 
 # ConicFlow: constrained Inference-time optimal control for flow matching models
 
-论文提出ConicFlow，将流匹配模型的约束采样建模为最优控制问题，用滚动时域原始-对偶算法兼顾高奖励与强约束满足。
+论文将流匹配模型的受约束采样建模为最优控制问题，用滚动时域原始对偶算法保证约束满足并减少偏离预训练轨迹。
 
 [阅读原文](https://arxiv.org/abs/2610.14307)
 

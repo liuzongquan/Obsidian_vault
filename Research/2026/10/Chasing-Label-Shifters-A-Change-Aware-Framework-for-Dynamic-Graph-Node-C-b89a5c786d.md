@@ -2,15 +2,15 @@
 title: "Chasing Label Shifters: A Change-Aware Framework for Dynamic Graph Node Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17582"
 tags: ["CHASE", "动态图", "标签漂移"]
 ---
 
 # Chasing Label Shifters: A Change-Aware Framework for Dynamic Graph Node Classification
 
-提出模型无关CHASE框架，检测动态图节点标签漂移并覆盖陈旧邻域信号，最高提升202.5% F1。
+发现动态GNN对标签漂移节点存在嵌入惯性，提出模型无关框架CHASE，F1最高提升202.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.17582)
 

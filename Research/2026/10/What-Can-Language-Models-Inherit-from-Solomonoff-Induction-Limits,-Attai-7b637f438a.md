@@ -2,15 +2,15 @@
 title: "What Can Language Models Inherit from Solomonoff Induction? Limits, Attainable Properties, and What Served Conditionals Reveal"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14007"
-tags: ["Solomonoff归纳", "Kraft不等式", "预测极限"]
+tags: ["Solomonoff归纳", "Kraft不等式", "语言模型理论"]
 ---
 
 # What Can Language Models Inherit from Solomonoff Induction? Limits, Attainable Properties, and What Served Conditionals Reveal
 
-用算法信息论与预测器版Kraft不等式分析语言模型能从Solomonoff归纳继承什么，指出更接近只能逐环境成立且有限评估无法证明。
+用算法信息论与Kraft不等式分析语言模型与Solomonoff归纳的关系，指出无一致可计算模型能逼近该极限，讨论可继承性质与会话上下文内的限制。
 
 [阅读原文](https://arxiv.org/abs/2610.14007)
 

@@ -2,15 +2,15 @@
 title: "Coupled Harness--Model Evolution for Scientific Equation Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17740"
-tags: ["方程发现", "工具进化", "科学Agent"]
+tags: ["方程发现", "工具库演化", "耦合进化"]
 ---
 
 # Coupled Harness--Model Evolution for Scientific Equation Discovery
 
-提出耦合进化框架同时改进可执行工具库与模型策略，求解79.1% LSR-Synth问题。
+提出工具库与模型策略协同进化框架，3B模型在LSR-Synth解出79.1%，SRSD-Feynman达63.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.17740)
 

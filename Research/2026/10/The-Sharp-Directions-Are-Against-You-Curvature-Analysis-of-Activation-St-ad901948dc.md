@@ -3,14 +3,14 @@ title: "The Sharp Directions Are Against You: Curvature Analysis of Activation S
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16084"
 tags: ["激活引导", "曲率分析", "Sharp移除"]
 ---
 
 # The Sharp Directions Are Against You: Curvature Analysis of Activation Steering
 
-提出Steering Hessian分析激活引导脆弱性，移除sharp方向显著降低曲率并优于标准CAA。
+提出steering Hessian分析激活引导脆弱性，移除锐方向可降低曲率并改善开放式生成。
 
 [阅读原文](https://arxiv.org/abs/2610.16084)
 

@@ -2,15 +2,15 @@
 title: "LLM2R: From Large Language Models to 3D Reassemblers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18604"
-tags: ["LLM2R", "3D部件装配", "LoRA"]
+tags: ["LLM2R", "3D部件装配", "LoRA微调"]
 ---
 
 # LLM2R: From Large Language Models to 3D Reassemblers
 
-提出LLM2R，将3D部件装配建模为序列建模并用摘要token聚合全局信息，在PartNet各类别取得最高部件准确率，100部件时比GARF高33.5个点。
+提出LLM2R将3D部件装配转化为序列建模，用LoRA适配的因果LLM单次前向预测全部位姿，100部件时精度显著领先。
 
 [阅读原文](https://arxiv.org/abs/2610.18604)
 

@@ -2,15 +2,15 @@
 title: "The pretraining domain outweighs the training objective in setting the privacy-utility trade-off of differentially private medical image analysis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.19618"
-tags: ["差分隐私", "医学影像预训练", "隐私-效用"]
+tags: ["差分隐私", "胸部X光", "预训练域"]
 ---
 
 # The pretraining domain outweighs the training objective in setting the privacy-utility trade-off of differentially private medical image analysis
 
-在591,884张胸片上的实验表明，预训练域比训练目标对差分隐私医学影像的隐私-效用权衡影响更大。
+在591884张胸片上进行差分隐私训练对比，发现预训练域对精度的影响远大于训练目标。
 
 [阅读原文](https://arxiv.org/abs/2601.19618)
 

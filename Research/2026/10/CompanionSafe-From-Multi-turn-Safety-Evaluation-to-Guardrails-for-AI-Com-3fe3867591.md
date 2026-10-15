@@ -2,15 +2,15 @@
 title: "CompanionSafe: From Multi-turn Safety Evaluation to Guardrails for AI Companions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18095"
-tags: ["CompanionSafe", "AI伴侣", "安全护栏"]
+tags: ["AI伴侣安全", "多轮评估", "护栏"]
 ---
 
 # CompanionSafe: From Multi-turn Safety Evaluation to Guardrails for AI Companions
 
-提出CompanionSafe评估到缓解框架，构建1300个关系场景评测AI伴侣多轮安全。
+提出AI伴侣安全评估到防护框架，发现交互轮次越长安全风险越高，并将暴露失败转为护栏监督。
 
 [阅读原文](https://arxiv.org/abs/2610.18095)
 

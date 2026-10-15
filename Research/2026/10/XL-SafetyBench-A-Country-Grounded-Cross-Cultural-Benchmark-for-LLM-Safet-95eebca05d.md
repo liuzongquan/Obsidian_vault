@@ -3,14 +3,14 @@ title: "XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safe
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.05662"
-tags: ["跨文化安全", "攻击成功率", "文化敏感性"]
+tags: ["XL-SafetyBench", "文化安全", "越狱基准"]
 ---
 
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
-发布涵盖10个国家-语言对、5500测试用例的XL-SafetyBench，分开评估越狱鲁棒性与文化敏感性，发现强越狱鲁棒性不总伴随文化意识。
+发布XL-SafetyBench跨文化LLM安全基准，含10国语言5500测试用例，区分越狱鲁棒性与文化敏感性。
 
 [阅读原文](https://arxiv.org/abs/2605.05662)
 

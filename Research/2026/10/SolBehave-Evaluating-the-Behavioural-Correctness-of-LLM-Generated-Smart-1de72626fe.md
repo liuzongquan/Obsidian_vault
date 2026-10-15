@@ -2,15 +2,15 @@
 title: "SolBehave: Evaluating the Behavioural Correctness of LLM-Generated Smart Contracts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18745"
-tags: ["SolBehave", "智能合约", "行为正确性"]
+tags: ["SolBehave", "智能合约", "行为一致性"]
 ---
 
 # SolBehave: Evaluating the Behavioural Correctness of LLM-Generated Smart Contracts
 
-提出SolBehave基准，用差分模糊测试、历史交易回放与DCR图引导的合成交易回放评估生成合约，显示编译成功率高但多数生成合约与原始合约行为不一致。
+提出SolBehave基准，用差分模糊测试、历史交易重放与DCR引导合成重放评估LLM生成合约，发现编译通过远不等于正确。
 
 [阅读原文](https://arxiv.org/abs/2610.18745)
 

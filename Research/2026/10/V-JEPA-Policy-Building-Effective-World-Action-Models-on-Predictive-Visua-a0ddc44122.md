@@ -3,14 +3,14 @@ title: "V-JEPA Policy: Building Effective World-Action Models on Predictive Visu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.37250"
-tags: ["V-JEPA", "世界动作模型", "视觉潜空间"]
+tags: ["V-JEPA Policy", "世界动作模型", "LIBERO"]
 ---
 
 # V-JEPA Policy: Building Effective World-Action Models on Predictive Visual Latents
 
-提出V-JEPA Policy，在冻结V-JEPA 2.1潜空间上训练世界动作模型，0.9B参数达竞争性能。
+提出V-JEPA Policy，在冻结V-JEPA 2.1视觉潜空间上联合训练未来潜变量预测器与流匹配动作专家，0.9B参数在LIBERO、RoboCasa-GR1等基准达竞争性能。
 
 [阅读原文](https://arxiv.org/abs/2609.37250)
 

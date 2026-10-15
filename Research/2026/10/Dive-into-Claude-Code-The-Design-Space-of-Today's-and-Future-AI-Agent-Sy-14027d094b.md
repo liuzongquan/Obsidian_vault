@@ -2,15 +2,15 @@
 title: "Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.14228"
-tags: ["Claude Code", "Agent架构", "设计原则"]
+tags: ["Claude Code", "智能体架构", "权限系统"]
 ---
 
 # Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems
 
-分析Claude Code公开源码并对比OpenClaw和Hermes Agent，总结五项人类价值、十三项设计原则及权限、压缩、扩展等机制和未来方向。
+通过分析公开源码并对比OpenClaw与Hermes，梳理Claude Code的架构、设计原则与六个开放方向。
 
 [阅读原文](https://arxiv.org/abs/2604.14228)
 

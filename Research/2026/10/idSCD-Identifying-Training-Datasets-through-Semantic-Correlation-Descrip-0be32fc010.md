@@ -2,15 +2,15 @@
 title: "idSCD: Identifying Training Datasets through Semantic Correlation Descriptors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.30462"
-tags: ["idSCD", "数据集成员推理", "语义相关描述"]
+tags: ["idSCD", "数据集成员推断", "语义相关描述子"]
 ---
 
 # idSCD: Identifying Training Datasets through Semantic Correlation Descriptors
 
-提出基于语义相关描述符的白盒数据集成员推理方法，用模型学习到的语义相关结构识别训练数据集，在三个设定中优于RMIA、Attack-P和LiRA。
+提出基于语义相关描述子的白盒数据集成员推断方法idSCD，在多个分类任务上超越黑盒基线。
 
 [阅读原文](https://arxiv.org/abs/2605.30462)
 

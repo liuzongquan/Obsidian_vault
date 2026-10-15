@@ -3,14 +3,14 @@ title: "Gaussian Process Bandits for AI System Optimization with Selectively Ver
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17760"
-tags: ["高斯过程Bandit", "选择性验证", "AI系统优化"]
+tags: ["高斯过程bandit", "选择性验证", "regret界"]
 ---
 
 # Gaussian Process Bandits for AI System Optimization with Selectively Verified Feedback
 
-研究选择性验证下高斯过程Bandit优化，给出考虑审计预算的遗憾界与自适应分配。
+研究选择性验证下的GP bandit，给出有限时间regret界与安全自适应分配策略。
 
 [阅读原文](https://arxiv.org/abs/2610.17760)
 

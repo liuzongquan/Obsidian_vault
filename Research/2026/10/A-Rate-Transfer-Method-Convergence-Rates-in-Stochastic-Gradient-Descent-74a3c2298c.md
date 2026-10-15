@@ -2,15 +2,15 @@
 title: "A Rate Transfer Method: Convergence Rates in Stochastic Gradient Descent via Stochastic Calculus"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18739"
-tags: ["率传递方法", "随机梯度下降", "随机微分方程"]
+tags: ["SGD收敛率", "随机微分方程", "Lyapunov"]
 ---
 
 # A Rate Transfer Method: Convergence Rates in Stochastic Gradient Descent via Stochastic Calculus
 
-提出率传递方法，将关联SDE的有限时间Lyapunov估计转化为随机梯度算法的收敛界，并以微积分论证验证Lyapunov生成元不等式。
+提出速率迁移方法，把关联SDE的有限时间Lyapunov估计转化为随机梯度算法的有限时间收敛界。
 
 [阅读原文](https://arxiv.org/abs/2610.18739)
 

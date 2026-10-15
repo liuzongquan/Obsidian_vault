@@ -2,15 +2,15 @@
 title: "Cross-Modal Latent Influence: Patch-Level Training Sample Attribution for Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14190"
 tags: ["MOSAIC", "VLM归因", "稀疏自编码器"]
 ---
 
 # Cross-Modal Latent Influence: Patch-Level Training Sample Attribution for Vision-Language Models
 
-论文提出MOSAIC，学习共享稀疏图像-文本隐空间，将VLM训练样本影响归因定位到具体文本短语与图像区域。
+论文提出MOSAIC，学习共享稀疏图文隐空间并用EK-FAC将训练样本影响分解到具体文本短语与图像区域。
 
 [阅读原文](https://arxiv.org/abs/2610.14190)
 

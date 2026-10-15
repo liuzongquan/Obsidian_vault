@@ -2,15 +2,15 @@
 title: "APT: Feedback-Driven Agentic Post-Training for Text-to-Image Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18097"
-tags: ["APT", "智能体后训练", "文生图"]
+tags: ["APT", "文生图", "智能体后训练"]
 ---
 
 # APT: Feedback-Driven Agentic Post-Training for Text-to-Image Generation
 
-提出全自动APT框架，用三个Agent构建评测集、诊断模型弱点并生成RL数据，自适应后训练文生图模型。
+提出全自动APT框架，由三个智能体协作诊断模型弱点并自适应生成RL数据后训练。
 
 [阅读原文](https://arxiv.org/abs/2610.18097)
 

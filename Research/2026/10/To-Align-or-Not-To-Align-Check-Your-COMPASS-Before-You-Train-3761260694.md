@@ -3,14 +3,14 @@ title: "To Align or Not To Align: Check Your COMPASS Before You Train"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18638"
-tags: ["模型兼容性", "跨模态对齐", "模型合并"]
+tags: ["COMPASS", "兼容性评估", "模型合并"]
 ---
 
 # To Align or Not To Align: Check Your COMPASS Before You Train
 
-提出COMPASS兼容性评估分数，在对齐或合并前预测模型对是否兼容，跨模态对齐Pearson相关0.91、模型合并0.70。
+提出训练前兼容性评估分数COMPASS，在72项跨模态对齐与392项模型合并实验中与下游表现高度相关。
 
 [阅读原文](https://arxiv.org/abs/2610.18638)
 

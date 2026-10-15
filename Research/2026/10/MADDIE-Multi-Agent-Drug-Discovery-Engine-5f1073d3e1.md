@@ -3,14 +3,14 @@ title: "MADDIE: Multi-Agent Drug Discovery Engine"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16975"
-tags: ["MADDIE", "药物发现", "Orchestrator"]
+tags: ["MADDIE", "药物发现", "多智能体"]
 ---
 
 # MADDIE: Multi-Agent Drug Discovery Engine
 
-提出MADDIE多智能体药物发现引擎，在50个蛋白靶点上生成满足性质要求的分子与合成路线。
+提出多智能体药物发现引擎MADDIE，含编排者与四个专职智能体，在50个蛋白靶点上大幅超越现有智能体系统与通用LLM。
 
 [阅读原文](https://arxiv.org/abs/2610.16975)
 

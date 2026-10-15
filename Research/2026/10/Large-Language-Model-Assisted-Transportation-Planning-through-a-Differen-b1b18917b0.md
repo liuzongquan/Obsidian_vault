@@ -2,15 +2,15 @@
 title: "Large Language Model Assisted Transportation Planning through a Differentiable User Equilibrium Layer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16140"
-tags: ["LLM规划", "交通规划", "可微UE"]
+tags: ["交通规划", "可微用户均衡", "LLM"]
 ---
 
 # Large Language Model Assisted Transportation Planning through a Differentiable User Equilibrium Layer
 
-提出LLM与可微用户均衡层结合的交通规划框架，使非专家可执行网络分析与优化。
+提出LLM、MCP与可微用户均衡层结合的交通规划框架，使非专家可执行网络分析与优化。
 
 [阅读原文](https://arxiv.org/abs/2610.16140)
 

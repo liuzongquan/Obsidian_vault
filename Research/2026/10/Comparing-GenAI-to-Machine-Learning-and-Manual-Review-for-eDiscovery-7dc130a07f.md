@@ -2,15 +2,15 @@
 title: "Comparing GenAI to Machine Learning and Manual Review for eDiscovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16925"
-tags: ["eDiscovery", "生成式AI", "机器学习"]
+tags: ["eDiscovery", "生成式AI", "召回率"]
 ---
 
 # Comparing GenAI to Machine Learning and Manual Review for eDiscovery
 
-分析Redgrave数据，指出GenAI与人工审查在考虑差异后效果相当，CAL模型仍具最佳效率。
+重新分析Redgrave数据，指出GenAI与机器学习工具召回率不可直接比较，连续主动学习仍具最优效率。
 
 [阅读原文](https://arxiv.org/abs/2610.16925)
 

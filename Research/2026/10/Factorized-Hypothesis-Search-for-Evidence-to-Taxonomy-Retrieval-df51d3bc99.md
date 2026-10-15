@@ -2,15 +2,15 @@
 title: "Factorized Hypothesis Search for Evidence-to-Taxonomy Retrieval"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.06614"
-tags: ["FHS", "分类检索", "证据到分类"]
+tags: ["因子化假设搜索", "分类检索", "临床编码"]
 ---
 
 # Factorized Hypothesis Search for Evidence-to-Taxonomy Retrieval
 
-提出因子化假设搜索FHS，用语义维度上的多个部分解释支持多假设检索与验证，在金融与临床编码任务上最优。
+提出因子化假设搜索FHS，用多维部分解释支持结构化检索与验证，在税务与临床编码任务上领先。
 
 [阅读原文](https://arxiv.org/abs/2608.06614)
 

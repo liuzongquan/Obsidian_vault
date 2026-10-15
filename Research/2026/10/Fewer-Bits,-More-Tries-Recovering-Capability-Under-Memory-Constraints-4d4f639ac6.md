@@ -2,15 +2,15 @@
 title: "Fewer Bits, More Tries: Recovering Capability Under Memory Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15372"
-tags: ["验证重试", "内存约束", "代码生成"]
+tags: ["验证重试", "测试时计算", "内存约束"]
 ---
 
 # Fewer Bits, More Tries: Recovering Capability Under Memory Constraints
 
-研究内存约束下用小模型多次并行生成并以测试筛选，7B八次尝试在MBPP+媲美32B且内存更省、速度更快。
+研究验证重试，7B模型八次尝试在MBPP+等基准上追平或超越32B模型。
 
 [阅读原文](https://arxiv.org/abs/2610.15372)
 

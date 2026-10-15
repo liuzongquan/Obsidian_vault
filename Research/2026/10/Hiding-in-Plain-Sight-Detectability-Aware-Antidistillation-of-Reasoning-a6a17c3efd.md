@@ -2,15 +2,15 @@
 title: "Hiding in Plain Sight: Detectability-Aware Antidistillation of Reasoning Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.23238"
-tags: ["反蒸馏", "TARS", "推理模型保护"]
+tags: ["TARS", "反蒸馏", "思维锚点"]
 ---
 
 # Hiding in Plain Sight: Detectability-Aware Antidistillation of Reasoning Models
 
-将反蒸馏建模为带可检测性约束的max-min博弈，提出TARS移除思维锚点，在DeepSeek R1 Distill、Gemma 3等模型上阻碍下游蒸馏且保持教师性能。
+将反蒸馏建模为带可检测性约束的max-min博弈，提出TARS移除思维锚点以阻碍下游蒸馏。
 
 [阅读原文](https://arxiv.org/abs/2604.23238)
 

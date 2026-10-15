@@ -2,15 +2,15 @@
 title: "Measuring all the noises of LLM Evals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.21326"
-tags: ["LLM评测噪声", "全对比较", "统计功效"]
+tags: ["LLM评测", "预测噪声", "全对比较"]
 ---
 
 # Measuring all the noises of LLM Evals
 
-定义并测量LLM评测的预测噪声、数据噪声与总噪声，提出全对比较提升统计功效。
+定义并测量LLM评测中的预测噪声、数据噪声与总噪声，提出全对比较提升统计功效。
 
 [阅读原文](https://arxiv.org/abs/2512.21326)
 

@@ -2,15 +2,15 @@
 title: "Learning Adaptive Deliberation Control for Reliable Recognition with Multi-Agent Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17840"
-tags: ["ADMA", "多智能体", "深思控制"]
+tags: ["ADMA", "自适应审议", "多智能体"]
 ---
 
 # Learning Adaptive Deliberation Control for Reliable Recognition with Multi-Agent Language Models
 
-提出自适应多智能体控制器ADMA，学习提议、挑战、仲裁策略，准确率提升6.2-14.2点。
+提出自适应多智能体控制器ADMA，冻结任务模型下比Direct提升6.2-14.2个百分点准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.17840)
 

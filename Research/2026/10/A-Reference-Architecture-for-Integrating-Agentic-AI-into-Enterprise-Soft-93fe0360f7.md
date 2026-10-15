@@ -2,15 +2,15 @@
 title: "A Reference Architecture for Integrating Agentic AI into Enterprise Software: Responsibilities, Interactions, and Variability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14818"
-tags: ["企业级Agentic AI", "参考架构", "职责边界"]
+tags: ["智能体AI", "企业架构", "参考架构"]
 ---
 
 # A Reference Architecture for Integrating Agentic AI into Enterprise Software: Responsibilities, Interactions, and Variability
 
-论文提出技术中立的企业级Agentic AI参考架构，归纳十项职责与边界不变量，并在ESG组合分析场景实例化其中七项。
+提出企业智能体AI技术中立参考架构，含十项职责与跨职责交互不变量。
 
 [阅读原文](https://arxiv.org/abs/2610.14818)
 

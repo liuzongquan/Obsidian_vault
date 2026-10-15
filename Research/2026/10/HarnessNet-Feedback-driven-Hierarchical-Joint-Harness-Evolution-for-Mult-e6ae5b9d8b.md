@@ -2,15 +2,15 @@
 title: "HarnessNet: Feedback-driven Hierarchical Joint Harness Evolution for Multi-agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15221"
-tags: ["HarnessNet", "多智能体", "harness演化"]
+tags: ["HarnessNet", "多智能体系统", "框架进化"]
 ---
 
 # HarnessNet: Feedback-driven Hierarchical Joint Harness Evolution for Multi-agent Systems
 
-提出HarnessNet分层harness演化框架，Agentron组成图传播反馈，在AgentBench上以更少token达到可比全局优化效果。
+提出HarnessNet分层多智能体框架进化，在保护隐私的同时降低token与时间开销。
 
 [阅读原文](https://arxiv.org/abs/2610.15221)
 

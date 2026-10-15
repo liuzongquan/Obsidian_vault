@@ -2,15 +2,15 @@
 title: "Mitigating Distribution Sharpening in Math RLVR via Distribution-Aligned Hint Synthesis and Backward Hint Annealing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.07747"
-tags: ["DAHS", "BHA", "数学RLVR"]
+tags: ["RLVR", "提示退火", "AIME24"]
 ---
 
 # Mitigating Distribution Sharpening in Math RLVR via Distribution-Aligned Hint Synthesis and Backward Hint Annealing
 
-提出分布对齐提示合成与反向提示退火，缓解数学RLVR中的分布锐化。
+提出分布对齐提示合成与反向提示退火，在AIME24/25/26上提升Qwen3的pass@1和pass@2048。
 
 [阅读原文](https://arxiv.org/abs/2604.07747)
 

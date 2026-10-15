@@ -2,15 +2,15 @@
 title: "DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18609"
 tags: ["DPOison-VL", "偏好投毒", "视觉语言模型"]
 ---
 
 # DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization
 
-提出首个针对VLM-DPO的干净偏好投毒攻击DPOison-VL，仅扰动2%训练图像即可达到最高98%攻击成功率且具跨模型迁移性。
+提出针对VLM-DPO的干净偏好投毒攻击DPOison-VL，仅扰动2%训练图像即可达98%攻击成功率，且可跨模型迁移。
 
 [阅读原文](https://arxiv.org/abs/2610.18609)
 

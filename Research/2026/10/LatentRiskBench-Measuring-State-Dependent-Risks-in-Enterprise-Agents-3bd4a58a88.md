@@ -2,15 +2,15 @@
 title: "LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17685"
-tags: ["企业智能体风险", "状态依赖", "安全基准"]
+tags: ["LatentRiskBench", "企业智能体", "状态风险"]
 ---
 
 # LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents
 
-提出LatentRiskBench评估企业智能体的状态依赖风险，发现动作级评估仅检出0.09违规。
+提出LatentRiskBench评测企业智能体的状态依赖风险，动作级评估仅查出0.09的违规，状态级达0.96。
 
 [阅读原文](https://arxiv.org/abs/2610.17685)
 

@@ -2,15 +2,15 @@
 title: "Audit Before You Distill: A Controlled Workflow for Reasoning Transfer into Compact Medical Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16713"
-tags: ["知识蒸馏", "医学语言模型", "推理迁移"]
+tags: ["知识蒸馏", "医学问答", "Distill-SFT"]
 ---
 
 # Audit Before You Distill: A Controlled Workflow for Reasoning Transfer into Compact Medical Language Models
 
-研究教师理由对学生模型的影响，提出先审计再蒸馏流程，减少灾难性遗忘。
+审计教师理由后发现完整理由在教师正确时提升21个百分点，据此提出Distill-SFT并减少灾难性遗忘。
 
 [阅读原文](https://arxiv.org/abs/2610.16713)
 

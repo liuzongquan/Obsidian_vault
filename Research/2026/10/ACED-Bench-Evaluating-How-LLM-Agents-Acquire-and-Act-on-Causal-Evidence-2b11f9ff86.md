@@ -2,15 +2,15 @@
 title: "ACED-Bench: Evaluating How LLM Agents Acquire and Act on Causal Evidence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14381"
-tags: ["ACED-Bench", "因果证据", "主动实验"]
+tags: ["ACED-Bench", "因果证据", "实验设计"]
 ---
 
 # ACED-Bench: Evaluating How LLM Agents Acquire and Act on Causal Evidence
 
-论文提出神经符号基准ACED-Bench，含180个任务，评测LLM智能体主动选实验、解读有限证据并做因果决策的能力。
+论文提出神经符号基准ACED-Bench，分离自然语言表面与隐藏因果图，评测agent选择实验、解读证据并作因果决策的能力。
 
 [阅读原文](https://arxiv.org/abs/2610.14381)
 

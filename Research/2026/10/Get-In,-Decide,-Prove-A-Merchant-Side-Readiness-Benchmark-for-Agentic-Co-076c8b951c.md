@@ -2,15 +2,15 @@
 title: "Get In, Decide, Prove: A Merchant-Side Readiness Benchmark for Agentic Commerce"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17378"
-tags: ["Agentic Commerce", "商家基准", "决策充分性"]
+tags: ["Agentic Commerce", "商户就绪", "访问普查"]
 ---
 
 # Get In, Decide, Prove: A Merchant-Side Readiness Benchmark for Agentic Commerce
 
-提出商家侧Agentic Commerce就绪度基准，555站点中18.9%首页无法被声明爬虫读取。
+提出商户侧智能体商务就绪基准，四家大型商户均无法确认满足购买授权，555家站点中105家首页对声明的机器人不可读。
 
 [阅读原文](https://arxiv.org/abs/2610.17378)
 

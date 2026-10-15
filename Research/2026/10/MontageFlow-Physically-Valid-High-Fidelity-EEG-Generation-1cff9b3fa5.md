@@ -2,15 +2,15 @@
 title: "MontageFlow: Physically Valid High Fidelity EEG Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14507"
 tags: ["MontageFlow", "EEG生成", "流匹配"]
 ---
 
 # MontageFlow: Physically Valid High Fidelity EEG Generation
 
-论文指出现有EEG生成模型违反通道间线性恒等式，提出MontageFlow将输出约束到满足montage恒等式，TS-FID改善1.6–3.6倍。
+论文指出既有EEG生成模型违反通道间线性恒等式，提出流匹配模型MontageFlow强制满足该约束，TS-FID改善1.6至3.6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.14507)
 

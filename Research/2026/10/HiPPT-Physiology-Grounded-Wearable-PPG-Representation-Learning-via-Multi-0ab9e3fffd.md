@@ -2,15 +2,15 @@
 title: "HiPPT: Physiology-Grounded Wearable PPG Representation Learning via Multi-Scope Text Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14489"
-tags: ["HiPPT", "PPG表示学习", "可穿戴"]
+tags: ["HiPPT", "PPG表征", "可穿戴设备"]
 ---
 
 # HiPPT: Physiology-Grounded Wearable PPG Representation Learning via Multi-Scope Text Alignment
 
-论文提出HiPPT，用记录级形态对齐与跨记录上下文对齐学习可穿戴PPG表征，在6项下游任务的线性探测指标上取得最佳。
+论文提出生理学基础的PPG表征框架HiPPT，基于400万条腕戴记录构建PPG-Text语料，在六项下游任务线性探测指标最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.14489)
 

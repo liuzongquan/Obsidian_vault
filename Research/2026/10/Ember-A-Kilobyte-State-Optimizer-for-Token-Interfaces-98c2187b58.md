@@ -2,15 +2,15 @@
 title: "Ember: A Kilobyte-State Optimizer for Token Interfaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.01455"
-tags: ["Ember", "优化器", "嵌入矩阵"]
+tags: ["Ember优化器", "词嵌入", "LM-head"]
 ---
 
 # Ember: A Kilobyte-State Optimizer for Token Interfaces
 
-提出面向词表与LM头矩阵的轻量优化器Ember，显存从O(2VD)降至O(V+D)，预训练验证损失降低0.08-0.09 nats。
+提出Ember优化器，仅需千字节状态即可优化LLM词嵌入与LM-head，预训练验证损失较AdamW降低0.08-0.09 nats。
 
 [阅读原文](https://arxiv.org/abs/2607.01455)
 

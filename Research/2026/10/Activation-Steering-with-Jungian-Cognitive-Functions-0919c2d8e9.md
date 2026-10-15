@@ -3,14 +3,14 @@ title: "Activation Steering with Jungian Cognitive Functions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.20803"
-tags: ["激活引导", "人格控制", "荣格函数"]
+tags: ["荣格人格", "激活引导", "NarrationDB"]
 ---
 
 # Activation Steering with Jungian Cognitive Functions
 
-提出目标优先框架，直接从八种荣格认知功能的联合人格目标提取激活引导方向并分析其分解结构。
+构建NarrationDB并提出目标优先框架，从联合人格目标直接提取激活引导方向并研究其分解。
 
 [阅读原文](https://arxiv.org/abs/2607.20803)
 

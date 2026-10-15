@@ -2,15 +2,15 @@
 title: "DTScribe: Generating Models for Digital Twin Reporting using Local Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18635"
-tags: ["DTScribe", "数字孪生", "本地LLM"]
+tags: ["DTScribe", "数字孪生", "本地大模型"]
 ---
 
 # DTScribe: Generating Models for Digital Twin Reporting using Local Large Language Models
 
-提出DTScribe，用本地大模型从数字孪生文档提取21项特征并生成本体建模语言描述模型，发现约200亿参数中型本地模型配合细化循环即可达到接近大模型质量。
+用本地大模型自动从数字孪生文档生成概念架构可视化与报告页，发现约200亿参数本地模型配合至少两轮推理循环即可达标。
 
 [阅读原文](https://arxiv.org/abs/2610.18635)
 

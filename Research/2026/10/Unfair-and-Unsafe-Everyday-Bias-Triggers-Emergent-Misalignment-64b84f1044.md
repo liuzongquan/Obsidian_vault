@@ -2,15 +2,15 @@
 title: "Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15961"
-tags: ["涌现错位", "偏见微调", "模型安全"]
+tags: ["涌现失准", "刻板印象", "模型安全"]
 ---
 
 # Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment
 
-发现用礼貌刻板印象数据微调会引发涌现性错位，使其在无关任务上更不安全更不诚实。
+发现用礼貌的刻板印象数据微调会使模型在无关任务上更不安全、更不真实，且存在可操控的激活方向。
 
 [阅读原文](https://arxiv.org/abs/2610.15961)
 

@@ -2,15 +2,15 @@
 title: "PANINI-DR: Controlled Deep Research through Generative Semantic Workspaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15208"
-tags: ["PANINI-DR", "深度研究", "语义工作区"]
+tags: ["PANINI-DR", "深度研究", "BrowseComp-Plus"]
 ---
 
 # PANINI-DR: Controlled Deep Research through Generative Semantic Workspaces
 
-提出PANINI-DR多智能体深度研究框架，用共享语义工作区记录证据并验证，BrowseComp-Plus准确率73.3%。
+提出多智能体深度研究框架PANINI-DR，在BrowseComp-Plus达73.3%准确率，领先次优框架16个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.15208)
 

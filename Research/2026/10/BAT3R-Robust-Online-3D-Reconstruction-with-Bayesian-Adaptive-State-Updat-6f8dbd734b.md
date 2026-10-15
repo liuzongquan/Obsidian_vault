@@ -3,14 +3,14 @@ title: "BAT3R: Robust Online 3D Reconstruction with Bayesian Adaptive State Upda
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16330"
-tags: ["BAT3R", "在线3D重建", "贝叶斯"]
+tags: ["BAT3R", "在线3D重建", "贝叶斯更新"]
 ---
 
 # BAT3R: Robust Online 3D Reconstruction with Bayesian Adaptive State Updates
 
-BAT3R用贝叶斯自适应状态更新抑制长序列漂移，在7-Scenes、ScanNet等基准持续领先。
+BAT3R用贝叶斯自适应状态更新缓解流式3D重建的长序列退化，在多个基准上超越现有方法。
 
 [阅读原文](https://arxiv.org/abs/2610.16330)
 

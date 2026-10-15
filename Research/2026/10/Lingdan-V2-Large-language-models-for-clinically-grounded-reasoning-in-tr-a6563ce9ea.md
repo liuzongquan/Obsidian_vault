@@ -2,15 +2,15 @@
 title: "Lingdan-V2: Large language models for clinically grounded reasoning in traditional Chinese medicine"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14705"
-tags: ["Lingdan-V2", "中医", "处方生成"]
+tags: ["Lingdan-V2", "中医处方", "强化学习"]
 ---
 
 # Lingdan-V2: Large language models for clinically grounded reasoning in traditional Chinese medicine
 
-提出中医语言模型Lingdan-V2，14B模型处方生成F1达37.0，超过671B DeepSeek-R1，并提升剂量一致性。
+提出Lingdan-V2中医语言模型族（4B/8B/14B），采用分阶段临床对齐与处方级反馈强化学习，14B模型公开基准处方生成F1达37.0，超过总参数671B的DeepSeek-R1的32.3。
 
 [阅读原文](https://arxiv.org/abs/2610.14705)
 

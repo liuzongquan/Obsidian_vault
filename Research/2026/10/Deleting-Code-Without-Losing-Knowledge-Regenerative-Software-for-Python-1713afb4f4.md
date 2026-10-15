@@ -2,15 +2,15 @@
 title: "Deleting Code Without Losing Knowledge: Regenerative Software for Python Libraries"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17197"
-tags: ["spotregen", "再生软件", "代码删除"]
+tags: ["再生软件", "Claude Code", "spotregen"]
 ---
 
 # Deleting Code Without Losing Knowledge: Regenerative Software for Python Libraries
 
-将Fowler再生软件原语应用于安全关键库spotforecast2-safe，实现代码可删除重建不丢知识。
+将Fowler再生软件七原语应用于预测库spotforecast2-safe，开源spotregen工具并记录可执行示例。
 
 [阅读原文](https://arxiv.org/abs/2610.17197)
 

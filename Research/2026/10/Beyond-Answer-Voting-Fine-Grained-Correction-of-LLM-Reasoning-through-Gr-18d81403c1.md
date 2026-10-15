@@ -2,15 +2,15 @@
 title: "Beyond Answer Voting: Fine-Grained Correction of LLM Reasoning through Graph Alignment across Sampled Traces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18606"
-tags: ["推理图对齐", "自一致性", "纠错"]
+tags: ["DDRG", "推理图对齐", "思维链纠错"]
 ---
 
 # Beyond Answer Voting: Fine-Grained Correction of LLM Reasoning through Graph Alignment across Sampled Traces
 
-提出DDRG，通过推理图对齐暴露断言级分歧并触发定向修复，在五个基准上较直接作答宏平均准确率提升8.65-15.83点。
+提出DDRG框架，用推理图对齐暴露主张级分歧并选择性纠错，Qwen2.5-7B宏平均提升8.65点。
 
 [阅读原文](https://arxiv.org/abs/2610.18606)
 

@@ -2,15 +2,15 @@
 title: "Imitation Holds a Key to Evolution: Localized Repair and Verified Skill Acquisition for Adaptive Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16125"
-tags: ["被动模仿", "局部修复", "技能获取"]
+tags: ["被动模仿", "技能获取", "局部修复"]
 ---
 
 # Imitation Holds a Key to Evolution: Localized Repair and Verified Skill Acquisition for Adaptive Agents
 
-提出被动模仿PI循环，通过局部修复与全任务验证获取技能，在600个冷启动组合任务中全部解决。
+提出被动模仿循环定位合约违反并局部修复技能，在600个冷启动组合任务中全部解决。
 
 [阅读原文](https://arxiv.org/abs/2610.16125)
 

@@ -2,15 +2,15 @@
 title: "Flux-OPD: On-Policy Distillation with Evolving Contexts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28022"
-tags: ["Flux-OPD", "策略蒸馏", "演化上下文"]
+tags: ["Flux-OPD", "在线策略蒸馏", "反向KL"]
 ---
 
 # Flux-OPD: On-Policy Distillation with Evolving Contexts
 
-提出Flux-OPD，用演化上下文作为训练监督，通过逆KL分解将上下文差异注入无上下文教师并加权。
+提出Flux-OPD，用随学生演化的上下文作为训练中监督，通过反向KL分解稳定蒸馏目标并超越同类OPD。
 
 [阅读原文](https://arxiv.org/abs/2607.28022)
 

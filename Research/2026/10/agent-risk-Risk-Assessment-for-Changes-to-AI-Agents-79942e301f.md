@@ -2,15 +2,15 @@
 title: "agent-risk: Risk Assessment for Changes to AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16280"
-tags: ["agent-risk", "风险评估", "Agent变更"]
+tags: ["agent-risk", "风险评估", "AI智能体"]
 ---
 
 # agent-risk: Risk Assessment for Changes to AI Agents
 
-提出agent-risk方法，基于日志重放与保存状态评估AI Agent变更风险并给出重跑边界。
+提出agent-risk通过回放日志评估AI智能体变更风险，并证明审批需预置日志字段与保存状态。
 
 [阅读原文](https://arxiv.org/abs/2610.16280)
 

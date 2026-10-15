@@ -2,15 +2,15 @@
 title: "Reflected Proximal Dynamics for Accelerated High-Accuracy Log-Concave Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16248"
 tags: ["反射近端动力学", "采样", "对数凹"]
 ---
 
 # Reflected Proximal Dynamics for Accelerated High-Accuracy Log-Concave Sampling
 
-提出反射近端动力学兼顾目标保持与方向持久性，高精度对数凹采样达polylog(1/ε)依赖。
+提出反射近端动力学，结合近端采样与精确反射辅助变量，实现对数凹分布的高精度加速采样。
 
 [阅读原文](https://arxiv.org/abs/2610.16248)
 

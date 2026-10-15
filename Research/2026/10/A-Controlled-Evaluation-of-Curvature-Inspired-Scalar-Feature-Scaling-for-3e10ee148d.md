@@ -2,15 +2,15 @@
 title: "A Controlled Evaluation of Curvature Inspired Scalar Feature Scaling for Domain Generalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18227"
-tags: ["HyperDG", "域泛化", "负结果复现"]
+tags: ["域泛化", "曲率特征缩放", "负结果"]
 ---
 
 # A Controlled Evaluation of Curvature Inspired Scalar Feature Scaling for Domain Generalization
 
-审计名为HyperDG的标量特征缩放实现，384次运行显示其比DomainBed ERM低1.61个百分点，给出有界的负面结论。
+对HyperDG标量特征缩放做受控评估，384次运行显示其宏平均低于DomainBed ERM 1.61个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.18227)
 

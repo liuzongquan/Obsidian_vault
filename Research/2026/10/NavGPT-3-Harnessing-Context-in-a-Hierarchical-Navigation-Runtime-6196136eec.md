@@ -2,15 +2,15 @@
 title: "NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.10787"
-tags: ["导航智能体", "NavGPT-3", "视觉语言动作"]
+tags: ["NavGPT-3", "具身导航", "R2R-CE"]
 ---
 
 # NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime
 
-提出NavGPT-3分层导航运行时，R2R-CE达81.51 SR，RxR-CE首次达到人类水平。
+提出NavGPT-3分层导航运行时，将推理、行动与监控作为独立线程调度，在RxR-CE上以90.43 SR与78.47 nDTW达到人类水平。
 
 [阅读原文](https://arxiv.org/abs/2610.10787)
 

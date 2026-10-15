@@ -2,15 +2,15 @@
 title: "Knowledge Graphs as Files: An Agent Harness Where Tool Creation and Tool Use Co-Evolve"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18616"
-tags: ["DKGI", "知识图谱文件", "工具共创"]
+tags: ["DKGI", "知识图谱", "工具共创"]
 ---
 
 # Knowledge Graphs as Files: An Agent Harness Where Tool Creation and Tool Use Co-Evolve
 
-提出DKGI，让LLM Agent直接在完整节点与边文件上编写图访问工具，训练-free在三个领域知识图谱上比最强基线至少高6.7个Hit@1点。
+提出直接知识图谱交互DKGI，让智能体在完整节点与边文件上自行创建图访问工具，三个领域Hit@1均超最强基线至少6.7点。
 
 [阅读原文](https://arxiv.org/abs/2610.18616)
 

@@ -2,15 +2,15 @@
 title: "A Counterfactual Graph Approach to Oppositional Narrative Analysis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.06135"
-tags: ["对立叙事", "反事实图", "异构图Transformer"]
+tags: ["对叙事分析", "异构图Transformer", "反事实蒸馏"]
 ---
 
 # A Counterfactual Graph Approach to Oppositional Narrative Analysis
 
-提出从叙事抽取实体交互图的模块化框架，用异构图Transformer和反事实蒸馏分类对立叙事，在PAN基准达宏F1 0.93并剪枝75.2%。
+提出从叙事中抽取实体交互图并用反事实蒸馏剪枝的分类框架，PAN基准macro F1达0.93。
 
 [阅读原文](https://arxiv.org/abs/2603.06135)
 

@@ -2,15 +2,15 @@
 title: "Formal Policy Enforcement for Agentic Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.16708"
-tags: ["Agent安全", "运行时监控", "Datalog策略"]
+tags: ["运行时监控", "Datalog", "Agent安全"]
 ---
 
 # Formal Policy Enforcement for Agentic Systems
 
-提出基于运行时监控和Datalog策略的智能体安全方法，用事件图在执行工具调用前判断是否违反策略并阻止。
+提出基于Datalog策略与运行时事件图的智能体安全方法，在动作执行前判定并阻断违规行为。
 
 [阅读原文](https://arxiv.org/abs/2602.16708)
 

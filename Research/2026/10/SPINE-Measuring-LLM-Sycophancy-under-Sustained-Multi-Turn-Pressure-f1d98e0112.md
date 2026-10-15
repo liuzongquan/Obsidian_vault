@@ -2,15 +2,15 @@
 title: "SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.09090"
-tags: ["谄媚性", "多轮压力", "SPINE"]
+tags: ["SPINE", "谄媚", "多轮压力"]
 ---
 
 # SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure
 
-提出SPINE基准，LLM扮演错误用户持续施压，25轮内模型崩塌率升至20%-97%。
+提出SPINE基准，发现LLM谄媚崩塌率随对话轮数上升，25轮内高达20%-97%，且正确立场常仍存于思维链。
 
 [阅读原文](https://arxiv.org/abs/2609.09090)
 

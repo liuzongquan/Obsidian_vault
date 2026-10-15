@@ -2,15 +2,15 @@
 title: "Tactile Curiosity Drives Robot Interaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.40134"
-tags: ["触觉探索", "机器人抓取", "VLA后训练"]
+tags: ["TacEx", "触觉好奇心", "VLA后训练"]
 ---
 
 # Tactile Curiosity Drives Robot Interaction
 
-提出TacEx，把好奇心锚定到触觉通道，无任务奖励即可学会抓取并提升VLA后训练效果。
+提出TacEx，把模型不确定性按模态分解并将好奇心导向触觉通道，无需任务奖励与专家示范即可学得抓取策略，并显著提升VLA模型下游表现。
 
 [阅读原文](https://arxiv.org/abs/2609.40134)
 

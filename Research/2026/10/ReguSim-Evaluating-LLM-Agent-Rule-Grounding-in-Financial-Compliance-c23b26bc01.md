@@ -2,15 +2,15 @@
 title: "ReguSim: Evaluating LLM Agent Rule Grounding in Financial Compliance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.19974"
 tags: ["ReguSim", "金融合规", "规则落地"]
 ---
 
 # ReguSim: Evaluating LLM Agent Rule Grounding in Financial Compliance
 
-提出金融合规环境ReguSim与ReguBench，分离陈述推理、实际动作、执行约束与监控证据四类信号。
+提出ReguSim金融合规环境与ReguBench监控基准，发现可见规则减少但不消除违规下单行为。
 
 [阅读原文](https://arxiv.org/abs/2608.19974)
 

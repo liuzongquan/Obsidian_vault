@@ -2,15 +2,15 @@
 title: "Executable Prefix Values for Locating Agent Failures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17633"
-tags: ["前缀价值", "Agent调试", "SWE-bench"]
+tags: ["前缀价值", "失败定位", "SWE-bench"]
 ---
 
 # Executable Prefix Values for Locating Agent Failures
 
-通过重启失败轨迹估计前缀价值定位Agent失败点，实测重启优于按judge标签重启。
+提出用可执行前缀价值定位智能体失败，在SWE-bench Verified的150个任务上从测得重启点恢复可把期望成功率从0.44升至0.57。
 
 [阅读原文](https://arxiv.org/abs/2610.17633)
 

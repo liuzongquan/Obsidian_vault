@@ -2,15 +2,15 @@
 title: "HWAM: Humanoid World Action Model With Joint State--Action Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.12026"
-tags: ["人形机器人", "世界动作模型", "关节状态"]
+tags: ["HWAM", "人形机器人", "状态-动作生成"]
 ---
 
 # HWAM: Humanoid World Action Model With Joint State--Action Generation
 
-提出HWAM联合生成参考动作与执行后关节状态，真机糖果抓取成功率70.6%。
+提出HWAM人形世界动作模型，把执行后本体感受状态作为显式预测目标并联合生成参考动作，LimX OLI上Candy Picking成功率70.6%对比Fast-WAM的43.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.12026)
 

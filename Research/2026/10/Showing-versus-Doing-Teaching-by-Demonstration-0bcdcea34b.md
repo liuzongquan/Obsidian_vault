@@ -2,15 +2,15 @@
 title: "Showing versus Doing: Teaching by Demonstration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14004"
-tags: ["示教学习", "逆强化学习", "贝叶斯模型"]
+tags: ["示范教学", "贝叶斯模型", "逆强化学习"]
 ---
 
 # Showing versus Doing: Teaching by Demonstration
 
-提出教学示教（showing）的贝叶斯模型，两项实验显示人类示教行为符合模型预测，且标准IRL算法从showing中学习效果更好。
+提出示范教学的贝叶斯模型，区分有意示教与单纯执行，两项人类实验显示参与者行为符合模型预测，且标准IRL在示教数据下表现更好。
 
 [阅读原文](https://arxiv.org/abs/2610.14004)
 

@@ -2,15 +2,15 @@
 title: "TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.02331"
-tags: ["TTT-Parkour", "机器人跑酷", "测试时训练"]
+tags: ["测试时训练", "人形机器人", "跑酷"]
 ---
 
 # TTT-Parkour: Rapid Test-Time Training for Perceptive Robot Parkour
 
-提出real-to-sim-to-real测试时训练框架，10分钟内为仿人机器人新地形微调策略，实现复杂障碍跑酷。
+提出real-to-sim-to-real的快速测试时训练框架，约10分钟完成重建与微调，让人形机器人跨越复杂障碍。
 
 [阅读原文](https://arxiv.org/abs/2602.02331)
 

@@ -2,15 +2,15 @@
 title: "FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14539"
 tags: ["FDE-Bench", "需求澄清", "端到端交付"]
 ---
 
 # FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests
 
-论文提出FDE-Bench，用49个真实客户项目评测智能体的需求澄清与迭代优化能力，最高平均交付分仅0.551。
+论文基于真实客户项目构建FDE-Bench，评测18种agent配置在欠明确需求下的端到端交付，最高交付分仅0.551、成功率6.12%。
 
 [阅读原文](https://arxiv.org/abs/2610.14539)
 

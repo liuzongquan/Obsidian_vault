@@ -2,15 +2,15 @@
 title: "UDHRBench: Benchmarking Human Rights in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15179"
-tags: ["UDHRBench", "人权对齐", "LLM评估"]
+tags: ["UDHRBench", "人权对齐", "LLM-as-Judge"]
 ---
 
 # UDHRBench: Benchmarking Human Rights in Large Language Models
 
-提出UDHRBench基准，用1124个问题评估LLM对世界人权宣言的合规性，发现系统性且看似理性的不对齐。
+提出评估LLM《世界人权宣言》合规性的基准UDHRBench，含1124个问题，自动评审加权F1达89.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.15179)
 

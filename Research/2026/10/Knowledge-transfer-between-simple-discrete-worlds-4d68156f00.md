@@ -2,15 +2,15 @@
 title: "Knowledge transfer between simple discrete worlds"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15081"
-tags: ["离散世界", "规则泛化", "深度递归"]
+tags: ["知识迁移", "离散世界", "深度循环模型"]
 ---
 
 # Knowledge transfer between simple discrete worlds
 
-在Sudoku类离散世界中测试深度递归模型，发现符号规则描述在重组已知规则时匹配或超过示例，但新规则组合下落后。
+在小离散世界中研究规则重组与迁移，比较符号描述与示例输入下的泛化表现。
 
 [阅读原文](https://arxiv.org/abs/2610.15081)
 

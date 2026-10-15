@@ -2,15 +2,15 @@
 title: "GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14754"
-tags: ["GateSight", "KV缓存驱逐", "混合模型"]
+tags: ["GateSight", "KV缓存驱逐", "混合LLM"]
 ---
 
 # GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs
 
-论文提出GateSight，用Gated DeltaNet循环记忆预测注意力KV未来效用实现无查询驱逐，仅用十分之一缓存领先KVzip 9.5–47.2分。
+提出GateSight利用循环记忆预测注意力KV效用，实现查询无关的缓存驱逐。
 
 [阅读原文](https://arxiv.org/abs/2610.14754)
 

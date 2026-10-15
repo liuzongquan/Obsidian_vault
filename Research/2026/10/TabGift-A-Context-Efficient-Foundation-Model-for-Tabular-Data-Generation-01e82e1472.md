@@ -2,15 +2,15 @@
 title: "TabGift: A Context-Efficient Foundation Model for Tabular Data Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16990"
 tags: ["TabGift", "表格数据生成", "上下文高效"]
 ---
 
 # TabGift: A Context-Efficient Foundation Model for Tabular Data Generation
 
-提出TabGift上下文高效表格基础模型，少样本下生成质量优于基线，适配和生成更快。
+提出上下文高效的表格基础模型TabGift，用少样本上下文推断分布，在7分类11回归数据集上优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16990)
 

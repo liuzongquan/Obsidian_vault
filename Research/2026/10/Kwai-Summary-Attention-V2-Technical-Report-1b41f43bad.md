@@ -2,15 +2,15 @@
 title: "Kwai Summary Attention V2 Technical Report"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18654"
-tags: ["KSA V2", "摘要注意力", "KV缓存压缩"]
+tags: ["KSA V2", "KV缓存压缩", "摘要token"]
 ---
 
 # Kwai Summary Attention V2 Technical Report
 
-快手发布Summary Attention V2技术报告，让summary token同时承担KV记忆与稀疏索引两种角色，实现更灵活的KV缓存压缩并降低全注意力层计算。
+提出KSA V2，让摘要token同时承担KV记忆与稀疏索引角色，实现更灵活的KV缓存压缩并降低全注意力层计算开销。
 
 [阅读原文](https://arxiv.org/abs/2610.18654)
 

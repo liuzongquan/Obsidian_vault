@@ -2,15 +2,15 @@
 title: "Training LLMs for Multi-Agent Collaboration with Verifiable Information Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17893"
-tags: ["CoSIR", "多智能体协作", "信息奖励"]
+tags: ["CoSIR", "信息奖励", "多智能体协作"]
 ---
 
 # Training LLMs for Multi-Agent Collaboration with Verifiable Information Rewards
 
-提出CoSIR用惊讶度信息奖励后训练LLM，教协作行为并泛化到七个未见任务。
+提出基于惊奇度信息奖励的CoSIR后训练方法，让LLM智能体学会分享证据并迁移到未见协作任务。
 
 [阅读原文](https://arxiv.org/abs/2610.17893)
 

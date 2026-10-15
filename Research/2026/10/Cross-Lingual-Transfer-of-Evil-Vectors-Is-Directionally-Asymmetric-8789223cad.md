@@ -2,15 +2,15 @@
 title: "Cross-Lingual Transfer of Evil Vectors Is Directionally Asymmetric"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17880"
-tags: ["邪恶向量", "跨语言迁移", "行为控制"]
+tags: ["evil向量", "跨语言迁移", "方向不对称"]
 ---
 
 # Cross-Lingual Transfer of Evil Vectors Is Directionally Asymmetric
 
-研究LLM邪恶人格向量的跨语言迁移，发现高资源到低资源有效且呈方向不对称。
+研究发现evil人格向量跨语言迁移方向不对称，高资源语言向量可有效引导低资源输入。
 
 [阅读原文](https://arxiv.org/abs/2610.17880)
 

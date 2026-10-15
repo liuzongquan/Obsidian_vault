@@ -2,15 +2,15 @@
 title: "Hardware-Assisted Multi-Stage Ransomware Detection with Adaptive Machine Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15951"
-tags: ["勒索软件检测", "硬件监控", "NAS"]
+tags: ["勒索软件检测", "NAS", "硬件监控"]
 ---
 
 # Hardware-Assisted Multi-Stage Ransomware Detection with Adaptive Machine Learning
 
-提出软硬件结合的多阶段勒索软件检测框架，用对抗训练与NAS提升检测精度并降低延迟。
+结合软件扫描与硬件级监控、对抗训练与NAS实现勒索软件检测，但未给出具体指标。
 
 [阅读原文](https://arxiv.org/abs/2610.15951)
 

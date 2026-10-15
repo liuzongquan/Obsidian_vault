@@ -2,15 +2,15 @@
 title: "MARL-BattleGrounds: A Novel JAX-native Benchmark for Heterogeneous and Competitive Multi-agent RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14883"
 tags: ["MARL-BattleGrounds", "多智能体RL", "JAX基准"]
 ---
 
 # MARL-BattleGrounds: A Novel JAX-native Benchmark for Heterogeneous and Competitive Multi-agent RL
 
-论文提出JAX原生异构竞争MARL基准MARL-BGs，含52张手工地图与月度循环赛，单卡1024并行对局达每秒5万步。
+发布MARL-BattleGrounds，面向异构竞争多智能体RL的JAX原生基准与锦标赛。
 
 [阅读原文](https://arxiv.org/abs/2610.14883)
 

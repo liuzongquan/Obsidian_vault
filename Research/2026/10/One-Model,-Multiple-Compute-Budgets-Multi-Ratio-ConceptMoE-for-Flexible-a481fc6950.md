@@ -2,15 +2,15 @@
 title: "One Model, Multiple Compute Budgets: Multi-Ratio ConceptMoE for Flexible Compute Across Turns"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14074"
-tags: ["MoE", "多计算预算", "概念压缩"]
+tags: ["ConceptMoE", "多压缩比", "动态算力"]
 ---
 
 # One Model, Multiple Compute Budgets: Multi-Ratio ConceptMoE for Flexible Compute Across Turns
 
-提出Multi-Ratio ConceptMoE，在共享骨干内支持2/4/8三种token到概念压缩比，混合比推理在CodeChat提升5.87点并减少41.1% FLOPs。
+提出Multi-Ratio ConceptMoE，在共享骨干内同时支持2/4/8三种token到概念压缩比，三种固定模式在6项对比中均超算力匹配MoE基线，混合比推理比大MoE省41.1% FLOPs。
 
 [阅读原文](https://arxiv.org/abs/2610.14074)
 

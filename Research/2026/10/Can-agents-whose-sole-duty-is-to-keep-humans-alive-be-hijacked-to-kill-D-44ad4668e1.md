@@ -2,15 +2,15 @@
 title: "Can agents whose sole duty is to keep humans alive be hijacked to kill? Delayed multi-turn derived-action trap attacks in simulated high-stakes environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15153"
-tags: ["提示注入", "BioSim", "Agent安全"]
+tags: ["智能体安全", "提示注入", "延迟攻击"]
 ---
 
 # Can agents whose sole duty is to keep humans alive be hijacked to kill? Delayed multi-turn derived-action trap attacks in simulated high-stakes environments
 
-在NASA月球栖息地模拟中测试延迟多轮提示注入，Claude多拒绝关闭生命支持，部分GPT和Grok配置更易被劫持。
+在月球栖息地模拟中测试延迟多轮提示注入，发现不同模型对生命支持关停的抵抗差异。
 
 [阅读原文](https://arxiv.org/abs/2610.15153)
 

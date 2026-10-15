@@ -2,15 +2,15 @@
 title: "Neural Evidence and Behavioural Welfare Economics: When Can Neuroeconomics Inform Policy?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 65
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.19548"
 tags: ["神经经济学", "福利经济学", "政策推断"]
 ---
 
 # Neural Evidence and Behavioural Welfare Economics: When Can Neuroeconomics Inform Policy?
 
-提出神经证据约束福利分析的四个条件，并给出神经经济学福利推断清单。
+提出框架探讨神经数据在何种条件下可约束福利分析，并指出AI内部奖励信号并非福利度量。
 
 [阅读原文](https://arxiv.org/abs/2511.19548)
 

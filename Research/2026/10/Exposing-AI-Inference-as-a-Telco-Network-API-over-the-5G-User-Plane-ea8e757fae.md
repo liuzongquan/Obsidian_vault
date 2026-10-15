@@ -2,15 +2,15 @@
 title: "Exposing AI Inference as a Telco Network API over the 5G User Plane"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15062"
-tags: ["IoD", "5G", "推理API"]
+tags: ["推理按需", "5G用户面", "网络API"]
 ---
 
 # Exposing AI Inference as a Telco Network API over the 5G User Plane
 
-提出Inference on Demand，通过类CAMARA API在5G用户面承载切分推理张量上下文，实现网络原生AI服务。
+提出IoD推理按需抽象，通过类CAMARA API在5G用户面携带分割感知张量上下文。
 
 [阅读原文](https://arxiv.org/abs/2610.15062)
 

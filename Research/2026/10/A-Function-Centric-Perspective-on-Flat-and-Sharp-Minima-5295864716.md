@@ -2,15 +2,15 @@
 title: "A Function-Centric Perspective on Flat and Sharp Minima"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.12451"
-tags: ["平坦极小值", "锐度与泛化", "函数中心"]
+tags: ["平坦极小值", "泛化", "SAM"]
 ---
 
 # A Function-Centric Perspective on Flat and Sharp Minima
 
-从函数中心视角重新审视极小值几何，发现正则化下更锐的极小值常伴随更好泛化。
+实证研究显示尖锐极小值常出现在正则化训练中且可与更好泛化并存，主张以函数视角理解极小值几何。
 
 [阅读原文](https://arxiv.org/abs/2510.12451)
 

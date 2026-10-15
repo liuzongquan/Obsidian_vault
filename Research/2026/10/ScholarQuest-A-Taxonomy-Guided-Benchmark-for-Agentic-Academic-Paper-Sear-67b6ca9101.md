@@ -3,14 +3,14 @@ title: "ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Sea
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.20235"
-tags: ["ScholarQuest", "论文检索", "智能体基准"]
+tags: ["ScholarQuest", "论文搜索", "智能体基准"]
 ---
 
 # ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments
 
-发布ScholarQuest论文检索基准与百万级ScholarBase环境，最佳系统Recall@100仅0.312。
+提出ScholarQuest分类引导的学术论文搜索基准和百万级文献环境ScholarBase，最佳系统Recall@100仅0.312。
 
 [阅读原文](https://arxiv.org/abs/2606.20235)
 

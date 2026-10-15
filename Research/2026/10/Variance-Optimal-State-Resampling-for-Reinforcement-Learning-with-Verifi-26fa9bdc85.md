@@ -2,15 +2,15 @@
 title: "Variance-Optimal State Resampling for Reinforcement Learning with Verifiable Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15888"
-tags: ["VSR", "GRPO", "方差重采样"]
+tags: ["VSR", "状态重采样", "GRPO"]
 ---
 
 # Variance-Optimal State Resampling for Reinforcement Learning with Verifiable Rewards
 
-提出方差驱动的状态重采样VSR，用Neyman分配降低策略梯度方差，优于GRPO与GiGPO。
+提出方差驱动的状态重采样VSR，作为GRPO的插件式改进，在数学推理与长时程智能体任务上以更少token超越GRPO与GiGPO。
 
 [阅读原文](https://arxiv.org/abs/2610.15888)
 

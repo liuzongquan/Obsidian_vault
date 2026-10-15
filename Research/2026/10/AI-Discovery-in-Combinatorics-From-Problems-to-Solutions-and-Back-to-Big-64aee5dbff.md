@@ -3,14 +3,14 @@ title: "AI Discovery in Combinatorics: From Problems to Solutions and Back to Bi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16555"
-tags: ["qtBench", "组合数学", "AI发现"]
+tags: ["qtBench", "代数组合学", "AI发现伦理"]
 ---
 
 # AI Discovery in Combinatorics: From Problems to Solutions and Back to Bigger Problems
 
-发布qtBench含29个代数组合学开放问题，并与OpenAI合作探索前沿AI发现及伦理问题。
+发布qtBench含29个代数组合学开放问题的基准，并与OpenAI合作获得若干解法，讨论AI发现的伦理与发布问题。
 
 [阅读原文](https://arxiv.org/abs/2610.16555)
 

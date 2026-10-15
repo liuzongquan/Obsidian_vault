@@ -3,14 +3,14 @@ title: "SoFT: Soft Targets for Generalizable LLM Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32493"
-tags: ["软目标微调", "SoFT", "泛化"]
+tags: ["SoFT", "软目标微调", "泛化"]
 ---
 
 # SoFT: Soft Targets for Generalizable LLM Fine-Tuning
 
-提出SoFT软目标微调，为演示token设最小目标概率，平衡领域内学习与分布外泛化。
+提出SoFT软目标微调，在教师示范学习与保持基座能力间平衡，在混合域推理与智能体任务上整体最佳。
 
 [阅读原文](https://arxiv.org/abs/2609.32493)
 

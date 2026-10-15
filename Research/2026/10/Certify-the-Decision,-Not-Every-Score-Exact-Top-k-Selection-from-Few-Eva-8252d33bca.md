@@ -2,15 +2,15 @@
 title: "Certify the Decision, Not Every Score: Exact Top-k Selection from Few Evaluations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14996"
-tags: ["CAS", "Top-k选择", "自适应评估"]
+tags: ["认证选择", "自适应选择", "Top-k"]
 ---
 
 # Certify the Decision, Not Every Score: Exact Top-k Selection from Few Evaluations
 
-提出Certified Adaptive Selection，用期望短缺上下界尽早认证精确top-k，在算法选择矩阵上减少评估次数。
+提出认证自适应选择CAS，用预测引导在少量评估内精确识别Top-k集合。
 
 [阅读原文](https://arxiv.org/abs/2610.14996)
 

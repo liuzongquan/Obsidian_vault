@@ -2,15 +2,15 @@
 title: "Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.22583"
-tags: ["SSR", "策略可执行性", "数学推理"]
+tags: ["SSR", "策略检索", "数学推理"]
 ---
 
 # Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance
 
-提出选择性策略检索SSR，利用人机策略差异提升数学推理准确率。
+指出策略可用性与可执行性存在系统性脱节，提出选择性策略检索SSR，在AIME25提升最多13分、Apex提升5分。
 
 [阅读原文](https://arxiv.org/abs/2602.22583)
 

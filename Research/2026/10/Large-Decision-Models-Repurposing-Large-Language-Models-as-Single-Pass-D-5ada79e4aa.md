@@ -2,15 +2,15 @@
 title: "Large Decision Models: Repurposing Large Language Models as Single-Pass Decision Makers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15501"
-tags: ["LDM", "单次决策", "推理蒸馏"]
+tags: ["LDM", "单次前向决策", "182倍加速"]
 ---
 
 # Large Decision Models: Repurposing Large Language Models as Single-Pass Decision Makers
 
-提出Large Decision Models，用一次预填充前向返回标签概率，结合DDS和SPRD训练，推理加速182倍。
+提出Large Decision Models用单次前向返回标签概率，Gemma-4-31B上延迟比推理展开快182倍。
 
 [阅读原文](https://arxiv.org/abs/2610.15501)
 

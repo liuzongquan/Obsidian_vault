@@ -2,15 +2,15 @@
 title: "Data Portability Revisited: Toward the Human-Centric, AI-Driven Data Ecosystems of Tomorrow"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15503"
-tags: ["数据可携带", "AI治理", "个人数据"]
+tags: ["数据可携带", "AI数据生态", "监管框架"]
 ---
 
 # Data Portability Revisited: Toward the Human-Centric, AI-Driven Data Ecosystems of Tomorrow
 
-论文批判美国数据可携带框架偏向服务商，主张以人为中心、个人控制数据空间构建AI驱动数据生态。
+论文审视美国数据可携带监管，主张以人为中心构建AI驱动数据生态。
 
 [阅读原文](https://arxiv.org/abs/2610.15503)
 

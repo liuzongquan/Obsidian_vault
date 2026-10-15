@@ -2,15 +2,15 @@
 title: "Probabilistic Multi-Source Data Selection via Learnable Categorical Priors: Variance Reduction and Guaranteed Derandomization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14942"
-tags: ["ReSGD", "双层数据选择", "随机梯度"]
+tags: ["双层数据选择", "概率松弛", "ReSGD"]
 ---
 
 # Probabilistic Multi-Source Data Selection via Learnable Categorical Priors: Variance Reduction and Guaranteed Derandomization
 
-提出可学习类别先验的概率松弛与ReSGD算法，解决多源双层数据选择的无损舍入和梯度估计问题，并给出近似保证。
+提出基于可学习类别先验的概率松弛方法，实现无损舍入与两点梯度估计，并给出ReSGD算法及近似保证。
 
 [阅读原文](https://arxiv.org/abs/2610.14942)
 

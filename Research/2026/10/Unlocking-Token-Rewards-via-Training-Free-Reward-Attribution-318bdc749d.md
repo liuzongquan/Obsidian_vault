@@ -2,15 +2,15 @@
 title: "Unlocking Token Rewards via Training-Free Reward Attribution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18704"
-tags: ["token奖励", "信用分配", "P2T"]
+tags: ["P2T", "token奖励", "信用分配"]
 ---
 
 # Unlocking Token Rewards via Training-Free Reward Attribution
 
-提出免训练方法，用一阶泰勒近似将过程奖励归因到单个token，Qwen2.5-VL-7B在MathVista提升4.9%、Qwen2.5-Math-7B在AIME24提升11.5%。
+提出免训练token级奖励归因方法P2T，用一阶泰勒近似单次前后向估计影响，在MathVista与AIME上提升。
 
 [阅读原文](https://arxiv.org/abs/2610.18704)
 

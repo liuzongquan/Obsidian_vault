@@ -2,15 +2,15 @@
 title: "Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.06546"
-tags: ["图卷积注意力", "谱滤波", "图扩散"]
+tags: ["图卷积注意力", "图去噪", "DiGress"]
 ---
 
 # Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion
 
-提出图卷积注意力GCA，用图滤波后的查询与键实现谱感知注意力，提升图去噪并加速图扩散生成。
+揭示标准注意力在图去噪中学习平均谱滤波，提出图卷积注意力GCA，提升图去噪与扩散并加速推理。
 
 [阅读原文](https://arxiv.org/abs/2607.06546)
 

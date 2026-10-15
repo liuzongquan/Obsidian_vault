@@ -3,14 +3,14 @@ title: "A Few More Tokens Ahead: Reinforcing Parallelism in Diffusion LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18200"
-tags: ["RePara", "扩散LLM", "并行解码"]
+tags: ["RePara", "扩散LLM", "并行生成"]
 ---
 
 # A Few More Tokens Ahead: Reinforcing Parallelism in Diffusion LLMs
 
-发现扩散LLM在每步16token时数学与代码得分低于15%，提出RePara用组相对策略优化强化短连续token块，训练提速1.96倍。
+提出RePara用组相对策略优化强化短连续token块，在更低去噪预算下提升GSM8K与MATH-500。
 
 [阅读原文](https://arxiv.org/abs/2610.18200)
 

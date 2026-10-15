@@ -2,15 +2,15 @@
 title: "Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specifications Beyond Verifiability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.00280"
-tags: ["Spec-Harness", "JML规范", "形式化验证"]
+tags: ["Spec-Harness", "JML", "形式规约"]
 ---
 
 # Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specifications Beyond Verifiability
 
-提出Spec-Harness从四个维度评估LLM生成JML规范行为充分性，揭示22.7%通过验证的规范无后置条件，并作为反馈提升Codex/Claude Code合成规范质量。
+提出Spec-Harness从四个维度衡量规约行为充分性，揭示22.7%通过验证的规约无后置条件。
 
 [阅读原文](https://arxiv.org/abs/2604.00280)
 

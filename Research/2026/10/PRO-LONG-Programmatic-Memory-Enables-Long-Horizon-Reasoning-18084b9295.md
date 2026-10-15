@@ -2,15 +2,15 @@
 title: "PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.20064"
-tags: ["PRO-LONG", "程序化记忆", "长程推理"]
+tags: ["PRO-LONG", "程序化记忆", "NetHack"]
 ---
 
 # PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning
 
-提出PRO-LONG程序化记忆框架，NetHack得分达基线2.2倍，ARC-AGI-3平均提升18个百分点。
+提出PRO-LONG以程序化记忆管理长时程上下文，在ARC-AGI-3上平均提升18.0个百分点且token少4.2至5.8倍。
 
 [阅读原文](https://arxiv.org/abs/2607.20064)
 

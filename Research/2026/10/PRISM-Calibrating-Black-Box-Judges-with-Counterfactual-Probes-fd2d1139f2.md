@@ -2,15 +2,15 @@
 title: "PRISM: Calibrating Black-Box Judges with Counterfactual Probes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18389"
-tags: ["PRISM", "LLM裁判校准", "反事实探针"]
+tags: ["PRISM", "LLM法官校准", "反事实探针"]
 ---
 
 # PRISM: Calibrating Black-Box Judges with Counterfactual Probes
 
-提出PRISM，用显式施加评价偏置时的分数变化作为代理雅可比并用岭回归学习修正，在SummEval与HANNA上提升与人类排序的一致性。
+提出PRISM用反事实探针与岭回归校准LLM法官，提升与人类排名的一致性。
 
 [阅读原文](https://arxiv.org/abs/2610.18389)
 

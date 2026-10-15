@@ -2,15 +2,15 @@
 title: "Adaptive-Group Process Rewards for GUI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17710"
-tags: ["GUI Agent", "过程奖励", "GRPO"]
+tags: ["GUI智能体", "过程奖励", "GRPO"]
 ---
 
 # Adaptive-Group Process Rewards for GUI Agents
 
-提出自适应组过程奖励框架，动态划分GUI轨迹子目标组并增强GRPO训练。
+提出自适应分组过程奖励框架，将GUI轨迹动态切分为语义子目标组，在动作与组两级估计奖励并增强GRPO结果优势。
 
 [阅读原文](https://arxiv.org/abs/2610.17710)
 

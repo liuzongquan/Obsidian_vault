@@ -2,15 +2,15 @@
 title: "LifeSearch: Benchmarking Deep Research Agents for Real-World Life and Productivity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18092"
-tags: ["LifeSearch", "深度研究", "基准"]
+tags: ["LifeSearch", "深度研究智能体", "生活任务"]
 ---
 
 # LifeSearch: Benchmarking Deep Research Agents for Real-World Life and Productivity
 
-发布LifeSearch基准评测真实生活与生产力场景深度研究Agent，最佳模型仅63.4%。
+发布LifeSearch基准，含203项生活与生产力任务及4000余条评分细则，最强智能体仅得63.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.18092)
 

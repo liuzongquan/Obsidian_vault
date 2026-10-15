@@ -3,14 +3,14 @@ title: "Autonomous Science Bench: Evaluating AI Agents for Autonomous Scientific
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18449"
-tags: ["科学发现", "智能体评测", "实验设计"]
+tags: ["自主科研基准", "实验预算", "设计构建测试"]
 ---
 
 # Autonomous Science Bench: Evaluating AI Agents for Autonomous Scientific Discovery
 
-发布Autonomous Science Bench，含生物化学材料六项预算受限的设计-构建-测试-学习任务，最佳智能体配置144次试验成功率67%。
+发布Autonomous Science Bench，六个预算受限设计-构建-测试-学习任务，最佳配置成功率67%。
 
 [阅读原文](https://arxiv.org/abs/2610.18449)
 

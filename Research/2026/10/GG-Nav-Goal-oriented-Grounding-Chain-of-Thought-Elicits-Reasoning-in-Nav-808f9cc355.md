@@ -2,15 +2,15 @@
 title: "GG-Nav: Goal-oriented Grounding Chain-of-Thought Elicits Reasoning in Navigation Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14541"
-tags: ["GG-Nav", "导航基础模型", "思维链"]
+tags: ["GG-Nav", "目标导航", "思维链"]
 ---
 
 # GG-Nav: Goal-oriented Grounding Chain-of-Thought Elicits Reasoning in Navigation Foundation Models
 
-提出GG-Nav，用目标导向接地链式思维增强导航基础模型，在HM3D等基准成功率提升，并部署Unitree Go2。
+提出GG-Nav导航框架，通过监督微调学习结构化思维链，分观测到证据与证据到决策两阶段，在HM3D ObjectNav、VL-LN、CoIN上成功率分别提升3.1%、16.6%、5.3%，并部署于Unitree Go2。
 
 [阅读原文](https://arxiv.org/abs/2610.14541)
 

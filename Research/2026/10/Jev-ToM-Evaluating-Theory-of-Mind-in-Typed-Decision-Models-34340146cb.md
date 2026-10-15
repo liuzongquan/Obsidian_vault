@@ -2,15 +2,15 @@
 title: "Jev-ToM: Evaluating Theory of Mind in Typed Decision Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18610"
 tags: ["Jev-ToM", "心智理论", "类型化决策模型"]
 ---
 
 # Jev-ToM: Evaluating Theory of Mind in Typed Decision Models
 
-提出Jev-ToM，在11117道题上比较五类类型化决策模型与七个生成式基线，TypeSafe Jev取得73.2%源均衡准确率并在六项能力中排前二。
+提出Jev-ToM，在9个心智理论基准共11117个问题上比较类型化决策模型与生成式基线，最佳模型达73.2%准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.18610)
 

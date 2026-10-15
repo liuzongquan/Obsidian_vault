@@ -3,14 +3,14 @@ title: "Comparative Study of Canvas- and Coordinate-Based Geometry-Conditioned N
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15885"
 tags: ["CaNN", "CoNN", "室内环境预测"]
 ---
 
 # Comparative Study of Canvas- and Coordinate-Based Geometry-Conditioned Neural Networks for Real-Time Prediction of Indoor Environments with Varying Room Dimensions
 
-比较画布式与坐标式几何条件神经网络预测室内气流温度，CaNN与CFD结果一致性更高。
+比较画布式与坐标式几何条件神经网络，用于变房间尺寸室内环境实时预测，CaNN与CFD更一致。
 
 [阅读原文](https://arxiv.org/abs/2610.15885)
 

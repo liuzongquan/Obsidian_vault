@@ -2,15 +2,15 @@
 title: "Unravel: Recovering an Interactive 3D Scene from a Single Image"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16146"
-tags: ["Unravel", "单图3D", "场景重建"]
+tags: ["Unravel", "单图3D", "交互场景"]
 ---
 
 # Unravel: Recovering an Interactive 3D Scene from a Single Image
 
-Unravel用智能体逐层剥离再逆序重建，从单张图像生成可交互3D场景且物理更合理。
+Unravel无需训练，通过逐层剥离与验证从单图重建可交互3D场景，物体更完整且物理更合理。
 
 [阅读原文](https://arxiv.org/abs/2610.16146)
 

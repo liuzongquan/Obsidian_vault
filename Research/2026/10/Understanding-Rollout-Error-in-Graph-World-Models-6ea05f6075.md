@@ -2,15 +2,15 @@
 title: "Understanding Rollout Error in Graph World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27780"
-tags: ["图世界模型", "误差传播", "长期规划"]
+tags: ["图世界模型", "rollout误差", "谱正则化"]
 ---
 
 # Understanding Rollout Error in Graph World Models
 
-研究图世界模型中rollout误差传播，提出Error-Aware GWM提升长期稳定性。
+分析图世界模型中预测误差传播并推导拓扑感知误差界，提出Error-Aware GWM提升长程稳定性。
 
 [阅读原文](https://arxiv.org/abs/2606.27780)
 

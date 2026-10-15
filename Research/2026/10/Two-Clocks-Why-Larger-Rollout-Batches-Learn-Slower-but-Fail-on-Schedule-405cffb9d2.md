@@ -2,15 +2,15 @@
 title: "Two Clocks: Why Larger Rollout Batches Learn Slower but Fail on Schedule in Reinforcement Learning with Verifiable Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18853"
-tags: ["RLVR", "批次大小", "Qwen2.5-Math"]
+tags: ["Two Clocks", "RLVR", "批量大小"]
 ---
 
 # Two Clocks: Why Larger Rollout Batches Learn Slower but Fail on Schedule in Reinforcement Learning with Verifiable Rewards
 
-提出双时钟框架解释RLVR中大批量学习更慢与失败调度，并给出多步训练策略。
+提出双时钟框架解释RLVR中大批量 rollout 学习更慢却按计划失败，并在Qwen2.5-Math-1.5B上验证，导出多步调度策略。
 
 [阅读原文](https://arxiv.org/abs/2610.18853)
 

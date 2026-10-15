@@ -2,15 +2,15 @@
 title: "From Portraits to Pathology: Probing Diagnostic Overreach in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05540"
-tags: ["VLM诊断", "自闭症误判", "面部归因"]
+tags: ["VLM诊断越权", "PARITY", "面孔推断"]
 ---
 
 # From Portraits to Pathology: Probing Diagnostic Overreach in Vision-Language Models
 
-构建PARITY数据集并评测27个VLM，发现模型会从面部表情给出无依据的精神诊断。
+构建PARITY数据集，评测27个视觉语言模型是否会对面孔做出无依据的精神疾病诊断，发现普遍过度推断。
 
 [阅读原文](https://arxiv.org/abs/2609.05540)
 

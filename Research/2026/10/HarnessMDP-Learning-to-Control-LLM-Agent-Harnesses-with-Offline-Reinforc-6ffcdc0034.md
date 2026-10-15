@@ -2,15 +2,15 @@
 title: "HarnessMDP: Learning to Control LLM Agent Harnesses with Offline Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.05458"
-tags: ["HarnessMDP", "智能体执行", "离线RL"]
+tags: ["HarnessMDP", "Agent Harness", "离线RL"]
 ---
 
 # HarnessMDP: Learning to Control LLM Agent Harnesses with Offline Reinforcement Learning
 
-提出HarnessMDP，将智能体执行编排建模为有限时域MDP，离线学习harness策略并在线控制新执行。
+提出HarnessMDP，将LLM智能体执行harness建模为MDP并用离线RL学习控制策略，在编码与AgentBench等任务提升表现。
 
 [阅读原文](https://arxiv.org/abs/2607.05458)
 

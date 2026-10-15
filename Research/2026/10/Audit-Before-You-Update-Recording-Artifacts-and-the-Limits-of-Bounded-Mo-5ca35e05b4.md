@@ -3,14 +3,14 @@ title: "Audit Before You Update: Recording Artifacts and the Limits of Bounded M
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 75
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19020"
-tags: ["MIMIC-IV", "模型更新", "记录伪影"]
+tags: ["MIMIC-IV", "受限更新", "ICU预测"]
 ---
 
 # Audit Before You Update: Recording Artifacts and the Limits of Bounded Model Updates in MIMIC-IV ICU Prediction
 
-审计MIMIC-IV的记录伪影后评估有界模型更新，发现更新策略表现依赖于目标、模型族与学习率设置。
+审计MIMIC-IV记录噪声并重评ICU预测模型的参数受限更新协议，发现更新边界应按目标选择。
 
 [阅读原文](https://arxiv.org/abs/2607.19020)
 

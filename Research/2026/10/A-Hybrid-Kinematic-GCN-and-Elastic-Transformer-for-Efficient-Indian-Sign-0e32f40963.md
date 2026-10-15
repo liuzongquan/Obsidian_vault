@@ -2,15 +2,15 @@
 title: "A Hybrid Kinematic GCN and Elastic Transformer for Efficient Indian Sign Language Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14680"
-tags: ["印度手语识别", "GCN", "Elastic Transformer"]
+tags: ["印度手语识别", "GCN", "弹性Transformer"]
 ---
 
 # A Hybrid Kinematic GCN and Elastic Transformer for Efficient Indian Sign Language Recognition
 
-论文提出运动学条件自适应GCN与弹性Transformer混合框架做印度手语识别，并构建120类9453视频数据集，准确率89.8%。
+提出混合GCN与弹性Transformer框架，并建9453视频数据集，手语识别达89.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.14680)
 

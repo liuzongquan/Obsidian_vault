@@ -2,15 +2,15 @@
 title: "Upstream Influence, Downstream Re-Anchoring in LLM Agent Chains"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17723"
-tags: ["多智能体", "信息架构", "再锚定"]
+tags: ["LLM Agent链", "立场注入", "重锚定"]
 ---
 
 # Upstream Influence, Downstream Re-Anchoring in LLM Agent Chains
 
-研究LLM智能体链中信息架构对协调操纵传播的影响，发现下游存在部分再锚定。
+研究LLM多智能体链中立场注入的传播，第三次传递后偏移减少过半，链结构无关而模型易感性差四倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17723)
 

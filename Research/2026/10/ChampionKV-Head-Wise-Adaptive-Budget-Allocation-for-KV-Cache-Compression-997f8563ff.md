@@ -2,15 +2,15 @@
 title: "ChampionKV: Head-Wise Adaptive Budget Allocation for KV Cache Compression"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18026"
-tags: ["ChampionKV", "KV缓存压缩", "头级预算"]
+tags: ["ChampionKV", "KV缓存", "头级预算"]
 ---
 
 # ChampionKV: Head-Wise Adaptive Budget Allocation for KV Cache Compression
 
-ChampionKV按头自适应分配KV缓存预算，在Llama3.1-70B上显著提升长上下文压缩表现。
+提出ChampionKV头级自适应预算分配，在70B模型紧预算下显著提升压缩效果。
 
 [阅读原文](https://arxiv.org/abs/2610.18026)
 

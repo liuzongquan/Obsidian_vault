@@ -2,15 +2,15 @@
 title: "AutoMARS: Automatic and Scalable Multi-Agent Large Language Model Framework for Supply Chain Risk Assessment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17206"
-tags: ["AutoMARS", "供应链风险", "多域评估"]
+tags: ["AutoMARS", "供应链风险", "多智能体"]
 ---
 
 # AutoMARS: Automatic and Scalable Multi-Agent Large Language Model Framework for Supply Chain Risk Assessment
 
-提出AutoMARS多智能体供应链风险评估框架，自动规划任务并整合多域风险因素。
+提出AutoMARS多智能体框架，自动规划并协调专职智能体调用外部工具，实现可扩展的供应链风险比较评估。
 
 [阅读原文](https://arxiv.org/abs/2610.17206)
 

@@ -2,15 +2,15 @@
 title: "LIBERO-Industry: Benchmarking Robotic Manipulation under Industrial Process Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16782"
-tags: ["LIBERO工业", "机器人操作", "过程约束"]
+tags: ["LIBERO-Industry", "工业操作", "机器人基准"]
 ---
 
 # LIBERO-Industry: Benchmarking Robotic Manipulation under Industrial Process Constraints
 
-提出LIBERO-Industry基准，将产品变体、动态物流等工业约束纳入机器人操作评估。
+发布LIBERO-Industry基准，含216个任务，系统变化几何、传送带速度与交互窗口，评估五种通用机器人策略的退化情况。
 
 [阅读原文](https://arxiv.org/abs/2610.16782)
 

@@ -2,15 +2,15 @@
 title: "Measuring Learned Equivariance: An Information Theoretic Approach"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17269"
-tags: ["学习等变性", "信息论", "CKA"]
+tags: ["等变性度量", "互信息", "CKA"]
 ---
 
 # Measuring Learned Equivariance: An Information Theoretic Approach
 
-提出用归一化互信息和CKA测量神经网络学习到的等变性，无需恢复隐藏变换规则。
+提出用归一化互信息与CKA度量神经网络学习到的等变性，无需恢复隐藏变换规则。
 
 [阅读原文](https://arxiv.org/abs/2610.17269)
 

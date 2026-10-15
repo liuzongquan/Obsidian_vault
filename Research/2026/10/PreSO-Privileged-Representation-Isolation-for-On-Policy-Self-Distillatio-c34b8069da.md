@@ -3,14 +3,14 @@ title: "PreSO: Privileged Representation Isolation for On-Policy Self-Distillati
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14001"
-tags: ["在线自蒸馏", "特权信息", "数学推理"]
+tags: ["PreSO", "同策略自蒸馏", "数学竞赛"]
 ---
 
 # PreSO: Privileged Representation Isolation for On-Policy Self-Distillation
 
-提出PreSO，用紧凑提示并投影到低秩子空间进行在线自蒸馏，在五个竞赛数学基准上较基座模型平均准确率提升6.8、9.0、10.0点。
+提出PreSO，用紧凑提示限制特权信息并按跨问题低秩子空间投影蒸馏目标，在五个竞赛级数学基准上对Qwen3 1.7B/4B/8B分别提升6.8、9.0、10.0分。
 
 [阅读原文](https://arxiv.org/abs/2610.14001)
 

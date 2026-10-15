@@ -2,15 +2,15 @@
 title: "When Log Parsing Removes What Matters: Detecting Failures in Distributed GPU Workloads"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14009"
-tags: ["GPU故障", "日志解析", "GF-Bench"]
+tags: ["GF-Bench", "GPU故障检测", "日志解析"]
 ---
 
 # When Log Parsing Removes What Matters: Detecting Failures in Distributed GPU Workloads
 
-提出GF-Bench生成分布式GPU负载故障，发现解析日志上无方法能同时可靠检测两类故障，原始日志的LogPrompt F1达0.983但成本高8.7倍。
+提出GF-Bench分布式GPU故障基准，含220个双GPU执行样本，评测显示解析日志下最强F1仅0.667，原始日志上LogPrompt达0.983但token与成本大幅上升。
 
 [阅读原文](https://arxiv.org/abs/2610.14009)
 

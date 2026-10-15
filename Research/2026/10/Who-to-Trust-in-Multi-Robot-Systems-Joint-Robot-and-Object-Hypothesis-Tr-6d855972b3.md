@@ -2,15 +2,15 @@
 title: "Who to Trust in Multi-Robot Systems: Joint Robot and Object Hypothesis Trust Inference via Neural-Symbolic Cross-Validation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14530"
-tags: ["NeST-Bayes", "多机器人", "信任推断"]
+tags: ["NeST-Bayes", "多机器人信任", "神经符号"]
 ---
 
 # Who to Trust in Multi-Robot Systems: Joint Robot and Object Hypothesis Trust Inference via Neural-Symbolic Cross-Validation
 
-提出NeST-Bayes神经符号框架，仅凭机器人间观测一致性联合推断机器人与目标假设信任，攻击下精度98.8%。
+提出神经符号框架NeST-Bayes，仅靠机器人间观测一致性联合推断机器人与物体假设信任，经Beta分布贝叶斯更新累积证据，在攻击下达98.8%机器人精度与93.8%召回。
 
 [阅读原文](https://arxiv.org/abs/2610.14530)
 

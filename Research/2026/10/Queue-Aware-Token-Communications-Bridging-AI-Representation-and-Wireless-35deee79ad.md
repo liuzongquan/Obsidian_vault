@@ -2,15 +2,15 @@
 title: "Queue-Aware Token Communications: Bridging AI Representation and Wireless Service"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16730"
-tags: ["Token通信", "队列感知", "无线AI"]
+tags: ["Token通信", "队列感知", "无线网络"]
 ---
 
 # Queue-Aware Token Communications: Bridging AI Representation and Wireless Service
 
-提出队列感知Token通信框架，将token队列纳入AI原生无线服务管道。
+提出队列感知的Token通信框架，将Token队列纳入AI原生无线服务管道，讨论预算感知的表示与服务优化。
 
 [阅读原文](https://arxiv.org/abs/2610.16730)
 

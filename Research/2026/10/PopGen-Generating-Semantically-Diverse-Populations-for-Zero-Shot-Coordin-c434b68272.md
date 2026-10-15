@@ -3,14 +3,14 @@ title: "PopGen: Generating Semantically Diverse Populations for Zero-Shot Coordi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15969"
-tags: ["PopGen", "零样本协作", "多智能体"]
+tags: ["PopGen", "零样本协调", "语义多样性"]
 ---
 
 # PopGen: Generating Semantically Diverse Populations for Zero-Shot Coordination
 
-提出PopGen用LLM生成语义多样智能体种群，训练合作者在四个协作环境中提升零样本协作和最差情况表现。
+提出PopGen用LLM生成语义多样群体，训练合作者与未见伙伴零样本协作，优于群体博弈基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15969)
 

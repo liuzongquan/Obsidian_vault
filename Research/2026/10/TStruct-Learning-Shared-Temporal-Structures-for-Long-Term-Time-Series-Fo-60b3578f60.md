@@ -2,15 +2,15 @@
 title: "TStruct: Learning Shared Temporal Structures for Long-Term Time-Series Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17864"
-tags: ["TStruct", "时间序列预测", "共享结构"]
+tags: ["TStruct", "时序预测", "共享结构"]
 ---
 
 # TStruct: Learning Shared Temporal Structures for Long-Term Time-Series Forecasting
 
-TStruct直接参数化共享时序依赖矩阵，用动态权重组合，提升长期时间序列预测。
+提出TStruct网络参数化共享时序依赖矩阵，在所有数据集上精度优于强基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17864)
 

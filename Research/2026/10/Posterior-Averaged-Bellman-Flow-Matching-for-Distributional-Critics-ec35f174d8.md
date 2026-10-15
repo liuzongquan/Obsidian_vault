@@ -3,14 +3,14 @@ title: "Posterior-Averaged Bellman Flow Matching for Distributional Critics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17788"
-tags: ["贝尔曼流匹配", "分布评论家", "OGBench"]
+tags: ["PA-BFM", "分布critic", "Bellman流匹配"]
 ---
 
 # Posterior-Averaged Bellman Flow Matching for Distributional Critics
 
-提出后验平均贝尔曼流匹配，降低目标MSE和梯度方差，在50个OGBench任务上超越Value Flows。
+提出PA-BFM用后验平均速度回归，目标MSE降79.7%，OGBench 50任务优于Value Flows。
 
 [阅读原文](https://arxiv.org/abs/2610.17788)
 

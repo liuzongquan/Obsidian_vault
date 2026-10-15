@@ -2,15 +2,15 @@
 title: "Game-Creation-Agents: Autonomous Game Production"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16776"
-tags: ["GCA", "游戏生成", "Phaser 4"]
+tags: ["GCA", "游戏自动生产", "Phaser 4"]
 ---
 
 # Game-Creation-Agents: Autonomous Game Production
 
-提出Game-Creation-Agents多智能体流水线，将自然语言请求转为可运行的Phaser 4浏览器游戏。
+提出Game-Creation-Agents，用八个专职智能体把自然语言请求转为可运行的Phaser 4浏览器游戏，人工评测各维度均更优。
 
 [阅读原文](https://arxiv.org/abs/2610.16776)
 

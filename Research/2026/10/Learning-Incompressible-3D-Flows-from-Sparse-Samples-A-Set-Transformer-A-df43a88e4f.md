@@ -3,14 +3,14 @@ title: "Learning Incompressible 3D Flows from Sparse Samples: A Set Transformer 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16645"
-tags: ["DFK-Former", "不可压缩流", "散度自由"]
+tags: ["DFK-Former", "无散度流", "稀疏重建"]
 ---
 
 # Learning Incompressible 3D Flows from Sparse Samples: A Set Transformer Approach to Divergence-Free Kernel Fitting
 
-提出DFK-Former从稀疏样本重建无散度速度场，推理速度比逐场优化快三个数量级。
+DFK-Former一次前向预测无散度核参数，重建速度较逐场优化快三个数量级，端点误差最多降4.6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.16645)
 

@@ -2,15 +2,15 @@
 title: "Transparent Information Flow Modeling for Role-Aware AI Act Assessment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16916"
-tags: ["AI法案", "信息流建模", "角色感知"]
+tags: ["AI法案", "信息流方法", "合规评估"]
 ---
 
 # Transparent Information Flow Modeling for Role-Aware AI Act Assessment
 
-用信息流方法对公共部门招聘AI进行AI法案合规评估，跨越提供者与部署者边界。
+用信息流方法对公共部门招聘工具做EU AI法案合规评估，展示其在角色责任、风险路径与预期用途对齐上的作用。
 
 [阅读原文](https://arxiv.org/abs/2610.16916)
 

@@ -2,15 +2,15 @@
 title: "Hyperbolic Time Series Forecasting with Learnable Decomposition and Manifold Dynamics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15760"
-tags: ["HyperForecast", "双曲空间", "时间序列"]
+tags: ["HyperForecast", "双曲空间", "时间序列预测"]
 ---
 
 # Hyperbolic Time Series Forecasting with Learnable Decomposition and Manifold Dynamics
 
-HyperForecast首个在双曲空间建模频率层级的长时预测框架，11个基准中9个最优。
+提出首个在双曲空间运行的长期时间序列预测框架HyperForecast，11个基准中9个最优，长时程MSE最多降低58%。
 
 [阅读原文](https://arxiv.org/abs/2610.15760)
 

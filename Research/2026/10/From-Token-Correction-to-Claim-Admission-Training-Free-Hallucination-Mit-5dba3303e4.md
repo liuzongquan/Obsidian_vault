@@ -2,15 +2,15 @@
 title: "From Token Correction to Claim Admission: Training-Free Hallucination Mitigation for Large Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17706"
-tags: ["EGVCA", "幻觉缓解", "视觉语言模型"]
+tags: ["EGVCA", "视觉语言模型", "幻觉缓解"]
 ---
 
 # From Token Correction to Claim Admission: Training-Free Hallucination Mitigation for Large Vision-Language Models
 
-提出免训练EGVCA，通过图像依赖支持度准入语义主张，降低LVLM物体幻觉。
+提出免训练框架EGVCA，以图像依赖支持度准入语义主张，在POPE九种设置中八种取得最高F1。
 
 [阅读原文](https://arxiv.org/abs/2610.17706)
 

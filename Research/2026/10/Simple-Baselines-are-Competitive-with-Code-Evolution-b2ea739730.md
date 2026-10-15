@@ -2,15 +2,15 @@
 title: "Simple Baselines are Competitive with Code Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.16805"
-tags: ["代码演化", "基线比较", "搜索空间"]
+tags: ["代码进化", "简单基线", "搜索空间"]
 ---
 
 # Simple Baselines are Competitive with Code Evolution
 
-研究表明简单基线在多个领域匹配或超越复杂代码演化方法，搜索空间比算法更关键。
+提出两个简单基线并与主流代码进化流程比较，发现基线在多个领域匹配或超越现有方法，且搜索空间比搜索算法更关键。
 
 [阅读原文](https://arxiv.org/abs/2602.16805)
 

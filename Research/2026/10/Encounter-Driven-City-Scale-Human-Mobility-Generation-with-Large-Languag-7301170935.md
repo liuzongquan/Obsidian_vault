@@ -2,15 +2,15 @@
 title: "Encounter-Driven City-Scale Human Mobility Generation with Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17672"
-tags: ["EncounterMob", "人类移动生成", "LLM"]
+tags: ["EncounterMob", "人类移动生成", "相遇恢复"]
 ---
 
 # Encounter-Driven City-Scale Human Mobility Generation with Large Language Models
 
-提出EncounterMob遭遇驱动框架生成城市级人类移动，参与者-时间-地点联合误差降低40%。
+提出相遇驱动的EncounterMob框架生成城市级人类移动，在七项相遇指标与六项个人移动指标上全面领先，联合误差降低40%以上。
 
 [阅读原文](https://arxiv.org/abs/2610.17672)
 

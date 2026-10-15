@@ -3,14 +3,14 @@ title: "LURE: a Phase-Labelled Synthetic Corpus of Online-Grooming Exchanges"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15908"
-tags: ["LURE", "合成语料", "网络诱拐"]
+tags: ["LURE", "合成语料", "网络诱骗"]
 ---
 
 # LURE: a Phase-Labelled Synthetic Corpus of Online-Grooming Exchanges
 
-发布LURE合成在线诱拐对话语料，含2121段交流并标注四阶段和情绪，标签恢复准确率0.85/0.93。
+发布LURE合成在线诱骗对话语料，含2121段交流并标注阶段与情绪，支持早期预警研究。
 
 [阅读原文](https://arxiv.org/abs/2610.15908)
 

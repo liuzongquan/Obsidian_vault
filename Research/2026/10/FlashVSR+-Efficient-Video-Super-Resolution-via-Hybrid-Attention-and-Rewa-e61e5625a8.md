@@ -2,15 +2,15 @@
 title: "FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17552"
-tags: ["FlashVSR+", "视频超分", "混合注意力"]
+tags: ["FlashVSR+", "视频超分", "奖励蒸馏"]
 ---
 
 # FlashVSR+: Efficient Video Super-Resolution via Hybrid Attention and Reward-Yield Distribution Matching
 
-FlashVSR+用混合注意力和奖励产出分布匹配，实现单卡4090的4K视频超分与偏好对齐。
+提出FlashVSR+，用混合注意力实现最高2倍DiT加速，单张24GB 4090可做4K视频超分。
 
 [阅读原文](https://arxiv.org/abs/2610.17552)
 

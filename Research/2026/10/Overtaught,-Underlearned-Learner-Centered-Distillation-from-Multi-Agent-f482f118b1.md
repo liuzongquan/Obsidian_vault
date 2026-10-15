@@ -2,15 +2,15 @@
 title: "Overtaught, Underlearned: Learner-Centered Distillation from Multi-Agent Discussion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16543"
-tags: ["FAR", "多智能体蒸馏", "学习者中心"]
+tags: ["FAR蒸馏", "多智能体讨论", "学习者中心"]
 ---
 
 # Overtaught, Underlearned: Learner-Centered Distillation from Multi-Agent Discussion
 
-提出FAR以学习者为中心的多智能体讨论蒸馏方法，减少过度教学与学习不足。
+提出FAR学习者中心蒸馏方法，折叠讨论解、按学生状态补课，在两个学生和四项推理任务上优于全图蒸馏。
 
 [阅读原文](https://arxiv.org/abs/2610.16543)
 

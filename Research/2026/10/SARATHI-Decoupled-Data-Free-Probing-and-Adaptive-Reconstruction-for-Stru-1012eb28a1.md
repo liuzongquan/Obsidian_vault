@@ -2,15 +2,15 @@
 title: "SARATHI: Decoupled Data-Free Probing and Adaptive Reconstruction for Structured LLM Pruning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15514"
 tags: ["SARATHI", "结构化剪枝", "无数据探测"]
 ---
 
 # SARATHI: Decoupled Data-Free Probing and Adaptive Reconstruction for Structured LLM Pruning
 
-SARATHI将神经元选择与权重重建解耦，无需校准数据即可实现低显存结构化剪枝。
+提出解耦神经元选择与权重重构的结构化剪枝框架SARATHI，在15–40%稀疏度下保持有竞争力的困惑度与零样本准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.15514)
 

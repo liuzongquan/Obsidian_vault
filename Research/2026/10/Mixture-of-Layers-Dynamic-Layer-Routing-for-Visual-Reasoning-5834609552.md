@@ -2,15 +2,15 @@
 title: "Mixture of Layers: Dynamic Layer Routing for Visual Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09440"
-tags: ["层路由", "视觉推理", "MLLM"]
+tags: ["Mixture of Layers", "层路由", "视觉推理"]
 ---
 
 # Mixture of Layers: Dynamic Layer Routing for Visual Reasoning
 
-提出Mixture of Layers按指令在视觉编码器层间路由，V*整体准确率提升18.9%。
+提出MoL指令条件化的视觉patch级层路由，动态聚合中间视觉编码器层表征，在V*准确率提升18.9%、CharXiv提升16.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.09440)
 

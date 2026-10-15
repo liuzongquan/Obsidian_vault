@@ -3,14 +3,14 @@ title: "MFG: Multi-turn Feedback Guided Molecular Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18851"
-tags: ["分子优化", "多目标", "反馈强化学习"]
+tags: ["MFG", "分子优化", "多轮反馈"]
 ---
 
 # MFG: Multi-turn Feedback Guided Molecular Optimization
 
-提出多轮反馈引导的MFG分子优化框架，训练LLM利用历史反馈渐进优化，GeLLM3O-MFG相似度约束成功率81.50%，高于基座70.81%。
+提出多轮反馈引导的分子优化强化学习框架MFG，相似性约束成功率81.50%，超基线70.81%。
 
 [阅读原文](https://arxiv.org/abs/2610.18851)
 

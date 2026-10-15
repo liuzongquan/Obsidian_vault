@@ -2,15 +2,15 @@
 title: "Tools as Continuous Flow for Evolving Agentic Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.07339"
-tags: ["FlowAgent", "连续流", "工具链推理"]
+tags: ["FlowAgent", "流匹配", "工具链推理"]
 ---
 
 # Tools as Continuous Flow for Evolving Agentic Reasoning
 
-将工具链推理建模为连续轨迹生成，提出FlowAgent提升长程推理鲁棒性。
+提出FlowAgent将工具链重构为语义空间连续轨迹，用条件流匹配生成全局规划，提升长程推理鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2605.07339)
 

@@ -3,14 +3,14 @@ title: "From Brewing to Resolution: Tracing the Internal Lifecycle of Code Reaso
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.17648"
-tags: ["代码推理", "线性探针", "CSD"]
+tags: ["代码推理", "内部生命周期", "线性探针"]
 ---
 
 # From Brewing to Resolution: Tracing the Internal Lifecycle of Code Reasoning in LLMs
 
-研究LLM代码推理内部生命周期，发现答案在可自解码前多层已线性可恢复。
+提出双诊断框架追踪LLM代码推理内部生命周期，发现Resolved仅41.5%，函数调用深度增加时解决率骤降。
 
 [阅读原文](https://arxiv.org/abs/2606.17648)
 

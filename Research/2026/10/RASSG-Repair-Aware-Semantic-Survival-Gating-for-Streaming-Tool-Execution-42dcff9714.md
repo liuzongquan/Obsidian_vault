@@ -2,15 +2,15 @@
 title: "RASSG: Repair-Aware Semantic Survival Gating for Streaming Tool Execution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14659"
-tags: ["RASSG", "流式工具执行", "语音助手"]
+tags: ["RASSG", "流式工具执行", "陈旧执行率"]
 ---
 
 # RASSG: Repair-Aware Semantic Survival Gating for Streaming Tool Execution
 
-论文提出RASSG，在流式语音中联合控制工具启动与取消，将ReCAST前瞻修复子集的陈旧执行率从50%降至3.15%。
+提出RASSG门控机制，将流式语音工具执行的陈旧执行率从50%降至3.15%。
 
 [阅读原文](https://arxiv.org/abs/2610.14659)
 

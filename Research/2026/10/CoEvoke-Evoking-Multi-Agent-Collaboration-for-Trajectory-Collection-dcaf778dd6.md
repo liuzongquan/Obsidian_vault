@@ -2,15 +2,15 @@
 title: "CoEvoke: Evoking Multi-Agent Collaboration for Trajectory Collection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14021"
-tags: ["多智能体协作", "轨迹收集", "扰动"]
+tags: ["CoEvoke", "多智能体协作", "轨迹收集"]
 ---
 
 # CoEvoke: Evoking Multi-Agent Collaboration for Trajectory Collection
 
-提出CoEvoke跨域框架，用受控扰动与受限参考引导收集纠错轨迹，4567条轨迹使ACPBench-Hard成功率从35.38%升至42.12%。
+提出CoEvoke跨域框架，通过受控扰动与受限参考引导收集4567条可重建轨迹，使ACPBench-Hard成功率从35.38%升至42.12%，SWE验证器训练提升7.60-9.40分。
 
 [阅读原文](https://arxiv.org/abs/2610.14021)
 

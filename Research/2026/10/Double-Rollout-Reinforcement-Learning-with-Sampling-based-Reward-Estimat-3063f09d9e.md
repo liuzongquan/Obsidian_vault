@@ -2,15 +2,15 @@
 title: "Double-Rollout Reinforcement Learning with Sampling-based Reward Estimation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16593"
-tags: ["双rollout", "RLVR", "AIME 2026"]
+tags: ["双Rollout RL", "奖励估计", "Nemotron"]
 ---
 
 # Double-Rollout Reinforcement Learning with Sampling-based Reward Estimation
 
-提出双rollout强化学习用采样奖励估计，将Nemotron-3-Nano-30B在AIME 2026提升至95.4%。
+提出双rollout强化学习，用截断前缀的续写平均奖励替代原始奖励，把Nemotron-3-Nano-30B在AIME 2026提升至95.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.16593)
 

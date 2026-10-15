@@ -2,15 +2,15 @@
 title: "OmniCam: Omni-Camera Trajectory Generation via Geometry-Grounded Pose Token Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09513"
-tags: ["相机轨迹", "全景图", "视频生成"]
+tags: ["OmniCam", "相机轨迹生成", "全景"]
 ---
 
 # OmniCam: Omni-Camera Trajectory Generation via Geometry-Grounded Pose Token Learning
 
-提出OmniCam从全景图与文本生成相机轨迹，轨迹误差降低28-47%，碰撞率降65.8%。
+提出OmniCam自回归模型，从单张全景图与文本描述生成相机位姿序列，并构建含267,700条轨迹的OmniCaT数据集，轨迹误差降低28-47%、碰撞率降低65.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.09513)
 

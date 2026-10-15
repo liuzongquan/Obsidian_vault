@@ -2,15 +2,15 @@
 title: "MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18478"
-tags: ["MemoryVLN", "视觉语言导航", "自我中心记忆"]
+tags: ["MemoryVLN", "视觉语言导航", "自中心记忆"]
 ---
 
 # MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation
 
-提出MemoryVLN记忆驱动导航系统，含长序列压缩、自我中心记忆表示与分层记忆库，在R2R-CE和RxR-CE上成功率提升2%与6.5%。
+提出MemoryVLN记忆驱动导航系统，含长序列压缩与自中心记忆表示，在R2R-CE与RxR-CE成功率提升2%和6.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.18478)
 

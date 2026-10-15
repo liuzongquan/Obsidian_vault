@@ -2,15 +2,15 @@
 title: "Which Optimizer Leaks Most? Optimizer Implicit Bias as a Training-Data Privacy Controller"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18294"
-tags: ["优化器隐式偏置", "训练数据重构", "隐私泄露"]
+tags: ["优化器隐式偏差", "训练数据重建", "隐私"]
 ---
 
 # Which Optimizer Leaks Most? Optimizer Implicit Bias as a Training-Data Privacy Controller
 
-研究不同优化器的隐式偏置对训练数据重构的影响，实验显示Muon训练的模型比SGD更易被重构，Adam在测试攻击下持续更具抵抗力。
+研究发现SGD与Muon的KKT隐式偏差可重建训练样本，Adam在实验中更抗攻击。
 
 [阅读原文](https://arxiv.org/abs/2610.18294)
 

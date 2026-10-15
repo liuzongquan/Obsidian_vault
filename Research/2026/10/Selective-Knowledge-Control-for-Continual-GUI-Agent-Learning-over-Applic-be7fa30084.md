@@ -3,14 +3,14 @@ title: "Selective Knowledge Control for Continual GUI Agent Learning over Applic
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.06530"
-tags: ["GUI智能体", "持续学习", "梯度操纵"]
+tags: ["GUI智能体", "持续学习", "梯度手术"]
 ---
 
 # Selective Knowledge Control for Continual GUI Agent Learning over Application Streams
 
-提出激活条件的选择性知识控制方法，按前向激活做神经元级梯度截断与正交投影，缓解GUI智能体在多应用流中的灾难性遗忘。
+提出激活条件的选择性知识控制，用神经元级梯度操作缓解GUI智能体在应用流中的灾难性遗忘。
 
 [阅读原文](https://arxiv.org/abs/2609.06530)
 

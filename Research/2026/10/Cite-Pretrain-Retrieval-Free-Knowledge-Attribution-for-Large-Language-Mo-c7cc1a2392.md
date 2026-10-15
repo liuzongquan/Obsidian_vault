@@ -2,15 +2,15 @@
 title: "Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.17585"
-tags: ["CitePretrain", "引用生成", "持续预训练"]
+tags: ["CitePretrainBench", "引用精度", "持续预训练"]
 ---
 
 # Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models
 
-提出无需检索的知识引用方法Active Indexing，提升LLM引用精度最高30.2个百分点。
+研究无需检索的预训练知识引用，提出CitePretrainBench与主动索引方法，在Qwen-2.5-7B/3B上将引用精度最多提升30.2个百分点。
 
 [阅读原文](https://arxiv.org/abs/2506.17585)
 

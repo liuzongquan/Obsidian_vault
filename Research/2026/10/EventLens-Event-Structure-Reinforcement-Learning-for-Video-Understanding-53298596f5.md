@@ -2,15 +2,15 @@
 title: "EventLens: Event-Structure Reinforcement Learning for Video Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16172"
-tags: ["EventLens", "视频理解", "事件结构"]
+tags: ["EventLens", "视频理解", "事件结构RL"]
 ---
 
 # EventLens: Event-Structure Reinforcement Learning for Video Understanding
 
-EventLens以事件结构恢复为视觉中心RL目标，并用多教师在线蒸馏整合专精策略。
+EventLens用事件结构恢复的强化学习训练视频理解，并用多教师蒸馏统一策略，提升时序推理。
 
 [阅读原文](https://arxiv.org/abs/2610.16172)
 

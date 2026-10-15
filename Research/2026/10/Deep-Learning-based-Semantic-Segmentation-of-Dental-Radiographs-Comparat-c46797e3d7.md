@@ -2,15 +2,15 @@
 title: "Deep Learning-based Semantic Segmentation of Dental Radiographs: Comparative Evaluation of PSPNet, DeepLabv3, UNet, and UNet++"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15061"
-tags: ["牙科影像", "语义分割", "UNet++"]
+tags: ["牙科影像分割", "UNet++", "语义分割对比"]
 ---
 
 # Deep Learning-based Semantic Segmentation of Dental Radiographs: Comparative Evaluation of PSPNet, DeepLabv3, UNet, and UNet++
 
-对比PSPNet、DeepLabv3、UNet和UNet++在牙科X光分割，UNet++在300x300和批大小16下IoU最高0.6719。
+在统一实验设置下对比PSPNet、DeepLabv3、UNet与UNet++在牙科X光分割上的表现，UNet++取得最高IoU 0.6719。
 
 [阅读原文](https://arxiv.org/abs/2610.15061)
 

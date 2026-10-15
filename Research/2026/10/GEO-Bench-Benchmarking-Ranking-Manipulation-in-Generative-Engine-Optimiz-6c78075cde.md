@@ -2,15 +2,15 @@
 title: "GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.29107"
-tags: ["GEO-Bench", "排名操纵", "生成引擎优化"]
+tags: ["GEO-Bench", "排序操纵", "生成引擎优化"]
 ---
 
 # GEO-Bench: Benchmarking Ranking Manipulation in Generative Engine Optimization
 
-提出GEO-Bench统一评估生成引擎优化排名操纵攻击，比较黑盒、白盒和C-SEO策略，发现有效性与隐蔽性存在权衡且访问模型不预测攻击强度。
+提出GEO-Bench统一评估生成引擎优化中的排序操纵攻击，发现黑盒改写可媲美梯度攻击且更难检测。
 
 [阅读原文](https://arxiv.org/abs/2605.29107)
 

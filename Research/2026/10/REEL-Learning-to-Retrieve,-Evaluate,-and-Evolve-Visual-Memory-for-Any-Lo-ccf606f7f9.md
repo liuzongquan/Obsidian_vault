@@ -2,15 +2,15 @@
 title: "REEL: Learning to Retrieve, Evaluate, and Evolve Visual Memory for Any Long-Horizon Multi-Shot Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16632"
-tags: ["REEL", "视频生成", "视觉记忆"]
+tags: ["REEL", "视觉记忆", "多镜头视频"]
 ---
 
 # REEL: Learning to Retrieve, Evaluate, and Evolve Visual Memory for Any Long-Horizon Multi-Shot Video Generation
 
-提出REEL通用视觉记忆规划器，通过检索和更新记忆提升多镜头视频生成一致性。
+REEL作为通用视觉记忆规划器，通过三阶段训练提升跨镜头一致性15.1%和20.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.16632)
 

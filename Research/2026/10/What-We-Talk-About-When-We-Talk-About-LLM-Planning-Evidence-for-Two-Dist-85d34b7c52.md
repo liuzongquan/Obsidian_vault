@@ -2,15 +2,15 @@
 title: "What We Talk About When We Talk About LLM Planning: Evidence for Two Distinct Planning Abilities"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.11197"
-tags: ["LLM规划", "IRT", "结构枚举"]
+tags: ["规划能力", "项目反应理论", "ACPBench"]
 ---
 
 # What We Talk About When We Talk About LLM Planning: Evidence for Two Distinct Planning Abilities
 
-用多维IRT分析LLM规划，发现操作推理与结构枚举两种潜在能力维度。
+用多维项目反应理论分析LLM规划，识别操作推理与结构枚举两个潜在能力维度。
 
 [阅读原文](https://arxiv.org/abs/2607.11197)
 

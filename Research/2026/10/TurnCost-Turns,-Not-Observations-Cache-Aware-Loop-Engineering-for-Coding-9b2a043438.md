@@ -2,15 +2,15 @@
 title: "TurnCost: Turns, Not Observations: Cache-Aware Loop Engineering for Coding Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15093"
-tags: ["TurnCost", "编码Agent", "前缀缓存"]
+tags: ["TurnCost", "编码智能体", "缓存感知"]
 ---
 
 # TurnCost: Turns, Not Observations: Cache-Aware Loop Engineering for Coding Agents
 
-分析600条编码Agent轨迹，发现轮数解释84%成本方差，98.6%输入token由前缀缓存提供，提议关注减少无效轮数。
+分析600条编码智能体轨迹发现轮次解释84%成本方差，观测压缩收益有限，并发布TurnCost重打分工具。
 
 [阅读原文](https://arxiv.org/abs/2610.15093)
 

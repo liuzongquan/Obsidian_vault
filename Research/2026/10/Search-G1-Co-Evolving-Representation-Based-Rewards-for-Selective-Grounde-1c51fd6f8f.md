@@ -2,15 +2,15 @@
 title: "Search-G1: Co-Evolving Representation-Based Rewards for Selective Grounded Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07531"
-tags: ["Search-G1", "选择性检索", "奖励框架"]
+tags: ["Search-G1", "有据搜索", "奖励设计"]
 ---
 
 # Search-G1: Co-Evolving Representation-Based Rewards for Selective Grounded Search
 
-提出Search-G1奖励框架，用隐状态读出判断检索必要性与证据依赖，在四个QA基准上保持竞争力。
+提出Search-G1，通过干预校准的隐状态读出耦合检索必要性与证据依赖，实现选择性有据搜索。
 
 [阅读原文](https://arxiv.org/abs/2608.07531)
 

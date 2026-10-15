@@ -2,15 +2,15 @@
 title: "Socratic Skill Learning: Interleaving Teaching and Practice for Transferable Agent Skills"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17860"
-tags: ["Socratic Skill Learning", "Agent技能", "技能转移"]
+tags: ["SSL", "技能迁移", "SkillBench"]
 ---
 
 # Socratic Skill Learning: Interleaving Teaching and Practice for Transferable Agent Skills
 
-提出苏格拉底式技能学习，交错专家教学与学生实践，SkillTransferBench效用达0.801。
+提出苏格拉底式技能学习SSL，构建技能迁移基准，Issue-Guided变体省61.7%Educator token。
 
 [阅读原文](https://arxiv.org/abs/2610.17860)
 

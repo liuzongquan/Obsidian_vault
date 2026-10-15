@@ -2,15 +2,15 @@
 title: "DCD: Decomposition-based Causal Discovery from Autocorrelated and Non-Stationary Temporal Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.01433"
 tags: ["因果发现", "时间序列分解", "非平稳"]
 ---
 
 # DCD: Decomposition-based Causal Discovery from Autocorrelated and Non-Stationary Temporal Data
 
-提出分解式因果发现框架，将时间序列拆为趋势季节残差并分别做因果分析，提升非平稳自相关数据恢复准确率。
+提出基于分解的因果发现框架，将序列拆为趋势/季节/残差分别分析，在强非平稳数据上更准确。
 
 [阅读原文](https://arxiv.org/abs/2602.01433)
 

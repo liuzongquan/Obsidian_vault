@@ -2,15 +2,15 @@
 title: "Graph-free Retrieval with Graph-Modified Embeddings"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18410"
-tags: ["图改造嵌入", "稠密检索", "离线图变换"]
+tags: ["图嵌入检索", "多阶段检索", "稠密向量"]
 ---
 
 # Graph-free Retrieval with Graph-Modified Embeddings
 
-比较五种离线图基嵌入变换与使用策略，发现多阶段结合原始嵌入在需多跳事实的问题上相对纯向量检索最多提升25.9%召回。
+比较五种离线图嵌入变换，多阶段策略使关联事实检索召回最多提升25.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.18410)
 

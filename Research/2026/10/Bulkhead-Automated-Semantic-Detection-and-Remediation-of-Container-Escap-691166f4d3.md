@@ -3,14 +3,14 @@ title: "Bulkhead: Automated Semantic Detection and Remediation of Container Esca
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.12723"
-tags: ["容器逃逸", "漏洞检测", "LLM审计"]
+tags: ["Bulkhead", "容器逃逸", "漏洞检测"]
 ---
 
 # Bulkhead: Automated Semantic Detection and Remediation of Container Escape Vulnerabilities
 
-提出容器逃逸漏洞自动检测与修复框架Bulkhead，发现20个零日漏洞，占过去十年总量的43%。
+提出Bulkhead，用LLM语义模式检测并修复容器逃逸漏洞，发现20个0day占近十年总数的43%。
 
 [阅读原文](https://arxiv.org/abs/2607.12723)
 

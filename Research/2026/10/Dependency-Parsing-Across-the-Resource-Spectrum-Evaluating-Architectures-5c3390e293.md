@@ -2,15 +2,15 @@
 title: "Dependency Parsing Across the Resource Spectrum: Evaluating Architectures on High and Low-Resource Languages"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.02608"
 tags: ["依存句法分析", "低资源语言", "Biaffine LSTM"]
 ---
 
 # Dependency Parsing Across the Resource Spectrum: Evaluating Architectures on High and Low-Resource Languages
 
-比较四种依存句法解析器在12种语言上的表现，发现Biaffine LSTM在低资源场景持续优于Transformer，资源增加后Transformer优势恢复。
+比较四种依存句法分析器在12种语言上的表现，发现低资源场景下Biaffine LSTM优于Transformer。
 
 [阅读原文](https://arxiv.org/abs/2605.02608)
 

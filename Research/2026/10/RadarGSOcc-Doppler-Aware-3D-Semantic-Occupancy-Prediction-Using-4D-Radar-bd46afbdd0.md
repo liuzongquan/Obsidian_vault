@@ -3,14 +3,14 @@ title: "RadarGSOcc: Doppler-Aware 3D Semantic Occupancy Prediction Using 4D Rada
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18686"
-tags: ["RadarGSOcc", "4D雷达张量", "3D语义占用"]
+tags: ["RadarGSOcc", "4D雷达", "语义占用预测"]
 ---
 
 # RadarGSOcc: Doppler-Aware 3D Semantic Occupancy Prediction Using 4D Radar Tensor with Geometric-Semantic Feature Extraction
 
-提出直接处理4D雷达张量的RadarGSOcc框架并构建K-Radar 3DSemOcc基准，加权mIoU 25.5%较RadarOcc相对提升17%。
+提出直接处理4D雷达张量的RadarGSOcc框架并发布K-Radar 3DSemOcc基准，加权mIoU达25.5%超越RadarOcc。
 
 [阅读原文](https://arxiv.org/abs/2610.18686)
 

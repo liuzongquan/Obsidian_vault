@@ -3,14 +3,14 @@ title: "DWI Connectome-based Sex Classification in Young using Supervised Variat
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16348"
-tags: ["SVAE", "脑连接组", "性别分类"]
+tags: ["DWI连接组", "性别分类", "SVAE"]
 ---
 
 # DWI Connectome-based Sex Classification in Young using Supervised Variational Autoencoder
 
-用监督变分自编码器从DWI脑连接组提取隐特征，MLP分类性别准确率达80%。
+用监督变分自编码器从DWI结构连接组提取潜特征，MLP实现80%性别分类准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.16348)
 

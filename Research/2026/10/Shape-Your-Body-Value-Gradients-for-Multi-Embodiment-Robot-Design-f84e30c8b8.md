@@ -2,15 +2,15 @@
 title: "Shape Your Body: Value Gradients for Multi-Embodiment Robot Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00702"
-tags: ["值梯度", "多形态机器人", "机器人设计"]
+tags: ["价值梯度", "多本体机器人", "设计优化"]
 ---
 
 # Shape Your Body: Value Gradients for Multi-Embodiment Robot Design
 
-训练多形态通用价值函数，用值梯度作为可微代理优化机器人本体设计参数。
+提出将多本体价值函数作为可微代理，通过价值梯度优化机器人设计，支持最多50个机器人形态。
 
 [阅读原文](https://arxiv.org/abs/2606.00702)
 

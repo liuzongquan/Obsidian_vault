@@ -3,14 +3,14 @@ title: "Pessimistic Latent Task-aware Optimization for Robust Offline Meta-Reinf
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15428"
-tags: ["PLATO", "离线元强化学习", "悲观优化"]
+tags: ["PLATO", "离线元强化学习", "悲观潜在优化"]
 ---
 
 # Pessimistic Latent Task-aware Optimization for Robust Offline Meta-Reinforcement Learning
 
-PLATO通过扰动任务隐变量合成反事实任务，提升离线元RL的分布外泛化能力。
+提出PLATO方法，通过外推扰动潜在任务合成反事实任务并对策略悲观更新，提升八项MuJoCo任务的分布外回报。
 
 [阅读原文](https://arxiv.org/abs/2610.15428)
 

@@ -2,15 +2,15 @@
 title: "Resource-Efficient 3D Shape and Orientation Estimation of Road Users using Roadside RGB Camera and 3D Radar"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18417"
-tags: ["路侧感知", "4D雷达", "3D边框估计"]
+tags: ["路侧感知", "3D雷达", "相机融合"]
 ---
 
 # Resource-Efficient 3D Shape and Orientation Estimation of Road Users using Roadside RGB Camera and 3D Radar
 
-提出资源高效的两阶段路侧相机-雷达3D形状与朝向估计方法，雷达确定位置、模板定尺寸、小网络预测偏航角，在Jetson ORIN上达25FPS。
+提出两阶段路侧相机-雷达3D形状与朝向估计方法，Jetson ORIN上达25 FPS。
 
 [阅读原文](https://arxiv.org/abs/2610.18417)
 

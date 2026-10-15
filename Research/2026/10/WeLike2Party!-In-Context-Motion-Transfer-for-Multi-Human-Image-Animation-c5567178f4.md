@@ -2,15 +2,15 @@
 title: "WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36937"
-tags: ["多人动画", "动作迁移", "MotionTwin"]
+tags: ["WeLike2Party", "多人动画", "MotionTwin"]
 ---
 
 # WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation
 
-提出WeLike2Party多人物动画框架与MotionTwin数据集，改善遮挡下身份-动作绑定。
+提出WeLike2Party多人物图像动画框架，用上下文视频条件与参考非对称RoPE保持身份-动作绑定，并发布14.4K对跨身份视频数据集MotionTwin及基准。
 
 [阅读原文](https://arxiv.org/abs/2609.36937)
 

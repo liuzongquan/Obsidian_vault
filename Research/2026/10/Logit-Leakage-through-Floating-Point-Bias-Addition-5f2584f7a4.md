@@ -3,14 +3,14 @@ title: "Logit Leakage through Floating-Point Bias Addition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16790"
-tags: ["Logit泄漏", "浮点侧信道", "模型安全"]
+tags: ["浮点偏置", "Logit泄露", "侧信道"]
 ---
 
 # Logit Leakage through Floating-Point Bias Addition
 
-发现浮点偏置加法中的数值侧信道，可在52次查询内精确恢复logit对及平局优先级。
+发现浮点偏置加法存在数值侧信道，最多52次token查询即可精确恢复一组logit及平局优先级。
 
 [阅读原文](https://arxiv.org/abs/2610.16790)
 

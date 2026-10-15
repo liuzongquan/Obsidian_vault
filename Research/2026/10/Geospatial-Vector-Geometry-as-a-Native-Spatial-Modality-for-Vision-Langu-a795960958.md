@@ -3,14 +3,14 @@ title: "Geospatial Vector Geometry as a Native Spatial Modality for Vision-Langu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16769"
-tags: ["GeoVec-VLM", "地理矢量", "空间模态"]
+tags: ["GeoVec-VLM", "地理矢量几何", "空间推理"]
 ---
 
 # Geospatial Vector Geometry as a Native Spatial Modality for Vision-Language Models
 
-提出GeoVec-VLM将地理矢量几何作为原生空间模态，五项空间推理任务平均提升约11%。
+提出GeoVec-VLM，把地理矢量几何作为VLM原生空间模态，在五项空间推理任务上平均准确率提升约11%。
 
 [阅读原文](https://arxiv.org/abs/2610.16769)
 

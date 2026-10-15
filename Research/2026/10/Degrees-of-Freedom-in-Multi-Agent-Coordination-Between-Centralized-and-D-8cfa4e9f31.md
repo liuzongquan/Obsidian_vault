@@ -2,15 +2,15 @@
 title: "Degrees of Freedom in Multi-Agent Coordination: Between Centralized and Decentralized Regimes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17751"
-tags: ["多智能体协调", "自由度", "LLM-MAS"]
+tags: ["多智能体协调", "DoF", "LLM MAS"]
 ---
 
 # Degrees of Freedom in Multi-Agent Coordination: Between Centralized and Decentralized Regimes
 
-提出自由度框架研究LLM多智能体集中与去中心协调，发现中间配置常优于两个端点。
+提出DoF连续配置框架量化多智能体决策空间，6个任务中5个中间配置优于两端。
 
 [阅读原文](https://arxiv.org/abs/2610.17751)
 

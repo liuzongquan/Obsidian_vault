@@ -2,15 +2,15 @@
 title: "AutoResearch: An Execution-Grounded Multi-Agent Framework for Reliable Research Workflow Automation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.02520"
 tags: ["AutoResearch", "多智能体", "科研自动化"]
 ---
 
 # AutoResearch: An Execution-Grounded Multi-Agent Framework for Reliable Research Workflow Automation
 
-提出执行落地的多智能体科研框架AutoResearch，整合沙箱执行、代码修复、引用验证与声明审计。
+提出AutoResearch，一个执行落地的多智能体科研工作流框架，含沙箱执行、代码修复、引文验证与声明审计。
 
 [阅读原文](https://arxiv.org/abs/2607.02520)
 

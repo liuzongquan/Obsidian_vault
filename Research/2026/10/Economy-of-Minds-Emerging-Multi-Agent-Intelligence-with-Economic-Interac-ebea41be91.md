@@ -2,15 +2,15 @@
 title: "Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02859"
 tags: ["智能体经济", "多智能体", "拍卖机制"]
 ---
 
 # Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions
 
-构建智能体经济：以拍卖竞争行动权并积累财富，涌现多步推理策略并超越单体基线。
+提出受哈耶克启发的智能体经济，智能体通过拍卖竞争行动权并演化，在五类任务上超越单体基线。
 
 [阅读原文](https://arxiv.org/abs/2606.02859)
 

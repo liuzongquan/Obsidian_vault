@@ -2,15 +2,15 @@
 title: "Evidence-First Agentic Verification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17724"
-tags: ["Sauron", "证据验证", "Agent"]
+tags: ["Sauron", "Agent验证器", "证据优先"]
 ---
 
 # Evidence-First Agentic Verification
 
-提出证据优先智能体验证器Sauron，2586条人工标注标准上F1达0.96且成本低23%。
+提出证据优先的智能体验证器Sauron，在GPT-5.6 Sol上达0.96 F1且成本比最强基线低23%。
 
 [阅读原文](https://arxiv.org/abs/2610.17724)
 

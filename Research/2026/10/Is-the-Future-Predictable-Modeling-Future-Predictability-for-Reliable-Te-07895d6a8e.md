@@ -2,15 +2,15 @@
 title: "Is the Future Predictable? Modeling Future Predictability for Reliable Temporal Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14073"
-tags: ["时间推理", "未来可预测性", "置信度"]
+tags: ["ChronoRegime", "CTR", "时序推理"]
 ---
 
 # Is the Future Predictable? Modeling Future Predictability for Reliable Temporal Reasoning
 
-提出ChronoRegime任务与CTR框架，按未来可预测性调节作答承诺，较普通问答基线严格准确率提升6.7点、幻觉率降低18.4点。
+提出面向未来的时序推理任务ChronoRegime与置信感知框架CTR，先评估未来可预测性再决定是否作答，在多个LLM上将严格准确率提升6.7个百分点、幻觉率降低18.4个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.14073)
 

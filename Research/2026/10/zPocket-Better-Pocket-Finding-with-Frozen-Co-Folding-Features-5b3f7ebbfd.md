@@ -2,15 +2,15 @@
 title: "zPocket: Better Pocket Finding with Frozen Co-Folding Features"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17696"
-tags: ["zPocket", "蛋白口袋", "共折叠特征"]
+tags: ["zPocket", "蛋白口袋预测", "共折叠"]
 ---
 
 # zPocket: Better Pocket Finding with Frozen Co-Folding Features
 
-zPocket在冻结共折叠特征上训练口袋预测头，在PocketWatch上AUPRC达0.745，超越基线。
+提出基于冻结共折叠特征的zPocket，在PocketWatch数据集上AUPRC达0.745，显著超越基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17696)
 

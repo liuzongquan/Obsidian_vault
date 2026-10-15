@@ -2,15 +2,15 @@
 title: "Lifting Finite-Sample Gaussian Approximation of Wide Neural Networks to Functional Convergence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18166"
-tags: ["高斯过程", "宽度极限", "泛函收敛"]
+tags: ["神经网络高斯近似", "函数收敛", "宽度极限"]
 ---
 
 # Lifting Finite-Sample Gaussian Approximation of Wide Neural Networks to Functional Convergence
 
-将宽神经网络的有限样本高斯逼近界限提升为函数级收敛，对多项式激活与紧输入集在supremum范数下给出m^{-1/2}速率。
+将有限样本高斯近似界提升为函数型界，在紧致输入集上给出m^{-1/2}上确界范数速率。
 
 [阅读原文](https://arxiv.org/abs/2610.18166)
 

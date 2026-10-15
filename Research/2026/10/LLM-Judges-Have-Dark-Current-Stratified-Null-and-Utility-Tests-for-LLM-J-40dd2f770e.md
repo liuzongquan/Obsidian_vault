@@ -2,15 +2,15 @@
 title: "LLM Judges Have Dark Current: Stratified Null and Utility Tests for LLM Judge Reliability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.15610"
-tags: ["LLM评判", "克隆偏好", "可靠性测试"]
+tags: ["LLM评委", "暗电流", "可靠性测试"]
 ---
 
 # LLM Judges Have Dark Current: Stratified Null and Utility Tests for LLM Judge Reliability
 
-提出分层空值与效用测试，发现LLM评判在完全相同文本上仍会产生偏好（暗电流）。
+研究LLM评委在克隆比较中的暗电流偏好，提出分层零假设与效用测试，发现聚合通过可掩盖子集对齐弱。
 
 [阅读原文](https://arxiv.org/abs/2606.15610)
 

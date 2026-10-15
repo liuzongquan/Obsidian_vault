@@ -2,15 +2,15 @@
 title: "Learning from fracture: Teaching language models to design through physical experience"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17804"
-tags: ["FracLearn", "物理经验", "材料设计"]
+tags: ["FracLearn", "断裂设计", "经验抽象"]
 ---
 
 # Learning from fracture: Teaching language models to design through physical experience
 
-FracLearn让语言模型通过断裂模拟积累经验、抽象原则并泛化设计，最佳分数提升11%。
+提出FracLearn框架，通过模拟断裂实验累积经验并抽象为原理，最佳分数超记录11%。
 
 [阅读原文](https://arxiv.org/abs/2610.17804)
 

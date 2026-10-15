@@ -2,15 +2,15 @@
 title: "Argumentation-Based Person-Tailored Storytelling for Older Adults: A Reflective Hybrid AI Architecture"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.10531"
-tags: ["论证挖掘", "老年叙事", "知识图谱"]
+tags: ["论证挖掘", "老年人叙事", "知识图谱"]
 ---
 
 # Argumentation-Based Person-Tailored Storytelling for Older Adults: A Reflective Hybrid AI Architecture
 
-研究基于论证与知识图谱的LLM个性化讲故事系统，并报告专家与老年人评估结果。
+构建融合知识图谱、用户建模与论证理论的LLM叙事智能体，55名老年人评估中仅30.6%识别叙事意图。
 
 [阅读原文](https://arxiv.org/abs/2605.10531)
 

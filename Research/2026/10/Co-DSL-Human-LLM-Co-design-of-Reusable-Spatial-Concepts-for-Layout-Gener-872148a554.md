@@ -2,15 +2,15 @@
 title: "Co-DSL: Human-LLM Co-design of Reusable Spatial Concepts for Layout Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15290"
-tags: ["Co-DSL", "布局生成", "人机协同"]
+tags: ["Co-DSL", "布局生成", "概念图"]
 ---
 
 # Co-DSL: Human-LLM Co-design of Reusable Spatial Concepts for Layout Generation
 
-提出Co-DSL框架，让用户与LLM协同设计可复用空间概念，通过概念图求解布局，在五个布局域验证有效。
+提出人机协同设计可复用空间概念的Co-DSL框架，LLM编写布局程序由求解器实例化概念图。
 
 [阅读原文](https://arxiv.org/abs/2610.15290)
 

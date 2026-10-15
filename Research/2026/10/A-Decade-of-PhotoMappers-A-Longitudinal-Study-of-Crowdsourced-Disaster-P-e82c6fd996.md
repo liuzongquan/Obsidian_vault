@@ -2,15 +2,15 @@
 title: "A Decade of PhotoMappers: A Longitudinal Study of Crowdsourced Disaster Photos Geolocalization with Vision-Language Models and Geospatial Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15403"
-tags: ["PhotoMappers", "地理定位", "VLM"]
+tags: ["PhotoMappers", "地理定位", "视觉语言模型"]
 ---
 
 # A Decade of PhotoMappers: A Longitudinal Study of Crowdsourced Disaster Photos Geolocalization with Vision-Language Models and Geospatial Reasoning
 
-基于十多年PhotoMappers数据，结合街景和遥感影像评估VLM地理定位，Sinkhorn重排序达40.90% R@1。
+基于PhotoMappers十年数据，评估VLM跨视角灾害图像地理定位与地理推理能力。
 
 [阅读原文](https://arxiv.org/abs/2610.15403)
 

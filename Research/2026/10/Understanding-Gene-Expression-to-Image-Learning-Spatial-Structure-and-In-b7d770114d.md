@@ -2,15 +2,15 @@
 title: "Understanding Gene Expression-to-Image Learning: Spatial Structure and Information Fidelity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17699"
-tags: ["基因表达", "GE2I", "表示学习"]
+tags: ["GE2I", "基因表达成图", "空间平滑"]
 ---
 
 # Understanding Gene Expression-to-Image Learning: Spatial Structure and Information Fidelity
 
-研究基因表达转图像学习机制，揭示空间平滑与基因级保真度之间的权衡。
+研究基因表达转图像学习机制，发现空间平滑与基因级保真存在权衡，一对一基因到像素映射在多种视觉骨干上提升预测。
 
 [阅读原文](https://arxiv.org/abs/2610.17699)
 

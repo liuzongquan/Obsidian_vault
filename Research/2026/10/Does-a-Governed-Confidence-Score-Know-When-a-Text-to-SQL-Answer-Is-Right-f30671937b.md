@@ -2,15 +2,15 @@
 title: "Does a Governed Confidence Score Know When a Text-to-SQL Answer Is Right? An Exploratory Study on BIRD and a Pre-registered Confirmation on Spider"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17256"
-tags: ["Text-to-SQL", "置信度评分", "BIRD"]
+tags: ["置信度分数", "Text-to-SQL", "AUROC"]
 ---
 
 # Does a Governed Confidence Score Know When a Text-to-SQL Answer Is Right? An Exploratory Study on BIRD and a Pre-registered Confirmation on Spider
 
-审计生产级Text-to-SQL置信度评分设计，BIRD上AUROC仅0.624，预注册改进后Spider升至0.725。
+审计生产级Text-to-SQL置信度分数，BIRD上AUROC仅0.624，改用一致性为主并预注册规则后Spider上AUROC从0.566升至0.725。
 
 [阅读原文](https://arxiv.org/abs/2610.17256)
 

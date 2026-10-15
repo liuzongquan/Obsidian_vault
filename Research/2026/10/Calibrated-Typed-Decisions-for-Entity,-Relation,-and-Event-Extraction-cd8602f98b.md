@@ -2,15 +2,15 @@
 title: "Calibrated Typed Decisions for Entity, Relation, and Event Extraction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17113"
-tags: ["CalOn", "信息抽取", "校准决策"]
+tags: ["CalOn", "信息抽取", "类型标注"]
 ---
 
 # Calibrated Typed Decisions for Entity, Relation, and Event Extraction
 
-提出CalOn统一0.6B编码器进行实体关系事件抽取，在40个基准上多数优于基线。
+提出0.6B参数的CalOn统一编码器，联合编码文本与类型定义，在40个基准上多数超越基线并改善置信校准。
 
 [阅读原文](https://arxiv.org/abs/2610.17113)
 

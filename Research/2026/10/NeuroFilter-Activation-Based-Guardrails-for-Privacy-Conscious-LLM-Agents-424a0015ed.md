@@ -2,15 +2,15 @@
 title: "NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.14660"
 tags: ["NeuroFilter", "激活探针", "隐私护栏"]
 ---
 
 # NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents
 
-提出基于激活探测的隐私过滤器NeuroFilter，在多轮对话与镶嵌攻击下高效保护隐私。
+提出基于激活探测的隐私过滤器NeuroFilter，在多轮对话与马赛克攻击下高效防护推理期隐私泄露。
 
 [阅读原文](https://arxiv.org/abs/2601.14660)
 

@@ -2,15 +2,15 @@
 title: "ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.26455"
-tags: ["ForgetBench", "知识编辑", "遗忘动态"]
+tags: ["ForgetBench", "参数记忆", "知识编辑"]
 ---
 
 # ForgetBench: Benchmarking Forgetting Dynamics of Long-Term Parametric Memory in Language Models
 
-发布ForgetBench，用概念问答与情景问答两范式衡量持续知识编辑下LLM长期参数记忆的遗忘动态。
+提出ForgetBench，评测持续知识编辑下LLM长期参数记忆的遗忘动态，揭示保留与泛化的张力。
 
 [阅读原文](https://arxiv.org/abs/2607.26455)
 

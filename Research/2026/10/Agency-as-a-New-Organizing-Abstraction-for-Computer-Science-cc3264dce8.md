@@ -2,15 +2,15 @@
 title: "Agency as a New Organizing Abstraction for Computer Science"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17410"
-tags: ["Agency", "计算抽象", "Agent系统"]
+tags: ["Agency", "计算机抽象", "系统设计"]
 ---
 
 # Agency as a New Organizing Abstraction for Computer Science
 
-论证Agency是计算机科学新的组织抽象，从六维度分析智能体系统结构性抽象缺口。
+主张智能体性可作为计算机科学的新组织抽象，将其与进程抽象对比，并从执行、接口、正确性等六维度分析抽象缺口。
 
 [阅读原文](https://arxiv.org/abs/2610.17410)
 

@@ -2,15 +2,15 @@
 title: "RCStat: A Statistical Framework for using Relative Contextualization in Transformers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.19549"
-tags: ["RCStat", "相对语境化", "KV缓存淘汰"]
+tags: ["RCStat", "KV缓存驱逐", "注意力归因"]
 ---
 
 # RCStat: A Statistical Framework for using Relative Contextualization in Transformers
 
-提出RCStat统计框架量化注意力上下文影响，用于归因与KV缓存淘汰，生成质量提升15%至40%。
+提出RCStat统计框架，用相对语境化度量注意力影响，KV驱逐错误率降低36%。
 
 [阅读原文](https://arxiv.org/abs/2506.19549)
 

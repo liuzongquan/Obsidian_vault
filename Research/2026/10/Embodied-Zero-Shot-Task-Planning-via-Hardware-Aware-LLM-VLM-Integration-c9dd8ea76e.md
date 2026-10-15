@@ -2,15 +2,15 @@
 title: "Embodied Zero-Shot Task Planning via Hardware-Aware LLM-VLM Integration for Grounded Robotic Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14106"
-tags: ["机器人操作", "LLM-VLM", "Isaac Sim"]
+tags: ["LLM-VLM规划", "Franka", "Isaac Sim"]
 ---
 
 # Embodied Zero-Shot Task Planning via Hardware-Aware LLM-VLM Integration for Grounded Robotic Manipulation
 
-提出硬件感知的LLM-VLM操作框架，LLM仅输出符号任务信息，坐标抓取与碰撞由确定性模块处理，在Isaac Sim评估夹取与避障等任务。
+提出硬件感知的LLM-VLM操作框架，LLM仅生成符号任务信息、VLM校验模糊对象，坐标与抓取由确定性模块处理，在Isaac Sim中完成抓取、避障与顺序操作仿真试验。
 
 [阅读原文](https://arxiv.org/abs/2610.14106)
 

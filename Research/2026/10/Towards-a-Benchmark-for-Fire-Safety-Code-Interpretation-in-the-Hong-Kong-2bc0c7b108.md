@@ -2,15 +2,15 @@
 title: "Towards a Benchmark for Fire Safety Code Interpretation in the Hong Kong AEC Industry"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16127"
-tags: ["香港消防规范", "LLM基准", "合规"]
+tags: ["消防规范", "基准测试", "香港AEC"]
 ---
 
 # Towards a Benchmark for Fire Safety Code Interpretation in the Hong Kong AEC Industry
 
-构建香港消防规范本地化基准，专有模型选择题达80-90%但开放题仅50-70%。
+构建香港消防安全规范基准，12个模型选择题准确率80-90%，开放式专家评估仅50-70%。
 
 [阅读原文](https://arxiv.org/abs/2610.16127)
 

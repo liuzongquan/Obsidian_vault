@@ -2,15 +2,15 @@
 title: "Agent Sociodrama: Social-Dynamics-Guided Persona Recasting for LLM Agent Teams"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15788"
-tags: ["Sociodrama", "人格重铸", "社会动态"]
+tags: ["Sociodrama", "人格重铸", "智能体团队"]
 ---
 
 # Agent Sociodrama: Social-Dynamics-Guided Persona Recasting for LLM Agent Teams
 
-提出Agent Sociodrama建模LLM智能体团队社会动态，并用轨迹引导人格重铸TPR，协作任务准确率最高提升83.3个百分点。
+提出Agent Sociodrama与TPR，通过社交轨迹诊断并重铸智能体人格，协作准确率最多提升83.3点。
 
 [阅读原文](https://arxiv.org/abs/2610.15788)
 

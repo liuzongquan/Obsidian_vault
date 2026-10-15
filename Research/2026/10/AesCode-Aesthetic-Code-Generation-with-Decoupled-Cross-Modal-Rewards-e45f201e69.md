@@ -3,14 +3,14 @@ title: "AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18860"
-tags: ["代码生成", "视觉美学", "跨模态奖励"]
+tags: ["AesCode", "美学代码生成", "跨模态奖励"]
 ---
 
 # AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards
 
-提出AesCode，用设计图派生可验证与VLM评审的跨模态奖励做强化学习，8B/32B版本视觉质量较同规模基线提升31.1与22.4个百分点。
+提出AesCode，用设计图派生跨模态奖励优化代码生成，8B/32B视觉质量分别提升31.1/22.4点。
 
 [阅读原文](https://arxiv.org/abs/2610.18860)
 

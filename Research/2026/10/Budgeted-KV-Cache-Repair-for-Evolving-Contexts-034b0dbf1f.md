@@ -2,15 +2,15 @@
 title: "Budgeted KV-Cache Repair for Evolving Contexts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17338"
-tags: ["KV缓存修复", "Semantic-Unit Refresh", "上下文更新"]
+tags: ["KV缓存修复", "语义单元刷新", "预算"]
 ---
 
 # Budgeted KV-Cache Repair for Evolving Contexts
 
-提出预算化KV缓存修复与语义单元刷新，仅重算2-5%后缀即恢复任务性能。
+提出预算化KV缓存修复，语义单元刷新仅重算2-5%后缀即可接近全量重算效果，专用执行器最高加速16.1倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17338)
 

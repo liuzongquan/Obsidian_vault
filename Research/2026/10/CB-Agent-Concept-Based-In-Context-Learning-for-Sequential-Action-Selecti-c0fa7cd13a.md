@@ -2,15 +2,15 @@
 title: "CB-Agent: Concept-Based In-Context Learning for Sequential Action Selection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14574"
-tags: ["CB-Agent", "概念式ICL", "动作选择"]
+tags: ["CB-Agent", "概念级ICL", "动作选择"]
 ---
 
 # CB-Agent: Concept-Based In-Context Learning for Sequential Action Selection
 
-论文提出CB-Agent，将概念式上下文学习扩展到序列动作选择，用最大似然拟合概念向量评分候选动作，在多个文本环境中领先。
+论文提出CB-Agent，将专家轨迹中的动作选择抽为概念向量以监督可复用打分规则，在TextWorld与ScienceWorld各规模均居首。
 
 [阅读原文](https://arxiv.org/abs/2610.14574)
 

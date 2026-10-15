@@ -2,15 +2,15 @@
 title: "Where is the multimodal goal post? On the Ability of Foundation Models to Recognize Highlights in Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.16333"
-tags: ["视频高光识别", "多模态基础模型", "跨模态协同"]
+tags: ["视频高光识别", "足球集锦", "多模态基础模型"]
 ---
 
 # Where is the multimodal goal post? On the Ability of Foundation Models to Recognize Highlights in Videos
 
-构建足球集锦数据集，评测多模态基础模型识别视频重要子事件的能力，发现其难以可靠捕捉语境重要性。
+构建足球高光数据集评测多模态模型识别重要子事件的能力，发现模型难以可靠捕捉上下文重要性。
 
 [阅读原文](https://arxiv.org/abs/2601.16333)
 

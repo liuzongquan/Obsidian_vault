@@ -2,15 +2,15 @@
 title: "Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23356"
-tags: ["对比度量学习", "点云分割", "量能器"]
+tags: ["对比度量学习", "点云分割", "量热器"]
 ---
 
 # Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors
 
-提出基于监督对比度量学习的点云分割聚类方法，在高粒度量能器模拟数据中比对象凝聚更稳定分离重叠簇射并提升重建效率纯度。
+提出基于监督对比度量学习的点云分割方法，在高粒度量热器数据上优于对象凝聚方法。
 
 [阅读原文](https://arxiv.org/abs/2603.23356)
 

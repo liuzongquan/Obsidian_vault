@@ -2,15 +2,15 @@
 title: "AuthGateBench: Benchmarking LLMs as Authorization Gate"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16426"
-tags: ["AuthGate", "授权门控", "范围升级"]
+tags: ["AuthGate", "授权门", "编码智能体"]
 ---
 
 # AuthGateBench: Benchmarking LLMs as Authorization Gate
 
-提出AuthGateBench政策引导授权门控基准，显示模型在显式授权下仍常阻止操作。
+发布AuthGateBench基准评估LLM作为授权门，发现模型过度依赖安全对齐且显式授权时仍常阻止动作。
 
 [阅读原文](https://arxiv.org/abs/2610.16426)
 

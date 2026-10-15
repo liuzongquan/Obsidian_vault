@@ -2,15 +2,15 @@
 title: "Do Agents Know When They Succeed? Calibrating Agent Confidence from Internal Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.09448"
-tags: ["置信度校准", "LTD", "ARP"]
+tags: ["LTD", "动作表示探针", "置信度校准"]
 ---
 
 # Do Agents Know When They Succeed? Calibrating Agent Confidence from Internal Representations
 
-提出LTD与ARP从模型内部表征预测agent任务成败，在Bash/SQL/Python上零开销优于基线。
+提出LTD与ARP从内部表示校准多轮智能体成功置信度，在Bash、SQL、Python上优于表面校准基线。
 
 [阅读原文](https://arxiv.org/abs/2609.09448)
 

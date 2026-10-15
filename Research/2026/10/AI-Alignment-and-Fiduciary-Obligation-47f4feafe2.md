@@ -2,15 +2,15 @@
 title: "AI Alignment and Fiduciary Obligation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.02660"
-tags: ["AI对齐", "信义义务", "开发者责任"]
+tags: ["AI对齐", "信托义务", "开发者责任"]
 ---
 
 # AI Alignment and Fiduciary Obligation
 
-借鉴信义法理论，主张开发者对用户负有忠实、谨慎、诚信与坦诚四项义务，并据此推导AI对齐标准。
+从信托义务理论出发，为AI助手开发者-用户关系提出忠诚、谨慎、诚信与坦诚四项对齐准则。
 
 [阅读原文](https://arxiv.org/abs/2608.02660)
 

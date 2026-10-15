@@ -2,15 +2,15 @@
 title: "Combining scEEG and PPG for reliable sleep staging"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.15042"
-tags: ["睡眠分期", "scEEG-PPG", "Mamba融合"]
+tags: ["睡眠分期", "PPG融合", "Mamba"]
 ---
 
 # Combining scEEG and PPG for reliable sleep staging
 
-研究短窗口下scEEG与PPG融合的四分类睡眠分期，Mamba增强融合在MESA达Kappa 0.798、准确率86.9%。
+研究30秒至30分钟窗口下scEEG与PPG融合做四分类睡眠分期，Mamba增强融合在MESA上Kappa达0.798。
 
 [阅读原文](https://arxiv.org/abs/2602.15042)
 

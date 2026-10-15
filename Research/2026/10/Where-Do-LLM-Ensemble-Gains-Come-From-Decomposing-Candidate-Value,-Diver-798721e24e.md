@@ -3,14 +3,14 @@ title: "Where Do LLM Ensemble Gains Come From? Decomposing Candidate Value, Dive
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 77
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18786"
-tags: ["LLM集成", "候选增益分解", "参照控制"]
+tags: ["集成增益", "候选价值分解", "聚合器"]
 ---
 
 # Where Do LLM Ensemble Gains Come From? Decomposing Candidate Value, Diversity, and Aggregation
 
-在四种匹配条件下分解LLM集成的候选增益CIV，发现增益解释取决于所选参照控制，MultiHopRAG上重复实验的Rep为-8.33个百分点。
+研究LLM集成的候选增益来源，将整体增益代数分解为额外候选对比与候选上下文对比，指出评估需标明参照控制组。
 
 [阅读原文](https://arxiv.org/abs/2610.18786)
 

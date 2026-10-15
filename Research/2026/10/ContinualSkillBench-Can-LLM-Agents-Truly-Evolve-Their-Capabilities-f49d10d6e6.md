@@ -2,15 +2,15 @@
 title: "ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03874"
-tags: ["ContinualSkillBench", "技能演化", "持续学习"]
+tags: ["技能进化", "持续学习", "LLM智能体"]
 ---
 
 # ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?
 
-提出上下文持续技能学习评测框架ContinualSkillBench，发现显式技能库收益因模型与领域而异。
+提出ContinualSkillBench评测LLM智能体技能持续进化，发现顺序执行普遍提升但技能迁移收益因模型与领域差异大。
 
 [阅读原文](https://arxiv.org/abs/2608.03874)
 

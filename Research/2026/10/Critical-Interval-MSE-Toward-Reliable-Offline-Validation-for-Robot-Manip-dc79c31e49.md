@@ -2,15 +2,15 @@
 title: "Critical Interval MSE: Toward Reliable Offline Validation for Robot Manipulation Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29898"
 tags: ["CI-MSE", "离线验证", "机器人策略"]
 ---
 
 # Critical Interval MSE: Toward Reliable Offline Validation for Robot Manipulation Policies
 
-提出CI-MSE离线验证指标，仅计算任务关键片段误差，与真实rollout性能的Spearman相关达-0.87。
+提出CI-MSE离线验证指标，聚焦任务关键区间并做动作对齐，与真实rollout性能相关性达-0.87。
 
 [阅读原文](https://arxiv.org/abs/2606.29898)
 

@@ -2,15 +2,15 @@
 title: "Beyond Locality: Feature-Boundary Auditing for OS-Integrated AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.10173"
-tags: ["隐私边界审计", "端侧AI", "操作系统助手"]
+tags: ["隐私审计", "OS集成AI", "功能边界"]
 ---
 
 # Beyond Locality: Feature-Boundary Auditing for OS-Integrated AI
 
-提出面向操作系统集成AI的功能边界审计方法，用六类隐私失效面与五维控制量表评估苹果、安卓与Recall。
+提出OS集成AI的功能边界审计方法，用六类隐私失败面与五维控制量表比较Apple、Android和Recall。
 
 [阅读原文](https://arxiv.org/abs/2606.10173)
 

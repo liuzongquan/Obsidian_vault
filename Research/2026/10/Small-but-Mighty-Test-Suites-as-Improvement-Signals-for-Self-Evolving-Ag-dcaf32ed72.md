@@ -3,14 +3,14 @@ title: "Small but Mighty: Test Suites as Improvement Signals for Self-Evolving A
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15964"
-tags: ["TeSearch", "测试套件", "自进化Agent"]
+tags: ["TeSearch", "测试套件", "自进化智能体"]
 ---
 
 # Small but Mighty: Test Suites as Improvement Signals for Self-Evolving Agents
 
-提出TeSearch用质量-多样性进化搜索小型强测试套件，作为自进化Agent改进信号拒绝59.9%行为改变重写。
+提出TeSearch进化搜索小而强的测试套件，作为自进化智能体改进信号，可拒绝59.9%行为变更重写。
 
 [阅读原文](https://arxiv.org/abs/2610.15964)
 

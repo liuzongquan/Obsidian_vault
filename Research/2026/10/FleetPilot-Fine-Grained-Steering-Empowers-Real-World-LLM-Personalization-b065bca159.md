@@ -2,15 +2,15 @@
 title: "FleetPilot: Fine-Grained Steering Empowers Real-World LLM Personalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14970"
-tags: ["FleetPilot", "LLM个性化", "细粒度引导"]
+tags: ["FleetPilot", "个性化", "激活引导"]
 ---
 
 # FleetPilot: Fine-Grained Steering Empowers Real-World LLM Personalization
 
-提出FleetPilot框架，动态生成样本级干扰向量注入前向传播，实现LLM个性化，在数据稀疏和快速变化场景表现优越。
+提出FleetPilot细粒度实例级引导框架，无需训练即可实现LLM个性化适配。
 
 [阅读原文](https://arxiv.org/abs/2610.14970)
 

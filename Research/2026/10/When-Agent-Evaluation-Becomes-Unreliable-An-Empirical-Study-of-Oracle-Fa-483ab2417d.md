@@ -2,15 +2,15 @@
 title: "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16067"
-tags: ["Agent评测", "Oracle失效", "配置依赖"]
+tags: ["评测可靠性", "Oracle缺陷", "审计"]
 ---
 
 # When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark
 
-审计Agent评测Oracle缺陷，修复后成功率从94.3%降至65.5%，并揭示配置依赖的测量偏差。
+审计LLM Agent基准的Oracle缺陷，发现奖励函数修改环境状态使通过率从94.3%降至65.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.16067)
 

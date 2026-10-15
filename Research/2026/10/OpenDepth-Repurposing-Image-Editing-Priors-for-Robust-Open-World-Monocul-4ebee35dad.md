@@ -2,19 +2,19 @@
 title: "OpenDepth: Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17610"
 tags: ["OpenDepth", "单目深度估计", "图像编辑先验"]
 ---
 
 # OpenDepth: Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimation
 
-提出OpenDepth利用图像编辑先验实现鲁棒开放世界单目深度估计，恶劣天气基准刷新SOTA。
+提出OpenDepth复用图像编辑先验做开放世界单目深度估计，通过域内感知与RGB潜重建解耦外观干扰，在恶劣天气基准上取得SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.17610)
 
 ## 内容
 
-arXiv:2610.17610v1 Announce Type: new
+arXiv:2610.17610v2 Announce Type: new
 Abstract: Recently, the integration of generative priors has revolutionized Monocular Depth Estimation (MDE), achieving state-of-the-art (SOTA) performance with remarkably high data efficiency. However, although methods based on Text-to-Image (T2I) models excel in general scenes, their efficacy degrades sharply when confronted with open-world environmental perturbations, such as illumination variations and adverse weather. Since T2I priors are optimized for semantic synthesis rather than preserving pixel-level structure, they struggle to decouple geometry from appearance under severe visual shifts, easily triggering structural hallucinations. Therefore, our core insight is to model open-world depth estimation as consistent geometric inference across multi-style images, fully leveraging the powerful structure-preserving editing priors of Image-to-Image (I2I) models. Based on this, we propose OpenDepth, a robust open-world MDE framework that introduces "Intra-Domain Awareness" -- the capability to map diverse stylistic inputs sharing identical geometry into a unified latent space. To achieve this, we first align shallow features within the Diffusion Transformer (DiT) to anchor degraded observations to unified geometric representations. Additionally, we introduce a joint RGB latent reconstruction task, requiring the model to recover clean RGB information from degraded inputs. This multi-stage strategy effectively decouples environmental style interference, compelling the model to focus strictly on underlying geometric recovery. Extensive evaluations show that OpenDepth sets new SOTA records for robust zero-shot depth estimation across standard and extreme weather benchmarks, demonstrating exceptional structural integrity and adaptability.

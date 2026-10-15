@@ -3,14 +3,14 @@ title: "When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code L
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.28438"
-tags: ["自训练崩溃", "代码LLM", "递归微调"]
+tags: ["递归自训练", "代码LLM", "自门控退化"]
 ---
 
 # When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code LLMs
 
-研究代码LLM的递归自训练，发现所有递归方案均低于起点，AI自评门会退化为橡皮图章式数据筛选。
+研究代码LLM递归自训练崩溃，证明AI自门控会退化为无门控自训练，需外源验证保持稳定。
 
 [阅读原文](https://arxiv.org/abs/2606.28438)
 

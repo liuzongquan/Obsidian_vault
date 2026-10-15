@@ -2,15 +2,15 @@
 title: "Auditing Future-Memory Use in Point-in-Time Language Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18602"
-tags: ["点时间智能体", "未来记忆", "审计"]
+tags: ["时点智能体", "未来记忆", "审计"]
 ---
 
 # Auditing Future-Memory Use in Point-in-Time Language Agents
 
-在48个历史公司比较任务中审计点时间智能体的未来记忆使用，发现Qwen与DeepSeek均能回忆未来事实，但记忆可及性并不预测其证据搜索分配。
+审计时点语言智能体对未来记忆的使用，发现记忆可及性并不能预测智能体的证据收集行为。
 
 [阅读原文](https://arxiv.org/abs/2610.18602)
 

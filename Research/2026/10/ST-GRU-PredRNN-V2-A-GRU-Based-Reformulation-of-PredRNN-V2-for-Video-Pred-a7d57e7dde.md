@@ -2,15 +2,15 @@
 title: "ST-GRU PredRNN-V2: A GRU-Based Reformulation of PredRNN-V2 for Video Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18645"
 tags: ["ST-GRU", "PredRNN-V2", "视频预测"]
 ---
 
 # ST-GRU PredRNN-V2: A GRU-Based Reformulation of PredRNN-V2 for Video Prediction
 
-提出GRU式时空单元ST-GRU替换ST-LSTM，参数减少约5%，在Moving MNIST上MSE 55.1、SSIM 0.883、LPIPS 0.065、PSNR 19.53dB。
+提出ST-GRU替换PredRNN-V2中的ST-LSTM单元，参数量减少约5%，在Moving MNIST上LPIPS更低但与基线打平。
 
 [阅读原文](https://arxiv.org/abs/2610.18645)
 

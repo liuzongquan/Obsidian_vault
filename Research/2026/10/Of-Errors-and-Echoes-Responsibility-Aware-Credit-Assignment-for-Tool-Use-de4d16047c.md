@@ -2,15 +2,15 @@
 title: "Of Errors and Echoes: Responsibility-Aware Credit Assignment for Tool-Use Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16027"
-tags: ["ECHO", "信用分配", "工具使用"]
+tags: ["ECHO", "信用分配", "工具调用"]
 ---
 
 # Of Errors and Echoes: Responsibility-Aware Credit Assignment for Tool-Use Agents
 
-ECHO区分新引入错误与继承后果做责任感知信用分配，在6个工具使用基准中5个最优。
+ECHO按责任分离识别与分配，在6个工具使用基准的4B和8B规模上5个取得最高分。
 
 [阅读原文](https://arxiv.org/abs/2610.16027)
 

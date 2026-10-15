@@ -3,14 +3,14 @@ title: "The Value of Being Wrong: Self-Mined Visual In-Context Learning from Err
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16977"
-tags: ["SMILE", "视觉上下文学习", "错误挖掘"]
+tags: ["SMILE", "视觉上下文学习", "自挖掘错误"]
 ---
 
 # The Value of Being Wrong: Self-Mined Visual In-Context Learning from Errors
 
-提出SMILE从模型自身错误挖掘视觉上下文示例，在四个基准上平均提升3.09分且延迟降低5倍。
+提出SMILE方法，用VLM自身预测错误构建难负样本池，在四个基准上平均提升3.09分且延迟降至1/5。
 
 [阅读原文](https://arxiv.org/abs/2610.16977)
 

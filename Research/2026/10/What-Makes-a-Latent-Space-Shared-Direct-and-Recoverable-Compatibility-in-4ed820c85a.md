@@ -2,15 +2,15 @@
 title: "What Makes a Latent Space Shared? Direct and Recoverable Compatibility in Motion VAEs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17376"
-tags: ["共享潜空间", "运动VAE", "HumanML3D"]
+tags: ["共享潜空间", "运动VAE", "直接兼容性"]
 ---
 
 # What Makes a Latent Space Shared? Direct and Recoverable Compatibility in Motion VAEs
 
-研究多模式运动VAE共享潜空间，发现参数共享不保证潜坐标直接兼容。
+在HumanML3D多模式运动VAE中证明共享主干并不保证潜坐标直接可互换，仅64对配对片段即可将原始Recall@1提到88.4-90.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.17376)
 

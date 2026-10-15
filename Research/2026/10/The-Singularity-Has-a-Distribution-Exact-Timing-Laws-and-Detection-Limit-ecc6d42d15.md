@@ -2,15 +2,15 @@
 title: "The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18445"
-tags: ["智能爆炸", "随机模型", "检测极限"]
+tags: ["智能爆炸", "随机模型", "爆炸时间律"]
 ---
 
 # The Singularity Has a Distribution: Exact Timing Laws and Detection Limits for a Stochastic Intelligence Explosion
 
-研究AI自我改进反馈循环的随机模型，推导爆炸时间的精确分布与小时间渐近，并给出恒定与指数增长到达率的最小样本量。
+研究随机智能爆炸模型，给出爆炸时间的精确分布与检测极限，含最小样本量渐近公式。
 
 [阅读原文](https://arxiv.org/abs/2610.18445)
 

@@ -2,15 +2,15 @@
 title: "From Stages to States: Unified Iterative Reasoning for MLLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15620"
-tags: ["ReState", "多模态推理", "状态建模"]
+tags: ["ReState", "多模态推理", "状态驱动"]
 ---
 
 # From Stages to States: Unified Iterative Reasoning for MLLMs
 
-提出ReState统一迭代推理框架，将多模态推理从阶段中心转为状态驱动，并构建VersaCoT-10K数据集。
+提出ReState统一迭代推理框架，将多模态推理从阶段驱动转为状态驱动，并构建VersaCoT-10K。
 
 [阅读原文](https://arxiv.org/abs/2610.15620)
 

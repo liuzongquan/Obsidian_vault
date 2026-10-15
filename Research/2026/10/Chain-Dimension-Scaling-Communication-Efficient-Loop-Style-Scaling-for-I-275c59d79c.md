@@ -2,15 +2,15 @@
 title: "Chain Dimension Scaling: Communication-Efficient Loop-Style Scaling for Industrial Short-Video Ranking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16415"
-tags: ["CDS", "链维度", "短视频排序"]
+tags: ["CDS", "短时视频排序", "链维度缩放"]
 ---
 
 # Chain Dimension Scaling: Communication-Efficient Loop-Style Scaling for Industrial Short-Video Ranking
 
-提出链维度缩放CDS，通过参数共享迭代块在短视频排序中减参26.6%并提升训练吞吐。
+提出链维度缩放CDS，通过参数共享迭代扩展排序模型，压缩参数量26.6%且训练吞吐提升6.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.16415)
 

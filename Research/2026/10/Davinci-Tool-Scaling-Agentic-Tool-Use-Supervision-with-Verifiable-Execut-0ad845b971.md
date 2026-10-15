@@ -2,15 +2,15 @@
 title: "Davinci-Tool: Scaling Agentic Tool-Use Supervision with Verifiable Executable Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16867"
 tags: ["Davinci-Tool", "工具调用", "可执行环境"]
 ---
 
 # Davinci-Tool: Scaling Agentic Tool-Use Supervision with Verifiable Executable Environments
 
-提出Davinci-Tool 30B工具使用模型及执行数据集，在τ²-bench从52.4提升至88.2。
+发布30B工具调用模型Davinci-Tool及执行接地数据集，τ²-bench从52.4提升至88.2，参数仅为480B模型的1/16。
 
 [阅读原文](https://arxiv.org/abs/2610.16867)
 

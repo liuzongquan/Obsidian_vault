@@ -2,15 +2,15 @@
 title: "ShoeFit: A New Dataset and Dual-image-stream DiT Framework for Virtual Footwear Try-On"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18325"
 tags: ["ShoeFit", "虚拟试鞋", "双流DiT"]
 ---
 
 # ShoeFit: A New Dataset and Dual-image-stream DiT Framework for Virtual Footwear Try-On
 
-提出虚拟试鞋数据集MVShoes（7305个三元组）与双流DiT框架ShoeFit，用多视角条件与3D旋转位置嵌入缓解视角错位和背景颜色污染。
+发布MVShoes数据集并提出双流DiT框架ShoeFit，缓解视点错位与背景色偏。
 
 [阅读原文](https://arxiv.org/abs/2610.18325)
 

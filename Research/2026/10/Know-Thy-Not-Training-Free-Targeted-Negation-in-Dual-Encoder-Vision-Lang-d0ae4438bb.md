@@ -2,15 +2,15 @@
 title: "Know-Thy-Not: Training-Free Targeted Negation in Dual-Encoder Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17440"
-tags: ["Know-Thy-Not", "否定理解", "双编码器"]
+tags: ["Know-Thy-Not", "否定理解", "视觉语言模型"]
 ---
 
 # Know-Thy-Not: Training-Free Targeted Negation in Dual-Encoder Vision-Language Models
 
-提出免训练KTN方法，在图像侧引入拒绝维度，改善双编码器视觉语言模型的否定理解。
+提出免训练方法KTN，在图像侧引入拒绝维度，COCO-Confusion上mAP较最强方法提升9.6。
 
 [阅读原文](https://arxiv.org/abs/2610.17440)
 

@@ -2,15 +2,15 @@
 title: "Robustness and Cybersecurity in the EU Artificial Intelligence Act"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2502.16184"
 tags: ["EU AI Act", "鲁棒性", "网络安全"]
 ---
 
 # Robustness and Cybersecurity in the EU Artificial Intelligence Act
 
-分析EU AI Act中高风险AI与通用模型的鲁棒性和网络安全条款及实施挑战。
+分析EU人工智能法案第15条与第55条中鲁棒性与网络安全条款的法律挑战，指出其与机器学习研究之间的落差并提出对齐建议。
 
 [阅读原文](https://arxiv.org/abs/2502.16184)
 

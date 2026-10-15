@@ -2,15 +2,15 @@
 title: "From Policy Evaluation to Off-Policy Control: Provable Emergence of In-Context Q-Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18057"
-tags: ["in-context Q-learning", "Transformer理论", "离策略控制"]
+tags: ["Transformer", "Q-learning", "理论证明"]
 ---
 
 # From Policy Evaluation to Off-Policy Control: Provable Emergence of In-Context Q-Learning
 
-证明两层纯注意力Transformer可实现有限温度形式的Q-learning，实验显示理论预测的参数结构在训练中自发出现。
+证明两层注意力Transformer可实现有限温度Q学习，训练后涌现理论预测的参数结构。
 
 [阅读原文](https://arxiv.org/abs/2610.18057)
 

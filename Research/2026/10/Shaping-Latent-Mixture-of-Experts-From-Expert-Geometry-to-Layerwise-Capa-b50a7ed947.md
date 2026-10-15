@@ -2,15 +2,15 @@
 title: "Shaping Latent Mixture-of-Experts: From Expert Geometry to Layerwise Capacity Allocation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14644"
-tags: ["LatentMoE", "专家形状", "层间容量分配"]
+tags: ["LatentMoE", "专家形状", "层级容量分配"]
 ---
 
 # Shaping Latent Mixture-of-Experts: From Expert Geometry to Layerwise Capacity Allocation
 
-论文研究潜在混合专家的专家形状与层间容量分配，证明近方形专家最大化秩上界，ID引导分配优于层同质基线。
+研究LatentMoE专家形状与层级容量分配，发现近方形专家与ID引导分配更优。
 
 [阅读原文](https://arxiv.org/abs/2610.14644)
 

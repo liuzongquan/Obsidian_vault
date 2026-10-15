@@ -2,15 +2,15 @@
 title: "Understanding Personalization Gains in Whisper"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17019"
-tags: ["Whisper", "LoRA适配", "个性化ASR"]
+tags: ["Whisper", "LoRA适配", "个性化增益"]
 ---
 
 # Understanding Personalization Gains in Whisper
 
-研究Whisper的LoRA个性化增益，发现增益集中在困难群体且池化LoRA常匹配组特定适配器。
+研究Whisper的低秩适配增益来源，发现增益集中在困难Common Voice分组，且池化LoRA常可媲美甚至超过分组专属LoRA。
 
 [阅读原文](https://arxiv.org/abs/2610.17019)
 

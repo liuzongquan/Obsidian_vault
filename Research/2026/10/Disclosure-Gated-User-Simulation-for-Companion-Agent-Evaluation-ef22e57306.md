@@ -2,15 +2,15 @@
 title: "Disclosure-Gated User Simulation for Companion-Agent Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.00982"
-tags: ["用户模拟", "伴侣Agent", "披露门控"]
+tags: ["披露门控", "用户模拟", "伴侣智能体"]
 ---
 
 # Disclosure-Gated User Simulation for Companion-Agent Evaluation
 
-提出披露门控用户模拟器，按行为五级释放信息，与已发布排行榜相关性0.993。
+提出披露门控的用户模拟方法用于伴侣智能体评测，该组件对系统排名具有决定性影响。
 
 [阅读原文](https://arxiv.org/abs/2609.00982)
 

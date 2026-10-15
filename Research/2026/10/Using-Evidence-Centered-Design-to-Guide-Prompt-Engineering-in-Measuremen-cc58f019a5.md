@@ -2,15 +2,15 @@
 title: "Using Evidence-Centered Design to Guide Prompt Engineering in Measurement: An Illustration with Automated Essay Scoring"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15231"
-tags: ["ECD", "提示工程", "自动作文评分"]
+tags: ["证据中心设计", "提示工程", "自动作文评分"]
 ---
 
 # Using Evidence-Centered Design to Guide Prompt Engineering in Measurement: An Illustration with Automated Essay Scoring
 
-将证据中心设计引入提示工程，提出五条原则并在自动作文评分中对比SOTA提示，改善效度与公平性。
+将证据中心设计用于教育提示工程，在自动作文评分上对比SOTA提示基线。
 
 [阅读原文](https://arxiv.org/abs/2610.15231)
 

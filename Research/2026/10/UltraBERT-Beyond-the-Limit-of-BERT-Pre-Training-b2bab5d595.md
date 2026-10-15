@@ -3,14 +3,14 @@ title: "UltraBERT: Beyond the Limit of BERT Pre-Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15028"
-tags: ["UltraBERT", "掩码比例", "BEIR"]
+tags: ["UltraBERT", "BERT预训练", "GLUE 91.0"]
 ---
 
 # UltraBERT: Beyond the Limit of BERT Pre-Training
 
-提出UltraBERT，通过分离低/高掩码率LM头和蒸馏，首个在GLUE 91.0和BEIR 47.7同时达SOTA的编码器。
+重新审视编码器预训练设计，提出UltraBERT，首个在分类与检索任务上同时达到SOTA的编码器，GLUE 91.0、BEIR 47.7。
 
 [阅读原文](https://arxiv.org/abs/2610.15028)
 

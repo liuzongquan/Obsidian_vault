@@ -2,15 +2,15 @@
 title: "Dynamic K-Head: Difficulty-Supervised Budget Selection for Continuous Latent Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17679"
 tags: ["Dynamic K-Head", "潜在推理", "预算选择"]
 ---
 
 # Dynamic K-Head: Difficulty-Supervised Budget Selection for Continuous Latent Reasoning
 
-提出困难度监督的Dynamic K-Head，为连续潜在推理动态选预算，降低token成本并提升精度。
+提出难度监督的预算选择器Dynamic K-Head，GSM8K准确率提升2.12分同时token成本降低20.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.17679)
 

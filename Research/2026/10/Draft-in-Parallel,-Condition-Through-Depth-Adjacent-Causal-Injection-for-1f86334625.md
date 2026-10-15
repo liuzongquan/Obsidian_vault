@@ -3,14 +3,14 @@ title: "Draft in Parallel, Condition Through Depth: Adjacent Causal Injection fo
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36173"
-tags: ["投机解码", "DSpine", "因果注入"]
+tags: ["DSpine", "推测解码", "接受长度+27.8%"]
 ---
 
 # Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding
 
-提出DSpine，在全主干做相邻因果注入，Qwen3-8B上接收长度均值从3.77升至4.82。
+提出DSpine，通过逐层相邻因果注入与统一迁移空间改进并行推测解码，Qwen3-8B七基准平均接受长度由3.77升至4.82，SGLang吞吐平均提升23.3%。
 
 [阅读原文](https://arxiv.org/abs/2609.36173)
 

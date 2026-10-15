@@ -2,15 +2,15 @@
 title: "Framework for an AI-Ready ARPES Community Database"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15236"
-tags: ["ARPES", "科学数据库", "AI就绪"]
+tags: ["ARPES数据库", "科学数据生态", "量子材料"]
 ---
 
 # Framework for an AI-Ready ARPES Community Database
 
-提出面向AI的ARPES社区数据库框架，将四十年谱学数据转为共享科学记忆，支持可复现与量子材料基础模型。
+倡议为ARPES建立社区共享数据生态，分近中远期三阶段支撑可复现研究与量子物质基础模型。
 
 [阅读原文](https://arxiv.org/abs/2610.15236)
 

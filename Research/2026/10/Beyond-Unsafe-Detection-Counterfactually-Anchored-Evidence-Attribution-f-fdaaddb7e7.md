@@ -2,15 +2,15 @@
 title: "Beyond Unsafe Detection: Counterfactually Anchored Evidence Attribution for Multi-Turn LLM Safety Failures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.27773"
-tags: ["多轮安全", "证据归因", "MTAG-Bench"]
+tags: ["MTAG-Bench", "多轮安全", "证据归因"]
 ---
 
 # Beyond Unsafe Detection: Counterfactually Anchored Evidence Attribution for Multi-Turn LLM Safety Failures
 
-发布MTAG-Bench与MTAG-Probe，对多轮安全失败做轮次与片段级反事实证据定位。
+提出MTAG-Bench与MTAG-Probe，对多轮LLM安全失败做反事实锚定的轮次与片段级证据归因。
 
 [阅读原文](https://arxiv.org/abs/2609.27773)
 

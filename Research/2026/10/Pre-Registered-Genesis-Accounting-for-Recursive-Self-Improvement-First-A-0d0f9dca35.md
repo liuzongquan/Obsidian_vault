@@ -2,15 +2,15 @@
 title: "Pre-Registered Genesis Accounting for Recursive Self-Improvement: First Audited Operator-Genesis Events in a Physics-Discovery Runtime"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14843"
-tags: ["递归自改进", "算子创生", "预注册审计"]
+tags: ["递归自我改进", "机制创生", "预注册审计"]
 ---
 
 # Pre-Registered Genesis Accounting for Recursive Self-Improvement: First Audited Operator-Genesis Events in a Physics-Discovery Runtime
 
-论文提出预注册两层记账法审计机器自创机制，报告首个M2创生事件：搜索得到里德堡1/n^2形式且外推误差约10^-6。
+提出预注册双层机制创生记账，报告物理发现运行时中首次经审计的M2事件。
 
 [阅读原文](https://arxiv.org/abs/2610.14843)
 

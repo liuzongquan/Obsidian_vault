@@ -2,15 +2,15 @@
 title: "Foundation Models for Event Prediction Across Heterogeneous Event Logs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17503"
-tags: ["FEP", "事件预测", "上下文推理"]
+tags: ["FEP", "事件预测", "基础模型"]
 ---
 
 # Foundation Models for Event Prediction Across Heterogeneous Event Logs
 
-提出FEP基础事件预测器，在696个事件日志上预训练，可零参数适配新事件系统。
+提出基础事件预测器FEP，用注意力实现非参数式下一事件预测，在50个未见数据集上泛化良好。
 
 [阅读原文](https://arxiv.org/abs/2610.17503)
 

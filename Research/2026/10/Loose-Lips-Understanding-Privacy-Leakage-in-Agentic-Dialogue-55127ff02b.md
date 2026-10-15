@@ -2,15 +2,15 @@
 title: "Loose Lips: Understanding Privacy Leakage in Agentic Dialogue"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14071"
-tags: ["隐私泄露", "智能体对话", "情境完整性"]
+tags: ["隐私泄漏", "智能体对话", "CIMemories Dialogue"]
 ---
 
 # Loose Lips: Understanding Privacy Leakage in Agentic Dialogue
 
-构建CIMEMORIES DIALOGUE共4410条双智能体对话基准，评估7个开源模型发现任务能力与隐私泄露耦合，能力越强越易泄露，6轮对话泄露增至3倍。
+构建基于情境完整性理论的CIMEMORIES DIALOGUE基准共4410段双智能体对话，评测Qwen3与Llama 3.1发现能力越强的模型泄漏越多，思维链模型泄漏更严重。
 
 [阅读原文](https://arxiv.org/abs/2610.14071)
 

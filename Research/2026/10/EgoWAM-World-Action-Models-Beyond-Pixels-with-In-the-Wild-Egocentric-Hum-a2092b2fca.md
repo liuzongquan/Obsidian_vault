@@ -3,14 +3,14 @@ title: "EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Hu
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.08436"
-tags: ["EgoWAM", "世界动作模型", "人机迁移"]
+tags: ["EgoWAM", "世界动作模型", "第一视角"]
 ---
 
 # EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Human Data
 
-提出EgoWAM人机协同训练框架，对比像素、DINO与3D流世界预测目标，DINO与3D流迁移增益最大。
+提出EgoWAM，比较不同世界预测目标用于第一视角人类数据的机器人操作迁移，DINO与3D流显著提升泛化。
 
 [阅读原文](https://arxiv.org/abs/2607.08436)
 

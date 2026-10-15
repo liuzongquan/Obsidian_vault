@@ -2,15 +2,15 @@
 title: "Beyond Questions: Evaluating the Stated Knowledge of LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.26937"
-tags: ["BeQu", "开放知识评估", "LLM知识"]
+tags: ["BeQu", "知识评测", "开放式问答"]
 ---
 
 # Beyond Questions: Evaluating the Stated Knowledge of LLMs
 
-提出开放知识评估范式及BeQu基准，含1万实体和参考语料，评估LLM在开放式提示下主动表达的知识并分析推理、规模、提示和领域影响。
+提出开放式知识评测范式和BeQu基准，用1万实体评估LLM在开放elicitation下自然表达的知识。
 
 [阅读原文](https://arxiv.org/abs/2605.26937)
 

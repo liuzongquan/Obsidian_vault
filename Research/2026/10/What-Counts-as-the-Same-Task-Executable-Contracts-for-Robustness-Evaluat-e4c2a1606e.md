@@ -2,15 +2,15 @@
 title: "What Counts as the Same Task? Executable Contracts for Robustness Evaluation of Tool-Using Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14477"
-tags: ["任务契约", "Agent鲁棒性", "工具使用"]
+tags: ["可执行任务契约", "智能体鲁棒性", "有效性规则"]
 ---
 
 # What Counts as the Same Task? Executable Contracts for Robustness Evaluation of Tool-Using Agents
 
-提出可执行任务契约，校验工具Agent鲁棒性测试用例是否仍属同一任务，发现嵌入阈值会误判大量有效攻击。
+提出可执行任务契约以判定变更测试用例是否仍属同一任务，在14336条智能体运行上对比有效性规则，发现嵌入阈值放行75-100%改变任务的编辑并拒绝24-45%有效敌对注入。
 
 [阅读原文](https://arxiv.org/abs/2610.14477)
 

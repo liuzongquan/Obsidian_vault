@@ -2,15 +2,15 @@
 title: "DuplexAct: How Interactive Are Frontier Full-Duplex Spoken Language Models?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17738"
-tags: ["DuplexAct", "全双工", "语音模型"]
+tags: ["DuplexAct", "全双工语音", "交互动作"]
 ---
 
 # DuplexAct: How Interactive Are Frontier Full-Duplex Spoken Language Models?
 
-发布DuplexAct基准评测端到端全双工语音模型的交互动作，含4691个测试实例。
+提出DuplexAct基准，定义三级动作分类与24种交互条件，评估全双工语音模型的交互动作。
 
 [阅读原文](https://arxiv.org/abs/2610.17738)
 

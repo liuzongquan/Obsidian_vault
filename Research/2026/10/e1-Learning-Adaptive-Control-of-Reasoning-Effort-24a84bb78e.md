@@ -2,15 +2,15 @@
 title: "e1: Learning Adaptive Control of Reasoning Effort"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.27042"
-tags: ["e1", "推理努力控制", "自适应RL"]
+tags: ["e1", "推理努力控制", "自适应预算"]
 ---
 
 # e1: Learning Adaptive Control of Reasoning Effort
 
-提出自适应努力控制e1，让模型按用户指定比例动态分配推理token并缩短CoT。
+提出自适应努力控制e1，用户可在推理时指定相对token比例，在1.5B-32B规模上以同等精度将数学任务思维链缩短1.9-3.7倍。
 
 [阅读原文](https://arxiv.org/abs/2510.27042)
 

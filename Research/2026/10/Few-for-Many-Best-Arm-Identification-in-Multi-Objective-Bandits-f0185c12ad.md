@@ -2,15 +2,15 @@
 title: "Few-for-Many Best-Arm Identification in Multi-Objective Bandits"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16840"
 tags: ["多目标老虎机", "最佳臂识别", "样本复杂度"]
 ---
 
 # Few-for-Many Best-Arm Identification in Multi-Objective Bandits
 
-研究少对多最佳臂识别问题，提出GFM-Elim和AFM-Elim算法并给出样本复杂度保证。
+提出少对多最佳臂识别问题及GFM-Elim/AFM-Elim算法，给出实例相关样本复杂度与下界。
 
 [阅读原文](https://arxiv.org/abs/2610.16840)
 

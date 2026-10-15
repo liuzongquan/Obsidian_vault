@@ -2,15 +2,15 @@
 title: "Plan, Watch, Recover: A Benchmark and Architectures for Proactive Procedural Assistance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.04970"
-tags: ["Pro2Bench", "程序辅助", "智能眼镜"]
+tags: ["PWR", "主动辅助", "程序性任务"]
 ---
 
 # Plan, Watch, Recover: A Benchmark and Architectures for Proactive Procedural Assistance
 
-提出EgoProactive数据集与Pro2Bench基准，及PWR框架，将流程完成率从20%提升至27%。
+提出EgoProactive数据集和Pro2Bench基准，以及PWR模型，提升主动程序辅助的干预时机与恢复能力。
 
 [阅读原文](https://arxiv.org/abs/2606.04970)
 

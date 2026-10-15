@@ -2,15 +2,15 @@
 title: "Auto-AEG: Scalable Data Construction for Open-Vocabulary Audio Event Grounding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.04383"
-tags: ["Auto-AEG", "音频事件", "时序定位"]
+tags: ["Auto-AEG", "音频事件定位", "LALM"]
 ---
 
 # Auto-AEG: Scalable Data Construction for Open-Vocabulary Audio Event Grounding
 
-提出Auto-AEG数据构建流水线，用合成片段冷启与伪标签强化学习，拓展音频语言模型的开放词汇时序定位。
+提出Auto-AEG，自动构建开放词汇音频事件定位数据，在AEGBench上大幅提升LALM时间定位能力。
 
 [阅读原文](https://arxiv.org/abs/2607.04383)
 

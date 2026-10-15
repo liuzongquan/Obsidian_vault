@@ -2,15 +2,15 @@
 title: "Dissociating Answerability from Extraction in LLM Question Answering over Radiology Reports"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17576"
-tags: ["放射报告QA", "答案性评估", "误答率"]
+tags: ["放射报告QA", "可回答性", "幻觉"]
 ---
 
 # Dissociating Answerability from Extraction in LLM Question Answering over Radiology Reports
 
-提出分离答案可获取性与抽取质量的评估法，发现13个LLM误答率差异显著。
+提出分离可回答性与抽取能力的评估方法，在RadQA上测13个LLM，发现相近F1模型误答率差逾两倍。
 
 [阅读原文](https://arxiv.org/abs/2610.17576)
 

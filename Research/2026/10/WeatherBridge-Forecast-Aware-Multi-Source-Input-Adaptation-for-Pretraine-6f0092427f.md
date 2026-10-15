@@ -2,15 +2,15 @@
 title: "WeatherBridge: Forecast-Aware Multi-Source Input Adaptation for Pretrained Weather Forecasting Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14863"
 tags: ["WeatherBridge", "天气预报", "输入适配"]
 ---
 
 # WeatherBridge: Forecast-Aware Multi-Source Input Adaptation for Pretrained Weather Forecasting Models
 
-论文提出WeatherBridge源条件适配器，将异构NWP初始场映射到ERA5参考态，17/18组合降低FuXi平均RMSE，中位降幅10.2%。
+提出WeatherBridge源条件适配器，将异构NWP初态映射到ERA5以提升预训练预报模型。
 
 [阅读原文](https://arxiv.org/abs/2610.14863)
 

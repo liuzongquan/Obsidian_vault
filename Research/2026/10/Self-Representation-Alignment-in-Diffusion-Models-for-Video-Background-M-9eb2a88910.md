@@ -2,15 +2,15 @@
 title: "Self-Representation Alignment in Diffusion Models for Video Background Music Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15575"
 tags: ["U-SRA", "扩散模型", "视频配乐"]
 ---
 
 # Self-Representation Alignment in Diffusion Models for Video Background Music Generation
 
-提出扩散U-Net自表示对齐U-SRA，对齐高低噪声层内部表示，提升视频背景音乐生成的同步与质量。
+提出扩散U-Net自表示对齐方法，在视频背景音乐生成上超过现有最优指标。
 
 [阅读原文](https://arxiv.org/abs/2610.15575)
 

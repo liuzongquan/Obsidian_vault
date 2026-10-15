@@ -2,15 +2,15 @@
 title: "The Future of AI-assisted Physics: Discovering, Verifying and Organizing Results via Formalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14059"
-tags: ["形式化", "物理", "Physlib"]
+tags: ["物理形式化", "Physlib", "AI科研"]
 ---
 
 # The Future of AI-assisted Physics: Discovering, Verifying and Organizing Results via Formalization
 
-论述形式化是AI驱动物理发现与可信复用的必要层，主张社区评审的形式化库如Physlib应居核心，并指出验证证明不等于定义忠实。
+讨论AI辅助物理研究中形式化的作用，主张形式化是验证与复用的必要层，呼吁共享社区评审的物理形式库Physlib，并指出定义忠实性等超出数学的挑战。
 
 [阅读原文](https://arxiv.org/abs/2610.14059)
 

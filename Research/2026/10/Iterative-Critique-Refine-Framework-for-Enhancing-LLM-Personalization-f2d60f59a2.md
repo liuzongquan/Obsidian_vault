@@ -2,15 +2,15 @@
 title: "Iterative Critique-Refine Framework for Enhancing LLM Personalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.24469"
 tags: ["PerFine", "个性化生成", "批判-精炼"]
 ---
 
 # Iterative Critique-Refine Framework for Enhancing LLM Personalization
 
-提出免训练批判-精炼框架PerFine，通过画像反馈迭代提升个性化文本生成，G-Eval提升8.5%至12%。
+提出免训练批判-精炼框架PerFine，通过画像反馈迭代改进个性化文本生成，G-Eval提升8.5-12%。
 
 [阅读原文](https://arxiv.org/abs/2510.24469)
 

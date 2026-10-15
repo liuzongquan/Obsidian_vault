@@ -3,14 +3,14 @@ title: "AIPOCH Open-Science: An Open-Source AI Research Workbench with Reproduci
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17110"
-tags: ["AIPOCH", "科研工作台", ".science包"]
+tags: ["AIPOCH", "开放科学", "可复现包"]
 ---
 
 # AIPOCH Open-Science: An Open-Source AI Research Workbench with Reproducible .science Packages
 
-提出AIPOCH开源研究工作台和.science会话包交换合约，支持可复现AI研究。
+提出AIPOCH Open-Science开源研究工作台与可移植.science会话包，定义记录关系的交换契约。
 
 [阅读原文](https://arxiv.org/abs/2610.17110)
 

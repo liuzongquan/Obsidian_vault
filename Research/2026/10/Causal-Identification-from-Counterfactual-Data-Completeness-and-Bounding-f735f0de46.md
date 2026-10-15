@@ -2,15 +2,15 @@
 title: "Causal Identification from Counterfactual Data: Completeness and Bounding Results"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.23541"
-tags: ["CTFIDU+", "反事实识别", "因果层级"]
+tags: ["反事实识别", "因果层级", "CTFIDU+"]
 ---
 
 # Causal Identification from Counterfactual Data: Completeness and Bounding Results
 
-提出CTFIDU+算法，刻画从Layer 3反事实数据可识别因果查询的完备性与边界。
+提出CTFIDU+算法从任意第三层分布识别反事实查询并证明完备性，给出可物理实现分布下反事实识别的理论极限与非可识别量的解析界。
 
 [阅读原文](https://arxiv.org/abs/2602.23541)
 

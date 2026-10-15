@@ -2,15 +2,15 @@
 title: "CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17733"
-tags: ["CoCA", "信用分配", "规则RL"]
+tags: ["CoCA", "评分标准RL", "信用分配"]
 ---
 
 # CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning
 
-CoCA将规则RL重构为准则感知信用分配，在医学和科学基准平均提升4.2%。
+提出CoCA，将评分标准作为信用分配的关联线索，在医学与科学基准上平均提升4.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.17733)
 

@@ -2,15 +2,15 @@
 title: "Explainable Visual Anomaly Detection via Concept Bottleneck Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.20088"
 tags: ["概念瓶颈模型", "视觉异常检测", "可解释性"]
 ---
 
 # Explainable Visual Anomaly Detection via Concept Bottleneck Models
 
-首次将概念瓶颈模型扩展到视觉异常检测，提供概念级解释，MVTec AD上I-AUROC达0.97。
+首次将概念瓶颈模型扩展到视觉异常检测，兼顾像素定位与概念级解释，用户研究有效性达73.5%。
 
 [阅读原文](https://arxiv.org/abs/2511.20088)
 

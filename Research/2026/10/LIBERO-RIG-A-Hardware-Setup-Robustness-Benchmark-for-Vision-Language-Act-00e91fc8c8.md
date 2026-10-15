@@ -2,15 +2,15 @@
 title: "LIBERO-RIG: A Hardware-Setup Robustness Benchmark for Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18843"
-tags: ["LIBERO-RIG", "VLA鲁棒性", "硬件扰动"]
+tags: ["LIBERO-RIG", "硬件扰动", "VLA鲁棒性"]
 ---
 
 # LIBERO-RIG: A Hardware-Setup Robustness Benchmark for Vision-Language-Action Models
 
-发布LIBERO-RIG基准，评估VLA模型在机器人硬件与设置扰动下的鲁棒性。
+提出LIBERO-RIG基准，仅扰动机器人与硬件设置共210种条件，九个VLA模型成功率从0.932降至中等严重度0.767、最高0.509。
 
 [阅读原文](https://arxiv.org/abs/2610.18843)
 

@@ -2,15 +2,15 @@
 title: "Physics-Informed State Space Models for Day-Ahead Photovoltaic Power Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14014"
-tags: ["光伏预测", "状态空间模型", "物理残差"]
+tags: ["PowerMamba", "光伏预测", "物理信息模型"]
 ---
 
 # Physics-Informed State Space Models for Day-Ahead Photovoltaic Power Forecasting
 
-提出物理信息状态空间框架，结合可微光伏转换模型与PowerMamba做日前功率预测，较纯物理基线RMSE降低38.5%、MAE降低45.8%。
+提出融合可微光伏转换模型与选择性状态空间骨干的物理信息框架，在一年公用事业级光伏数据上将RMSE降低38.5%、MAE降低45.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.14014)
 

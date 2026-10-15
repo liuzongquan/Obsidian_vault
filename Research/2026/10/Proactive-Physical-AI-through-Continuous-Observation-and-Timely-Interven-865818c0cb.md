@@ -3,14 +3,14 @@ title: "Proactive Physical AI through Continuous Observation and Timely Interven
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16967"
 tags: ["ProAgent", "主动物理AI", "干预时机"]
 ---
 
 # Proactive Physical AI through Continuous Observation and Timely Intervention
 
-提出ProAgent端到端系统，用StreamingJev模型判断干预时机，在真实机器人上验证主动物理AI能力。
+提出Proactive Physical AI问题，构建ProAgent系统，用StreamingJev判断干预时机并在真机上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.16967)
 

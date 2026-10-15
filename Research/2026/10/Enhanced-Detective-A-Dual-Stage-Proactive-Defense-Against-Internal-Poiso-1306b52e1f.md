@@ -2,15 +2,15 @@
 title: "Enhanced Detective: A Dual-Stage Proactive Defense Against Internal Poisoning Attacks in Financial Fraud Detection Using Federated Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17523"
-tags: ["联邦学习", "投毒防御", "金融欺诈检测"]
+tags: ["联邦学习", "投毒防御", "欺诈检测"]
 ---
 
 # Enhanced Detective: A Dual-Stage Proactive Defense Against Internal Poisoning Attacks in Financial Fraud Detection Using Federated Learning
 
-提出Enhanced Detective双阶段鲁棒聚合，在40%恶意客户端下提升联邦欺诈检测表现。
+提出Enhanced Detective双阶段鲁棒聚合策略，在40%恶意客户端下AUPRC达0.796。
 
 [阅读原文](https://arxiv.org/abs/2610.17523)
 

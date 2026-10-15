@@ -2,15 +2,15 @@
 title: "Explicitly Aligned Multi-View Breast Cancer Risk Prediction from Variable-Length Screening Histories"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16329"
-tags: ["FlexLMV-Net", "乳腺癌风险", "多视图"]
+tags: ["乳腺癌风险", "多视图", "FlexLMV-Net"]
 ---
 
 # Explicitly Aligned Multi-View Breast Cancer Risk Prediction from Variable-Length Screening Histories
 
-FlexLMV-Net显式对齐乳腺CC与MLO视图的长时程特征，并发布BCRBench统一基准。
+FlexLMV-Net显式对齐纵向多视图乳腺影像预测癌症风险，并发布统一评测基准BCRBench。
 
 [阅读原文](https://arxiv.org/abs/2610.16329)
 

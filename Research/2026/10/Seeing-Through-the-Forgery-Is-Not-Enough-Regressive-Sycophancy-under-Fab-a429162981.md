@@ -2,15 +2,15 @@
 title: "Seeing Through the Forgery Is Not Enough: Regressive Sycophancy under Fabricated Evidence in Medical Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17989"
-tags: ["回归谄媚", "医学VLM", "伪造证据"]
+tags: ["医疗VLM", "奉承效应", "伪造证据"]
 ---
 
 # Seeing Through the Forgery Is Not Enough: Regressive Sycophancy under Fabricated Evidence in Medical Vision-Language Models
 
-研究医学视觉语言模型在伪造处方证据下的回归谄媚，正确回答放弃率高达80.1%。
+研究医疗VLM在伪造处方下的退行性奉承，无披露时模型放弃80.1%正确答案。
 
 [阅读原文](https://arxiv.org/abs/2610.17989)
 

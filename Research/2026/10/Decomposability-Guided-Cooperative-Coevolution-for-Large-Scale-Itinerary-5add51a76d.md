@@ -2,15 +2,15 @@
 title: "Decomposability-Guided Cooperative Coevolution for Large-Scale Itinerary Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.06121"
 tags: ["协同进化", "行程规划", "多目标优化"]
 ---
 
 # Decomposability-Guided Cooperative Coevolution for Large-Scale Itinerary Planning
 
-提出基于弱可分解性的多目标协同进化算法，求解大规模行程规划问题。
+分析大规模行程规划的可分解性并给出弱可分解充分条件，提出多目标协同进化算法，在34个测试算例上平均超体积最高。
 
 [阅读原文](https://arxiv.org/abs/2506.06121)
 

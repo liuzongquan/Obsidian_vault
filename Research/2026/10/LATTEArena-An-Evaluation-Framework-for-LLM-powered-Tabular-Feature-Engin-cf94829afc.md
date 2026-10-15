@@ -2,15 +2,15 @@
 title: "LATTEArena: An Evaluation Framework for LLM-powered Tabular Feature Engineering (Extended Version)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.09004"
-tags: ["LATTEArena", "表格特征工程", "LLM特征工程"]
+tags: ["LATTEArena", "表格特征工程", "LLM自动化"]
 ---
 
 # LATTEArena: An Evaluation Framework for LLM-powered Tabular Feature Engineering (Extended Version)
 
-发布LATTEArena框架，标准化评估LLM驱动的自动表格特征工程方法。
+提出LATTEArena评测框架，将15种LLM表格特征工程方法拆解为6维分类，评估24种配置并给17条发现。
 
 [阅读原文](https://arxiv.org/abs/2606.09004)
 

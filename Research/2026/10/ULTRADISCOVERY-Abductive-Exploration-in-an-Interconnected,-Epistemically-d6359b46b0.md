@@ -2,15 +2,15 @@
 title: "ULTRADISCOVERY: Abductive Exploration in an Interconnected, Epistemically Open Universe"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.03092"
-tags: ["溯因探索", "科学发现", "开放世界"]
+tags: ["ULTRADISCOVERY", "溯因探索", "表示构建"]
 ---
 
 # ULTRADISCOVERY: Abductive Exploration in an Interconnected, Epistemically Open Universe
 
-发布ULTRADISCOVERY交互世界与2×2设计，考察智能体的溯因探索与表征重构能力。
+提出ULTRADISCOVERY交互式基准，以2×2设计分离表示开放性与证据分散性，11个模型均未能引入需替代理论的新实体或改写变量。
 
 [阅读原文](https://arxiv.org/abs/2610.03092)
 

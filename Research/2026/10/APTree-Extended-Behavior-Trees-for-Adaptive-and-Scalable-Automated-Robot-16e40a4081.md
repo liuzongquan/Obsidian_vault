@@ -2,15 +2,15 @@
 title: "APTree: Extended Behavior Trees for Adaptive and Scalable Automated Robotic Task Planning in Construction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18523"
 tags: ["APTree", "行为树", "建筑机器人规划"]
 ---
 
 # APTree: Extended Behavior Trees for Adaptive and Scalable Automated Robotic Task Planning in Construction
 
-提出APTree模型驱动框架，用行为树协调多个符号规划器在运行时组合模块化任务计划，并在livMatS仿生壳展馆验证错误检测与形式化安全性。
+提出APTree模型驱动框架，用行为树协调异构符号规划器自动生成模块化建造机器人的任务计划并支持运行时重规划。
 
 [阅读原文](https://arxiv.org/abs/2610.18523)
 

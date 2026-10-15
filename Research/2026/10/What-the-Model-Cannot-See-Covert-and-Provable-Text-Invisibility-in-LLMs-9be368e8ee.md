@@ -2,15 +2,15 @@
 title: "What the Model Cannot See: Covert and Provable Text Invisibility in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15883"
-tags: ["文本隐身", "后门攻击", "非干扰"]
+tags: ["文本隐形", "供应链后门", "白盒审计"]
 ---
 
 # What the Model Cannot See: Covert and Provable Text Invisibility in LLMs
 
-研究让标记文本对LLM行为不可见的选择性盲区，既可作隔离也可蒸馏为供应链后门。
+研究LLM中被触发标记包裹文本的行为不可见性，实现服务期span否决并蒸馏为供应链后门，指出检测属白盒问题。
 
 [阅读原文](https://arxiv.org/abs/2610.15883)
 

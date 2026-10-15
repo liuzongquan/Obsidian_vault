@@ -3,14 +3,14 @@ title: "World Models Need a Physical Registry: Learning Internal Predictive Stat
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16365"
-tags: ["物理注册表", "视频世界模型", "物理一致性"]
+tags: ["PhysicalReg", "世界模型", "物理合理性"]
 ---
 
 # World Models Need a Physical Registry: Learning Internal Predictive States for Physically Plausible World Models
 
-提出Physical Registry作为视频DiT内可读预测状态，仅增0.45%参数即提升物理一致性分数。
+提出Physical Registry在视频DiT内显式建模预测动态，提升物理合理性，少量参数超越更大模型。
 
 [阅读原文](https://arxiv.org/abs/2610.16365)
 

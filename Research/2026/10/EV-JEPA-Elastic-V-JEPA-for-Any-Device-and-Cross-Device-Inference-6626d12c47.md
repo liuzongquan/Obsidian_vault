@@ -2,15 +2,15 @@
 title: "EV-JEPA: Elastic V-JEPA for Any Device and Cross-Device Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14324"
-tags: ["EV-JEPA", "弹性推理", "跨设备"]
+tags: ["EV-JEPA", "弹性宽度", "跨设备推理"]
 ---
 
 # EV-JEPA: Elastic V-JEPA for Any Device and Cross-Device Inference
 
-提出Elastic V-JEPA，单模型宽度可重构并跨设备分割推理，精度接近独立训练基线，较弹性训练提升达11点。
+提出EV-JEPA单模型弹性宽度方案，用过渡感知三元训练统一单设备与跨设备执行，各基准上距独立训练基线1个精度点内，较既有弹性训练方法最高提升11个精度点。
 
 [阅读原文](https://arxiv.org/abs/2610.14324)
 

@@ -2,15 +2,15 @@
 title: "CodecFlow: Efficient Bandwidth Extension via Conditional Flow Matching in Neural Codec Latent Space"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.02022"
-tags: ["CodecFlow", "语音带宽扩展", "流匹配"]
+tags: ["CodecFlow", "带宽扩展", "流匹配"]
 ---
 
 # CodecFlow: Efficient Bandwidth Extension via Conditional Flow Matching in Neural Codec Latent Space
 
-提出CodecFlow，在神经编解码器连续隐空间用条件流匹配和结构约束RVQ做语音带宽扩展，在8k到16k/44.1k任务提升频谱与感知质量。
+提出基于神经编解码器潜空间的语音带宽扩展框架CodecFlow，用条件流匹配提升高频保真度。
 
 [阅读原文](https://arxiv.org/abs/2603.02022)
 

@@ -3,14 +3,14 @@ title: "Beyond Answer Sharing: TrueMAD for Targeted Peer Engagement in Multi-Age
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18240"
-tags: ["TrueMAD", "多智能体辩论", "同伴参与"]
+tags: ["TrueMAD", "多智能体辩论", "一对一建议"]
 ---
 
 # Beyond Answer Sharing: TrueMAD for Targeted Peer Engagement in Multi-Agent Debate
 
-提出TrueMAD引入一对一自由形式同伴建议，AIME等基准上准确率较MAD提升3.5点。
+提出TrueMAD插件，在辩论中加入一对一同伴建议，平均提升严格多数准确率3.5点以上。
 
 [阅读原文](https://arxiv.org/abs/2610.18240)
 

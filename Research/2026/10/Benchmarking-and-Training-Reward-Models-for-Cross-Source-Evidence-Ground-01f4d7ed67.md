@@ -2,15 +2,15 @@
 title: "Benchmarking and Training Reward Models for Cross-Source Evidence Grounding in Search Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17827"
-tags: ["CSEG", "搜索Agent", "证据接地"]
+tags: ["CSEG-Bench", "跨源证据", "奖励模型"]
 ---
 
 # Benchmarking and Training Reward Models for Cross-Source Evidence Grounding in Search Agents
 
-提出跨源证据接地框架CSEG与CSEG-RM奖励模型，基准达83.9%精确准确率。
+提出跨源证据接地CSEG框架与CSEG-RM奖励模型，达83.9%精确准确率并提升答案策略评分。
 
 [阅读原文](https://arxiv.org/abs/2610.17827)
 

@@ -2,15 +2,15 @@
 title: "Where Small Mistakes Matter: Quantifying State Criticality for Imitation Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17709"
-tags: ["SCRIM", "状态关键性", "模仿学习"]
+tags: ["SCRIM", "模仿学习", "状态关键性"]
 ---
 
 # Where Small Mistakes Matter: Quantifying State Criticality for Imitation Learning
 
-SCRIM估计模仿学习中状态关键性，重加权行为克隆并筛选高价值演示，提升机器人任务表现。
+形式化模仿学习中的状态关键性并提出SCRIM度量，用于重加权行为克隆损失与数据筛选。
 
 [阅读原文](https://arxiv.org/abs/2610.17709)
 

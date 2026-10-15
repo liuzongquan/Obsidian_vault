@@ -2,15 +2,15 @@
 title: "Semantics as a Shield: Label Disguise Defense (LDD) against Prompt Injection in LLM Sentiment Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.21752"
-tags: ["标签伪装防御", "提示注入", "情感分类"]
+tags: ["提示注入", "标签伪装", "情感分类"]
 ---
 
 # Semantics as a Shield: Label Disguise Defense (LDD) against Prompt Injection in LLM Sentiment Classification
 
-研究更换分类输出标签能否抵御提示注入，结果显示标签组间优势并不代表稳定超越标准标签。
+研究通过替换情感分类输出标签构建标签伪装防御，结果显示标签组优势并不稳定转化为提升。
 
 [阅读原文](https://arxiv.org/abs/2511.21752)
 

@@ -2,15 +2,15 @@
 title: "FiberTune: Preserving Action-Fiber Visual Residuals in Vision-Language-Action Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.08653"
 tags: ["FiberTune", "VLA微调", "视觉残差"]
 ---
 
 # FiberTune: Preserving Action-Fiber Visual Residuals in Vision-Language-Action Fine-Tuning
 
-提出FiberTune训练目标，在VLA微调中保留动作纤维上的视觉残差，六项仿真设置与真机任务均提升。
+提出FiberTune训练目标，保留VLA微调中动作纤维视觉残差，在仿真与真实SO-101任务上提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2606.08653)
 

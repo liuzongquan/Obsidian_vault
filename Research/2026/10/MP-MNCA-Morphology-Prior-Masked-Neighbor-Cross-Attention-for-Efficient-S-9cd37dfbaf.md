@@ -2,15 +2,15 @@
 title: "MP-MNCA: Morphology-Prior Masked Neighbor Cross-Attention for Efficient Spatial Domain Identification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16212"
-tags: ["MP-MNCA", "空间转录组", "注意力"]
+tags: ["空间转录组", "MP-MNCA", "注意力"]
 ---
 
 # MP-MNCA: Morphology-Prior Masked Neighbor Cross-Attention for Efficient Spatial Domain Identification
 
-MP-MNCA引入形态学先验掩码邻居交叉注意力，更快收敛并取得0.657平均NMI。
+MP-MNCA以形态先验掩码邻域交叉注意力做空间域识别，收敛更快且NMI均值0.657超基线。
 
 [阅读原文](https://arxiv.org/abs/2610.16212)
 

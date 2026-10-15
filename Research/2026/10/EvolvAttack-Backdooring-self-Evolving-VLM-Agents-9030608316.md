@@ -2,15 +2,15 @@
 title: "EvolvAttack: Backdooring self Evolving VLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15244"
-tags: ["EvolvAttack", "自进化后门", "VLM Agent"]
+tags: ["EvolvAttack", "自演化后门", "VLM智能体"]
 ---
 
 # EvolvAttack: Backdooring self Evolving VLM Agents
 
-提出自进化后门攻击EvolvAttack，载荷在VLM Agent演化后激活，100次交互后攻击成功率超95%。
+提出针对自演化VLM智能体的后门攻击EvolvAttack，初始阶段攻击成功率仅0.5%，演化100次交互后超95%。
 
 [阅读原文](https://arxiv.org/abs/2610.15244)
 

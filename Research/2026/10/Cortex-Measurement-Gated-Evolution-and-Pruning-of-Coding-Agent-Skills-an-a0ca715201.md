@@ -3,14 +3,14 @@ title: "Cortex: Measurement-Gated Evolution and Pruning of Coding-Agent Skills a
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14216"
-tags: ["编码智能体", "harness", "技能修剪"]
+tags: ["Cortex", "编码智能体", "harness"]
 ---
 
 # Cortex: Measurement-Gated Evolution and Pruning of Coding-Agent Skills and Rules
 
-提出Cortex工具，将开发者修正存为可重放任务并逐条写入技能或规则，仅保留重复运行有净增益者，测试中未保留任何无用文本。
+提出Cortex工具，将开发者会话中的修正保存为可重放任务并逐条写入技能或规则，仅在重复运行显示净收益且无任务明显变差时保留，经Claude Haiku 4.5在留出任务上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.14216)
 

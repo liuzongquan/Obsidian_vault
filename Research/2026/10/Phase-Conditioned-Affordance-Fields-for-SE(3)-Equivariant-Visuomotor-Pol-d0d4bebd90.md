@@ -3,14 +3,14 @@ title: "Phase-Conditioned Affordance Fields for SE(3)-Equivariant Visuomotor Pol
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17281"
-tags: ["PAF", "SE(3)等变", "视觉运动策略"]
+tags: ["PAF", "SE(3)等变", "视运动策略"]
 ---
 
 # Phase-Conditioned Affordance Fields for SE(3)-Equivariant Visuomotor Policies
 
-提出相位条件可供性场，为SE(3)等变视觉运动策略引入局部几何归纳偏置，提升真实机器人任务成功率。
+提出相位条件可供性场PAF，为SE(3)等变视运动策略引入局部几何先验，真机多物体任务优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.17281)
 

@@ -2,15 +2,15 @@
 title: "NeuroVLA: A Brain-inspired Embodied Intelligence for Fluid and Fast Reflexive Robotics Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.14628"
-tags: ["NeuroVLA", "脉冲控制器", "机器人反射控制"]
+tags: ["NeuroVLA", "脉冲神经网络", "VLA控制"]
 ---
 
 # NeuroVLA: A Brain-inspired Embodied Intelligence for Fluid and Fast Reflexive Robotics Control
 
-提出脑启发式NeuroVLA架构，FPGA脉冲控制器实现2.19毫秒推理延迟与54.8%碰撞恢复率。
+提出脑启发架构NeuroVLA，小脑模块将jerk降75.6%，碰撞恢复率54.8%，推理延迟2.19ms。
 
 [阅读原文](https://arxiv.org/abs/2601.14628)
 

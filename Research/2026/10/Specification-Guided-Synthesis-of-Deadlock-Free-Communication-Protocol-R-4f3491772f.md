@@ -3,14 +3,14 @@ title: "Specification-Guided Synthesis of Deadlock-Free Communication Protocol R
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.27964"
-tags: ["协议综合", "会话类型", "死锁自由"]
+tags: ["Syntropy", "会话类型", "协议细化"]
 ---
 
 # Specification-Guided Synthesis of Deadlock-Free Communication Protocol Refinements with Large Language Models
 
-提出Syntropy，用多方会话类型规范引导LLM合成无死锁的通信协议精化，有效率95.6%-99.5%。
+提出Syntropy，结合多方会话类型规范与LLM合成无死锁的通信协议细化，有效性达95.6%-99.5%。
 
 [阅读原文](https://arxiv.org/abs/2607.27964)
 

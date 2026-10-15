@@ -2,15 +2,15 @@
 title: "Toward a Universal Characterization of Sudoku Puzzle Difficulty"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.21137"
-tags: ["数独难度", "SAT", "Nishio"]
+tags: ["数独难度", "SAT子句", "通用评级"]
 ---
 
 # Toward a Universal Characterization of Sudoku Puzzle Difficulty
 
-提出基于SAT子句分布和Nishio回溯的数独难度指标，构建跨网站通用评级系统。
+提出基于SAT子句长度分布与模拟人类策略计数的两个指标刻画数独难度，并构建通用三级评级系统跨五家网站映射难度。
 
 [阅读原文](https://arxiv.org/abs/2507.21137)
 

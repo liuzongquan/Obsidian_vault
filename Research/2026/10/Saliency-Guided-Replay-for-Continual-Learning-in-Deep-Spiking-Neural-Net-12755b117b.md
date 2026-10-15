@@ -2,15 +2,15 @@
 title: "Saliency-Guided Replay for Continual Learning in Deep Spiking Neural Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17998"
 tags: ["脉冲神经网络", "持续学习", "显著性回放"]
 ---
 
 # Saliency-Guided Replay for Continual Learning in Deep Spiking Neural Networks
 
-提出显著性引导回放，将脉冲激活图用于选择信息图像块，降低深度SNN持续学习遗忘。
+将经验打包回放与脉冲激活图结合，在Split CIFAR上改善SNN精度-内存权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.17998)
 

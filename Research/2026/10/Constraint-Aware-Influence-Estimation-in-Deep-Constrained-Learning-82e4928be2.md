@@ -3,14 +3,14 @@ title: "Constraint-Aware Influence Estimation in Deep Constrained Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.23388"
-tags: ["DIF", "约束学习", "影响力估计"]
+tags: ["方向影响函数", "约束学习", "数据归因"]
 ---
 
 # Constraint-Aware Influence Estimation in Deep Constrained Learning
 
-提出方向性影响函数DIF，将约束学习最优条件表述为变分不等式，准确预测公平约束CNN的留一重训结果。
+提出方向影响函数DIF，将约束学习最优条件表述为变分不等式，准确估计数据影响。
 
 [阅读原文](https://arxiv.org/abs/2607.23388)
 

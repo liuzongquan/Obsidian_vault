@@ -2,15 +2,15 @@
 title: "Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17161"
-tags: ["FOMO-Dex", "力调制灵巧操作", "遥操作"]
+tags: ["FOMO-Dex", "力调制", "接触操作"]
 ---
 
 # Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation
 
-提出FOMO-Dex统一柔顺性公式，在四项接触丰富任务中减少过大接触力，提升演示数据采集效率。
+提出统一柔顺性框架FOMO-Dex，在插卡、剪纸等接触密集任务中降低接触力并提升示教数据成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.17161)
 

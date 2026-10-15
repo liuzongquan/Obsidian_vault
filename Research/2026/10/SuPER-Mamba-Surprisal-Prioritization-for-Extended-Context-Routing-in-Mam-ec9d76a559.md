@@ -2,15 +2,15 @@
 title: "SuPER-Mamba: Surprisal Prioritization for Extended-Context Routing in Mamba"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16636"
-tags: ["SuPER-Mamba", "状态空间模型", "长上下文"]
+tags: ["SuPER-Mamba", "Surprisal", "长上下文"]
 ---
 
 # SuPER-Mamba: Surprisal Prioritization for Extended-Context Routing in Mamba
 
-提出SuPER-Mamba无需训练，用Surprisal信号路由长程状态，LongBench-E平均分提升94.7%。
+SuPER-Mamba用Surprisal做无需训练的长程状态路由，LongBench-E平均分从8.06提升至15.69。
 
 [阅读原文](https://arxiv.org/abs/2610.16636)
 

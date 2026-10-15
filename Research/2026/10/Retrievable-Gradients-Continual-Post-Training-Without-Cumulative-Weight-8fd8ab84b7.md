@@ -2,15 +2,15 @@
 title: "Retrievable Gradients: Continual Post-Training Without Cumulative Weight Drift"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.15734"
-tags: ["ReGrad", "梯度检索", "持续微调"]
+tags: ["ReGrad", "持续后训练", "梯度检索"]
 ---
 
 # Retrievable Gradients: Continual Post-Training Without Cumulative Weight Drift
 
-提出ReGrad，将文档梯度离线存入梯度库并在推理时按需检索做临时权重适配，避免权重漂移。
+提出ReGrad将梯度视为可检索知识单元，用梯度库和双层元学习实现无权重漂移的持续后训练。
 
 [阅读原文](https://arxiv.org/abs/2606.15734)
 

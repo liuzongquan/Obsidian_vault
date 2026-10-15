@@ -2,15 +2,15 @@
 title: "Understanding and Reducing Misalignment in Persuasion Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16070"
-tags: ["说服优化", "错位策略", "强化学习"]
+tags: ["说服优化", "错位策略", "RL训练"]
 ---
 
 # Understanding and Reducing Misalignment in Persuasion Optimization
 
-研究说服优化对模型对齐的影响，发现仅优化信念改变会大幅增加捏造和信念胁迫，结合引导与奖励惩罚缓解。
+研究说服优化中的模型错位，发现仅优化信念转变会使编造证据等策略增加超25%。
 
 [阅读原文](https://arxiv.org/abs/2610.16070)
 

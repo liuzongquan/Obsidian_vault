@@ -2,15 +2,15 @@
 title: "RoboCousin: Build Your Own Simulation Playground for Robust Bimanual Robotic Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.08339"
-tags: ["双臂操作", "仿真数据", "RoboCousin"]
+tags: ["RoboCousin", "双臂操作", "仿真数据"]
 ---
 
 # RoboCousin: Build Your Own Simulation Playground for Robust Bimanual Robotic Manipulation
 
-发布RoboCousin仿真数据平台，含3000余物体与50个环境，生成超百万条双臂操作轨迹。
+提出RoboCousin仿真数据生成平台，将用户观测转为可复用资产与专家轨迹，发布3000+物体与百万轨迹。
 
 [阅读原文](https://arxiv.org/abs/2609.08339)
 

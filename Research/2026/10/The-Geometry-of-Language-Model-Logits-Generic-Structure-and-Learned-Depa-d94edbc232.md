@@ -2,15 +2,15 @@
 title: "The Geometry of Language Model Logits: Generic Structure and Learned Departures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18520"
-tags: ["logit几何", "对数线性关系", "预训练动力学"]
+tags: ["logit几何", "幂律关系", "预训练演化"]
 ---
 
 # The Geometry of Language Model Logits: Generic Structure and Learned Departures
 
-发现语言模型排序后的词表logit在各预测上下文与规模下遵循log-linear关系z_(r)≈μ-α log r，训练模型斜率α约1.4-1.7且与预测性能相关。
+发现语言模型有序词表logit呈对数线性关系，训练后斜率α从初始化约0.2升至1.4-1.7并与预测性能相关。
 
 [阅读原文](https://arxiv.org/abs/2610.18520)
 

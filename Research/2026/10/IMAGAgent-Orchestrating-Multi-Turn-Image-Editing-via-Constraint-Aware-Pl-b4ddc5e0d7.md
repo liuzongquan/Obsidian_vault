@@ -2,15 +2,15 @@
 title: "IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.29602"
-tags: ["IMAGAgent", "多轮图像编辑", "规划-执行-反思"]
+tags: ["IMAGAgent", "多轮图像编辑", "规划-反思"]
 ---
 
 # IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection
 
-提出IMAGAgent多轮图像编辑智能体，用约束感知规划、工具链编排和多专家反思闭环减少误差累积，在MTEditBench和MagicBrush上优于现有方法。
+提出规划-执行-反思闭环的多轮图像编辑智能体IMAGAgent，缓解错误累积与语义漂移。
 
 [阅读原文](https://arxiv.org/abs/2603.29602)
 

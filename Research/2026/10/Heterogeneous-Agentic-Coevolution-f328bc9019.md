@@ -3,14 +3,14 @@ title: "Heterogeneous Agentic Coevolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16078"
-tags: ["HACE", "异构自进化", "专用模型"]
+tags: ["HACE", "异质智能体", "协同进化"]
 ---
 
 # Heterogeneous Agentic Coevolution
 
-提出Heterogeneous Agentic Coevolution，联合进化专用基础模型与LLM智能体，在推荐、蛋白质和晶体任务提升。
+提出HACE框架联合进化专业基础模型与LLM智能体，在推荐、蛋白质和晶体任务上优于自改进方法。
 
 [阅读原文](https://arxiv.org/abs/2610.16078)
 

@@ -2,15 +2,15 @@
 title: "Seeing Depth but Choosing Cues in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17976"
-tags: ["深度感知", "VLM", "图像线索"]
+tags: ["VLM深度判断", "线索冲突", "表征干预"]
 ---
 
 # Seeing Depth but Choosing Cues in Vision-Language Models
 
-研究视觉语言模型的深度判断，发现模型保留深度信息但优先使用图像平面线索。
+发现视觉语言模型深度判断偏向误导性图像线索，但正确深度序仍可从表征解码并可通过写回纠正。
 
 [阅读原文](https://arxiv.org/abs/2610.17976)
 

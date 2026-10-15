@@ -3,14 +3,14 @@ title: "SimInter: Evidence-Grounded User Simulation with Interview-Based Profile
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18308"
 tags: ["SimInter", "用户模拟", "对话推荐"]
 ---
 
 # SimInter: Evidence-Grounded User Simulation with Interview-Based Profile Enrichment for Conversational Recommender Systems
 
-提出SimInter，用两个LLM Agent的合成访谈丰富用户画像并加审计Agent过滤臆造，在电影推荐模拟中显著提升偏好方面多样性。
+提出SimInter通过双智能体访谈丰富用户画像，偏好方面熵从0.859提升至1.619。
 
 [阅读原文](https://arxiv.org/abs/2610.18308)
 

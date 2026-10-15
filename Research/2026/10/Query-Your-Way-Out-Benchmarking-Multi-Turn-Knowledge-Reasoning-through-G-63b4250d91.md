@@ -3,14 +3,14 @@ title: "Query Your Way Out: Benchmarking Multi-Turn Knowledge Reasoning through 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16133"
-tags: ["APB", "多轮推理", "主动探测"]
+tags: ["APB基准", "多轮推理", "主动探测"]
 ---
 
 # Query Your Way Out: Benchmarking Multi-Turn Knowledge Reasoning through Generalized Puzzle Solving
 
-提出主动探测基准APB，发现开源推理模型在多轮交互中显著弱于其指令版本。
+提出主动探测基准APB，通过多轮提问定位960个专业概念，发现开源推理模型反不如指令模型。
 
 [阅读原文](https://arxiv.org/abs/2610.16133)
 

@@ -2,15 +2,15 @@
 title: "The belief-action gap in language model agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17444"
-tags: ["信念-行动差距", "LM智能体", "逆强化学习"]
+tags: ["信念-行动差距", "LM智能体", "探测"]
 ---
 
 # The belief-action gap in language model agents
 
-通过报告和表征探针及逆强化学习，分析语言模型智能体信念与行动不一致的原因。
+研究LM智能体的状态信念、动作价值与偏好，发现信息表征常比行为反映更可靠。
 
 [阅读原文](https://arxiv.org/abs/2610.17444)
 

@@ -2,15 +2,15 @@
 title: "Order-Consistent Latent Geometry for Reliable Short-Horizon Planning in World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18570"
-tags: ["世界模型", "隐空间规划", "自逼近"]
+tags: ["潜空间几何", "自逼近", "世界模型规划"]
 ---
 
 # Order-Consistent Latent Geometry for Reliable Short-Horizon Planning in World Models
 
-指出隐空间规划中终端欧氏距离可能反转真实转移进度，将该路径无反转要求归结为经典自逼近条件，并分析锐角弯折导致的候选排序失败。
+将世界模型潜规划的路径无反转要求识别为自逼近条件，给出候选顺序反转的有限时域刻画。
 
 [阅读原文](https://arxiv.org/abs/2610.18570)
 

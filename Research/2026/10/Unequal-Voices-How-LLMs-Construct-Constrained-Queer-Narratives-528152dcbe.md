@@ -2,15 +2,15 @@
 title: "Unequal Voices: How LLMs Construct Constrained Queer Narratives"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.15585"
-tags: ["酷儿叙事", "LLM偏见", "话语限制"]
+tags: ["酷儿叙事", "LLM偏见", "话语边缘化"]
 ---
 
 # Unequal Voices: How LLMs Construct Constrained Queer Narratives
 
-研究LLM对酷儿人群的叙事呈现，发现生成内容显著局限于狭窄刻板范围。
+研究发现LLM在刻画酷儿群体时叙事显著受限，多落入狭窄刻板主题。
 
 [阅读原文](https://arxiv.org/abs/2507.15585)
 

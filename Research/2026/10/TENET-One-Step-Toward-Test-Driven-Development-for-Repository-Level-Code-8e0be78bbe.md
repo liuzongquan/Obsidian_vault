@@ -2,15 +2,15 @@
 title: "TENET: One Step Toward Test-Driven Development for Repository-Level Code Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.24148"
 tags: ["TENET", "测试驱动开发", "仓库级代码生成"]
 ---
 
 # TENET: One Step Toward Test-Driven Development for Repository-Level Code Generation
 
-提出TENET智能体框架，在TDD范式下实现仓库级代码生成，RepoCod Pass@1达69.08%。
+提出TENET智能体框架，在TDD范式下做仓库级代码生成，RepoCod Pass@1达69.08%。
 
 [阅读原文](https://arxiv.org/abs/2509.24148)
 

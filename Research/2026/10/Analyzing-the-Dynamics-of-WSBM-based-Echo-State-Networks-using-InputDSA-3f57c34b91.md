@@ -2,15 +2,15 @@
 title: "Analyzing the Dynamics of WSBM-based Echo State Networks using InputDSA"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15380"
-tags: ["WSBM", "ESN", "InputDSA"]
+tags: ["回声状态网络", "随机块模型", "储备池计算"]
 ---
 
 # Analyzing the Dynamics of WSBM-based Echo State Networks using InputDSA
 
-用加权随机块模型构建模块化回声状态网络，结合InputDSA分析结构先验对内外部动力学的影响。
+用加权随机块模型构建模块化回声状态网络，并用InputDSA分析其动力学。
 
 [阅读原文](https://arxiv.org/abs/2610.15380)
 

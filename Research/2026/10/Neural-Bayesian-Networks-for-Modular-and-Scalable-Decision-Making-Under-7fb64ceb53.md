@@ -2,15 +2,15 @@
 title: "Neural Bayesian Networks for Modular and Scalable Decision-Making Under Uncertainty"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16902"
-tags: ["神经贝叶斯网络", "GPU推理", "PyTorch库"]
+tags: ["神经贝叶斯网络", "NBN库", "GPU推断"]
 ---
 
 # Neural Bayesian Networks for Modular and Scalable Decision-Making Under Uncertainty
 
-提出神经贝叶斯网络NBN，将条件机制变为可微张量并发布PyTorch库与基准。
+提出神经贝叶斯网络，将条件机制变为可微分张量机制，并发布PyTorch库NBN，大规模网络推断快两个数量级。
 
 [阅读原文](https://arxiv.org/abs/2610.16902)
 

@@ -2,15 +2,15 @@
 title: "SLDBench v2: Active Scaling Law Discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16297"
-tags: ["SLDBench", "缩放定律", "主动发现"]
+tags: ["SLDBench", "缩放定律", "主动实验"]
 ---
 
 # SLDBench v2: Active Scaling Law Discovery
 
-SLDBench v2扩展至127个场景并引入主动缩放定律发现，Agent中位R²从0.72-0.75降至0.24-0.57。
+SLDBench v2引入主动缩放定律发现，8个智能体系统主动设定下R²中位数降至0.24-0.57。
 
 [阅读原文](https://arxiv.org/abs/2610.16297)
 

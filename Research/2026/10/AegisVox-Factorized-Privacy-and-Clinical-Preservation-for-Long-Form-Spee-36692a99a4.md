@@ -2,15 +2,15 @@
 title: "AegisVox: Factorized Privacy and Clinical Preservation for Long-Form Speech"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14643"
 tags: ["AegisVox", "临床语音", "隐私保护"]
 ---
 
 # AegisVox: Factorized Privacy and Clinical Preservation for Long-Form Speech
 
-论文提出AegisVox分解式框架，为临床语音分配替代音色并编辑身份片段，并比较TTS与编解码器两种实现。
+提出AegisVox分解框架，用替代语音与标识符替换保护临床长语音隐私。
 
 [阅读原文](https://arxiv.org/abs/2610.14643)
 

@@ -2,15 +2,15 @@
 title: "Contrastive Covariance Subspaces for Activation Steering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14025"
-tags: ["激活引导", "去混淆", "协方差子空间"]
+tags: ["CCS", "激活引导", "去混淆"]
 ---
 
 # Contrastive Covariance Subspaces for Activation Steering
 
-提出免训练的对比协方差引导CCS，通过低维子空间消除混淆，在12个模型-领域设置中全部优于基线，AxBench相对提升48-70%。
+提出免训练的对比协方差引导CCS，将引导向量投影到对比方差目标解出的低维子空间以去除混淆，在3个LLM、4个领域共12种设置中全面优于基线，AxBench提升48-70%。
 
 [阅读原文](https://arxiv.org/abs/2610.14025)
 

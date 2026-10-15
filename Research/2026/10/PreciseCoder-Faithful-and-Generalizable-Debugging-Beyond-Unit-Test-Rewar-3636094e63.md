@@ -3,14 +3,14 @@ title: "PreciseCoder: Faithful and Generalizable Debugging Beyond Unit-Test Rewa
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18755"
-tags: ["PreciseCoder", "代码调试", "RL奖励"]
+tags: ["PreciseCoder", "代码调试", "精准编辑"]
 ---
 
 # PreciseCoder: Faithful and Generalizable Debugging Beyond Unit-Test Rewards
 
-提出PreciseCoder，在单元测试奖励外加入语义验证的局部修改信号，将平均编辑行数从7-15行降到3行并保持同等通过率，还可泛化到仓库级修复。
+提出PreciseCoder，用语义验证的局部编辑信号增强单元测试奖励，将平均编辑行数从7-15行降至3行且保持通过率。
 
 [阅读原文](https://arxiv.org/abs/2610.18755)
 

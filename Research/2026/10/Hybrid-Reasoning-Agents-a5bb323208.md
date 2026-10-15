@@ -2,15 +2,15 @@
 title: "Hybrid Reasoning Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 87
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18861"
-tags: ["HybridAgents", "潜在推理", "工具调用"]
+tags: ["HybridAgents", "潜空间推理", "token压缩"]
 ---
 
 # Hybrid Reasoning Agents
 
-提出HybridAgents在潜在推理与文本交互间动态切换，提升性能并大幅减少token。
+提出混合推理智能体HybridAgents，在潜空间推理与文本交互间动态切换，性能提升10.4%，token减少35.5%-54.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.18861)
 

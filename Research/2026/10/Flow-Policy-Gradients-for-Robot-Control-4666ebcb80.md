@@ -2,15 +2,15 @@
 title: "Flow Policy Gradients for Robot Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.02481"
-tags: ["流匹配策略梯度", "机器人控制", "sim-to-real"]
+tags: ["流匹配", "策略梯度", "人形机器人"]
 ---
 
 # Flow Policy Gradients for Robot Control
 
-提出流匹配策略梯度方法，绕过似然计算训练更 expressive 机器人控制策略，在腿足、人形跟踪和操作任务及两个机器人sim-to-real上验证。
+改进流匹配策略梯度目标，在腿部运动、人形动作跟踪与操作任务中成功训练并实现sim-to-real。
 
 [阅读原文](https://arxiv.org/abs/2602.02481)
 

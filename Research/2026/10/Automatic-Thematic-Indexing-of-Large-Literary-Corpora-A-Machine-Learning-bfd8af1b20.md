@@ -2,15 +2,15 @@
 title: "Automatic Thematic Indexing of Large Literary Corpora: A Machine Learning Approach to Voltaire's Complete Works"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.09316"
-tags: ["主题索引", "伏尔泰", "多标签分类"]
+tags: ["主题标引", "伏尔泰全集", "LoRA"]
 ---
 
 # Automatic Thematic Indexing of Large Literary Corpora: A Machine Learning Approach to Voltaire's Complete Works
 
-以伏尔泰全集为案例做自动主题索引，比较编码器与LoRA微调LLM，最佳F1达0.67。
+用多标签分类与LoRA微调LLM为伏尔泰全集自动主题标引，最佳模型F1达0.67。
 
 [阅读原文](https://arxiv.org/abs/2607.09316)
 

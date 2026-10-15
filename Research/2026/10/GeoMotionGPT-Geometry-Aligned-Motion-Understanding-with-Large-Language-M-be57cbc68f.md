@@ -2,15 +2,15 @@
 title: "GeoMotionGPT: Geometry-Aligned Motion Understanding with Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.07632"
-tags: ["GeoMotionGPT", "几何对齐", "运动理解"]
+tags: ["GeoMotionGPT", "运动理解", "正交对齐"]
 ---
 
 # GeoMotionGPT: Geometry-Aligned Motion Understanding with Large Language Models
 
-提出强制运动码本与LLM嵌入空间正交的几何对齐框架，HumanML3D平均指标提升22.4%。
+提出在运动码本与LLM嵌入空间强制正交的框架，HumanML3D平均指标提升22.4%。
 
 [阅读原文](https://arxiv.org/abs/2601.07632)
 

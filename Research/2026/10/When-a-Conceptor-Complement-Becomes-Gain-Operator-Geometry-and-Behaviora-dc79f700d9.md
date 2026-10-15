@@ -2,15 +2,15 @@
 title: "When a Conceptor Complement Becomes Gain: Operator Geometry and Behavioral Attribution in Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16325"
-tags: ["Conceptor", "行为归因", "算子几何"]
+tags: ["概念器补集", "激活干预", "行为归因"]
 ---
 
 # When a Conceptor Complement Becomes Gain: Operator Geometry and Behavioral Attribution in Language Models
 
-研究conceptor补集的算子几何，用受控实验分离拟合矩阵与目标中心对行为变化的贡献。
+研究概念器补集干预中矩阵校正的贡献，发现完整变换分析才能归因生成行为变化。
 
 [阅读原文](https://arxiv.org/abs/2610.16325)
 

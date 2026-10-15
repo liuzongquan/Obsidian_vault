@@ -2,15 +2,15 @@
 title: "Reinforcement Learning In Partially Verifiable Environments for Colon Cancer Treatment Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17426"
-tags: ["结肠癌治疗", "部分可验证", "GDPO"]
+tags: ["结肠癌治疗", "强化学习", "GRPO"]
 ---
 
 # Reinforcement Learning In Partially Verifiable Environments for Colon Cancer Treatment Planning
 
-将肿瘤治疗规划建模为部分可观测强化学习，GDPO策略在临床奖励上超越GPT-5.2。
+将肿瘤治疗规划建模为部分可观测交互RL，GDPO训练策略平均临床奖励较基线提升79.60%。
 
 [阅读原文](https://arxiv.org/abs/2610.17426)
 

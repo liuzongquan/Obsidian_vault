@@ -2,15 +2,15 @@
 title: "Optimizing Team Behavior via Extremum-seeking Control in Multi-agent Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18808"
-tags: ["ADiCo", "MARL", "行为多样性"]
+tags: ["ADiCo", "行为多样性", "多智能体RL"]
 ---
 
 # Optimizing Team Behavior via Extremum-seeking Control in Multi-agent Reinforcement Learning
 
-提出ADiCo双时间尺度框架，在线自适应调节多智能体强化学习中的行为多样性。
+提出双时间尺度框架ADiCo，用极值搜索控制器在线调整行为多样性目标，在两个协作MARL任务上匹配或超越网格搜索基线。
 
 [阅读原文](https://arxiv.org/abs/2610.18808)
 

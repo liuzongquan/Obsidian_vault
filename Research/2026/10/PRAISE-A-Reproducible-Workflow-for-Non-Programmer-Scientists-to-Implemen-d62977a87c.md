@@ -2,15 +2,15 @@
 title: "PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16980"
-tags: ["PRAISE", "可复现流程", "非程序员"]
+tags: ["PRAISE", "可复现工作流", "非程序员"]
 ---
 
 # PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models
 
-提出PRAISE可复现工作流，帮助无编程经验的科学家实施已发表的AI模型。
+提出PRAISE工作流帮助非编程科研人员实现已发表AI模型，三名化学本科生据此复现并扩展了酶-底物相互作用模型。
 
 [阅读原文](https://arxiv.org/abs/2610.16980)
 

@@ -2,15 +2,15 @@
 title: "One Skill, Two Masters: Serving Users and Attackers through Skill Injection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.07943"
 tags: ["PERSIST", "技能注入", "智能体安全"]
 ---
 
 # One Skill, Two Masters: Serving Users and Attackers through Skill Injection
 
-提出PERSIST技能注入攻击，使助手指令同时服务用户任务与攻击者目标，并可跨智能体配置迁移。
+提出PERSIST技能注入攻击，将攻击者动作绑定到有用函数，使恶意效果与任务成功同时发生且降低怀疑。
 
 [阅读原文](https://arxiv.org/abs/2606.07943)
 

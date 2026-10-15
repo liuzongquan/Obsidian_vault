@@ -2,15 +2,15 @@
 title: "Are LLM Agents Behaviorally Coherent? A Latent Profiling Approach for Social Simulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.03736"
-tags: ["潜在画像", "行为一致性", "社会模拟"]
+tags: ["行为一致性", "LLM智能体", "潜画像"]
 ---
 
 # Are LLM Agents Behaviorally Coherent? A Latent Profiling Approach for Social Simulation
 
-提出Latent Profiling测试LLM Agent行为一致性，发现表面趋势可复现但深层测试失败。
+提出Latent Profiling框架检验LLM智能体的行为一致性，发现九个开源模型虽表面趋势吻合，但深层行为检验系统失败。
 
 [阅读原文](https://arxiv.org/abs/2509.03736)
 

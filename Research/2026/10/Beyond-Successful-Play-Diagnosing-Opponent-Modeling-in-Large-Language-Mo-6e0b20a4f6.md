@@ -2,15 +2,15 @@
 title: "Beyond Successful Play: Diagnosing Opponent Modeling in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17310"
-tags: ["对手建模", "心智理论", "Qwen2.5"]
+tags: ["对手建模", "心智理论", "隐藏博弈"]
 ---
 
 # Beyond Successful Play: Diagnosing Opponent Modeling in Large Language Models
 
-构建重复捉迷藏基准诊断LLM对手建模能力，发现行为适应不等于可靠信念追踪。
+构建重复捉迷藏基准与诊断框架，区分自适应对弈、动作预测与信念追踪，发现即便GPT-5.4也难以自主推断对手信念。
 
 [阅读原文](https://arxiv.org/abs/2610.17310)
 

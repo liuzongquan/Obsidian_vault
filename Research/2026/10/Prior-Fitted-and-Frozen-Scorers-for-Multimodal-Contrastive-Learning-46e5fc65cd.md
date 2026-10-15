@@ -2,15 +2,15 @@
 title: "Prior-Fitted and Frozen Scorers for Multimodal Contrastive Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14770"
-tags: ["PFS", "多模态对比", "冻结评分器"]
+tags: ["PFS", "多模态对比学习", "Transformer打分器"]
 ---
 
 # Prior-Fitted and Frozen Scorers for Multimodal Contrastive Learning
 
-提出Prior-Fitted Scorer，用SCM先验预训练Transformer评分器，冻结评分器可超越手工多模态对比基线。
+提出Prior-Fitted Scorer，用Transformer替代手工相似度函数，在四个真实数据集验证冻结打分器可媲美甚至超越对比基线。
 
 [阅读原文](https://arxiv.org/abs/2610.14770)
 

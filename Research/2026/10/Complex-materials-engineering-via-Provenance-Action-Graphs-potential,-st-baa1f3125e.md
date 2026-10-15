@@ -2,15 +2,15 @@
 title: "Complex materials engineering via Provenance Action Graphs: potential, structure and demonstration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18314"
-tags: ["材料合成", "来源动作图", "反应图"]
+tags: ["溯源动作图", "材料合成", "反应图"]
 ---
 
 # Complex materials engineering via Provenance Action Graphs: potential, structure and demonstration
 
-讨论并测试材料合成中来源动作图，用于正向预测与逆向学习加速材料发现。
+探讨反应图用于材料合成，用学习算法编码多维合成路径，支持正向预测与逆向学习。
 
 [阅读原文](https://arxiv.org/abs/2610.18314)
 

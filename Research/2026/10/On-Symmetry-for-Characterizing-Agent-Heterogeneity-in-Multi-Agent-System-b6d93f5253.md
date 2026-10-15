@@ -2,15 +2,15 @@
 title: "On Symmetry for Characterizing Agent Heterogeneity in Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18538"
-tags: ["策略评估对称性", "POSG", "智能体异质性"]
+tags: ["POSG对称性", "智能体异质性", "策略评估"]
 ---
 
 # On Symmetry for Characterizing Agent Heterogeneity in Multi-Agent Systems
 
-定义策略评估对称性并证明其为群，智能体轨道定义结构类型，指出共享奖励下Dec-POMDP智能体也可能属于不同类型。
+提出策略评估对称性作为刻画多智能体异质性的统一结构判据，并证明坐标级环境自同构均属该对称群。
 
 [阅读原文](https://arxiv.org/abs/2610.18538)
 

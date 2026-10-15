@@ -3,14 +3,14 @@ title: "Litmus: Zero-Label, Code-Driven Metric Specification for Evaluating AI S
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.23403"
-tags: ["Litmus", "零标签", "指标规范"]
+tags: ["Litmus", "零标签评测", "指标规范"]
 ---
 
 # Litmus: Zero-Label, Code-Driven Metric Specification for Evaluating AI Systems
 
-提出Litmus从代码和询问中推导评估意图，自动设计AI流水线指标组合。
+提出Litmus从源代码与追问中推导评测意图并生成指标组合，在三个真实流水线上零标签有效性排名第一。
 
 [阅读原文](https://arxiv.org/abs/2606.23403)
 

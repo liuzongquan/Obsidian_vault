@@ -2,15 +2,15 @@
 title: "Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18497"
-tags: ["工具调用", "裁判模型", "DeRef"]
+tags: ["DeRef", "工具调用", "推导缺口"]
 ---
 
 # Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments
 
-发现工具调用裁判在输入缺少参考值时更易拒收正确参数（推导鸿沟），提出DeRef为其生成参考，受控测试AUROC升至98.40-99.59。
+发现工具调用评判器存在推导缺口，提出DeRef生成参考，将控制测试AUROC提升至98.4以上。
 
 [阅读原文](https://arxiv.org/abs/2610.18497)
 

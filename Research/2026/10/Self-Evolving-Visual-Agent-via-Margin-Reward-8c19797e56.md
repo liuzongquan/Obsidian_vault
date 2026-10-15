@@ -2,15 +2,15 @@
 title: "Self-Evolving Visual Agent via Margin Reward"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15084"
-tags: ["Marvo", "视觉Agent", "MarginReward"]
+tags: ["Marvo", "视觉智能体", "边际奖励"]
 ---
 
 # Self-Evolving Visual Agent via Margin Reward
 
-提出Marvo自进化方法，用挑战者从无标注图像生成问答，以工具增益奖励训练求解器，平均准确率提升7.1%。
+提出Marvo自进化视觉智能体，用边际奖励从无标注图像学习工具调用，平均准确率提升7.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.15084)
 

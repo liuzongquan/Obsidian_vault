@@ -2,15 +2,15 @@
 title: "Reference Wording Shapes Retrieval of Robot Task Instructions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17549"
-tags: ["指令检索", "RLBench", "TF-IDF"]
+tags: ["指令检索", "参考措辞", "RLBench"]
 ---
 
 # Reference Wording Shapes Retrieval of Robot Task Instructions
 
-研究RLBench任务指令检索中参考措辞的影响，字符n-gram TF-IDF达61.3% top-1准确率。
+在RLBench的296条固定描述上比较五种免训练词法排序器，字符n-gram TF-IDF取得61.3%平均Top-1准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.17549)
 

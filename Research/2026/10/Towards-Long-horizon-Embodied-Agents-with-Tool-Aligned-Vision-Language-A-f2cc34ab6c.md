@@ -3,14 +3,14 @@ title: "Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-A
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.13119"
-tags: ["VLAs-as-Tools", "长程具身智能", "工具对齐"]
+tags: ["VLA工具", "长时程机器人", "TAPT"]
 ---
 
 # Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models
 
-提出VLAs-as-Tools策略，由高层VLM智能体规划并调用专用VLA工具，配合Tool-Aligned Post-Training，在五个模拟基准平均提升π0.5成功率8.9个百分点。
+提出VLAs-as-Tools将长时程任务分给VLM规划与专用VLA工具，在仿真和真实Franka上提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2605.13119)
 

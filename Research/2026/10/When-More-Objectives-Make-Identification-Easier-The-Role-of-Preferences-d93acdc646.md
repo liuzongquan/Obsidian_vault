@@ -2,15 +2,15 @@
 title: "When More Objectives Make Identification Easier: The Role of Preferences and Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18577"
-tags: ["多目标bandit", "最优臂识别", "偏好顺序"]
+tags: ["多目标bandit", "OATS算法", "最优臂识别"]
 ---
 
 # When More Objectives Make Identification Easier: The Role of Preferences and Feedback
 
-研究多目标bandit中的最优臂识别，证明识别更大最优集可能比识别唯一最优更省样本，并提出匹配下界的OATS算法。
+研究多目标bandit的最优臂识别，证明多目标下最优集更大反而可能更省样本，并提出匹配下界的OATS算法。
 
 [阅读原文](https://arxiv.org/abs/2610.18577)
 

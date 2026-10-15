@@ -3,14 +3,14 @@ title: "Thinking Outside the Bots: Human Ideas in AI's Semantic Blind Spots Are 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17324"
-tags: ["人类创意", "AI盲点", "语义差异"]
+tags: ["AI语义盲区", "人类创意", "EDGE"]
 ---
 
 # Thinking Outside the Bots: Human Ideas in AI's Semantic Blind Spots Are Not Inferior
 
-用EDGE方法发现人类想法延伸至AI语义稀疏区域，这些独特想法质量与创意评分不低于AI重合想法。
+提出EDGE方法映射AI语义盲区，发现人类独特想法在创意与质量上不逊于AI重叠区域想法。
 
 [阅读原文](https://arxiv.org/abs/2610.17324)
 

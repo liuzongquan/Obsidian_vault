@@ -2,15 +2,15 @@
 title: "Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18579"
-tags: ["System One模型", "智能体决策", "决策诊断"]
+tags: ["System One", "决策失败", "智能体循环"]
 ---
 
 # Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops
 
-通过事实验证探针诊断发现，System One模型多数错误动作源于读对但仍做错，且模型越准确该错误形式占比越高。
+用行为方法诊断System One模型在智能体循环中的决策失败，发现多数错误动作源于读对后组合失败。
 
 [阅读原文](https://arxiv.org/abs/2610.18579)
 

@@ -2,15 +2,15 @@
 title: "WeGR: Unified Generative Retrieval for Industrial Search Systems in WeChat"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16979"
-tags: ["WeGR", "生成式检索", "微信搜索"]
+tags: ["WeGR", "微信电商搜索", "生成式检索"]
 ---
 
 # WeGR: Unified Generative Retrieval for Industrial Search Systems in WeChat
 
-提出WeGR生成式检索框架，在微信电商搜索上线，订单量提升2.539%，CPU和GPU使用降低约25%。
+提出WeGR生成式检索框架，含CoCo-VAE分词器与DHPO策略优化，微信电商搜索线上A/B订单提升2.539%。
 
 [阅读原文](https://arxiv.org/abs/2610.16979)
 

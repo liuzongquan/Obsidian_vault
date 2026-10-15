@@ -2,15 +2,15 @@
 title: "ClinEdge: An Expert-Graded Benchmark of Real Patient Edge Cases Where Frontier Multimodal Models Fail"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15239"
-tags: ["ClinEdge", "医学多模态", "专家评估"]
+tags: ["ClinEdge", "临床边缘案例", "多模态基准"]
 ---
 
 # ClinEdge: An Expert-Graded Benchmark of Real Patient Edge Cases Where Frontier Multimodal Models Fail
 
-发布ClinEdge专家评分基准，32例真实患者影像案例测试7个前沿多模态系统，发现共同失败模式与流畅错误。
+发布ClinEdge，用32个真实患者边缘案例和224次专家评分揭示前沿多模态模型失败。
 
 [阅读原文](https://arxiv.org/abs/2610.15239)
 

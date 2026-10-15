@@ -2,15 +2,15 @@
 title: "Articulated 3D Scene Graphs for Open-World Mobile Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.16356"
-tags: ["MoMa-SG", "铰接3D场景图", "移动操作"]
+tags: ["铰接物体", "3D场景图", "移动操作"]
 ---
 
 # Articulated 3D Scene Graphs for Open-World Mobile Manipulation
 
-提出MoMa-SG框架从RGB-D序列构建语义-运动学3D场景图，估计铰接关节并发布Arti4D-Semantic数据集，实现四足和移动机器人操作。
+提出MoMa-SG框架构建含关节信息的语义-运动3D场景图，并发布Arti4D-Semantic数据集。
 
 [阅读原文](https://arxiv.org/abs/2602.16356)
 

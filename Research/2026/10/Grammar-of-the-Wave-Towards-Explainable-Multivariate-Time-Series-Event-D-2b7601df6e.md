@@ -2,15 +2,15 @@
 title: "Grammar of the Wave: Towards Explainable Multivariate Time Series Event Detection via Neuro-Symbolic VLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.11479"
-tags: ["时间序列事件检测", "神经符号VLM", "ELT"]
+tags: ["时序事件检测", "神经符号", "事件逻辑树"]
 ---
 
 # Grammar of the Wave: Towards Explainable Multivariate Time Series Event Detection via Neuro-Symbolic VLM Agents
 
-提出Event Logic Tree和SELA神经符号VLM智能体，将文本事件描述转为时序逻辑并定位多变量信号事件，发布能源气候基准。
+提出知识表示事件逻辑树ELT与神经符号VLM智能体SELA，实现语言引导的多变量时序事件检测与可解释定位。
 
 [阅读原文](https://arxiv.org/abs/2603.11479)
 

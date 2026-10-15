@@ -2,15 +2,15 @@
 title: "GAC: Noise-Aware Adaptive Mixing for Hybrid SFT-RL Post-Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.26184"
 tags: ["GAC", "SFT-RL混合", "噪声感知"]
 ---
 
 # GAC: Noise-Aware Adaptive Mixing for Hybrid SFT-RL Post-Training
 
-提出GAC噪声感知自适应混合控制器，用闭式权重平衡梯度噪声与SFT-RL分歧，在数学代码科学逻辑基准比HPT提升3.8分并减少KL漂移。
+提出噪声感知自适应混合控制器GAC，动态平衡SFT与RL梯度噪声，在多个基准上超越固定混合策略。
 
 [阅读原文](https://arxiv.org/abs/2605.26184)
 

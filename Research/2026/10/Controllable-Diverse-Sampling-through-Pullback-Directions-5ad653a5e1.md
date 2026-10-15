@@ -2,15 +2,15 @@
 title: "Controllable Diverse Sampling through Pullback Directions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14294"
-tags: ["扩散模型", "采样多样性", "Pullback方向"]
+tags: ["扩散模型", "多样性采样", "Pullback"]
 ---
 
 # Controllable Diverse Sampling through Pullback Directions
 
-论文提出免训练方法，利用条件嵌入到图像空间的pullback几何定位最敏感方向，提升条件图像生成与修复的多样性。
+论文提出免训练方法，利用条件嵌入到图像空间映射的pullback几何寻找最敏感方向以提升生成多样性。
 
 [阅读原文](https://arxiv.org/abs/2610.14294)
 

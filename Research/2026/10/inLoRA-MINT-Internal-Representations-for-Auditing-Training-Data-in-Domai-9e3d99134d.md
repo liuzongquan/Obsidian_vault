@@ -3,14 +3,14 @@ title: "inLoRA-MINT: Internal Representations for Auditing Training Data in Doma
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18051"
-tags: ["LoRA-MINT", "成员推断", "数据审计"]
+tags: ["LoRA", "成员推断", "数据审计"]
 ---
 
 # inLoRA-MINT: Internal Representations for Auditing Training Data in Domain-adapted LLMs
 
-提出基于中间层表示的LoRA微调LLM成员推断方法，在Qwen、Phi-4、DeepSeek-V3、LLaMA上取得95%-98%的识别分数。
+提出基于内部表示的inLoRA-MINT，在四个LLM上以95%-98%准确率识别训练样本。
 
 [阅读原文](https://arxiv.org/abs/2610.18051)
 

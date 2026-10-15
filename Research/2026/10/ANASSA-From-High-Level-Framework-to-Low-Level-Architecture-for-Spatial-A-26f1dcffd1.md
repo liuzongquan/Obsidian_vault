@@ -2,15 +2,15 @@
 title: "ANASSA: From High-Level Framework to Low-Level Architecture for Spatial Agentic AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14382"
-tags: ["ANASSA", "空间智能体", "低层架构"]
+tags: ["ANASSA", "空间Agent", "架构设计"]
 ---
 
 # ANASSA: From High-Level Framework to Low-Level Architecture for Spatial Agentic AI
 
-论文用设计科学研究将ANASSA地理空间智能体框架的高层职责细化为含47个逻辑角色与版本化任务图的低层架构。
+论文用设计科学研究将ANASSA空间智能agent框架从高层职责细化为含47个逻辑角色的低层架构。
 
 [阅读原文](https://arxiv.org/abs/2610.14382)
 

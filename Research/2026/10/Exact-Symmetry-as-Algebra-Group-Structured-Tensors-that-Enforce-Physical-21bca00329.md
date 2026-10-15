@@ -3,14 +3,14 @@ title: "Exact Symmetry as Algebra: Group-Structured Tensors that Enforce Physica
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.20440"
-tags: ["群张量代数", "对称性", "Orb-v3"]
+tags: ["群结构张量", "对称性", "Orb-v3"]
 ---
 
 # Exact Symmetry as Algebra: Group-Structured Tensors that Enforce Physical Selection Rules
 
-提出基于有限群卷积的张量代数，分析Orb-v3力场对称性错误并投影误差，将晶体空间群变化率降至最多2%且无需重训练。
+提出群卷积张量代数，分析Orb-v3对称性破坏并投影修正，将空间群变化率降至最多2%。
 
 [阅读原文](https://arxiv.org/abs/2605.20440)
 

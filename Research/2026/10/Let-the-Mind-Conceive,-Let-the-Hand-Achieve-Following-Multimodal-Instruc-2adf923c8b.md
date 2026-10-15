@@ -2,15 +2,15 @@
 title: "Let the Mind Conceive, Let the Hand Achieve: Following Multimodal Instructions for Long-Horizon Robotic Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18352"
-tags: ["Orchestra", "长程机器人操作", "进度评估器"]
+tags: ["Orchestra", "长程操作", "RMBench-Compose"]
 ---
 
 # Let the Mind Conceive, Let the Hand Achieve: Following Multimodal Instructions for Long-Horizon Robotic Manipulation
 
-提出Orchestra框架分离任务规划与动作生成，在RMBench上平均成功率68.22%，长序列基准上平均成功子任务数达HarnessVLA的2.46倍。
+提出Orchestra智能体框架，9个RMBench任务平均成功率68.22%，超Mem-0 26.22个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.18352)
 

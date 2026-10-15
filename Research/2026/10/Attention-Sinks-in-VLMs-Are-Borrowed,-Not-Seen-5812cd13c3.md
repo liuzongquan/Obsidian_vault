@@ -3,14 +3,14 @@ title: "Attention Sinks in VLMs Are Borrowed, Not Seen"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15855"
-tags: ["视觉注意力汇", "VLM", "重看"]
+tags: ["视觉注意力汇", "VLM", "训练无关重看"]
 ---
 
 # Attention Sinks in VLMs Are Borrowed, Not Seen
 
-发现VLM视觉注意力汇是图像token键与文本汇键对齐，提出无训练熵触发重看，细粒度VQA平均提升4.3点。
+发现VLM视觉注意力汇源自文本汇，提出训练无关熵触发重看，细粒度VQA平均提升4.3点。
 
 [阅读原文](https://arxiv.org/abs/2610.15855)
 

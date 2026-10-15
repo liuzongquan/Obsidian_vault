@@ -2,15 +2,15 @@
 title: "Ready2Blend: From Natural-Language Instructions to Composable Alignment Prompts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.39365"
-tags: ["对齐提示", "持续对齐", "Ready2Blend"]
+tags: ["Ready2Blend", "对齐提示", "持续对齐"]
 ---
 
 # Ready2Blend: From Natural-Language Instructions to Composable Alignment Prompts
 
-提出Ready2Blend，把自然语言需求映射为可组合对齐提示，冻结主干达联合训练参考的93-98%。
+提出Ready2Blend，用AlignFormer把自然语言需求映射为模块化对齐提示并冻结主干与历史提示，达联合训练参考的93.1-98.5%，训练时间最多减少4.3倍。
 
 [阅读原文](https://arxiv.org/abs/2609.39365)
 

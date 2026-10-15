@@ -2,15 +2,15 @@
 title: "Morphology-aware deep learning predicts colorectal cancer survival from whole-slide images"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17603"
-tags: ["形态对比学习", "结直肠癌", "全切片图像"]
+tags: ["MorphContrast", "结直肠癌", "全切片图像"]
 ---
 
 # Morphology-aware deep learning predicts colorectal cancer survival from whole-slide images
 
-提出MorphContrast形态感知对比多实例学习，从全切片图像预测结直肠癌五年生存。
+提出形态学感知对比多实例学习框架MorphContrast，从全切片图像预测结直肠癌五年生存，外部队列AUC 0.678。
 
 [阅读原文](https://arxiv.org/abs/2610.17603)
 

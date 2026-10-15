@@ -2,15 +2,15 @@
 title: "Physics-Informed Graph Neural Networks to Reconstruct Local Fields Considering Finite Strain Hyperelasticity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.05291"
 tags: ["P-DivGNN", "物理信息GNN", "应力场重建"]
 ---
 
 # Physics-Informed Graph Neural Networks to Reconstruct Local Fields Considering Finite Strain Hyperelasticity
 
-提出物理信息图神经网络P-DivGNN，从宏观平均应力重建微观局部应力场并实现显著加速。
+提出物理信息图神经网络P-DivGNN，由宏观应力重建微观局部应力场，较有限元显著加速。
 
 [阅读原文](https://arxiv.org/abs/2507.05291)
 

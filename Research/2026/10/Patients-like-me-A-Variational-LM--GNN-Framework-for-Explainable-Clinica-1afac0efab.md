@@ -3,14 +3,14 @@ title: "Patients-like-me: A Variational LM--GNN Framework for Explainable Clinic
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.04193"
 tags: ["Patients-like-me", "LM-GNN", "临床预测"]
 ---
 
 # Patients-like-me: A Variational LM--GNN Framework for Explainable Clinical Prediction
 
-提出LM-GNN混合框架Patients-like-me，用变分EM交替更新，在MIMIC-III/IV上超越SOTA并提供相似患者解释。
+提出Patients-like-me，用变分EM联合训练LM与GNN，在MIMIC上提升临床预测并给出可解释参考患者。
 
 [阅读原文](https://arxiv.org/abs/2608.04193)
 

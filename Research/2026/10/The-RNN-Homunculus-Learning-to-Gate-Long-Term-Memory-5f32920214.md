@@ -2,15 +2,15 @@
 title: "The RNN Homunculus: Learning to Gate Long-Term Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 75
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14279"
-tags: ["门控RNN", "长程记忆", "梯度消失"]
+tags: ["RNN门控", "长程记忆", "Mamba"]
 ---
 
 # The RNN Homunculus: Learning to Gate Long-Term Memory
 
-研究门控RNN的门学习问题，发现加入短依赖样本可帮助学得长依赖解，正确学习后门控RNN可匹配甚至超过Mamba与xLSTM的测试准确率。
+研究RNN门值学习问题，发现全部样本都需长程记忆时门控架构仍受梯度消失困扰，加入短依赖样本后门控RNN可匹配甚至超越Mamba与xLSTM的测试准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.14279)
 

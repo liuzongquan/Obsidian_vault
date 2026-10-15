@@ -2,15 +2,15 @@
 title: "UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-14T12:00:00+08:00"
+score: 85
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.19734"
-tags: ["UniT", "人形机器人", "跨具身迁移"]
+tags: ["UniT", "人形机器人", "跨本体迁移"]
 ---
 
 # UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling
 
-提出UniT统一潜在动作分词器，通过视觉锚定三支路跨重建构建具身无关物理意图空间，实现人-人形策略学习和世界模型零样本迁移。
+提出UniT统一潜在动作分词器，通过视觉锚定三支路机制实现人到人形机器人的策略学习与零样本任务迁移。
 
 [阅读原文](https://arxiv.org/abs/2604.19734)
 

@@ -3,14 +3,14 @@ title: "Omni-Modal LLMs Know More Than They Say"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16135"
-tags: ["Omni-LLMs", "非文本模态", "跨模态对齐"]
+tags: ["Omni-LLM", "模态对齐", "OmniCatalyst"]
 ---
 
 # Omni-Modal LLMs Know More Than They Say
 
-发现全模态LLM存在知而不能言现象，提出OmniCatalyst使性能平均提升7.29%。
+提出Token级模态对齐分析并发现knows-but-cannot-say现象，OmniCatalyst在7个模型上平均提升7.29%。
 
 [阅读原文](https://arxiv.org/abs/2610.16135)
 

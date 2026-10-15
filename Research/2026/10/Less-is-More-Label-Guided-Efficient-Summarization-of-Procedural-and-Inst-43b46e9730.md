@@ -2,15 +2,15 @@
 title: "Less is More: Label-Guided Efficient Summarization of Procedural and Instructional Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.12243"
-tags: ["PRISM", "视频摘要", "零样本"]
+tags: ["PRISM", "视频摘要", "免训练"]
 ---
 
 # Less is More: Label-Guided Efficient Summarization of Procedural and Instructional Videos
 
-提出免训练零样本程序性视频摘要框架PRISM，仅选少于5%帧即保留超84%语义内容。
+提出免训练的视频摘要框架PRISM，仅选不到5%帧即保留84%以上语义内容，优于基线最多7.5%。
 
 [阅读原文](https://arxiv.org/abs/2601.12243)
 

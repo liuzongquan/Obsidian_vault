@@ -2,15 +2,15 @@
 title: "ELECT: Settling Identity Before Rendering for Scalable Story Visualization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15555"
-tags: ["ELECT", "故事可视化", "身份一致性"]
+tags: ["ELECT", "故事可视化", "角色一致性"]
 ---
 
 # ELECT: Settling Identity Before Rendering for Scalable Story Visualization
 
-ELECT先确定跨帧身份再渲染，实现每帧成本与故事长度解耦，1000场景仍低于20GB显存。
+提出ELECT在渲染前确定跨帧身份，1000场景下每帧8.3秒且显存低于20GB，aCCS达0.833。
 
 [阅读原文](https://arxiv.org/abs/2610.15555)
 

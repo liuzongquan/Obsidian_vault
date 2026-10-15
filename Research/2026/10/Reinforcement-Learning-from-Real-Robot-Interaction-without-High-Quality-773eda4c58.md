@@ -3,14 +3,14 @@ title: "Reinforcement Learning from Real-Robot Interaction without High-Quality 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14042"
-tags: ["机器人强化学习", "状态估计", "部分可观测"]
+tags: ["RSSM-RLPD", "NAO机器人", "无状态估计"]
 ---
 
 # Reinforcement Learning from Real-Robot Interaction without High-Quality State Estimates
 
-提出RSSM-RLPD，仅在观测到球时校正隐状态的循环状态空间模型，NAO机器人经30分钟真实交互后多起点射门成功率达100%。
+提出RSSM-RLPD，仅在有球观测时校正RSSM潜状态，NAO机器人30分钟真实交互后学会多点位射门，成功率100%对前馈策略0%，仿真中也优于行为克隆等基线。
 
 [阅读原文](https://arxiv.org/abs/2610.14042)
 

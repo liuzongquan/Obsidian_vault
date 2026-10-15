@@ -3,14 +3,14 @@ title: "Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in L
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.17443"
-tags: ["品牌偏见", "LLM推荐", "GEO"]
+tags: ["品牌偏差", "LLM推荐", "GEO竞争"]
 ---
 
 # Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems
 
-研究LLM推荐中的品牌偏见与认知操纵，发现知名品牌在相同规格下获100%推荐。
+研究LLM推荐中品牌动态，发现知名品牌同规格下推荐率100%，权威式营销语言可打破垄断。
 
 [阅读原文](https://arxiv.org/abs/2606.17443)
 

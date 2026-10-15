@@ -2,15 +2,15 @@
 title: "From Associations to Activations: Comparing Behavioral and Hidden-State Semantic Geometry in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.00628"
-tags: ["语义几何", "表征相似性", "17.5M试验"]
+tags: ["表征相似性", "隐藏状态", "心理语言学"]
 ---
 
 # From Associations to Activations: Comparing Behavioral and Hidden-State Semantic Geometry in LLMs
 
-通过1700万+试次比较8个指令微调LLM的行为与隐藏状态语义几何，发现强制选择行为更对齐隐藏状态。
+通过1750万+试次的心理语言学实验，发现强制选择行为比自由联想更能恢复LLM隐藏状态语义几何。
 
 [阅读原文](https://arxiv.org/abs/2602.00628)
 

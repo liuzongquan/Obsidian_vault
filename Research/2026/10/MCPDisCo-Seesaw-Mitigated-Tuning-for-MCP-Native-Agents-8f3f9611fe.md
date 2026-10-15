@@ -2,15 +2,15 @@
 title: "MCPDisCo: Seesaw-Mitigated Tuning for MCP-Native Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14956"
-tags: ["MCPDisCo", "MCP智能体", "梯度手术"]
+tags: ["MCPDisCo", "MCP智能体", "强化学习"]
 ---
 
 # MCPDisCo: Seesaw-Mitigated Tuning for MCP-Native Agents
 
-论文提出MCPDisCo生态级RL框架，用token掩码奖励归因与双向梯度手术缓解推理-工具跷跷板，在MCP-Atlas与GAIA上泛化提升。
+提出MCPDisCo生态级RL框架，用梯度手术缓解推理-工具跷跷板并提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.14956)
 

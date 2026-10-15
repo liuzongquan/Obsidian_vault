@@ -2,15 +2,15 @@
 title: "DriveWLA: Unifying Future Dynamics and Scene Semantics through World-Language-Action Modeling for Autonomous Driving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17903"
 tags: ["DriveWLA", "世界语言动作", "自动驾驶"]
 ---
 
 # DriveWLA: Unifying Future Dynamics and Scene Semantics through World-Language-Action Modeling for Autonomous Driving
 
-DriveWLA用混合Transformer统一世界预测、语言理解和动作生成，NAVSIM v1达92.3 PDMS。
+提出DriveWLA统一世界-语言-动作模型，NAVSIM v1达92.3 PDMS并零样本泛化。
 
 [阅读原文](https://arxiv.org/abs/2610.17903)
 

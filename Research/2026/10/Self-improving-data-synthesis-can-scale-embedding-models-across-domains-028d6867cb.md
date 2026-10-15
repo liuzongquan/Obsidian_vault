@@ -2,15 +2,15 @@
 title: "Self-improving data synthesis can scale embedding models across domains and tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14730"
-tags: ["SYNTRA", "嵌入模型", "数据合成"]
+tags: ["SYNTRA", "检索数据合成", "嵌入模型"]
 ---
 
 # Self-improving data synthesis can scale embedding models across domains and tasks
 
-提出SYNTRA检索数据合成方法，通过自改进循环迭代优化合成指令，在24个检索数据集上提升嵌入模型。
+提出检索数据自改进合成方法SYNTRA，仅需无标注语料与少量查询-文档对，通过迭代优化合成指令，在24个检索数据集、15个领域上提升强嵌入模型，MS MARCO随数据扩至32倍持续提升。
 
 [阅读原文](https://arxiv.org/abs/2610.14730)
 

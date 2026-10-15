@@ -3,14 +3,14 @@ title: "WildTrace: Evaluating Training Data Detection in Realistic Large-Scale L
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16152"
-tags: ["WildTrace", "训练数据检测", "后训练"]
+tags: ["训练数据检测", "WildTrace", "基准"]
 ---
 
 # WildTrace: Evaluating Training Data Detection in Realistic Large-Scale LLM Post-Training
 
-提出WildTrace评估真实后训练下的数据检测，最佳方法平均AUC仅0.529接近随机。
+WildTrace在真实大规模后训练场景评测数据检测，最佳方法平均AUC仅0.529，接近随机。
 
 [阅读原文](https://arxiv.org/abs/2610.16152)
 

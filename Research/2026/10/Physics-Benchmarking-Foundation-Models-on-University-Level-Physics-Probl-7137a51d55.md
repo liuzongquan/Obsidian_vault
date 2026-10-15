@@ -2,15 +2,15 @@
 title: "Physics: Benchmarking Foundation Models on University-Level Physics Problem Solving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2503.21821"
-tags: ["Physics基准", "物理推理", "博士级考题"]
+tags: ["Physics基准", "物理推理", "PhD考题"]
 ---
 
 # Physics: Benchmarking Foundation Models on University-Level Physics Problem Solving
 
-发布大学物理博士资格考试基准，包含1034道开放题并评估53个基础模型。
+发布含1034道PhD资格考级物理题的Physics基准，覆盖六个核心领域，评测53个模型，多数开源模型解题不足一半。
 
 [阅读原文](https://arxiv.org/abs/2503.21821)
 

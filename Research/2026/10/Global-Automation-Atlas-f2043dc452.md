@@ -2,15 +2,15 @@
 title: "Global Automation Atlas"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17086"
-tags: ["自动化暴露", "全球图谱", "LLM分类"]
+tags: ["自动化暴露", "LLM分类", "劳动力"]
 ---
 
 # Global Automation Atlas
 
-用LLM对124个经济体18797项工作任务按自动化暴露分类，发现暴露任务占比3.3%-61.6%，国家条件改变任务分类与职业排名并预测AI采用。
+用LLM对124个经济体18797项工作任务分类，构建全球自动化暴露图谱，显示暴露比例随收入上升。
 
 [阅读原文](https://arxiv.org/abs/2605.17086)
 

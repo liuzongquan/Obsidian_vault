@@ -2,15 +2,15 @@
 title: "OceanFlow: Coherent Flow Matching for Probabilistic Ocean Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15518"
-tags: ["OceanFlow", "流匹配", "海洋建模"]
+tags: ["OceanFlow", "流匹配", "概率海洋建模"]
 ---
 
 # OceanFlow: Coherent Flow Matching for Probabilistic Ocean Modeling
 
-OceanFlow用相干流匹配框架实现概率化全球海洋建模，提升集合均值准确率与物理一致性。
+提出OceanFlow相干流匹配框架用于概率全球海洋建模，改善集合均值精度与概率可靠性。
 
 [阅读原文](https://arxiv.org/abs/2610.15518)
 

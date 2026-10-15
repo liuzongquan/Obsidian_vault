@@ -2,15 +2,15 @@
 title: "Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16049"
-tags: ["音频深伪检测", "Whisper", "对抗扰动"]
+tags: ["音频深伪检测", "Whisper", "Mel-BAP"]
 ---
 
 # Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection
 
-提出自适应压缩与Mel频带对抗扰动框架，Whisper-small取得1.51%平均EER。
+提出自适应压缩与Mel频带对抗扰动框架，基于Whisper-small达1.51%平均EER且参数减少91.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.16049)
 

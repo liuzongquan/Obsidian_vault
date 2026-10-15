@@ -2,15 +2,15 @@
 title: "Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18522"
-tags: ["技能路由", "智能体", "技能库扩展"]
+tags: ["技能路由坍缩", "SkillsBench", "技能加载"]
 ---
 
 # Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale
 
-研究发现LLM智能体的隐式技能路由随无关技能增多而崩溃，1000个无关技能使已加载技能召回从73.6%降至27.4%，显式预选可保持73.9%。
+发现智能体技能隐式路由随无关技能增多坍缩，1000个无关技能时加载召回从73.6%降至27.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.18522)
 

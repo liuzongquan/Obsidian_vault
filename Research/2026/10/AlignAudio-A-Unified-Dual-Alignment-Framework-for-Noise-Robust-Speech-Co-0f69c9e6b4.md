@@ -2,15 +2,15 @@
 title: "AlignAudio: A Unified Dual-Alignment Framework for Noise-Robust Speech-Conditioned Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14697"
-tags: ["AlignAudio", "双对齐", "噪声鲁棒"]
+tags: ["AlignAudio", "双对齐", "噪声鲁棒生成"]
 ---
 
 # AlignAudio: A Unified Dual-Alignment Framework for Noise-Robust Speech-Conditioned Generation
 
-提出AlignAudio双对齐噪声鲁棒生成框架，对齐干净与噪声语音表示并保持生成一致性，在STA和VC任务中显著优于基线。
+提出AlignAudio噪声鲁棒生成框架，通过对齐干净与含噪语音表示并在流匹配中强制生成一致性，在语音转音频与音色转换任务上干净条件持平基线、多种噪声条件下显著更优。
 
 [阅读原文](https://arxiv.org/abs/2610.14697)
 

@@ -2,15 +2,15 @@
 title: "The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.01442"
-tags: ["脉冲神经网络", "入侵检测", "延迟编码"]
+tags: ["SNN", "脉冲时序", "入侵检测"]
 ---
 
 # The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection
 
-系统评测27种SNN配置于四个入侵检测基准，发现延迟编码结合脉冲时序可提升宏F1。
+对9种SNN神经元和3种脉冲编码在入侵检测上做泄漏抵抗基准，发现latency编码结合时序动态有效。
 
 [阅读原文](https://arxiv.org/abs/2606.01442)
 

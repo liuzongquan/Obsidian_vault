@@ -2,15 +2,15 @@
 title: "A Sovereign, Indic-First, Reasoning Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15371"
-tags: ["Gnani-Evon-v3.3", "Mamba-Transformer", "印度语言"]
+tags: ["Gnani-Evon", "混合Mamba-MoE", "印度语言"]
 ---
 
 # A Sovereign, Indic-First, Reasoning Model
 
-发布Gnani-Evon-v3.3-30B-A3B旗舰印地语推理模型，词表扩展使印地语fertility降38.6%。
+发布基于Nemotron-3-Nano的30B-A3B长上下文混合模型Gnani-Evon-v3.3，支持英语与八种印度语言推理工具使用。
 
 [阅读原文](https://arxiv.org/abs/2610.15371)
 

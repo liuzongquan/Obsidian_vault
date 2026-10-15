@@ -3,14 +3,14 @@ title: "Fresh at Decision, Stale at Action: Routing New Information to LLM Decis
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18126"
-tags: ["时间戳理论", "决策账本", "路由"]
+tags: ["时间戳理论", "决策台账", "路由"]
 ---
 
 # Fresh at Decision, Stale at Action: Routing New Information to LLM Decisions Already Made
 
-提出时间戳决策有效性理论与决策账本，将准确率分解为路由与时间判断两种能力。
+提出决策有效性的时间戳理论与决策台账，将准确率分解为路由与时间判断两种能力。
 
 [阅读原文](https://arxiv.org/abs/2610.18126)
 

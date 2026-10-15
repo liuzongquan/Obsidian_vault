@@ -2,15 +2,15 @@
 title: "CAPTOR: a vision-language foundation model for Chest-Abdomen-Pelvis Oncologic CT"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14226"
-tags: ["医学影像", "视觉语言模型", "肿瘤CT"]
+tags: ["CAPTOR", "CT基础模型", "肿瘤影像"]
 ---
 
 # CAPTOR: a vision-language foundation model for Chest-Abdomen-Pelvis Oncologic CT
 
-开发胸腹盆肿瘤CT视觉语言基础模型CAPTOR，在肿瘤亚组分类AUC达0.784，四项肿瘤预后基准中三项第一，并开源代码与权重。
+提出胸部-腹部-盆腔肿瘤CT视觉语言基础模型CAPTOR，共训练25512对CT-报告，在CAP子集AUC 0.767、肿瘤子集0.784均优于次优基线，四项预后基准中三项居首并开源权重。
 
 [阅读原文](https://arxiv.org/abs/2610.14226)
 

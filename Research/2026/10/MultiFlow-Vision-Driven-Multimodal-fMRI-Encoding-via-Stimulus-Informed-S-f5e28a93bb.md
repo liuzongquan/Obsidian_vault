@@ -2,15 +2,15 @@
 title: "MultiFlow: Vision-Driven Multimodal fMRI Encoding via Stimulus-Informed Source Flow Matching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15339"
 tags: ["MultiFlow", "fMRI编码", "流匹配"]
 ---
 
 # MultiFlow: Vision-Driven Multimodal fMRI Encoding via Stimulus-Informed Source Flow Matching
 
-提出MultiFlow生成式fMRI编码框架，用刺激知情源流匹配和DiT解码器，单模型接近千模型集成性能。
+提出MultiFlow刺激知情源流匹配，用单模型逼近大型fMRI编码集成效果。
 
 [阅读原文](https://arxiv.org/abs/2610.15339)
 

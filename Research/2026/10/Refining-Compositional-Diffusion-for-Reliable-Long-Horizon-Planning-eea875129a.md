@@ -2,15 +2,15 @@
 title: "Refining Compositional Diffusion for Reliable Long-Horizon Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.03075"
-tags: ["RCD", "组合扩散", "长程规划"]
+tags: ["RCD", "扩散规划", "长时程"]
 ---
 
 # Refining Compositional Diffusion for Reliable Long-Horizon Planning
 
-提出免训练引导方法RCD，用扩散模型自重建误差和重叠一致性项缓解模式平均，在OGBench长程任务持续优于现有方法。
+提出免训练引导方法RCD，用扩散模型自重建误差缓解组合规划中的模式平均问题。
 
 [阅读原文](https://arxiv.org/abs/2605.03075)
 

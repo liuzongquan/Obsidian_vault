@@ -2,15 +2,15 @@
 title: "Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17735"
-tags: ["后验学习", "Fenchel-Bregman", "多样本推理"]
+tags: ["FBI", "后验学习", "多采样推理"]
 ---
 
 # Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning
 
-提出Fenchel-Bregman后验学习，每次更新仅需一次后验采样，提升多样本推理覆盖率。
+提出有限K后验学习目标与Fenchel-Bregman方法，单次采样更新即达蒙特卡洛基线12.3%训练时间。
 
 [阅读原文](https://arxiv.org/abs/2610.17735)
 

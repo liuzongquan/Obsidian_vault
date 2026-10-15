@@ -2,15 +2,15 @@
 title: "Agent-UCT: Upper Confidence Bounds Applied to Trees for Cost-Aware Agentic Workflow Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.24162"
-tags: ["Agent-UCT", "成本感知", "工作流搜索"]
+tags: ["Agent-UCT", "蒙特卡洛树搜索", "成本感知"]
 ---
 
 # Agent-UCT: Upper Confidence Bounds Applied to Trees for Cost-Aware Agentic Workflow Optimization
 
-提出Agent-UCT用剩余评估成本引导UCT工作流搜索，给出O(log T)遗憾界，HotpotQA与GSM8K优于UCT和AFlow。
+提出Agent-UCT以经济模型引导工作流搜索，在HotpotQA上F1达69.57%超UCT的68.01%。
 
 [阅读原文](https://arxiv.org/abs/2607.24162)
 

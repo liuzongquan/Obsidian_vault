@@ -2,15 +2,15 @@
 title: "ADAPT: Audio-Depth Action Planning with Transition-Aware Rewards for Lights-Out Industrial Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15956"
-tags: ["ADAPT", "音频导航", "TARS"]
+tags: ["ADAPT", "音频深度导航", "TARS"]
 ---
 
 # ADAPT: Audio-Depth Action Planning with Transition-Aware Rewards for Lights-Out Industrial Navigation
 
-提出ADAPT音频-深度动作规划框架和TARS奖励，在无光工业导航DarkNav-Bench未见场景Clean成功率90.6%。
+提出ADAPT音频-深度动作规划框架，在无光工业导航基准DarkNav-Bench上实现最高成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.15956)
 

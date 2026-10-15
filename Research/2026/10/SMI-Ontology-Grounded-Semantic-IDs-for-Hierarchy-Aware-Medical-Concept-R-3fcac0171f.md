@@ -3,14 +3,14 @@ title: "SMI: Ontology-Grounded Semantic IDs for Hierarchy-Aware Medical Concept 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18672"
 tags: ["SMI", "语义ID", "医学概念表示"]
 ---
 
 # SMI: Ontology-Grounded Semantic IDs for Hierarchy-Aware Medical Concept Representation
 
-提出免训练框架SMI，用医学本体粗到细路径构建语义ID并聚合冻结生物医学LM嵌入，在MIMIC-IV多项任务与eICU跨院迁移上提升表现。
+提出免训练框架SMI，基于医学本体构建由粗到细的语义ID，在MIMIC-IV与eICU多项临床任务上提升预测表现。
 
 [阅读原文](https://arxiv.org/abs/2610.18672)
 

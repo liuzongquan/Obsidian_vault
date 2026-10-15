@@ -2,15 +2,15 @@
 title: "LEMUR: Learning to Align with Multi-Objective Reinforcement Learning from Preference Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.29559"
-tags: ["LEMUR", "多目标RL", "偏好反馈"]
+tags: ["LEMUR", "多目标强化学习", "偏好反馈"]
 ---
 
 # LEMUR: Learning to Align with Multi-Objective Reinforcement Learning from Preference Feedback
 
-提出LEMUR框架，从多人类偏好中同时学习策略与多目标奖励模型，在多目标基准上优于基线。
+提出LEMUR从多人类偏好中同时学习策略与多目标奖励模型，在多目标基准上性能超基线。
 
 [阅读原文](https://arxiv.org/abs/2607.29559)
 

@@ -3,14 +3,14 @@ title: "Same Illness, Different Voice: Restating the Patient's Account Narrows N
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.27384"
-tags: ["临床语言模型", "叙事锚定", "改写"]
+tags: ["临床语言模型", "叙事锚定", "MedQA"]
 ---
 
 # Same Illness, Different Voice: Restating the Patient's Account Narrows Narrative Anchoring in Clinical Language Models
 
-将1000个MedQA案例改写为三种患者口吻，发现模型准确率平均下降9.6分，先改写为临床病历可减半差距。
+配对1000个MedQA案例与三种口吻改写，发现临床语言模型对患者口吻叙述准确率下降9.6分，改写可缓解一半。
 
 [阅读原文](https://arxiv.org/abs/2607.27384)
 

@@ -2,15 +2,15 @@
 title: "Artificiality's First Exam: An LLM-Referenced C-test for Supraintelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14005"
-tags: ["C-test", "Kolmogorov复杂度", "超智能评测"]
+tags: ["C-test", "Levin Kt", "超智能评估"]
 ---
 
 # Artificiality's First Exam: An LLM-Referenced C-test for Supraintelligence
 
-论文提出首个以LLM为参照机的Levin Kt测试，可生成比特尺度标注的极高难度题目，并测评12个LLM。
+论文提出首个以LLM为表示机的Levin Kt测试，可生成超出人类与前沿模型能力的认证题目并测12个LLM。
 
 [阅读原文](https://arxiv.org/abs/2610.14005)
 

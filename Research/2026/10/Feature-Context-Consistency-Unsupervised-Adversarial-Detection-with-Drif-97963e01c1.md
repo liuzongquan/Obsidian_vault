@@ -2,15 +2,15 @@
 title: "Feature-Context Consistency: Unsupervised Adversarial Detection with Drift Stability on Attributed Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16694"
-tags: ["CB-RBM", "对抗检测", "图神经网络"]
+tags: ["CB-RBM", "对抗检测", "图漂移"]
 ---
 
 # Feature-Context Consistency: Unsupervised Adversarial Detection with Drift Stability on Attributed Graphs
 
-提出基于特征-上下文一致性的CB-RBM，无标签下在多个对抗攻击上AUROC≥0.96且漂移稳定。
+CB-RBM以特征-上下文一致性做无标签图对抗检测，零标签下四类攻击AUROC≥0.96且漂移下FPR稳定。
 
 [阅读原文](https://arxiv.org/abs/2610.16694)
 

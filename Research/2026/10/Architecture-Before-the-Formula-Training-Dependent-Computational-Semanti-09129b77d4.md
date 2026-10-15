@@ -2,15 +2,15 @@
 title: "Architecture Before the Formula: Training-Dependent Computational Semantics in Transformers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.11618"
-tags: ["深度学习外在论", "计算语义", "Transformer"]
+tags: ["深度学习外部主义", "Transformer", "注意力衰减"]
 ---
 
 # Architecture Before the Formula: Training-Dependent Computational Semantics in Transformers
 
-从深度学习外在论出发发展表征计算方法，分析PreNorm Transformer中架构与训练依赖的计算等价性。
+提出区分功能等价与计算角色的数学框架，分析PreNorm Transformer在训练下的有效架构演化。
 
 [阅读原文](https://arxiv.org/abs/2601.11618)
 

@@ -2,15 +2,15 @@
 title: "Splicing Hints into Reasoning Traces: Learning from Demonstrator Failures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13996"
-tags: ["推理轨迹", "示范失败", "数学证明"]
+tags: ["SPLICE", "推理轨迹修复", "AIME"]
 ---
 
 # Splicing Hints into Reasoning Traces: Learning from Demonstrator Failures
 
-提出SPLICE离线数据生成流程，按参考解答验证进度、截断失败轨迹并拼接渐进提示，所得模型在AIME与奥赛证明上优于未编辑轨迹蒸馏。
+提出SPLICE离线数据生成流程，用第二模型按参考解修正失败推理轨迹并按需拼接提示，微调后在AIME与奥赛证明上超过未编辑轨迹蒸馏。
 
 [阅读原文](https://arxiv.org/abs/2610.13996)
 

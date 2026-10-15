@@ -2,15 +2,15 @@
 title: "RAP-WAM: Learning World-Action Models through Predictive Rehearsal and Action Perturbations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16443"
-tags: ["RAP-WAM", "世界动作模型", "机器人操作"]
+tags: ["RAP-WAM", "世界动作模型", "机器人策略"]
 ---
 
 # RAP-WAM: Learning World-Action Models through Predictive Rehearsal and Action Perturbations
 
-提出RAP-WAM通过预测排练与动作扰动学习世界动作模型，真机15任务成功率89%。
+提出RAP-WAM结合预测排练与动作扰动学习世界动作模型，15个真机任务平均成功率89%。
 
 [阅读原文](https://arxiv.org/abs/2610.16443)
 

@@ -2,15 +2,15 @@
 title: "Event-Centric Earthquake Monitoring with a Multi-Station Transformer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17404"
-tags: ["EQNet2", "地震监测", "多站Transformer"]
+tags: ["EQNet2", "地震监测", "多台Transformer"]
 ---
 
 # Event-Centric Earthquake Monitoring with a Multi-Station Transformer
 
-提出EQNet2几何感知多站Transformer，联合预测震相、极性和震源参数，恢复更多弱震相。
+提出几何感知多台站Transformer EQNet2，联合预测震相、初动极性、震源位置与震级。
 
 [阅读原文](https://arxiv.org/abs/2610.17404)
 

@@ -2,15 +2,15 @@
 title: "JevGPT: Thinking Fast and Slow in Autonomous Research"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18272"
-tags: ["JevGPT", "双系统", "自主研究Agent"]
+tags: ["JevGPT", "双系统", "自主研究"]
 ---
 
 # JevGPT: Thinking Fast and Slow in Autonomous Research
 
-提出JevGPT双系统自主研究架构，系统二设定证据目标、系统一并行定位与评估来源，在固定语料问答与文档排序上领先且更快更省。
+提出JevGPT双系统自主研究架构，兼顾快速证据处理与审慎研究规划，更快更省。
 
 [阅读原文](https://arxiv.org/abs/2610.18272)
 

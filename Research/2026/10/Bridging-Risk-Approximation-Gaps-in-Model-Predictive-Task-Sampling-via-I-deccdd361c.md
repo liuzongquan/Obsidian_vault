@@ -2,15 +2,15 @@
 title: "Bridging Risk Approximation Gaps in Model Predictive Task Sampling via In-Context Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14913"
-tags: ["风险预测", "任务采样", "上下文建模"]
+tags: ["任务采样", "风险预测", "上下文建模"]
 ---
 
 # Bridging Risk Approximation Gaps in Model Predictive Task Sampling via In-Context Modeling
 
-论文形式化模型预测任务采样中稀疏历史与一步滞后的风险近似失败，并将风险预测重构为上下文序列建模问题。
+将模型预测任务采样中的风险预测重构为上下文序列建模，缓解滞后与稀疏问题。
 
 [阅读原文](https://arxiv.org/abs/2610.14913)
 

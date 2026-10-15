@@ -2,15 +2,15 @@
 title: "ASIWorld: Benchmarking Autonomous Agents in a Persistent Survival Sandbox"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14807"
-tags: ["ASIWorld", "生存沙盒", "自主智能体"]
+tags: ["ASIWorld", "自主智能体", "生存沙盒"]
 ---
 
 # ASIWorld: Benchmarking Autonomous Agents in a Persistent Survival Sandbox
 
-论文提出ASIWorld持续生存沙盒基准，含角色范围观测与异步编程接口，9种配置中8种完成生产任务6种完成双任务。
+提出ASIWorld持久生存沙盒基准，评估自主智能体长期目标执行能力。
 
 [阅读原文](https://arxiv.org/abs/2610.14807)
 

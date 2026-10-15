@@ -2,15 +2,15 @@
 title: "Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.14606"
-tags: ["心理测量", "合成受访者", "LLM评测"]
+tags: ["心理测量审计", "合成受访者", "PSS"]
 ---
 
 # Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents
 
-用37个LLM做心理测量审计，发现LLM复现人类关系方向但预测效度低于统计基线。
+用心理测量学审计37个LLM作为合成问卷受访者，发现其无法保留真实人类数据的联合结构与效度。
 
 [阅读原文](https://arxiv.org/abs/2608.14606)
 

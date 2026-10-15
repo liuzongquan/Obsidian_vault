@@ -2,15 +2,15 @@
 title: "Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.17673"
-tags: ["Uni-RS", "遥感统一模型", "空间忠实度"]
+tags: ["Uni-RS", "遥感统一模型", "空间反转"]
 ---
 
 # Uni-RS: A Spatially Faithful Unified Understanding and Generation Model for Remote Sensing
 
-提出面向遥感的统一多模态模型Uni-RS，通过空间布局规划缓解理解与生成间的空间反转诅咒。
+提出首个面向遥感的统一多模态模型Uni-RS，通过空间布局规划缓解生成中的空间反转问题。
 
 [阅读原文](https://arxiv.org/abs/2601.17673)
 

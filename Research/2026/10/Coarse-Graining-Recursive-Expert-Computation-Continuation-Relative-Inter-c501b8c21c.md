@@ -2,15 +2,15 @@
 title: "Coarse-Graining Recursive Expert Computation: Continuation-Relative Interfaces and Failure Modes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14413"
-tags: ["计算粗粒化", "递归专家", "评估框架"]
+tags: ["计算粗粒度化", "残差接口", "语言模型"]
 ---
 
 # Coarse-Graining Recursive Expert Computation: Continuation-Relative Interfaces and Failure Modes
 
-提出续接相对评估框架，研究递归专家计算粗粒化，分析替换接口、失败模式与下游任务质量。
+提出延续相对评估框架以联合衡量下游质量与执行成本，在1.7B模型预设对比中next-token训练降低分布内NLL 0.1901 nats，但该排序在九个配对分布偏移比较中全部反转。
 
 [阅读原文](https://arxiv.org/abs/2610.14413)
 

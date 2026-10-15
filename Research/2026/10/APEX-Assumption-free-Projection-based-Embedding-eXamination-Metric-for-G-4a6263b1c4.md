@@ -2,15 +2,15 @@
 title: "APEX: Assumption-free Projection-based Embedding eXamination Metric for Generative Distribution Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.07786"
-tags: ["APEX", "生成分布评估", "切片Wasserstein"]
+tags: ["APEX", "生成评估", "SWD"]
 ---
 
 # APEX: Assumption-free Projection-based Embedding eXamination Metric for Generative Distribution Evaluation
 
-提出无假设生成分布评估指标APEX，用CLIP/DINOv2特征和切片Wasserstein距离，展示对视觉退化鲁棒及跨数据集稳定。
+提出无假设生成分布评估指标APEX，结合CLIP/DINOv2特征与切片Wasserstein距离提升评估稳定性。
 
 [阅读原文](https://arxiv.org/abs/2605.07786)
 

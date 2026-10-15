@@ -2,15 +2,15 @@
 title: "Composition without a Host: Carrying the Spatiotemporal-Composability Guarantee of Plugin-Based Agents across Processes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.28553"
 tags: ["Logos", "跨进程插件", "可逆性保证"]
 ---
 
 # Composition without a Host: Carrying the Spatiotemporal-Composability Guarantee of Plugin-Based Agents across Processes
 
-将插件agent的可逆性保证扩展到跨进程，构建Logos在故障下保持全部会话并零浪费调用。
+将插件智能体可组合性保证扩展至跨进程，提出Logos实现，200任务故障下保持全部会话且零浪费调用。
 
 [阅读原文](https://arxiv.org/abs/2608.28553)
 

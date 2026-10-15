@@ -2,15 +2,15 @@
 title: "LLM Alignment--Utility Asymmetry under Semantic-Preserving Transformations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32717"
-tags: ["对齐鸿沟", "语义变换", "安全退化"]
+tags: ["对齐-效用不对称", "语义保持变换", "越狱"]
 ---
 
 # LLM Alignment--Utility Asymmetry under Semantic-Preserving Transformations
 
-用语义保持变换探测对齐泛化，发现效用基本保持而有害率大幅上升。
+用语义保持变换探测对齐泛化，发现效用保留而对齐失败率大幅上升的对齐-效用不对称。
 
 [阅读原文](https://arxiv.org/abs/2609.32717)
 

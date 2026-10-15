@@ -2,15 +2,15 @@
 title: "EarthAlign: Learning Language-Aligned Representations of Earth System Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14624"
-tags: ["EarthAlign", "气象语言对齐", "MeteoLIP"]
+tags: ["EarthAlign", "MeteoLIP", "气象-语言对齐"]
 ---
 
 # EarthAlign: Learning Language-Aligned Representations of Earth System Data
 
-提出EarthAlign数据集与MeteoLIP双编码器，学习地球系统数据与语言对齐表示，在检索和分类等任务超越CLIP基线。
+提出EarthAlign大规模数据集（2000-2024，含63变量ERA5与四种接地描述）及双编码器框架MeteoLIP，引入跨模态检索、天气分类与物理变量估计三项任务并优于CLIP/SigLIP基线。
 
 [阅读原文](https://arxiv.org/abs/2610.14624)
 

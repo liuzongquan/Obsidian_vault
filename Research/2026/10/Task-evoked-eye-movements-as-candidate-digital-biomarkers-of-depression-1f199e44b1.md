@@ -3,14 +3,14 @@ title: "Task-evoked eye movements as candidate digital biomarkers of depression 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18494"
-tags: ["眼动生物标志物", "抑郁严重度", "级联分类器"]
+tags: ["眼动特征", "抑郁严重度", "级联分类器"]
 ---
 
 # Task-evoked eye movements as candidate digital biomarkers of depression severity in adolescents and young adults
 
-在155名14-20岁受试者中发现抑郁严重度与注视熵、跨区切换、首次注视潜伏期相关，三级级联分类器四分类准确率0.665、AUC 0.869。
+对155名14-20岁受试者研究发现，注视熵降低等眼动特征与抑郁严重度相关，三阶段级联分类器AUC达0.869。
 
 [阅读原文](https://arxiv.org/abs/2610.18494)
 

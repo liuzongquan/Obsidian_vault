@@ -2,15 +2,15 @@
 title: "Certifying Almost-Sure Reachability in Unknown MDPs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18119"
-tags: ["未知MDP", "几乎必然可达", "PAC保证"]
+tags: ["MDP", "几乎必然可达", "证书学习"]
 ---
 
 # Certifying Almost-Sure Reachability in Unknown MDPs
 
-研究仅靠采样能否验证未知MDP中策略的几乎必然可达性，证明需p_min下界才可学习排序超鞅证书。
+研究未知MDP中几乎必然可达性的证书验证，给出p_min下的PAC保证与实验结果。
 
 [阅读原文](https://arxiv.org/abs/2610.18119)
 

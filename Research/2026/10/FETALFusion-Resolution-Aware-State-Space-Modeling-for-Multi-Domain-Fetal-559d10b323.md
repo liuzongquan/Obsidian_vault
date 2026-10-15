@@ -2,15 +2,15 @@
 title: "FETALFusion: Resolution-Aware State-Space Modeling for Multi-Domain Fetal Head Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17951"
-tags: ["FETALFusion", "胎儿头部分割", "状态空间"]
+tags: ["FETALFusion", "胎儿头分割", "状态空间"]
 ---
 
 # FETALFusion: Resolution-Aware State-Space Modeling for Multi-Domain Fetal Head Segmentation
 
-FETALFusion双路径CNN-Mamba模型分割胎儿头部，Dice达0.963，HD95为2.10毫米。
+提出CNN-Mamba双路径胎儿头分割模型FETALFusion，Dice达0.963，HD95为2.10mm。
 
 [阅读原文](https://arxiv.org/abs/2610.17951)
 

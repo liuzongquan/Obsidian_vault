@@ -2,15 +2,15 @@
 title: "Beyond Trajectory Imitation: Strategy-Guided Policy Optimization for LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.24064"
-tags: ["SGPO", "策略引导", "数学推理"]
+tags: ["SGPO", "策略蒸馏", "Qwen2.5-7B"]
 ---
 
 # Beyond Trajectory Imitation: Strategy-Guided Policy Optimization for LLM Reasoning
 
-提出策略引导策略优化SGPO，用可复用策略蒸馏替代轨迹模仿提升LLM推理。
+提出策略引导策略优化SGPO，以可复用策略描述替代轨迹模仿，在四个数学基准上平均超最强基线2.2分。
 
 [阅读原文](https://arxiv.org/abs/2606.24064)
 

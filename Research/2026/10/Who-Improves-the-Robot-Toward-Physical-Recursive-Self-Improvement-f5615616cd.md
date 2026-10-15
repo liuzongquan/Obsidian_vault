@@ -2,15 +2,15 @@
 title: "Who Improves the Robot? Toward Physical Recursive Self-Improvement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 77
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18842"
-tags: ["物理自改进", "机器人", "L0-L5框架"]
+tags: ["物理递归自改进", "机器人", "L0-L5"]
 ---
 
 # Who Improves the Robot? Toward Physical Recursive Self-Improvement
 
-提出L0-L5框架界定机器人物理递归自改进，综述相关工作后指出文献尚未实现该框架所定义的Physical RSI，并指出研究优先级。
+综述机器人物理递归自改进，提出L0-L5框架区分能力级与元级更新，指出文献尚未实现该定义。
 
 [阅读原文](https://arxiv.org/abs/2610.18842)
 

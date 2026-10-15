@@ -2,15 +2,15 @@
 title: "Selective Successor Eligibility Traces for RLVR"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.05965"
-tags: ["S-trace", "资格迹", "RLVR"]
+tags: ["S-trace", "RLVR", "信用分配"]
 ---
 
 # Selective Successor Eligibility Traces for RLVR
 
-提出S-trace无评论者资格迹方法，通过后继重要性重加权和熵选择传播信用，在Qwen3-1.7B/4B上平均pass@16较GRPO提升1.80%和6.17%。
+提出S-trace选择性后继资格迹，改进RLVR中GRPO的时序信用分配，在Qwen3上提升pass@16。
 
 [阅读原文](https://arxiv.org/abs/2605.05965)
 

@@ -2,15 +2,15 @@
 title: "Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.24111"
-tags: ["临床推理验证", "VLM", "Z3求解器"]
+tags: ["临床推理", "形式化验证", "Z3"]
 ---
 
 # Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification
 
-提出神经符号验证框架，将放射报告文本自动形式化并用Z3和临床知识库审计VLM推理一致性，在五个胸片基准评估七种VLM。
+提出神经符号验证框架，将放射报告发现形式化为命题并用Z3校验，系统暴露VLM推理失效模式。
 
 [阅读原文](https://arxiv.org/abs/2602.24111)
 

@@ -2,15 +2,15 @@
 title: "Interactive Navigation Beyond Reachability: Benchmark and Agentic Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17089"
-tags: ["MultINav", "交互导航", "具身智能"]
+tags: ["MultINav-Bench", "交互式导航", "具身智能"]
 ---
 
 # Interactive Navigation Beyond Reachability: Benchmark and Agentic Framework
 
-提出MultINav-Bench和MultINav-Agent，处理通道和容器交互导航，智能体在混合任务上优于基线。
+提出超越可达性的交互式导航任务与3K回合基准MultINav-Bench，以及三阶段智能体框架MultINav-Agent。
 
 [阅读原文](https://arxiv.org/abs/2610.17089)
 

@@ -2,15 +2,15 @@
 title: "CoReLoop: Parameter-Efficient Controlled Recurrent Refinement for Audio Deepfake Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.19818"
-tags: ["音频深伪", "循环精炼", "LoRA"]
+tags: ["CoReLoop", "音频深伪", "LoRA"]
 ---
 
 # CoReLoop: Parameter-Efficient Controlled Recurrent Refinement for Audio Deepfake Detection
 
-提出CoReLoop用循环精炼与LoRA提升音频深伪检测，24层模型EER从4.85%降至3.74%。
+提出CoReLoop，用循环特定LoRA做受控递归精修提升音频深伪检测泛化，EER从4.85%降至3.74%。
 
 [阅读原文](https://arxiv.org/abs/2609.19818)
 

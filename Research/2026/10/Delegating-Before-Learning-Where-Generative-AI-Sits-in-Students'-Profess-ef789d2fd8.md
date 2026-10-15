@@ -2,15 +2,15 @@
 title: "Delegating Before Learning: Where Generative AI Sits in Students' Professional Communication"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 73
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.28837"
-tags: ["学生用AI", "写作委托", "访谈研究"]
+tags: ["生成式AI", "学生沟通", "委托写作"]
 ---
 
 # Delegating Before Learning: Where Generative AI Sits in Students' Professional Communication
 
-访谈12名学生发现其在给教师或管理员写邮件时最多委托AI，并建模其写作流程差异。
+访谈12名学生，研究生成式AI在学术沟通中的委托使用及其对写作学习与真实性的风险。
 
 [阅读原文](https://arxiv.org/abs/2608.28837)
 

@@ -3,14 +3,14 @@ title: "D-World: An Explicit World-Language-Action Model with Recursive Self-Imp
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17114"
-tags: ["D-World", "世界语言动作", "递归自我改进"]
+tags: ["D-World", "世界模型", "递归自改进"]
 ---
 
 # D-World: An Explicit World-Language-Action Model with Recursive Self-Improvement under Dual Control
 
-提出D-World显式世界语言动作模型，通过数字孪生和递归自我改进在双臂机器人上执行任务。
+提出显式世界-语言-动作模型D-World，用可执行数字孪生与递归自改进，真机任务将深度残差降至1.5mm。
 
 [阅读原文](https://arxiv.org/abs/2610.17114)
 

@@ -2,15 +2,15 @@
 title: "ProgAgent: Learning Tool Orchestration through Programmatic Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14774"
 tags: ["ProgAgent", "程序化工具调用", "长程任务"]
 ---
 
 # ProgAgent: Learning Tool Orchestration through Programmatic Training
 
-论文提出ProgAgent程序化工具调用训练栈，仅用215个任务即在四个基准上超过同级基线，LOCA-bench在64k状态下达30.7%通过率。
+提出ProgAgent程序化工具调用训练栈，在LOCA-bench等基准上提升通过率。
 
 [阅读原文](https://arxiv.org/abs/2610.14774)
 

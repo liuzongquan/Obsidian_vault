@@ -2,15 +2,15 @@
 title: "Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18238"
-tags: ["标题层级重建", "VLM", "多模态记忆"]
+tags: ["标题层级重建", "VLM", "长文档"]
 ---
 
 # Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory
 
-提出基于VLM的逐层多模态记忆框架增量重建长文档标题层级，并发布含250篇文档、11212页的CLDoc-HHRBench。
+提出层级多模态记忆的VLM框架增量重建长文档标题层级，并发布CLDoc-HHRBench。
 
 [阅读原文](https://arxiv.org/abs/2610.18238)
 

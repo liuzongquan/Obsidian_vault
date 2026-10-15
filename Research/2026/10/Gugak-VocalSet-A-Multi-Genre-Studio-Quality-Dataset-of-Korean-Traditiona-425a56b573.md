@@ -3,14 +3,14 @@ title: "Gugak-VocalSet: A Multi-Genre Studio-Quality Dataset of Korean Tradition
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15350"
-tags: ["Gugak-VocalSet", "韩式唱法", "音频数据集"]
+tags: ["Gugak-VocalSet", "韩式唱腔", "民乐数据集"]
 ---
 
 # Gugak-VocalSet: A Multi-Genre Studio-Quality Dataset of Korean Traditional Singing with Sigimsae Annotations
 
-发布首个带sigimsae标注的韩国传统唱法数据集，含24.5小时录音与约6.8万段标注。
+发布首个含sigimsae标注的韩国传统唱法数据集Gugak-VocalSet，含24.5小时录音与约6.8万段标注。
 
 [阅读原文](https://arxiv.org/abs/2610.15350)
 

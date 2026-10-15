@@ -2,15 +2,15 @@
 title: "Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.03100"
-tags: ["Risky-Bench", "Agent安全", "生活辅助"]
+tags: ["Risky-Bench", "智能体安全", "生活助理"]
 ---
 
 # Risky-Bench: Evaluating Agentic Safety Risks in Real-World Life-Assist Deployments
 
-发布Risky-Bench评估生活辅助Agent安全风险，发现攻击成功率25%-60%。
+提出Risky-Bench部署落地型智能体安全评测框架，在750个生活助理任务上评测七个智能体，攻击成功率25%-60%。
 
 [阅读原文](https://arxiv.org/abs/2602.03100)
 

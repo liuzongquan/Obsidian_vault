@@ -2,15 +2,15 @@
 title: "On the Sparsity-Storage-Accuracy Tradeoff in Parsimoniously Activated Dictionary Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.22352"
-tags: ["字典学习", "稀疏表示", "VL模型加速"]
+tags: ["字典学习", "稀疏性权衡", "PADL"]
 ---
 
 # On the Sparsity-Storage-Accuracy Tradeoff in Parsimoniously Activated Dictionary Learning
 
-为稀疏激活字典学习给出MAP生成式解释，推导稀疏-存储-精度权衡并用于加速视觉语言模型推理。
+研究简约激活字典学习PADL，推导稀疏性-存储-精度权衡并用于加速视觉语言模型推理。
 
 [阅读原文](https://arxiv.org/abs/2606.22352)
 

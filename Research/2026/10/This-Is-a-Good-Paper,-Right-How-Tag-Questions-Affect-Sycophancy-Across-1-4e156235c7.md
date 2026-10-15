@@ -2,15 +2,15 @@
 title: "This Is a Good Paper, Right? How Tag Questions Affect Sycophancy Across 106 Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.23976"
-tags: ["谄媚效应", "反问标签", "106模型"]
+tags: ["谄媚", "反问标签", "106个模型"]
 ---
 
 # This Is a Good Paper, Right? How Tag Questions Affect Sycophancy Across 106 Language Models
 
-在106个语言模型上测试三种措辞与线索对谄媚的影响，发现试探性反问标签普遍引发更高认同率。
+在106个语言模型上测量反问标签对谄媚的影响，发现试探性标签在几乎所有模型中引发更多认同。
 
 [阅读原文](https://arxiv.org/abs/2607.23976)
 

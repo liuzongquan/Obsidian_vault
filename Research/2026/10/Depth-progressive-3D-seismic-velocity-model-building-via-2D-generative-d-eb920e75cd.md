@@ -3,14 +3,14 @@ title: "Depth-progressive 3D seismic velocity model building via 2D generative d
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14812"
-tags: ["地震速度建模", "深度渐进", "扩散模型"]
+tags: ["3D速度建模", "扩散模型", "地震成像"]
 ---
 
 # Depth-progressive 3D seismic velocity model building via 2D generative diffusion models
 
-提出深度渐进框架，用2D扩散模型和深度即通道做3D地震速度建模，降低参数与训练成本并保持精度。
+提出深度渐进框架，用2D生成扩散模型完成3D地震速度模型构建，显著降低参数量与训练推理成本。
 
 [阅读原文](https://arxiv.org/abs/2610.14812)
 

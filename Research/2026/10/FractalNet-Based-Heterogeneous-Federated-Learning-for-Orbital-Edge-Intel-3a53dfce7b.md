@@ -2,15 +2,15 @@
 title: "FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.00875"
 tags: ["FractalNet", "联邦学习", "卫星星座"]
 ---
 
 # FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study
 
-提出面向卫星星座的异质联邦学习方法与路径调度器，并以野火检测为例验证收敛性与能效。
+提出基于FractalNet的异构联邦学习用于轨道边缘智能，按SWAP-C分配模型深度，以野火检测为案例。
 
 [阅读原文](https://arxiv.org/abs/2609.00875)
 

@@ -2,15 +2,15 @@
 title: "AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.15046"
 tags: ["AnolisVLA", "状态空间模型", "移动操作"]
 ---
 
 # AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation
 
-提出轻量VLA模型AnolisVLA，用深层状态空间模型处理多模态序列，在移动操作中比30亿参数π0.5成功率提高21个百分点且推理约快3倍。
+提出轻量VLA模型AnolisVLA，用深度状态空间模型处理多模态序列，任务成功率超π0.5达21个百分点。
 
 [阅读原文](https://arxiv.org/abs/2603.15046)
 

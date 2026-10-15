@@ -2,15 +2,15 @@
 title: "E$^2$-OPSD: Taming Entropy Overshoot in On-Policy Self-Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.05048"
-tags: ["熵过冲", "自蒸馏", "数学推理"]
+tags: ["E²-OPSD", "熵过冲", "自蒸馏"]
 ---
 
 # E$^2$-OPSD: Taming Entropy Overshoot in On-Policy Self-Distillation
 
-指出在线策略自蒸馏的熵过冲问题，提出E²-OPSD，数学推理mean@16最高提升4.3分。
+识别在策略自蒸馏中的熵过冲失效模式并提出E²-OPSD，用示例引导教学与熵感知蒸馏纠正，数学推理mean@16最高提升4.3分。
 
 [阅读原文](https://arxiv.org/abs/2610.05048)
 

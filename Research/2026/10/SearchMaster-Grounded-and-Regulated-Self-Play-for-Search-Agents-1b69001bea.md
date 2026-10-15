@@ -2,15 +2,15 @@
 title: "SearchMaster: Grounded and Regulated Self-Play for Search Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.01822"
-tags: ["SearchMaster", "自博弈", "搜索智能体"]
+tags: ["SearchMaster", "自博弈", "BrowseComp-Plus"]
 ---
 
 # SearchMaster: Grounded and Regulated Self-Play for Search Agents
 
-提出SearchMaster自博弈框架，用证据链生成与搜索深度奖励训练搜索智能体，六个基准平均准确率提升13分。
+提出SearchMaster自博弈训练搜索智能体，Qwen3.5-27B平均准确率从51.25%提升至62.54%。
 
 [阅读原文](https://arxiv.org/abs/2608.01822)
 

@@ -2,15 +2,15 @@
 title: "Same Attack, Different Judge: A First Controlled Adversarial Comparison of Jev, LLM Judges, and Purpose-Built Safety Classifiers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17820"
-tags: ["Jev", "对抗评测", "安全分类器"]
+tags: ["Jev", "对抗评测", "LLM法官"]
 ---
 
 # Same Attack, Different Judge: A First Controlled Adversarial Comparison of Jev, LLM Judges, and Purpose-Built Safety Classifiers
 
-首次受控对抗评测Jev、LLM评判和专用安全分类器，发现Jev在规则任务稳健但判断任务暴露。
+首次对TypeSafe AI的Jev做受控对抗评测，输入审核最稳健但钓鱼检测仅62%。
 
 [阅读原文](https://arxiv.org/abs/2610.17820)
 

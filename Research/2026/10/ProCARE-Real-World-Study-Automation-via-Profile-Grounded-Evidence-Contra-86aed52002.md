@@ -2,15 +2,15 @@
 title: "ProCARE: Real-World Study Automation via Profile-Grounded Evidence Contracts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16175"
-tags: ["ProCARE", "真实世界研究", "证据契约"]
+tags: ["ProCARE", "真实世界研究", "证据合约"]
 ---
 
 # ProCARE: Real-World Study Automation via Profile-Grounded Evidence Contracts
 
-提出ProCARE将真实世界研究自动化转为受限编译，在36个EHR任务上优于LLM智能体基线。
+提出ProCARE将真实世界研究自动化转为证据合约约束编译，提升代码可执行性与结论可追溯性。
 
 [阅读原文](https://arxiv.org/abs/2610.16175)
 

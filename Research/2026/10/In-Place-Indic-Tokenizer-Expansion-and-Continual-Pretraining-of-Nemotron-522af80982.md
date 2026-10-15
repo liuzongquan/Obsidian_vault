@@ -2,15 +2,15 @@
 title: "In-Place Indic Tokenizer Expansion and Continual Pretraining of Nemotron-3-Nano-30B-A3B"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15373"
-tags: ["Nemotron-3-Nano", "词表扩展", "持续预训练"]
+tags: ["词表扩展", "持续预训练", "Nemotron-3-Nano"]
 ---
 
 # In-Place Indic Tokenizer Expansion and Continual Pretraining of Nemotron-3-Nano-30B-A3B
 
-就地扩展Nemotron词表至163072并持续预训练，印地语MILU升12.9但英语MMLU降3.4。
+原地扩展Nemotron-3-Nano词表至163072并用1.27万亿token持续预训练，Indic MILU提升12.9分但英文MMLU下降3.4分。
 
 [阅读原文](https://arxiv.org/abs/2610.15373)
 

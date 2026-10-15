@@ -2,15 +2,15 @@
 title: "Beyond Preset Identities: Selective Stance Accommodation and Interaction Reorganisation in Generative Agent Societies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23406"
-tags: ["生成式Agent社会", "立场改变", "GPT-4o"]
+tags: ["CMASE", "生成式社会", "立场变化"]
 ---
 
 # Beyond Preset Identities: Selective Stance Accommodation and Interaction Reorganisation in Generative Agent Societies
 
-研究生成式Agent社会中的选择性立场接纳与互动重组，发现部分接纳可与低信任共存。
+用计算多智能体社会实验CMASE研究生成式智能体社会中的立场接纳与互动重组，发现部分接纳可与低信源信任并存。
 
 [阅读原文](https://arxiv.org/abs/2603.23406)
 

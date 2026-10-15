@@ -2,15 +2,15 @@
 title: "A Node Embedding Framework for Model-Centric Conformance Checking in Process Mining"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-14T12:00:00+08:00"
+score: 70
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17702"
-tags: ["过程挖掘", "节点嵌入", "一致性检查"]
+tags: ["过程挖掘", "Petri网嵌入", "一致性检查"]
 ---
 
 # A Node Embedding Framework for Model-Centric Conformance Checking in Process Mining
 
-提出PetriNetGraph模型中心一致性检查框架，用节点嵌入评估过程发现质量，更抗噪声。
+提出结合节点嵌入与Procrustes对齐的模型中心一致性检查框架，在九个事件日志上比传统度量更抗日志偏差。
 
 [阅读原文](https://arxiv.org/abs/2610.17702)
 

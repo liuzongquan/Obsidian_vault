@@ -2,15 +2,15 @@
 title: "WisdomNet: trustable machine learning toward error-free classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15299"
-tags: ["WisdomNet", "可信学习", "共轭神经元"]
+tags: ["WisdomNet", "可信学习", "零误分类"]
 ---
 
 # WisdomNet: trustable machine learning toward error-free classification
 
-提出WisdomNet架构，增加共轭神经元指示分类是否可信，可将分类错误率降至0%，约10%内样本标记为拒绝。
+提出WisdomNet架构，通过共轭神经元实现0%误分类并可拒绝约10%难分样本。
 
 [阅读原文](https://arxiv.org/abs/2610.15299)
 

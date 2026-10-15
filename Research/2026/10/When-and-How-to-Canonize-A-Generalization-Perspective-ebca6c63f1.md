@@ -2,15 +2,15 @@
 title: "When and How to Canonize: A Generalization Perspective"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.11008"
-tags: ["规范化", "泛化界", "覆盖数"]
+tags: ["Canonization", "泛化理论", "Hilbert曲线"]
 ---
 
 # When and How to Canonize: A Generalization Perspective
 
-提出理论框架分析群平均与规范化方法泛化误差，证明规范化模型误差界层次并用于点云置换群，解释Hilbert曲线排序的多项式覆盖数优势。
+从泛化角度分析canonization方法，证明Hilbert曲线规范化覆盖数多项式增长，优于字典序排序。
 
 [阅读原文](https://arxiv.org/abs/2605.11008)
 

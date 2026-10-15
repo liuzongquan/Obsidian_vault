@@ -2,15 +2,15 @@
 title: "From Suboptimal to Optimal: One-Step Latent Flow Policies for Offline Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16984"
-tags: ["MF2B", "离线强化学习", "流匹配"]
+tags: ["MF2B", "离线强化学习", "单步流策略"]
 ---
 
 # From Suboptimal to Optimal: One-Step Latent Flow Policies for Offline Reinforcement Learning
 
-提出MF2B将离线RL重构为潜空间决策块优化，单步ODE积分在D4RL上平均分90.91。
+提出MeanFlow2Better，将离线RL重构为潜空间决策块优化，单步ODE积分生成动作，D4RL平均得分90.91。
 
 [阅读原文](https://arxiv.org/abs/2610.16984)
 

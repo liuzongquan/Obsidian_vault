@@ -2,15 +2,15 @@
 title: "Bench2Robust: Scenario-Controlled Recovery for Tool-Using Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.11977"
-tags: ["Bench2Robust", "工具失败", "贝叶斯工具记忆"]
+tags: ["Bench2Robust", "工具失败恢复", "贝叶斯工具记忆"]
 ---
 
 # Bench2Robust: Scenario-Controlled Recovery for Tool-Using Agents
 
-提出工具失败场景基准Bench2Robust与贝叶斯工具记忆，结合RL使鲁棒性提升20.7个百分点。
+提出Bench2Robust基准测试工具失败恢复，70个模型-子集对中69个性能下降，BTM加RL提升20.7个百分点。
 
 [阅读原文](https://arxiv.org/abs/2608.11977)
 

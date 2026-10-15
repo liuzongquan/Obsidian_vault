@@ -2,15 +2,15 @@
 title: "Jevolution: A Framework for Studying Communication and Collective Dynamics in AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 72
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14449"
-tags: ["Jevolution", "多智能体", "通信实验"]
+tags: ["Jevolution", "多智能体通信", "捕食者猎物"]
 ---
 
 # Jevolution: A Framework for Studying Communication and Collective Dynamics in AI Agents
 
-提出Jevolution空间捕食者-猎物框架，研究AI智能体通信与集体动力学，提供可检查实验系统。
+提出Jevolution可插桩空间捕食者-猎物框架，明确区分世界演化、异步请求调度与控制器适配，6个栖息地种子对中信号开关对兔子丰度的均值差为-0.0095且置信区间跨零。
 
 [阅读原文](https://arxiv.org/abs/2610.14449)
 

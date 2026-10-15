@@ -2,15 +2,15 @@
 title: "On Making $\\mathrm{SE}(2)$-Invariant Networks Optimal"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17424"
-tags: ["SE(2)不变性", "卷积网络", "等变方法"]
+tags: ["SE(2)不变网络", "不变特征", "最优"]
 ---
 
 # On Making $\mathrm{SE}(2)$-Invariant Networks Optimal
 
-提出可证明最优的SE(2)不变特征图与即插即用模块，实验以更低计算成本取得有竞争力精度。
+基于经典不变量理论推导可证最优的SE(2)不变特征图，以更低算力达到或超越等变方法精度。
 
 [阅读原文](https://arxiv.org/abs/2610.17424)
 

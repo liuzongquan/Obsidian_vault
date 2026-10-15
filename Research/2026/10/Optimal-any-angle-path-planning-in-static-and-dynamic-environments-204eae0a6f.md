@@ -2,15 +2,15 @@
 title: "Optimal any-angle path planning in static and dynamic environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.00065"
-tags: ["路径规划", "Zeta*", "任意角度"]
+tags: ["Zeta*", "任意角路径规划", "SIPP"]
 ---
 
 # Optimal any-angle path planning in static and dynamic environments
 
-提出椭圆前向扩展与视场扫描技术，构建静态Zeta*与动态Zeta*-SIPP，较SOTA规划器加速一个数量级。
+提出Zeta*与Zeta*-SIPP，结合椭圆前向扩展与视野技术实现静态与动态环境最优任意角路径规划。
 
 [阅读原文](https://arxiv.org/abs/2607.00065)
 

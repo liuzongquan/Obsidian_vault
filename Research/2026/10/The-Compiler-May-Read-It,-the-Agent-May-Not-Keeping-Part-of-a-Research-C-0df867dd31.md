@@ -2,15 +2,15 @@
 title: "The Compiler May Read It, the Agent May Not: Keeping Part of a Research Code Away from a Coding Agent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-14T12:00:00+08:00"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.35557"
-tags: ["代码智能体", "IP保护", "沙箱"]
+tags: ["编程智能体", "代码保密", "沙箱"]
 ---
 
 # The Compiler May Read It, the Agent May Not: Keeping Part of a Research Code Away from a Coding Agent
 
-指出容器、权限规则与沙箱均无法识别读取主体，难以阻止编码Agent读取知识产权代码。
+分类15种读取路径，发现容器、权限规则与沙箱均无法阻止编程智能体读取应保密的科研代码。
 
 [阅读原文](https://arxiv.org/abs/2609.35557)
 

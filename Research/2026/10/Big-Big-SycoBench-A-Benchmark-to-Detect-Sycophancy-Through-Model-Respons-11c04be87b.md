@@ -2,15 +2,15 @@
 title: "Big-Big-SycoBench: A Benchmark to Detect Sycophancy Through Model Responses to Valid vs. Invalid Arguments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 83
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15634"
-tags: ["SycoBench", "奉承", "基准"]
+tags: ["SycoBench", "谄媚检测", "模型评估"]
 ---
 
 # Big-Big-SycoBench: A Benchmark to Detect Sycophancy Through Model Responses to Valid vs. Invalid Arguments
 
-发布Big-Big-SycoBench，用有效与无效论证测试LLM是否根据合理批评修正判断，十个模型表现差异大。
+发布通过有效与无效论证检测LLM谄媚的基准，发现不同模型服从率差异巨大。
 
 [阅读原文](https://arxiv.org/abs/2610.15634)
 

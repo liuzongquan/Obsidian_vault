@@ -2,15 +2,15 @@
 title: "Beyond GRPO and On-Policy Distillation: An Empirical Sparse-to-Dense Reward Principle for Language-Model Post-Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.12483"
-tags: ["稀疏到稠密奖励", "在线蒸馏", "GRPO"]
+tags: ["稀疏到稠密", "GRPO", "策略蒸馏"]
 ---
 
 # Beyond GRPO and On-Policy Distillation: An Empirical Sparse-to-Dense Reward Principle for Language-Model Post-Training
 
-提出奖励密度原则与四阶段工作流，用强教师RL后稠密蒸馏到小模型，在MATH上79.3%对75.9%、AIME 2024上25.2%对19.8%优于直接GRPO。
+提出稀疏到稠密奖励原则，通过教师RL、前向KL预热和在线蒸馏，在数学与代码任务上优于直接GRPO。
 
 [阅读原文](https://arxiv.org/abs/2605.12483)
 

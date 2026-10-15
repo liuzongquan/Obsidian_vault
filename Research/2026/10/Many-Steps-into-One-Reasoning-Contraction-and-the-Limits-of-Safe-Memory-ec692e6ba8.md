@@ -2,15 +2,15 @@
 title: "Many Steps into One: Reasoning Contraction and the Limits of Safe Memory Reuse for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-14T12:00:00+08:00"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17544"
 tags: ["推理收缩", "记忆复用", "LLM智能体"]
 ---
 
 # Many Steps into One: Reasoning Contraction and the Limits of Safe Memory Reuse for LLM Agents
 
-研究推理收缩与记忆复用，证明计数式记忆检测事实变化不足，提出似然比认证方案。
+证明基于计数的记忆更新检测事实变化能力弱，提出似然比加权与认证式记忆复用方案。
 
 [阅读原文](https://arxiv.org/abs/2610.17544)
 

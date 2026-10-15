@@ -2,15 +2,15 @@
 title: "AMemOps: Evaluating Memory Updates in Long Audio Streams"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18652"
-tags: ["AMemOps", "音频记忆", "长音频流"]
+tags: ["AMemOps", "长音频记忆", "属性更新"]
 ---
 
 # AMemOps: Evaluating Memory Updates in Long Audio Streams
 
-提出音频记忆操作基准AMemOps，评估长音频流中最新属性检索、保持不变属性与缺失来源拒识，发现训练其他录音可提升delta-rule记忆13.4个百分点。
+提出AMemOps基准评估长音频流中的最新属性检索与保留，发现训练其他录音可使delta规则记忆更新优势提升13.4个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.18652)
 

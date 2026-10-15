@@ -2,15 +2,15 @@
 title: "Correcting or Continuing? What On-Policy Distillation Learns from Student Errors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18011"
-tags: ["在线蒸馏", "学生错误", "LLM推理"]
+tags: ["在线策略蒸馏", "学生错误", "数学推理"]
 ---
 
 # Correcting or Continuing? What On-Policy Distillation Learns from Student Errors
 
-研究在线蒸馏在困难数学题上的效果，发现集中于失败样本会强化错误并降低准确率。
+发现在学生失败问题上做在线策略蒸馏不提升精度，8个配置均下降，p=0.0078。
 
 [阅读原文](https://arxiv.org/abs/2610.18011)
 

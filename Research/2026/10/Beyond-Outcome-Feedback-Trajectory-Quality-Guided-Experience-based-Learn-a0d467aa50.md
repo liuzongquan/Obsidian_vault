@@ -2,15 +2,15 @@
 title: "Beyond Outcome Feedback: Trajectory-Quality-Guided Experience-based Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-14T12:00:00+08:00"
+score: 81
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14877"
 tags: ["TQG-Exp", "经验学习", "轨迹质量"]
 ---
 
 # Beyond Outcome Feedback: Trajectory-Quality-Guided Experience-based Learning
 
-论文提出TQG-Exp轨迹质量引导的经验学习框架，引入过程反馈信号，在ALFWorld等基准上优于现有经验学习方法。
+提出TQG-Exp轨迹质量引导经验学习，在ALFWorld等基准上超越现有经验方法。
 
 [阅读原文](https://arxiv.org/abs/2610.14877)
 

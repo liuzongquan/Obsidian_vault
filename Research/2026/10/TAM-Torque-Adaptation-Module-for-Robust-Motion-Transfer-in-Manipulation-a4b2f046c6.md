@@ -2,15 +2,15 @@
 title: "TAM: Torque Adaptation Module for Robust Motion Transfer in Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.06218"
 tags: ["TAM", "力矩适应", "运动迁移"]
 ---
 
 # TAM: Torque Adaptation Module for Robust Motion Transfer in Manipulation
 
-提出力矩适应模块TAM，用本体历史预测残差力矩修正，在Franka真机上实现零样本鲁棒动态操作。
+提出力矩适应模块TAM，用本体感觉历史校正力矩命令，提升真实Franka动态操作零样本执行。
 
 [阅读原文](https://arxiv.org/abs/2606.06218)
 

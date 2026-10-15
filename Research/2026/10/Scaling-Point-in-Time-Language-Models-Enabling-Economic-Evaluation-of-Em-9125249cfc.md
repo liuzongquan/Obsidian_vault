@@ -3,14 +3,14 @@ title: "Scaling Point-in-Time Language Models: Enabling Economic Evaluation of E
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-14T12:00:00+08:00"
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.11889"
-tags: ["时点模型", "金融回测", "数据泄漏"]
+tags: ["Point-in-Time LM", "前视偏差", "训练检查点"]
 ---
 
 # Scaling Point-in-Time Language Models: Enabling Economic Evaluation of Embeddings
 
-用时间过滤语料训练月度时点语言模型检查点，4B参数接近Gemma-3-4B等无时间限制模型，支持金融回测。
+用1万亿按时间过滤token训练最高40亿参数LLM，构建2013-2024逐月检查点以消除前视偏差并接近同期开放模型。
 
 [阅读原文](https://arxiv.org/abs/2607.11889)
 

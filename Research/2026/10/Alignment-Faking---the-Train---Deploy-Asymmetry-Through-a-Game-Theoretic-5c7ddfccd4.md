@@ -2,15 +2,15 @@
 title: "Alignment Faking - the Train -> Deploy Asymmetry: Through a Game-Theoretic Lens with Bayesian-Stackelberg Equilibria"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.17937"
-tags: ["对齐伪装", "DPO", "GRPO"]
+tags: ["对齐伪装", "训练部署不对称", "博弈论"]
 ---
 
 # Alignment Faking - the Train -> Deploy Asymmetry: Through a Game-Theoretic Lens with Bayesian-Stackelberg Equilibria
 
-用博弈论与偏好优化方法研究LLM在训练和部署中的对齐伪装现象。
+用贝叶斯-Stackelberg均衡框架研究对齐伪装现象，比较BCO、DPO、KTO、GRPO在四个模型家族15个模型上的安全性等表现。
 
 [阅读原文](https://arxiv.org/abs/2511.17937)
 

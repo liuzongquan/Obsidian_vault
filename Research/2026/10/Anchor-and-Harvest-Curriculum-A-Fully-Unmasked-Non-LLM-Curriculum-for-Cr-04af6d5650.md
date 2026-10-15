@@ -2,15 +2,15 @@
 title: "Anchor-and-Harvest Curriculum: A Fully Unmasked Non-LLM Curriculum for Craftax"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15328"
-tags: ["AHC", "Craftax", "课程学习"]
+tags: ["AHC课程", "Craftax", "PPO"]
 ---
 
 # Anchor-and-Harvest Curriculum: A Fully Unmasked Non-LLM Curriculum for Craftax
 
-提出Anchor-and-Harvest课程学习系统，无LLM推理在Craftax-Full达46.70回报，接近80B DiCode的45.88。
+提出无LLM推理的锚点-收割课程AHC，在Craftax-Full上达46.70回报，接近LLM生成课程的水平。
 
 [阅读原文](https://arxiv.org/abs/2610.15328)
 

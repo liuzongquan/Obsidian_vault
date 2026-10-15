@@ -2,15 +2,15 @@
 title: "Recurrent Looped Transformer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-14T12:00:00+08:00"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.07591"
-tags: ["递归环路", "长度泛化", "状态跟踪"]
+tags: ["Recurrent Looped Transformer", "循环反馈", "状态跟踪"]
 ---
 
 # Recurrent Looped Transformer
 
-提出循环环路Transformer，在奇偶校验与置换跟踪上远超同规模标准Transformer。
+提出循环环状Transformer，将层分为并行因果编码器与循环解码器使计算路径随序列长度增长，在仅训练40位时以100%准确率将奇偶校验泛化到256位。
 
 [阅读原文](https://arxiv.org/abs/2610.07591)
 

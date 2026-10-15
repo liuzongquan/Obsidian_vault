@@ -2,15 +2,15 @@
 title: "AgentStripes: An Evidence-Graded Maturity Model for AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18603"
-tags: ["成熟度模型", "智能体评测", "证据分级"]
+tags: ["AgentStripes", "成熟度模型", "证据分级"]
 ---
 
 # AgentStripes: An Evidence-Graded Maturity Model for AI Agents
 
-提出AgentStripes智能体证据分级成熟度模型，含0-7级、12个过程域与三道关卡，并对30个公开Python智能体仓库做探索性静态评估。
+提出证据分级的AI智能体成熟度模型，含0-7级、12流程域、三道关卡，并用30个仓库做探索性演示。
 
 [阅读原文](https://arxiv.org/abs/2610.18603)
 

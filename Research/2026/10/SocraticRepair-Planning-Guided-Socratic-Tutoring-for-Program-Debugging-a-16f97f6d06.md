@@ -2,15 +2,15 @@
 title: "SocraticRepair: Planning-Guided Socratic Tutoring for Program Debugging and Misconception Repair"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 78
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.15204"
-tags: ["SocraticRepair", "程序调试", "苏格拉底辅导"]
+tags: ["SocraticRepair", "编程调试", "苏格拉底式教学"]
 ---
 
 # SocraticRepair: Planning-Guided Socratic Tutoring for Program Debugging and Misconception Repair
 
-提出SocraticRepair规划引导苏格拉底式编程辅导，微调Qwen2.5-Coder提升提问质量并减少过早泄露答案。
+提出SocraticRepair规划引导苏格拉底式辅导框架，微调Qwen2.5-Coder用于程序调试。
 
 [阅读原文](https://arxiv.org/abs/2610.15204)
 

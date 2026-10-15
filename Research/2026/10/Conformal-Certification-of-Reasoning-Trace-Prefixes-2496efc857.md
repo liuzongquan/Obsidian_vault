@@ -2,15 +2,15 @@
 title: "Conformal Certification of Reasoning Trace Prefixes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-14T12:00:00+08:00"
+score: 82
+published: "2026-10-15T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.30085"
-tags: ["CROP", "共形预测", "推理前缀"]
+tags: ["CROP", "共形预测", "推理前缀认证"]
 ---
 
 # Conformal Certification of Reasoning Trace Prefixes
 
-提出CROP共形校准方法，为推理轨迹最长可靠前缀提供统计保证。
+提出CROP共形校准方法认证推理轨迹可信前缀，控制前缀含错概率并提升下游修复准确率。
 
 [阅读原文](https://arxiv.org/abs/2605.30085)
 
