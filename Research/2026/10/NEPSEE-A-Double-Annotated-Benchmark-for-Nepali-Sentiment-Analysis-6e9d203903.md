@@ -1,0 +1,20 @@
+---
+title: "NEPSEE: A Double-Annotated Benchmark for Nepali Sentiment Analysis"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 74
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.19190"
+tags: ["NEPSEE", "尼泊尔语情感", "双标注基准"]
+---
+
+# NEPSEE: A Double-Annotated Benchmark for Nepali Sentiment Analysis
+
+构建尼泊尔语情感分析双盲标注基准，保留3189句极性一致的句子，评测编码器与商业LLM，并发现默认分词器删除天城文元音符号影响F1。
+
+[阅读原文](https://arxiv.org/abs/2610.19190)
+
+## 内容
+
+arXiv:2610.19190v1 Announce Type: new
+Abstract: Many sentiment datasets use one annotator for each item, so the test labels show the conventions of that person. We build a Nepali benchmark from two annotators who labelled the same sentences blind. They labelled 5,614 sentences from tweets of Nepali public figures on a five-point scale. We keep only the 3,189 sentences where both give the same polarity. On the three-class benchmark, NepBERTa with a fixed tokenizer gets a macro-F1 of 0.877 and IndicBERTv2 0.867. Three commercial large language models (LLMs) get 0.882 to 0.896 zero-shot, and these differences are not significant. On the five-point scale, 766 sentences have two adjacent labels, for example Pos and SPos. We accept both labels and train on both. On this task, Claude Opus 5.5 beats the best encoders by 0.10 to 0.12 macro-F1. A tokenizer audit adds a second result. The default tokenizers of three Nepali BERT models delete the non-spacing Devanagari vowel signs and the virama. When we restore the marks, macro-F1 increases by 0.084 for NepBERTa but decreases by 0.095 for a model pretrained on stripped text.

@@ -1,0 +1,20 @@
+---
+title: "Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.20571"
+tags: ["ATAS", "智能体视频生成", "世界状态"]
+---
+
+# Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation
+
+提出以世界状态为中心的智能体视频生成框架ATAS，用场景与事件记忆支持跨镜头空间时间一致的长视频生成。
+
+[阅读原文](https://arxiv.org/abs/2610.20571)
+
+## 内容
+
+arXiv:2610.20571v1 Announce Type: new
+Abstract: Long-form agentic video generation must turn a screenplay into shots that remain spatially and temporally consistent across nonconsecutive requests. Passing prompts or recent frames between shots does not provide a shared spatial frame for revisiting a scene or a time-indexed record for replaying an earlier event. We present Any Time, Any Space (ATAS), which compiles a screenplay into shot requests with explicit location, camera, and event-time references. Before generation, it retrieves relevant evidence from a scene memory of registered static geometry and an event memory of dynamic observations indexed by scene, event, and time. After generation, ATAS reconstructs and registers the clip. It updates memory only when review and state checks accept the observation, while film delivery remains independent of memory admission. Across four video generators, ATAS improves all reported cross-shot consistency measures and achieves the highest aggregate benchmark score for each backbone. It also outperforms the compared agents and 3D-guided methods on target-image spatial revisit, leads three event-recapture criteria, and receives the highest human ratings on all six criteria. The video results and code are available on our project page: https://lhmd.top/atas/.

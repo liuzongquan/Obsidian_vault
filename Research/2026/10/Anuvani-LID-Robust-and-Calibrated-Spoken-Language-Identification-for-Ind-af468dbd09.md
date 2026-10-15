@@ -1,0 +1,20 @@
+---
+title: "Anuvani-LID: Robust and Calibrated Spoken Language Identification for Indian Languages"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.20263"
+tags: ["Anuvani-LID", "印度语种识别", "校准"]
+---
+
+# Anuvani-LID: Robust and Calibrated Spoken Language Identification for Indian Languages
+
+发布115M参数印度语言识别模型Anuvani-LID，覆盖22种语言，37种条件下平均macro-F1达0.914。
+
+[阅读原文](https://arxiv.org/abs/2610.20263)
+
+## 内容
+
+arXiv:2610.20263v1 Announce Type: new
+Abstract: Every multilingual speech pipeline begins with a language decision, an error there propagates silently through recognition, translation and routing. In India it spans 22 scheduled languages across four language families, heard over short, noisy, narrowband and code-mixed audio. Foundational speech models increasingly present language identification (LID) as an inherent latent, generalized capability. Autoregressive decoders in speech models emit a special language ID token, and modern LLMs with audio capabilities can name the language when prompted. We test this assumption on identical clips and find that whisper and similar speech models has tokens for only 15 of the 23 languages, on one second inputs Gemini 3.5 Flash reaches 0.52 macro-F1 and GPT-audio 0.14. We present Anuvani LID, a dedicated 115M parameter LID conformer model trained on 54,643 hours of Indian speech spanning 22 Indian languages and Indian accented English. Along with designed and controlled studies on 102 condition benchmark with speaker and corpus held out tests. Across 37 conditions, it reaches 0.914 mean macro-F1, 5.2 points above Gemini 3.5 Flash and ahead of 14 other systems. It is 24 points ahead of Gemini at one second, scores 0.897 on all 23 languages where no other system exceeds 0.713, and is calibrated to an ECE of 0.008. Reliable Indian LID still requires a robust, dedicated and calibrated model.

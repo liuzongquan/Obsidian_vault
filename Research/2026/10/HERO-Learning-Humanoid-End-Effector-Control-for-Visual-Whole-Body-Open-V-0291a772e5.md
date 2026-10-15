@@ -1,0 +1,20 @@
+---
+title: "HERO: Learning Humanoid End-Effector Control for Visual Whole-Body Open-Vocabulary Object Grasping"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 84
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2602.16705"
+tags: ["HERO", "人形机器人", "开放词汇抓取"]
+---
+
+# HERO: Learning Humanoid End-Effector Control for Visual Whole-Body Open-Vocabulary Object Grasping
+
+论文提出HERO残差末端执行器跟踪策略，将视觉模型与仿真训练结合，实现人形机器人开放词汇物体抓取并将跟踪误差降至2.44cm。
+
+[阅读原文](https://arxiv.org/abs/2602.16705)
+
+## 内容
+
+arXiv:2602.16705v4 Announce Type: replace-cross
+Abstract: Visual loco-manipulation of arbitrary in-the-wild objects requires accurate end-effector (EE) control and a generalizable understanding of the scene from visual inputs (eg, RGB-D images). Existing imitation and sim2real methods jointly learn both these aspects via monolithic end-to-end learning and are thus hard to scale. In this work, we bring to bear the best tools for each of these problems -- large vision models for generalizable scene understanding and simulated training for accurate EE control -- leading to an overall modular loco-manipulation system that exhibits strong generalization. Our core technical innovation is HERO, an accurate residual-aware EE tracking policy made possible by combining classical robotics with machine learning. It uses a) inverse kinematics to convert residual end-effector targets into reference trajectories, b) a learned neural forward model for accurate forward kinematics, and c) goal adjustment and replanning. Together, these innovations reduce the end-effector tracking error to 2.44cm, outperforming the strongest prior method by 5.5x. Our overall system operates in diverse real-world environments, from offices to coffee shops, where the robot reliably grasps various everyday objects (eg, mugs, apples, toys) on surfaces ranging from 43cm to 92cm in height. Systematic modular and end-to-end tests demonstrate the effectiveness of our proposed design. We believe our advances open up new ways of training humanoids to interact with daily objects. Project page: https://hero-humanoid.github.io/
