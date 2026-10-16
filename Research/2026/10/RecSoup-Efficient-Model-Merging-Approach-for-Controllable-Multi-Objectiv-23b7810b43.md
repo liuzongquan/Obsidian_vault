@@ -1,0 +1,20 @@
+---
+title: "RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.21220"
+tags: ["RecSoup", "模型融合", "多目标推荐"]
+---
+
+# RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation
+
+论文提出RecSoup两阶段模型融合方法，推理延迟比参数生成方法快165–228倍。
+
+[阅读原文](https://arxiv.org/abs/2610.21220)
+
+## 内容
+
+arXiv:2610.21220v1 Announce Type: cross
+Abstract: Recommender systems often need to balance multiple conflicting objectives. Controllable Multi-Objective Recommendation (CMOR) enables dynamic adjustment of objective trade-offs at inference time without retraining, adapting to shifting user or system requirements. Existing CMOR approaches typically rely on output-level reranking or parameter-generating modules, which either limit the scope of feasible trade-offs or incur substantial training and inference cost. Model merging provides a promising alternative by reusing multiple objective-specific models via parameter combination. However, its direct application to recommender systems is challenging due to the lack of a shared linear regime and cross-objective interference. To address these issues, we propose RecSoup, a lightweight two-stage approach for effective CMOR via specialized model merging. RecSoup first mitigates parameter interference across objectives through a pruning strategy that jointly considers objective-specific importance and cross-objective relevance. It then performs adaptive parameter merging via a learnable preference-to-coefficient mapping, allowing dynamic trade-off control at inference time without joint retraining or additional generative modules. Theoretically, we prove that RecSoup outperforms the parameter generation paradigm in effectiveness and efficiency, as it can fully navigate the Pareto front without smoothness constraints. Extensive experiments on multiple benchmarks demonstrate that RecSoup achieves improved Pareto front quality and effective controllability while delivers 165--228x faster inference-time latency than parameter generation approaches. Code is available at https://github.com/35798642/RECSOUP.git.

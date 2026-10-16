@@ -1,0 +1,20 @@
+---
+title: "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents Self-Evolution in Open Worlds"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.20786"
+tags: ["EvolvingBrain", "技能系统", "开放世界"]
+---
+
+# EvolvingBrain: An Adaptive Skill System for Multi-modal Agents Self-Evolution in Open Worlds
+
+提出EvolvingBrain用分层技能自进化与状态感知自适应执行，在VAB-Minecraft与DiscoveryWorld提升成功率。
+
+[阅读原文](https://arxiv.org/abs/2610.20786)
+
+## 内容
+
+arXiv:2610.20786v1 Announce Type: new
+Abstract: Multi-modal agents have made significant progress in interacting with open worlds. However, their ability to self-evolve remains limited. Supervised fine-tuning enables imitation but not active experience organization, while outcome-based reinforcement learning promotes exploration yet underuses intermediate trajectory information. Therefore, we propose EvolvingBrain, which uses an adaptive skill system as the brain for agent self-evolution, consisting of two following components. Stratified Skill Self-Evolution: extracts Procedural Patterns and Problematic Patterns from model-specific trajectories, summarizes experience by generating skills, and evolves through multiple interactions with the open world, ultimately forming a Stratified Skill Architecture consisting of Domain, Plan, and Action/Trap Skills, which provides the agent with a multi-granularity knowledge repository and a novel evolution approach. State-Aware Adaptive Execution: summarizes long-horizon interactions into Structured Abstractive Memory and uses it to guide the State-Aware Skill Fusion Strategy, enabling the agent to utilize knowledge according to its current state. Experiments on VAB-Minecraft and DiscoveryWorld demonstrate that EvolvingBrain improves success rates on open-world tasks and exhibits generalization capabilities. Our code is provided in the supplementary materials and will be publicly released in the camera-ready version.

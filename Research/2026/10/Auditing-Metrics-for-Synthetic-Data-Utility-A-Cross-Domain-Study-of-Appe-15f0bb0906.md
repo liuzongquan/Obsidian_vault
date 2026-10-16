@@ -1,0 +1,20 @@
+---
+title: "Auditing Metrics for Synthetic Data Utility: A Cross-Domain Study of Appearance and Geometry"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 82
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.22467"
+tags: ["SADGE", "合成数据效用", "相似度指标"]
+---
+
+# Auditing Metrics for Synthetic Data Utility: A Cross-Domain Study of Appearance and Geometry
+
+提出SADGE指标预测合成数据下游性能，融合DINOv3外观与MASt3R几何相似度，Pearson r=0.88。
+
+[阅读原文](https://arxiv.org/abs/2605.22467)
+
+## 内容
+
+arXiv:2605.22467v2 Announce Type: replace
+Abstract: We propose SADGE, a quantitative similarity metric that predicts the performance of synthetic image datasets for common computer vision tasks without downstream model training. Estimating whether a synthetic dataset will lead to a model that performs well on real-world data remains a bottleneck in model development. Existing evaluation metrics (e.g., PSNR, FID, CLIP) primarily measure semantic alignment between real and synthetic images (Appearance Similarity Score). Less commonly, structural similarity between images is considered to assess the domain gap (Geometric Similarity Score). However, to the best of our knowledge there exists no studies that evaluate which similarity metric is the best downstream predictor for a given synthetic dataset. In this paper, we show over a wide variety of different synthetic datasets and downstream tasks that neither appearance nor geometry alone can reliably predict downstream performance; rather, it is their non-linear interplay that dictates synthetic data utility. Specifically, we measure how commonly used Appearance and Geometric Similarity metrics computed between synthetic and real images correlate with downstream performance in object detection, semantic segmentation, and pose estimation. Across five public synthetic-to-real benchmark families and 15 dataset-level variants (79k image pairs), SADGE achieves the strongest association with downstream transfer performance under both linear and rank-based criteria, reaching Pearson r=0.88 and Spearman rho=0.77. We compute for each combination of geometry-based methods and appearance-based approaches SADGE scores across all benchmark families. The best configuration is obtained by fusing DINOv3 appearance similarity with MASt3R geometric consistency through a constrained bilinear interaction, outperforming both the strongest geometry-only baseline and the strongest appearance-only baseline .

@@ -1,0 +1,20 @@
+---
+title: "Beyond Downstream QA: Rethinking How We Evaluate Agent Memory"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.22209"
+tags: ["Agent记忆", "FEB-30", "评测基准"]
+---
+
+# Beyond Downstream QA: Rethinking How We Evaluate Agent Memory
+
+提出FEB-30基准诊断Agent记忆，发现内外在评测平均差16个百分点，记忆操作分类正确率仅20%。
+
+[阅读原文](https://arxiv.org/abs/2610.22209)
+
+## 内容
+
+arXiv:2610.22209v1 Announce Type: cross
+Abstract: Agent memory benchmarks evaluate whether an agent's responses reflect correct knowledge, measuring downstream question-answering accuracy as a proxy for memory quality. We show this evaluation paradigm is incomplete: it conflates memory correctness with retrieval and generation quality, producing both false positives where correct responses mask broken memory and false negatives where incorrect responses blame correct memory for retrieval failures. We introduce FEB-30, a benchmark of 30 fact-evolution trajectories spanning 6 diagnostic categories and 3 difficulty levels, constructed via paradigm inversion: documents are generated from known fact trajectories, yielding deterministic ground truth without human annotation. Each trajectory defines how a fact should evolve across multi-author artifacts (documents, emails, conversations), enabling direct inspection of the memory store after each ingestion step. Applying FEB-30 to a representative memory system, we demonstrate that intrinsic and extrinsic evaluation diverge by an average of 16 percentage points, with 44% of trajectories exceeding meaningful divergence thresholds. Diagnostic decomposition reveals that the system correctly classifies memory operations (create, update, reinforce, supersede) only 20% of the time, a failure entirely invisible to extrinsic evaluation, and that failure modes differ systematically by category and difficulty. We release the benchmark, document generation pipeline, and scoring framework to support reproducible evaluation of agent memory systems.

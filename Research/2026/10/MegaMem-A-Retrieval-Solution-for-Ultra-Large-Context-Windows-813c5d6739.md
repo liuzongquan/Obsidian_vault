@@ -1,0 +1,20 @@
+---
+title: "MegaMem: A Retrieval Solution for Ultra-Large Context Windows"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2608.22137"
+tags: ["MegaMem", "超长上下文", "双视图检索"]
+---
+
+# MegaMem: A Retrieval Solution for Ultra-Large Context Windows
+
+提出MegaMem源解析双视图检索，在EnterpriseRAG-Bench将Overall从68.22提至82.26，支持约6.5亿token记忆。
+
+[阅读原文](https://arxiv.org/abs/2608.22137)
+
+## 内容
+
+arXiv:2608.22137v2 Announce Type: replace
+Abstract: Modern language models and agents increasingly require persistent memory for complete codebases, long interaction histories, and heterogeneous enterprise records. The key challenge is to keep hundreds of millions of tokens searchable while passing only bounded source evidence to the answer model. We introduce MegaMem, a source-resolved dual-view retrieval system that separates semantic access from generation evidence. Distilled records and detailed evidence are searched with original and transformed queries; every distilled hit resolves to an immutable source ID before reciprocal-rank fusion, deduplication, and cross-encoder reranking; and only the highest-ranked detailed evidence within a fixed budget supports generation. Post-answer attribution then identifies which loaded sources support the fixed answer. We evaluate MegaMem on EnterpriseRAG-Bench, which contains more than 500,000 heterogeneous enterprise documents and approximately 650M tokens. MegaMem improves Overall from 68.22 to 82.26 and reaches 86.50 Correctness. These results show that MegaMem supports ultra-large persistent memory while preserving strong answer accuracy under a bounded generation context. By separating searchable memory scale from answer-context size, MegaMem provides a practical path toward accurate retrieval over memories ranging from hundreds of millions to one billion tokens. Our code is available at https://github.com/ xfab-xinyuansong/MegaMem.git.

@@ -1,0 +1,20 @@
+---
+title: "StepSafe: Learning Timely Intervention with Context-Aware Safety Reasoning"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.20960"
+tags: ["StepSafe", "Agent安全", "步级干预"]
+---
+
+# StepSafe: Learning Timely Intervention with Context-Aware Safety Reasoning
+
+提出ASPO训练框架与StepSafe护栏，在五个Agent安全基准上取得开源护栏最优安全-效用表现。
+
+[阅读原文](https://arxiv.org/abs/2610.20960)
+
+## 内容
+
+arXiv:2610.20960v1 Announce Type: new
+Abstract: Safety in agentic systems is inherently sequential: whether an action is safe depends on prior actions, tool outputs, information disclosures, and interactions among agents. Recent work has shifted agent safety guardrails from post-hoc trajectory-level assessment toward step-level action diagnosis and proactive risk prediction, yet existing training objectives provide limited supervision for how step evidence accumulates over time and when it becomes sufficient to justify intervention. We propose \methodlong~(ASPO): a training framework for step-level timely intervention. Pre-fix level stage alignment allows crediting each decision at its own step: it compares each response with the other responses sampled at the same prefix and rewards the action that fits the stage, continuing before the risk is visible, asking while clarification can still avert harm, and stopping before harm is irreversible. Adaptive feedback self-distillation further credits the reasoning behind each decision, with the model itself as a teacher that sees the step annotations on intervention steps and rules mined from its own false alarms on safe steps. Its training data carry a violation taxonomy and an intervention window at every step and are extended through self-evolving multi-agent red-teaming. Finally we present \textsc{StepSafe}, a step-level reasoning guardrail with timely intervention, that achieves the state-of-the-art peformance among open-source guardrails across five agent-safety benchmarks on safety-utility pareto curve with Youden's $J$ of 53.0 (4B) against 46.2.

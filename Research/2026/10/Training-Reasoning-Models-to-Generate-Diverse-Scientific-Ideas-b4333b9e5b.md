@@ -1,0 +1,20 @@
+---
+title: "Training Reasoning Models to Generate Diverse Scientific Ideas"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 83
+published: "2026-10-16T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.22324"
+tags: ["科学创意生成", "集合级RL", "多样性"]
+---
+
+# Training Reasoning Models to Generate Diverse Scientific Ideas
+
+提出集合级强化学习目标训练8B模型生成多样化科研想法，创意效用超过Claude Opus 4.8与GPT-6 Astra。
+
+[阅读原文](https://arxiv.org/abs/2610.22324)
+
+## 内容
+
+arXiv:2610.22324v1 Announce Type: new
+Abstract: One of the first steps of a research pipeline is generating ideas. Large Language Models (LLMs) are increasingly used to automate this step, but most of this work optimizes the quality of individual ideas, while overlooking diversity. In our work, we study document-grounded ideation, focusing on increasing the diversity of LLM generated ideas and ensuring they are high quality. Given prior papers, a model must propose a set of ideas that are each high-quality and clearly distinct from one another, while also being grounded in the input documents. To optimize for this, we propose training with a set-level reinforcement learning objective. In our setup, in a single generation, the model writes K structured idea cards grounded in the source papers, and the set is scored jointly, where each idea's quality is weighted by its distance from the ideas written before it. This teaches the model to steer each new idea away from its predecessors. We show that our trained 8B model achieves higher creative utility (a measure combining quality and diversity) than Claude Opus 4.8 and GPT-6 Astra on our contamination-free benchmark. In a pilot human study with four experts, our sets are judged as promising as Claude Opus 4.8's and contain marginally more unique ideas. When a coding agent runs proof-of-concept experiments on the ideas, our model's success@k is comparable to Claude Opus 4.8's, so we see that the added diversity does not cost any executability.
