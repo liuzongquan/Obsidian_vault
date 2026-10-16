@@ -1,0 +1,20 @@
+---
+title: "LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.19780"
+tags: ["LabOPBench", "实验室决策", "多模态"]
+---
+
+# LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making
+
+发布 756 题实验室决策多模态基准，八个模型归一化得分仅 28.8%-45.8%，主要错误为证据误读。
+
+[阅读原文](https://arxiv.org/abs/2610.19780)
+
+## 内容
+
+arXiv:2610.19780v1 Announce Type: new
+Abstract: Laboratory experiments involve more than following predefined protocols; they require adaptive decision-making as the experimental state changes. Existing scientific benchmarks rarely assess such evidence-based decisions in laboratory settings. Here we present LabOPBench, a multimodal benchmark of 756 expert-authored, independently reviewed questions in organic synthesis and materials science. Each item pairs laboratory evidence with procedural context and an open-ended judgment, evaluated using a question-specific scoring rubric. Eight multimodal models obtain overall normalized scores of 28.8-45.8%, leaving substantial room for improvement. On a controlled 100-question subset, the strongest models outperform undergraduate participants on average but remain below the average performance of PhD participants. Expert analysis of responses from the three leading models identifies Evidence Misreading and Evidence-Decision Conflict as the dominant error patterns. These results reveal that current models still struggle to turn multimodal perception into reliable laboratory decision-making.

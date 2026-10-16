@@ -1,0 +1,20 @@
+---
+title: "Evaluating Agentic Capabilities Before Post-Training: An End-to-End Approach"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 79
+published: "2026-10-15T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.19425"
+tags: ["ASAP", "预训练评估", "Agent能力"]
+---
+
+# Evaluating Agentic Capabilities Before Post-Training: An End-to-End Approach
+
+提出 ASAP 框架，在预训练阶段通过轨迹续写与恢复机制端到端评估基座模型的 agent 能力。
+
+[阅读原文](https://arxiv.org/abs/2610.19425)
+
+## 内容
+
+arXiv:2610.19425v1 Announce Type: new
+Abstract: Agentic capabilities are increasingly important for modern LLMs, yet remain difficult to evaluate during pretraining. Existing approaches typically rely on static trajectory-derived tasks or likelihood-based proxies, which are lightweight but provide limited visibility into how base models behave in interactive environments. We introduce ASAP (Agent Scaffold Adaptation for Pretraining Evaluation), a lightweight framework for eliciting and evaluating agentic behavior from pretrained base models on end-to-end tasks. Rather than converting base models into chat-style agents, ASAP preserves the completion interface and adapts existing agent scaffolds through structured trajectory continuation, short reference prefixes, and minimal recovery mechanisms. Across software-engineering and deep-research benchmarks, ASAP yields discriminative end-to-end performance across base models and pretraining checkpoints. Beyond aggregate scores, ASAP exposes model-generated execution trajectories, enabling analysis of exploration, editing, testing, recovery, and task completion across training stages. These trajectories provide a behavioral view of how agent-relevant capabilities change during pretraining and how execution patterns differ after post-training. Our results suggest that end-to-end agent evaluation can complement conventional pretraining benchmarks by providing a practical diagnostic of interactive model behavior.
