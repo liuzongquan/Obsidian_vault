@@ -2,15 +2,15 @@
 title: "Bring multimodal semantic search to the edge with EmbeddingGemma 2"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 84
+score: 80
 published: ""
 link: "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/"
-tags: ["EmbeddingGemma 2", "740M", "多模态嵌入"]
+tags: ["EmbeddingGemma 2", "端侧检索", "740M"]
 ---
 
 # Bring multimodal semantic search to the edge with EmbeddingGemma 2
 
-Google发布740M开放权重多模态嵌入模型EmbeddingGemma 2，将文本图像视频音频映射到统一向量空间。
+Google AI Edge推出740M开放权重多模态模型EmbeddingGemma 2，支持端侧隐私优先的跨模态语义搜索。
 
 [阅读原文](https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/)
 

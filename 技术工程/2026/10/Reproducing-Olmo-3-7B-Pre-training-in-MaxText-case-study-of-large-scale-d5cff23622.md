@@ -10,7 +10,7 @@ tags: ["Olmo 3 7B", "MaxText", "TPU训练"]
 
 # Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs
 
-MaxText团队在Cloud TPU上用JAX复现Ai2 Olmo 3 7B训练，MFU达57.4%并借此发现静默数据加载记忆化bug。
+MaxText团队在TPU上从零复现Ai2的Olmo 3 7B预训练，MFU达57.4%并发现数据加载器记忆化bug。
 
 [阅读原文](https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus/)
 

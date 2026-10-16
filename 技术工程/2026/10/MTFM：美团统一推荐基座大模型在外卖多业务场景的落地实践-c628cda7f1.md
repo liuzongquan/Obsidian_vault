@@ -2,7 +2,7 @@
 title: "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 85
+score: 82
 published: ""
 link: "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
 tags: ["MTFM", "推荐基座模型", "KDD 2026"]
@@ -10,7 +10,7 @@ tags: ["MTFM", "推荐基座模型", "KDD 2026"]
 
 # MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践
 
-美团提出统一推荐基座大模型MTFM，实现外卖多业务统一精排，订单提升2.06%~6.68%，推理成本降24%，被KDD 2026收录。
+美团提出统一推荐基座大模型MTFM，实现外卖多业务统一精排，订单量提升最高6.68%、推理成本降24%。
 
 [阅读原文](https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html)
 
@@ -208,12 +208,6 @@ MTFM 是一个真正意义上实现多场景特征免对齐的推荐基座大模
 
 * **Scaling 与 Infra 协同**：算法&工程 Co-Design，实现更高效的 Infra，设计高 Scaling ROI 的模型结构平衡计算量与参数量，实现模型参数量 1-2 个数量级的提升，进一步验证模型参数、序列长度的 Scaling Law。
 * **基座模型场景延伸**：将 MTFM 推广到更多业务场景，通过 Co-Train、蒸馏等方式实现 MTFM-Lite，更低成本为各场景带来基座模型红利。
-
-## 9. 团队招聘
-
-算法团队来自搜索和推荐平台部/推荐算法部，负责美团各场景的商家、商品自然流量分发以及大模型相关创新能力建设，包括推荐算法、大模型应用算法等。业务核心，技术能力强，每年有多篇论文发表在 KDD、SIGIR、CIKM 等会议。当前，LLM 在推荐领域的落地仍在深度迭代中，机会广阔潜力大，欢迎各路英才加入，联系方式liuying153@meituan.com。此外，欢迎校招同学投递推荐大模型算法北斗岗位，[【北斗】推荐大模型算法工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4530463043&token=3094526ce7454330b1a43572e9fa2cea&jobShareType=1&share_source=cplink)。
-
-搜索和推荐平台部/机器学习架构组，负责美团各业务的搜索推荐机器学习引擎的工程架构工作，包括模型训练、模型推理、用户特征平台建设等。团队技术能力强，工作氛围好，当前正在深度探索下一代搜推架构等多个前沿方向，欢迎感兴趣的同学加入，联系方式：dengyuanyuan02@meituan.com。也欢迎校招同学投递大模型训推引擎北斗岗位[【北斗】大模型训推引擎工程师（后训练/推理方向）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4530177703&highlightType=campus)。
 
 ## 参考文献
 

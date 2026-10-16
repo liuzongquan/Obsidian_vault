@@ -2,15 +2,15 @@
 title: "Build zero-trust AI agents that judge intent, not just syntax"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 76
 published: ""
 link: "https://developers.googleblog.com/build-zero-trust-ai-agents-that-judge-intent-not-just-syntax/"
-tags: ["零信任", "Semantic Governance", "Model Armor"]
+tags: ["零信任Agent", "语义治理", "Model Armor"]
 ---
 
 # Build zero-trust AI agents that judge intent, not just syntax
 
-Google介绍用Model Armor、语义治理策略与Agent异常检测在平台层实现零信任Agent运行时治理。
+Google介绍在Gemini企业Agent平台上以Model Armor和语义治理策略实现Agent运行时动态治理。
 
 [阅读原文](https://developers.googleblog.com/build-zero-trust-ai-agents-that-judge-intent-not-just-syntax/)
 

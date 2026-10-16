@@ -2,15 +2,15 @@
 title: "美团正式发布 CatPaw：全场景 AI Agent，从个人提效到企业智能化"
 source: "美团技术团队"
 category: "技术工程"
-score: 88
+score: 82
 published: ""
 link: "https://tech.meituan.com/2026/07/28/CatPaw-LongCat.html"
-tags: ["CatPaw", "LongCat 2.0", "AI Agent平台"]
+tags: ["CatPaw", "LongCat 2.0", "全场景Agent"]
 ---
 
 # 美团正式发布 CatPaw：全场景 AI Agent，从个人提效到企业智能化
 
-美团正式上线全场景AI Agent平台CatPaw，搭载1.6T参数LongCat 2.0，内部已覆盖9万员工、搭建3万个Agent。
+美团发布搭载LongCat 2.0的全场景AI Agent平台CatPaw，已在内部覆盖9万员工、搭建3万个Agent。
 
 [阅读原文](https://tech.meituan.com/2026/07/28/CatPaw-LongCat.html)
 

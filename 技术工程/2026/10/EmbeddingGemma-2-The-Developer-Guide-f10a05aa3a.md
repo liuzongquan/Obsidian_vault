@@ -2,15 +2,15 @@
 title: "EmbeddingGemma 2: The Developer Guide"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 77
+score: 82
 published: ""
 link: "https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/"
-tags: ["EmbeddingGemma 2", "768维", "Matryoshka"]
+tags: ["EmbeddingGemma 2", "多模态嵌入", "768维"]
 ---
 
 # EmbeddingGemma 2: The Developer Guide
 
-EmbeddingGemma 2开发者指南介绍其768维统一空间、模块化模态编码器与128维动态截断能力。
+Google发布EmbeddingGemma 2开发者指南，该开源多模态嵌入模型将文本、代码、图像、视频和音频映射到统一768维空间。
 
 [阅读原文](https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/)
 
