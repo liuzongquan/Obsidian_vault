@@ -2,15 +2,15 @@
 title: "Drive As You Like: Multi-Head Diffusion with Reinforcement Learning for Personalized Driving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.16947"
-tags: ["M-Diffusion", "个性化驾驶", "nuPlan"]
+tags: ["个性化驾驶", "扩散规划器", "GRPO"]
 ---
 
 # Drive As You Like: Multi-Head Diffusion with Reinforcement Learning for Personalized Driving
 
-提出双解耦多头部扩散规划器，用LLM推断驾驶意图，在nuPlan上实现策略对齐且规划性能有竞争力。
+LLM推断驾驶需求并选策略，由共享扩散规划器对应头执行，配合改进GRPO微调，nuPlan上呈现策略对齐行为。
 
 [阅读原文](https://arxiv.org/abs/2508.16947)
 

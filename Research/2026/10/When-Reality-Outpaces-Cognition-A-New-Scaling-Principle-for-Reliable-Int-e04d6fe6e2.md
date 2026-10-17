@@ -2,15 +2,15 @@
 title: "When Reality Outpaces Cognition: A New Scaling Principle for Reliable Intelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20764"
 tags: ["Co^4", "认知速度", "缩放原则"]
 ---
 
 # When Reality Outpaces Cognition: A New Scaling Principle for Reliable Intelligence
 
-提出有效一致认知速度S_C^eff衡量系统应对现实变化的能力，Co^4架构在测试中显著高于Transformer与门控MLP基线。
+论文提出有效连贯认知速度 S_C^eff 作为新基准，称 Co^4 架构在现实加速 50 倍时表现显著优于 Transformer 与门控 MLP。
 
 [阅读原文](https://arxiv.org/abs/2610.20764)
 

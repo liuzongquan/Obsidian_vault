@@ -3,14 +3,14 @@ title: "BridgeAfford: Bridging Query-Target Gap for Generalizable 3D Affordance 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21918"
 tags: ["BridgeAfford", "3D可供性", "泛化"]
 ---
 
 # BridgeAfford: Bridging Query-Target Gap for Generalizable 3D Affordance Grounding
 
-论文提出BridgeAfford，通过交互区域对齐与视觉证据聚合缓解查询-目标语义鸿沟，提升未见物体泛化。
+提出BridgeAfford通过交互区域对齐与视觉证据聚合缩小查询-目标语义差，提升未见物体3D可供性定位。
 
 [阅读原文](https://arxiv.org/abs/2610.21918)
 

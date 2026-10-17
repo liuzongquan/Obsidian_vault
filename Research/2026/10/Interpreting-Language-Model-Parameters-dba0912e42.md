@@ -2,15 +2,15 @@
 title: "Interpreting Language Model Parameters"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20748"
-tags: ["参数分解", "VPD", "机制可解释性"]
+tags: ["VPD", "参数分解", "机制可解释性"]
 ---
 
 # Interpreting Language Model Parameters
 
-提出对抗式参数分解VPD，将语言模型参数拆解为简单子成分以开展电路级分析。
+提出对抗参数分解VPD，把语言模型参数拆成实现局部算法的简单子组件以支持电路分析。
 
 [阅读原文](https://arxiv.org/abs/2610.20748)
 

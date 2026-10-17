@@ -2,15 +2,15 @@
 title: "CompMat-Bench: Benchmarking AI Agents for Computational Materials Science"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.00636"
-tags: ["材料科学基准", "AI Agent", "CompMat-Bench"]
+tags: ["材料科学Agent", "基准", "计算材料"]
 ---
 
 # CompMat-Bench: Benchmarking AI Agents for Computational Materials Science
 
-发布CompMat-Bench含94个计算材料任务，预复现仿真避免昂贵评估，强模型单任务通过率66.0-90.4%。
+构建94个计算材料学任务的Agent基准，预先复现模拟步骤以固定规则评分，单任务通过率66.0-90.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.00636)
 

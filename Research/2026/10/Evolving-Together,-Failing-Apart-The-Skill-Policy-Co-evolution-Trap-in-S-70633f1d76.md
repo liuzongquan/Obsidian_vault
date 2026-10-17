@@ -2,15 +2,15 @@
 title: "Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20845"
-tags: ["CODA", "技能漂移", "自改进Agent"]
+tags: ["CODA", "技能漂移", "自进化Agent"]
 ---
 
 # Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents
 
-指出技能-策略协同进化对技能漂移脆弱，提出CODA审计协议，最差情形成功率比交付峰值低5-13个百分点。
+论文揭示技能-策略共进的漂移盲点并提出 CODA 审计协议，最差情况成功率比峰值低 5–13 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.20845)
 

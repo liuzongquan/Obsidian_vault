@@ -2,15 +2,15 @@
 title: "InverFill: One-Step Inversion for Enhanced Few-Step Diffusion Inpainting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23463"
-tags: ["InverFill", "扩散修复", "一步反演"]
+tags: ["InverFill", "少步扩散", "图像修复"]
 ---
 
 # InverFill: One-Step Inversion for Enhanced Few-Step Diffusion Inpainting
 
-提出InverFill一步反演，将掩码图像语义注入初始噪声，提升少步扩散修复保真度和文本一致性。
+提出一步反演把掩码图像语义注入初始噪声，少步扩散修复无需重训即改善协调性与文本一致性。
 
 [阅读原文](https://arxiv.org/abs/2603.23463)
 

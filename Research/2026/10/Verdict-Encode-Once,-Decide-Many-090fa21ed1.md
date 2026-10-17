@@ -2,15 +2,15 @@
 title: "Verdict: Encode Once, Decide Many"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20778"
-tags: ["Verdict-MQ", "编码一次", "类型化决策"]
+tags: ["Verdict-MQ", "编码器", "类型化决策"]
 ---
 
 # Verdict: Encode Once, Decide Many
 
-提出Verdict-MQ编码器一次读取案例即可回答全部类型化问题，优于专用基线。
+Verdict-MQ一次编码状态即可回答多个类型化问题，395M模型匹配软标签优于421M专用模型。
 
 [阅读原文](https://arxiv.org/abs/2610.20778)
 

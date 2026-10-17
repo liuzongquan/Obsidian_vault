@@ -2,15 +2,15 @@
 title: "When do quantum views help? Complementary classical-quantum representations in multi-view fusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21395"
-tags: ["量子机器学习", "多视图融合", "互补表示"]
+tags: ["量子机器学习", "多视图融合", "混合表示"]
 ---
 
 # When do quantum views help? Complementary classical-quantum representations in multi-view fusion
 
-论文研究经典-量子多视图融合，发现收益取决于表示与目标关系的互补性。
+研究经典与量子视图融合何时有益，发现提升取决于两视图预测信息的互补性与融合规则匹配。
 
 [阅读原文](https://arxiv.org/abs/2610.21395)
 

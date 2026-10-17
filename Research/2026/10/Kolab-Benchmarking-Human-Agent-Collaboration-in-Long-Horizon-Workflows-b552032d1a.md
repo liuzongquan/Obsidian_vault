@@ -2,15 +2,15 @@
 title: "Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21109"
-tags: ["Kolab", "人机协作", "长时程"]
+tags: ["Kolab", "人机协作", "长程任务"]
 ---
 
 # Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows
 
-发布115小时、50名专业人士的人机协作数据集Kolab，发现前沿模型普遍高估与专家的协作质量。
+论文发布 Kolab 数据集，含 50 位专业人员 115+ 小时与 Agent 协作录屏，发现前沿模型普遍高估协作质量。
 
 [阅读原文](https://arxiv.org/abs/2610.21109)
 

@@ -2,15 +2,15 @@
 title: "LASER: Latent Space Adjoint Matching for Support-Constrained Entropy-Regularized Offline RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 83
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.08989"
-tags: ["LASER", "离线RL", "熵正则"]
+tags: ["LASER", "离线RL", "流策略"]
 ---
 
 # LASER: Latent Space Adjoint Matching for Support-Constrained Entropy-Regularized Offline RL
 
-提出LASER离线RL算法，在流策略潜空间进行熵正则伴随匹配，在40个OGBench任务上达SOTA。
+提出LASER在流策略潜空间做熵正则离线RL，在40个OGBench任务取得最优性能。
 
 [阅读原文](https://arxiv.org/abs/2610.08989)
 

@@ -2,15 +2,15 @@
 title: "AI and Consumer Rights in India Working Paper"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.12863"
-tags: ["消费者保护", "印度AI", "责任分配"]
+tags: ["印度消费者法", "AI责任", "产品责任"]
 ---
 
 # AI and Consumer Rights in India Working Paper
 
-工作论文分析印度2019消费者保护法是否足以应对AI产品缺陷与伤害，指出因果证明和价值链责任划分缺口。
+工作论文分析印度2019消费者保护法对AI损害与价值链责任分配的适用性、因果举证与执行缺口。
 
 [阅读原文](https://arxiv.org/abs/2608.12863)
 

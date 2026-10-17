@@ -3,14 +3,14 @@ title: "SkillNEO: Non-Elitist Evolutionary Optimization of Agent Skills"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20926"
-tags: ["SkillNEO", "技能进化", "非精英进化"]
+tags: ["SkillNEO", "非精英进化", "技能优化"]
 ---
 
 # SkillNEO: Non-Elitist Evolutionary Optimization of Agent Skills
 
-SkillNEO以非精英式进化优化Agent技能，在86个SkillsBench任务上将GPT-5.4 Mini平均奖励从49.1%提至66.4%。
+论文提出 SkillNEO 非精英进化优化 Agent 技能，在 86 项 SkillsBench 任务上把 GPT-5.4 Mini 平均奖励从 49.1% 提至 66.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.20926)
 

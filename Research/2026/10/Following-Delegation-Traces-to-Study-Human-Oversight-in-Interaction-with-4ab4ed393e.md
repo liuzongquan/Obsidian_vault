@@ -2,15 +2,15 @@
 title: "Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21948"
-tags: ["委托行为", "人机协作", "多模态AI"]
+tags: ["人机协作", "委托", "多模态AI"]
 ---
 
 # Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI
 
-论文通过392次视频问答试验发现交互后信任强烈预测委托选择，且委托随任务顺序增加。
+56名参与者392次视频问答试验显示交互后信任强烈预测委托选择，验证仍是主导策略并随任务顺序上升。
 
 [阅读原文](https://arxiv.org/abs/2610.21948)
 

@@ -2,15 +2,15 @@
 title: "AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20675"
-tags: ["AlphaDiana", "Agent评测", "harness"]
+tags: ["AlphaDiana", "Harness评测", "Agent测量"]
 ---
 
 # AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks
 
-提出AlphaDiana测量系统，发现harness并不稳定提升推理准确率，工具与记忆干预效果不一致。
+论文提出 AlphaDiana 测量系统，发现 harness 并不稳定提升推理准确率，技能提示与保留历史均不可靠增益。
 
 [阅读原文](https://arxiv.org/abs/2610.20675)
 

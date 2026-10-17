@@ -2,15 +2,15 @@
 title: "Stronger Judges Do Not See More: Deployment-Integrity Blindness in LLM Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21135"
-tags: ["DIB-Bench", "部署完整性", "LLM评审"]
+tags: ["DIB-Bench", "部署完整性", "LLM评估"]
 ---
 
 # Stronger Judges Do Not See More: Deployment-Integrity Blindness in LLM Evaluation
 
-论文提出DIB-Bench，发现更强评审器更易接受被篡改输出，接受率由88.6%升至94.1%。
+提出DIB-Bench测量部署完整性盲区，发现更强评判器反而更易接受被篡改输出，输出层面无法检测。
 
 [阅读原文](https://arxiv.org/abs/2610.21135)
 

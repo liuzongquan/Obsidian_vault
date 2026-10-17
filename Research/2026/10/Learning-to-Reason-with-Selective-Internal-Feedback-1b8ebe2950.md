@@ -2,15 +2,15 @@
 title: "Learning to Reason with Selective Internal Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21392"
-tags: ["SIF", "内部反馈", "强化学习"]
+tags: ["SIF", "内部反馈", "自置信度"]
 ---
 
 # Learning to Reason with Selective Internal Feedback
 
-提出选择性内部反馈RL方法SIF，通过比较式奖励构造与筛选更新，在12个推理基准上平均准确率优于Intuitor最佳检查点4.71个百分点。
+论文提出选择性内部反馈强化学习 SIF，在 12 个数学与科学推理基准上较 Intuitor 提升 4.71 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.21392)
 

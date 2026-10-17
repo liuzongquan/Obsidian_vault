@@ -3,14 +3,14 @@ title: "All-in-One Memory: Process-Rewarded Reinforcement Learning for Memory Ag
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21147"
-tags: ["AiO-Mem", "记忆Agent", "过程奖励"]
+tags: ["AiO-Mem", "过程奖励", "记忆Agent"]
 ---
 
 # All-in-One Memory: Process-Rewarded Reinforcement Learning for Memory Agents
 
-提出All-in-One Memory统一记忆检索与写入奖励空间，用过程奖励与PA-DAPO优化策略，提升长上下文记忆基准准确率。
+论文提出 All-in-One Memory，以共享证据状态统一检索与写入并用过程奖励优化，长上下文记忆基准上提升答案准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.21147)
 

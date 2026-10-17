@@ -2,15 +2,15 @@
 title: "SCRIBE: Scalable Contextual Representations of Interpretable Brain-Grounded Semantics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21518"
-tags: ["SCRIBE", "脑语义", "LLM集成"]
+tags: ["SCRIBE", "语义表征", "脑响应预测"]
 ---
 
 # SCRIBE: Scalable Contextual Representations of Interpretable Brain-Grounded Semantics
 
-发布基于神经科学语义空间的SCRIBE框架，在921人行为实验中捕捉语境引起的语义判断变化，并能预测语言区脑活动。
+提出SCRIBE用开源LLM集成生成可解释词级语义表征，可预测语言区神经响应。
 
 [阅读原文](https://arxiv.org/abs/2610.21518)
 

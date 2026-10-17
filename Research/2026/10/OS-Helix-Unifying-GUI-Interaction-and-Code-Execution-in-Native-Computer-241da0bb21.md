@@ -2,15 +2,15 @@
 title: "OS-Helix: Unifying GUI Interaction and Code Execution in Native Computer-Using Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-16T12:00:00+08:00"
+score: 83
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22234"
-tags: ["OS-Helix", "计算机使用Agent", "GUI代码统一"]
+tags: ["OS-Helix", "计算机使用Agent", "GUI+代码"]
 ---
 
 # OS-Helix: Unifying GUI Interaction and Code Execution in Native Computer-Using Agents
 
-提出端到端多模态计算机使用Agent OS-Helix，统一GUI动作与代码执行，OSWorld-Verified达66.44%成功率。
+OS-Helix端到端训练统一GUI操作与代码执行的Agent，OSWorld-Verified上27B版本RL后成功率达66.44%。
 
 [阅读原文](https://arxiv.org/abs/2610.22234)
 

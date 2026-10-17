@@ -2,15 +2,15 @@
 title: "ClaimScope: Label-Blind Witness Verification for Mathematical Claim Auditing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21581"
-tags: ["ClaimScope", "数学断言", "反例验证"]
+tags: ["ClaimScope", "数学命题审计", "基准"]
 ---
 
 # ClaimScope: Label-Blind Witness Verification for Mathematical Claim Auditing
 
-提出72任务的ClaimScope基准，用见证验证审计数学断言的判决、范围与反例。
+提出72任务基准ClaimScope，用见证检查器反馈审计数学命题的判定与反例。
 
 [阅读原文](https://arxiv.org/abs/2610.21581)
 

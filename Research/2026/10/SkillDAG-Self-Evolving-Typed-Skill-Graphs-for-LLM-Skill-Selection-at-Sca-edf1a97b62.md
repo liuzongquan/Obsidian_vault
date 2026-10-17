@@ -2,15 +2,15 @@
 title: "SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.03056"
-tags: ["SkillDAG", "技能图", "LLM技能选择"]
+tags: ["SkillDAG", "技能图谱", "ALFWorld"]
 ---
 
 # SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale
 
-提出SkillDAG将类型化技能图暴露给LLM调用，支持搜索、冲突与执行边注册，ALFWorld成功提升14.3点且扩展性稳定。
+SkillDAG把带类型技能图作为Agent可查询可修订的接口，ALFWorld成功率提升14.3个百分点且池扩大10倍仍稳定。
 
 [阅读原文](https://arxiv.org/abs/2606.03056)
 

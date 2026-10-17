@@ -2,15 +2,15 @@
 title: "Rethinking Routing Exploration in Modern Mixture-of-Experts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22353"
-tags: ["MirrorMoE", "MoE路由", "探索困境"]
+tags: ["MirrorMoE", "MoE路由", "专家细分"]
 ---
 
 # Rethinking Routing Exploration in Modern Mixture-of-Experts
 
-识别MoE细粒度专家与共享专家的探索困境，提出MirrorMoE通过token自适应抑制无关专家缩小探索空间。
+指出共享专家与细粒度专家细分之间的探索困境，提出MirrorMoE以token自适应抑制专家缩小探索空间。
 
 [阅读原文](https://arxiv.org/abs/2610.22353)
 

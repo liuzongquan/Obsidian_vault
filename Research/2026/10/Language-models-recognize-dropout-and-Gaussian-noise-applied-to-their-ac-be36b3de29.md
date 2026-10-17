@@ -2,15 +2,15 @@
 title: "Language models recognize dropout and Gaussian noise applied to their activations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.17465"
-tags: ["激活扰动", "Dropout", "高斯噪声"]
+tags: ["激活扰动", "dropout", "训练感知"]
 ---
 
 # Language models recognize dropout and Gaussian noise applied to their activations
 
-发现语言模型能检测、定位并一定 verbalize 激活层Dropout或高斯噪声扰动，且零样本识别与扰动强度相关。
+八个8B-36B模型均能检测并定位自身激活上的dropout与高斯噪声，部分模型可零样本辨别扰动类型。
 
 [阅读原文](https://arxiv.org/abs/2604.17465)
 

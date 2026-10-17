@@ -2,15 +2,15 @@
 title: "ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22328"
-tags: ["ACEdit", "多轮图像编辑", "自强制"]
+tags: ["ACEdit", "多轮图像编辑", "自强制训练"]
 ---
 
 # ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning
 
-提出ACEdit用非对称条件与自强制蒸馏稳定多轮图像编辑，减少长序列退化并保持指令遵循。
+ACEdit用自身输出轨迹加教师蒸馏与非对称条件训练，缓解多轮图像编辑的质量累积退化。
 
 [阅读原文](https://arxiv.org/abs/2610.22328)
 

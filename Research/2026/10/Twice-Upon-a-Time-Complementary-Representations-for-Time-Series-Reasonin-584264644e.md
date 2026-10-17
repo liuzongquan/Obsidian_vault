@@ -2,15 +2,15 @@
 title: "Twice Upon a Time: Complementary Representations for Time-Series Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22327"
-tags: ["时间序列推理", "双视图表示", "TSLM"]
+tags: ["TSLM", "时序推理", "双视图表示"]
 ---
 
 # Twice Upon a Time: Complementary Representations for Time-Series Reasoning
 
-提出互补双视图时间序列表示，线图与归一化延迟嵌入结合，TSRBench准确率从44.5%提升至53.2%。
+用折线图与归一化延迟嵌入双视图，Qwen3-VL-8B上TSRBench准确率从44.5%升至53.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.22327)
 

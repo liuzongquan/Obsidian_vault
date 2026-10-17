@@ -2,15 +2,15 @@
 title: "SOMA: Stack-of-Objects Manipulation using a Quadruped Robot"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20968"
-tags: ["SOMA", "四足机器人", "堆叠物体操作"]
+tags: ["SOMA", "四足机器人", "全身操作"]
 ---
 
 # SOMA: Stack-of-Objects Manipulation using a Quadruped Robot
 
-提出分层强化学习框架SOMA，使四足机器人整体推动多物体堆叠，仿真成功率约90%。
+提出分层强化学习SOMA，使四足机器人整身推运物体堆叠，仿真成功率约90%并实现零样本真机迁移。
 
 [阅读原文](https://arxiv.org/abs/2610.20968)
 

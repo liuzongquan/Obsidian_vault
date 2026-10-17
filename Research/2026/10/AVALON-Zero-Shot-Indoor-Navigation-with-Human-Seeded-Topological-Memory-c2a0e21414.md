@@ -2,15 +2,15 @@
 title: "AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21586"
 tags: ["AVALON", "室内导航", "拓扑记忆"]
 ---
 
 # AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory
 
-论文提出AVALON零样本室内导航框架，Unitree Go2完成12.81米任务用46.4秒、成功率5/5。
+提出AVALON以人播种的分层空间记忆与节点验证拓扑执行实现零样本室内导航，Unitree Go2任务耗时46.4秒。
 
 [阅读原文](https://arxiv.org/abs/2610.21586)
 

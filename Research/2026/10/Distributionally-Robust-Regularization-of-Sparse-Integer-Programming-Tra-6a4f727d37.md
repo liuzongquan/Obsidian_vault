@@ -2,15 +2,15 @@
 title: "Distributionally Robust Regularization of Sparse Integer Programming Trained Learning Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2311.01994"
 tags: ["分布鲁棒优化", "稀疏整数规划", "可解释模型"]
 ---
 
 # Distributionally Robust Regularization of Sparse Integer Programming Trained Learning Models
 
-将分布鲁棒正则扩展到混合整数稀疏程序，为二值特征规则模型提供与稀疏参数相关的统计保证。
+把分布鲁棒正则化扩展到混合整数稀疏训练程序，给出随稀疏参数变化的统计保证，用于规则型可解释分类。
 
 [阅读原文](https://arxiv.org/abs/2311.01994)
 

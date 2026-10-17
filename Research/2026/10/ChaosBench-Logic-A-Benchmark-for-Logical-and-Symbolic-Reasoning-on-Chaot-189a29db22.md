@@ -2,15 +2,15 @@
 title: "ChaosBench-Logic: A Benchmark for Logical and Symbolic Reasoning on Chaotic Dynamical Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.01982"
-tags: ["ChaosBench-Logic", "逻辑推理", "混沌系统"]
+tags: ["混沌系统", "逻辑推理", "一阶逻辑"]
 ---
 
 # ChaosBench-Logic: A Benchmark for Logical and Symbolic Reasoning on Chaotic Dynamical Systems
 
-发布ChaosBench-Logic，用一阶逻辑本体评估LLM在30个混沌动力系统上的逻辑与符号推理，发现组合项零分。
+构建30个混沌动力系统的一阶逻辑基准，前沿LLM逐项准确率91-94%但组合题准确率为0。
 
 [阅读原文](https://arxiv.org/abs/2601.01982)
 

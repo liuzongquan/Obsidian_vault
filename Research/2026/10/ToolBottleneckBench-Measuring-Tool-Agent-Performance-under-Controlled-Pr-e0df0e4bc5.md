@@ -2,15 +2,15 @@
 title: "ToolBottleneckBench: Measuring Tool-Agent Performance under Controlled Pressures and Fixed Harness Budgets"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21098"
-tags: ["ToolBottleneck", "工具智能体", "harness预算"]
+tags: ["ToolBottleneckBench", "工具Agent", "基准测试"]
 ---
 
 # ToolBottleneckBench: Measuring Tool-Agent Performance under Controlled Pressures and Fixed Harness Budgets
 
-论文发布ToolBottleneckBench，在固定harness预算下测量工具智能体的瓶颈压力。
+发布ToolBottleneckBench，在固定harness预算下测量工具Agent表现，发现可见工具菜单是主要压力源。
 
 [阅读原文](https://arxiv.org/abs/2610.21098)
 

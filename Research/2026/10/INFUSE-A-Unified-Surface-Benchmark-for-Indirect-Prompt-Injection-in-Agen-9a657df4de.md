@@ -2,15 +2,15 @@
 title: "INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20776"
-tags: ["间接提示注入", "智能体安全", "评测基准"]
+tags: ["INFUSE", "间接提示注入", "智能体安全"]
 ---
 
 # INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems
 
-发布INFUSE基准，覆盖40项任务与56种攻击场景，平均攻击成功率19.6%。
+INFUSE基准含40个任务与56类攻击场景，测得平均攻击成功率19.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.20776)
 

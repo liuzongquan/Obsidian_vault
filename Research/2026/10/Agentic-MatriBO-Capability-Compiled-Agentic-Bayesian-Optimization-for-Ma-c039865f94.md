@@ -2,19 +2,19 @@
 title: "Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-15T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17832"
 tags: ["Agentic-MatriBO", "贝叶斯优化", "材料设计"]
 ---
 
 # Agentic-MatriBO: Capability-Compiled Agentic Bayesian Optimization for Materials and Chemical Design
 
-提出能力编译式智能体贝叶斯优化框架，在四个材料化学候选池任务中端点质量最佳。
+提出Agentic-MatriBO将贝叶斯优化组件编译为能力，在四个材料与化学设计任务中平均终点最优。
 
 [阅读原文](https://arxiv.org/abs/2610.17832)
 
 ## 内容
 
-arXiv:2610.17832v1 Announce Type: cross
+arXiv:2610.17832v2 Announce Type: replace-cross
 Abstract: Materials and chemical optimization must choose the next synthesis, characterization, or high-fidelity simulation from sequential observations under a limited budget. Large language models can use task knowledge to propose adjustments, but composing surrogates, acquisition functions, and search strategies is constrained by compatibility, parameter dependencies, and evidence requirements. We present Agentic-MatriBO, a capability-compiled agentic Bayesian optimization (BO) framework that represents BO components and selection conditions as composable capabilities. A language policy proposes BO recipes and candidate plans; a compiler checks proposals against the registered capability catalog; and a deterministic execution layer validates and commits candidates. Oracle observations are stored in research memory and inform later rounds. We compare Agentic-MatriBO with eight baselines on four offline finite candidate pools---COF, PCE10, Buchwald--Hartwig (BH), and Suzuki--Miyaura---using five seeds per condition; results are reported descriptively. Across the four tasks, Agentic-MatriBO has the best mean endpoint quality after orienting each objective so that higher is better. On COF, it reaches the tabulated optimum in all five seeds both in the end-to-end comparison and after shared initialization, where it also retains an advantage in cumulative quality. Its normalized area under the best-so-far quality curve during the BO stage (nAUC-BO) is substantially higher on COF, near parity with the best baseline on PCE10 and BH, and lower on Suzuki. COF ablations show that removing the capability compiler or evidence gate coincides with lower cumulative quality and fewer exact-optimum hits. The framework provides an inspectable interface for evidence-conditioned BO adaptation.

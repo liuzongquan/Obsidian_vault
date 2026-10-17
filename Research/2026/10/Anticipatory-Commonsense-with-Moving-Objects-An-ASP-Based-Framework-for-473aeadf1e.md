@@ -3,14 +3,14 @@ title: "Anticipatory Commonsense with Moving Objects: An ASP-Based Framework for
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20867"
-tags: ["ASP", "轨迹预测", "常识推理"]
+tags: ["ASP", "轨迹预测", "Argoverse 2"]
 ---
 
 # Anticipatory Commonsense with Moving Objects: An ASP-Based Framework for Predictive Reasoning with Interacting Trajectories
 
-提出基于ASP的交互轨迹预测推理框架，在Argoverse 2上给出可检视的事件级预测假设。
+论文提出基于回答集编程的可解释预测推理框架，在 Argoverse 2 上为每条预测轨迹附显式事件级假设。
 
 [阅读原文](https://arxiv.org/abs/2610.20867)
 

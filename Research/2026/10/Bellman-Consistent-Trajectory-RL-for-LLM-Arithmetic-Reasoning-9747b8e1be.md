@@ -2,15 +2,15 @@
 title: "Bellman-Consistent Trajectory RL for LLM Arithmetic Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21060"
-tags: ["TBRM", "RLOO", "算术推理RL"]
+tags: ["TBRM", "强化学习", "算术推理"]
 ---
 
 # Bellman-Consistent Trajectory RL for LLM Arithmetic Reasoning
 
-论文提出Bellman一致的轨迹强化学习TBRM-RLOO，Countdown上Pass@16达76–84%。
+提出轨迹贝尔曼残差最小化TBRM-RLOO，将稀疏奖励转为稠密信号，Countdown任务Pass@16达76-84%。
 
 [阅读原文](https://arxiv.org/abs/2610.21060)
 

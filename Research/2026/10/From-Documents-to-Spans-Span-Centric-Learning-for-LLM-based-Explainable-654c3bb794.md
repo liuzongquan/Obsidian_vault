@@ -2,15 +2,15 @@
 title: "From Documents to Spans: Span-Centric Learning for LLM-based Explainable Medical Coding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.15270"
-tags: ["SCL", "医学编码", "跨度学习"]
+tags: ["Span-Centric", "ICD编码", "医疗"]
 ---
 
 # From Documents to Spans: Span-Centric Learning for LLM-based Explainable Medical Coding
 
-提出Span-Centric Learning，将医学编码知识获取与应用分离，8B模型仅用248文档即超SOTA。
+提出先学短片段编码知识再迁移到长文档的SCL方法，8B模型仅用248份完整文档即超越SOTA并给出证据片段。
 
 [阅读原文](https://arxiv.org/abs/2603.15270)
 

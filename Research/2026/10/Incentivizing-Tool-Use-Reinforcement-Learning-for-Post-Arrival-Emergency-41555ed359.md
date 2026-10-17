@@ -2,15 +2,15 @@
 title: "Incentivizing Tool-Use Reinforcement Learning for Post-Arrival Emergency Care Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21449"
-tags: ["TIR-EC", "工具调用RL", "急诊预测"]
+tags: ["TIR-EC", "工具调用", "急诊预测"]
 ---
 
 # Incentivizing Tool-Use Reinforcement Learning for Post-Arrival Emergency Care Prediction
 
-提出工具集成强化学习框架TIR-EC用于急诊到达后预测，4B模型三项临床任务macro F1最高并优于传统ML基线。
+论文提出 TIR-EC 工具集成强化学习框架，以树模型教师提供奖励与风险目标，4B 模型在三项临床预测任务上宏观 F1 最高。
 
 [阅读原文](https://arxiv.org/abs/2610.21449)
 

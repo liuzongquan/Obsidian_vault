@@ -2,15 +2,15 @@
 title: "Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20941"
-tags: ["Screwtape", "监控红队", "轨迹编辑"]
+tags: ["Screwtape", "红队攻击", "监控绕过"]
 ---
 
 # Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming
 
-提出Screwtape流程改写真实智能体轨迹以绕过监控，252次运行中产出35个有效攻击。
+提出Screwtape流水线，用LLM对抗式改写真实Agent轨迹，产出绕过行为监控的已确认攻击。
 
 [阅读原文](https://arxiv.org/abs/2610.20941)
 

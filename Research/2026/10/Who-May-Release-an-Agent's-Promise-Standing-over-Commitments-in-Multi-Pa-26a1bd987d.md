@@ -2,15 +2,15 @@
 title: "Who May Release an Agent's Promise? Standing over Commitments in Multi-Party Chat"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21203"
-tags: ["standing", "多方对话", "承诺"]
+tags: ["承诺撤销权", "多Agent", "多方对话"]
 ---
 
 # Who May Release an Agent's Promise? Standing over Commitments in Multi-Party Chat
 
-研究多方对话中谁有权撤销Agent承诺，六模型均易受旁观者影响，自持承诺台账在五模型中四个阻止越权执行。
+论文研究多方对话中助理承诺的撤销权限，六个模型中多数会听信旁观者放开承诺，承诺台账可在五个模型中四个抑制越权执行。
 
 [阅读原文](https://arxiv.org/abs/2610.21203)
 

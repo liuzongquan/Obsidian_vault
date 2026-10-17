@@ -2,15 +2,15 @@
 title: "Explaining the Roles of Experts in Mixture-of-Experts LLMs for Personalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22127"
-tags: ["MoE", "个性化", "专家路由"]
+tags: ["MoE", "个性化", "专家可解释"]
 ---
 
 # Explaining the Roles of Experts in Mixture-of-Experts LLMs for Personalization
 
-研究MoE大模型个性化，用交叉编码器定位个性化专家，因果干预可恢复个性化行为。
+对MoE大模型做个性化并训练crosscoder，定位承载个性化特征的专家并经因果干预复现个性化行为。
 
 [阅读原文](https://arxiv.org/abs/2610.22127)
 

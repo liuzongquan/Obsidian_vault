@@ -3,14 +3,14 @@ title: "Agent Status Protocol (ASP): A Lightweight Specification for State Repor
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21538"
-tags: ["Agent状态协议", "SSE", "心跳检测"]
+tags: ["ASP协议", "多智能体", "状态上报"]
 ---
 
 # Agent Status Protocol (ASP): A Lightweight Specification for State Reporting in Multi-Agent Systems
 
-提出轻量Agent状态协议ASP草案，用HTTP推送与SSE聚合上报多智能体运行状态。
+提出轻量级Agent状态协议ASP草案，用HTTP事件与SSE上报智能体运行状态。
 
 [阅读原文](https://arxiv.org/abs/2610.21538)
 

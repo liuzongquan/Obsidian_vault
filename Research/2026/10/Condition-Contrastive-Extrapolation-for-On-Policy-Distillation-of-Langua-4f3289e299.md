@@ -2,15 +2,15 @@
 title: "Condition-Contrastive Extrapolation for On-Policy Distillation of Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21195"
 tags: ["CCE-OPD", "在线蒸馏", "条件对比"]
 ---
 
 # Condition-Contrastive Extrapolation for On-Policy Distillation of Language Models
 
-提出条件对比外推在线蒸馏CCE-OPD，将教师偏好无效续写的比例从27.0%降至16.0%，六个数学基准平均提升1.6至1.95个百分点。
+论文提出条件对比外推在线蒸馏 CCE-OPD，将教师偏好无效续写的比例从 27.0% 降至 16.0%，并在六个数学基准提升 avg@8。
 
 [阅读原文](https://arxiv.org/abs/2610.21195)
 

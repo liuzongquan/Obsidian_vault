@@ -2,15 +2,15 @@
 title: "TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27161"
-tags: ["TOPS", "视觉Token剪枝", "MLLM推理"]
+tags: ["TOPS", "视觉token剪枝", "MLLM推理"]
 ---
 
 # TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference
 
-提出TOPS基于任务相关、信息覆盖与语义多样性剪枝视觉token，LLaVA-NeXT去除77.8% token保持100%性能。
+TOPS按任务相关、信息覆盖与语义多样性三原则做免训练视觉token剪枝，LLaVA-NeXT剪掉77.8%仍保持性能。
 
 [阅读原文](https://arxiv.org/abs/2606.27161)
 

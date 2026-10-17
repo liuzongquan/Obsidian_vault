@@ -2,15 +2,15 @@
 title: "ZeST: A VLM-based Zero-Shot Traversability Navigation for Unknown Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.19131"
-tags: ["ZeST", "零样本导航", "VLM不确定性"]
+tags: ["ZeST", "VLM", "可通行性导航"]
 ---
 
 # ZeST: A VLM-based Zero-Shot Traversability Navigation for Unknown Environments
 
-提出ZeST，将VLM重复输出融合为不确定性后验，实现零样本可通行导航，成功率90-100%。
+将VLM重复输出视为随机测量并融合为不确定性后验，实现零样本可通行性导航，成功率90-100%，基线均不超60%。
 
 [阅读原文](https://arxiv.org/abs/2508.19131)
 

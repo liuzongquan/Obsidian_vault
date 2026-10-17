@@ -2,15 +2,15 @@
 title: "Defining and Generating Compositional Structure"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20922"
 tags: ["组合结构", "算法信息论", "生成"]
 ---
 
 # Defining and Generating Compositional Structure
 
-用算法信息论形式化组合结构定义，并据此反向生成具有层级复用与部分-整体组织的字符串与图像。
+论文用算法信息论形式化组合结构，并通过可解近似在字符串与图像上生成具备层级复用与部分-整体组织的对象。
 
 [阅读原文](https://arxiv.org/abs/2610.20922)
 

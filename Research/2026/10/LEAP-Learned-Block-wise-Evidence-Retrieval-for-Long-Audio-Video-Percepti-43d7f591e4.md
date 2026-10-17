@@ -2,15 +2,15 @@
 title: "LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 84
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.39938"
 tags: ["LEAP", "音视频问答", "证据检索"]
 ---
 
 # LEAP: Learned Block-wise Evidence Retrieval for Long Audio-Video Perception
 
-提出LEAP，将长音视频分块检索候选窗口再作答，多个AVQA基准比Qwen3-Omni提升4.5-16.8%。
+提出LEAP分块检索音视频证据，在多个AVQA基准上比Qwen3-Omni基线提升4.5-16.8%。
 
 [阅读原文](https://arxiv.org/abs/2609.39938)
 

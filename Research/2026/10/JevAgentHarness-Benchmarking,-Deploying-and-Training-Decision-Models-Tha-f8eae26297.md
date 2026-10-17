@@ -2,15 +2,15 @@
 title: "JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21412"
-tags: ["JevAgentHarness", "决策模型", "Agent成本"]
+tags: ["JevAgentHarness", "决策模型", "AgentDecisionBench"]
 ---
 
 # JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs
 
-提出AgentDecisionBench与JevAgentHarness，按置信阈值分派决策，训练后4B模型使Agent成本降81.1-89.0%且提速最高2.5倍。
+论文提出 JevAgentHarness 与 AgentDecision-4B，按轨迹拟合阈值委派决策，使 Agent 成本降 81%–89%、速度最高提升 2.5 倍。
 
 [阅读原文](https://arxiv.org/abs/2610.21412)
 

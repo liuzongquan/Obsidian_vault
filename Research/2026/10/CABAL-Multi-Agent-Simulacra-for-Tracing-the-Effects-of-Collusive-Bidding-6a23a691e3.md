@@ -2,15 +2,15 @@
 title: "CABAL: Multi-Agent Simulacra for Tracing the Effects of Collusive Bidding in Peer Review"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05227"
-tags: ["CABAL", "合谋投标", "同行评审"]
+tags: ["CABAL", "评审合谋", "多Agent仿真"]
 ---
 
 # CABAL: Multi-Agent Simulacra for Tracing the Effects of Collusive Bidding in Peer Review
 
-提出CABAL多智能体模拟框架，研究同行评审合谋投标，发现目标论文捕获率翻倍但会议整体影响有限。
+用LLM Agent仿真会议评审流程，发现合谋投标使目标论文被捕获概率翻倍以上，现有检测器证据有限。
 
 [阅读原文](https://arxiv.org/abs/2609.05227)
 

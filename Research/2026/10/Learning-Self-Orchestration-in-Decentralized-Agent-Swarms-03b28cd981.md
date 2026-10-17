@@ -2,15 +2,15 @@
 title: "Learning Self-Orchestration in Decentralized Agent Swarms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22322"
-tags: ["智能体集群", "市场机制", "自编排"]
+tags: ["MPT", "Agent蜂群", "自组织"]
 ---
 
 # Learning Self-Orchestration in Decentralized Agent Swarms
 
-提出市场型后训练MPT，联合学习动作策略与自编排投标，在具身、导航、深度研究中优于单体后训练。
+提出市场化后训练MPT，让去中心化Agent通过竞价同时学习动作与自组织，具身与深度研究任务优于单体训练。
 
 [阅读原文](https://arxiv.org/abs/2610.22322)
 

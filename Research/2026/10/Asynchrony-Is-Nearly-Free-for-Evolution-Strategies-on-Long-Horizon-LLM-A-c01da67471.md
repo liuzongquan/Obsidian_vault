@@ -2,15 +2,15 @@
 title: "Asynchrony Is Nearly Free for Evolution Strategies on Long-Horizon LLM Agentic Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04196"
-tags: ["异步进化策略", "长时程Agent", "策略陈旧"]
+tags: ["进化策略", "异步训练", "LLM Agent"]
 ---
 
 # Asynchrony Is Nearly Free for Evolution Strategies on Long-Horizon LLM Agentic Tasks
 
-研究有界陈旧异步进化策略用于长时程LLM智能体，WebShop上自然异步接近同步ES，极端陈旧下退化仍小。
+提出有界陈旧异步进化策略，WebShop实验显示即使全部适应度测量陈旧，评估精度下降仍很小。
 
 [阅读原文](https://arxiv.org/abs/2610.04196)
 

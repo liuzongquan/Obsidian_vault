@@ -2,15 +2,15 @@
 title: "Matoi: Selective Revalidation of Consequence Evidence for Agent Authorization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21394"
-tags: ["Matoi", "代理授权", "证据复用"]
+tags: ["Matoi", "Agent授权", "证据复用"]
 ---
 
 # Matoi: Selective Revalidation of Consequence Evidence for Agent Authorization
 
-论文提出Matoi分离后果证据与执行授权，复用使生命周期成本在JS降3.49%、Python降1.79%。
+提出Matoi将可复用后果证据与执行授权、历史记录分离，在AgentDojo Banking映射上拒绝全部复用的攻击计划。
 
 [阅读原文](https://arxiv.org/abs/2610.21394)
 

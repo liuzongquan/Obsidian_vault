@@ -2,15 +2,15 @@
 title: "Real-time Chatbot Romance Scam Detection in Stage Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-16T12:00:00+08:00"
+score: 66
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20631"
-tags: ["恋爱诈骗", "阶段分类", "LINE机器人"]
+tags: ["恋爱诈骗检测", "LINE机器人", "阶段分类"]
 ---
 
 # Real-time Chatbot Romance Scam Detection in Stage Classification
 
-基于七阶段理论构建LINE聊天机器人，用LLM实时识别恋爱诈骗阶段并给出防范建议。
+基于Line Messaging API的聊天机器人用LLM按七阶段实时识别恋爱诈骗并给出防护建议。
 
 [阅读原文](https://arxiv.org/abs/2610.20631)
 

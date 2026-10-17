@@ -2,15 +2,15 @@
 title: "In-Context Preference-Conditioned Pareto Set Learning from Limited Offline Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21736"
-tags: ["Pareto集学习", "上下文偏好", "超网络"]
+tags: ["ICPSL", "帕累托集学习", "超网络"]
 ---
 
 # In-Context Preference-Conditioned Pareto Set Learning from Limited Offline Data
 
-提出ICPSL，用预训练超网络单次前向生成偏好条件的Pareto解模型。
+ICPSL预训练超网络单次前向生成偏好条件帕累托解模型，免逐问题训练与逐偏好搜索。
 
 [阅读原文](https://arxiv.org/abs/2610.21736)
 

@@ -2,15 +2,15 @@
 title: "The Self-Improvement Problem"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21646"
-tags: ["自我改进", "可计算性", "奖励门控"]
+tags: ["自我改进", "可计算性", "安全门控"]
 ---
 
 # The Self-Improvement Problem
 
-形式化分析自改进门控：通用设定下可靠性与非保守性不可兼得，有界设定可恢复保证。
+证明通用自我改进门控无法同时保证可靠与非保守，并给出有界情形下的可恢复条件。
 
 [阅读原文](https://arxiv.org/abs/2610.21646)
 

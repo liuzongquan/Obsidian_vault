@@ -2,15 +2,15 @@
 title: "SSR: Structural Signal Retriever for Scalable Agent Discovery in LLM-Orchestrated Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21113"
-tags: ["SSR", "Agent发现", "倒排索引"]
+tags: ["SSR", "Agent发现", "检索"]
 ---
 
 # SSR: Structural Signal Retriever for Scalable Agent Discovery in LLM-Orchestrated Multi-Agent Systems
 
-论文提出免训练结构信号检索器SSR，1000个Agent时减少98.8% LLM输入、70.9%延迟。
+提出免训练的结构信号检索器SSR用于Agent卡发现，千级注册表下减少LLM输入98.8%、编排延迟70.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.21113)
 

@@ -2,15 +2,15 @@
 title: "Prospective multi-pathogen disease forecasting using autonomous LLM-guided tree search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-16T12:00:00+08:00"
+score: 83
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16238"
-tags: ["ERA", "疾病预测", "LLM树搜索"]
+tags: ["ERA", "传染病预测", "LLM树搜索"]
 ---
 
 # Prospective multi-pathogen disease forecasting using autonomous LLM-guided tree search
 
-提出ERA系统用LLM引导树搜索自动生成流行病预测模型，CDC季末评估中集成模型排名第一并超越官方集成。
+LLM引导树搜索自主生成预测模型，2025-26美国呼吸道季前瞻评估中其集合模型在CDC季后排名第一。
 
 [阅读原文](https://arxiv.org/abs/2605.16238)
 

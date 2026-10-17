@@ -2,15 +2,15 @@
 title: "Learning When to Withdraw: Curriculum Coverage and Rule-Specific Failures in Fine-Tuned Language Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21045"
-tags: ["选择性撤回", "微调", "Agent安全"]
+tags: ["选择性撤回", "微调Agent", "规则级诊断"]
 ---
 
 # Learning When to Withdraw: Curriculum Coverage and Rule-Specific Failures in Fine-Tuned Language Agents
 
-在NAQD-Env中研究工具型Agent的选择性撤回，微调后决策一致性0.77-0.92但存在规则级回归。
+论文构建 NAQD-Env 研究工具型 Agent 的选择性撤回，微调检查点决策一致率 0.77–0.92，但存在规则级回归。
 
 [阅读原文](https://arxiv.org/abs/2610.21045)
 

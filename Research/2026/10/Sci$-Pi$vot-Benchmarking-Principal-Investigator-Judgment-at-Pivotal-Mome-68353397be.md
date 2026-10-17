@@ -3,14 +3,14 @@ title: "Sci$\\Pi$vot: Benchmarking Principal-Investigator Judgment at Pivotal Mo
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21082"
-tags: ["SciΠvot", "科研判断", "基准"]
+tags: ["SciΠvot", "科学判断", "基准"]
 ---
 
 # Sci$\Pi$vot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents
 
-构建248例科研判断基准SciΠvot，五个前沿模型中四个在选定案例上表现低于随机，最高准确率63.5%低于新人73.4%。
+论文构建 248 例 SciΠvot 基准评估科研 Agent 的判断力，五个前沿模型中四个低于随机，最高准确率 63.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.21082)
 

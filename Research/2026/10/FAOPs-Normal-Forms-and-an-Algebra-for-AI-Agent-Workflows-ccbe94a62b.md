@@ -2,15 +2,15 @@
 title: "FAOPs: Normal Forms and an Algebra for AI Agent Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22061"
-tags: ["FAOP", "Agent工作流", "规范化"]
+tags: ["FAOPs", "智能体工作流", "范式"]
 ---
 
 # FAOPs: Normal Forms and an Algebra for AI Agent Workflows
 
-提出Agent操作流程的形式化理论FAOP与四级范式，并实现SkillBase管理系统。
+提出FAOP形式化理论与四种范式，为智能体工作流提供类型、作用域与终止性保证。
 
 [阅读原文](https://arxiv.org/abs/2610.22061)
 

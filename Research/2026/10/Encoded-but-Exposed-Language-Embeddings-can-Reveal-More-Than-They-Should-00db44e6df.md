@@ -2,15 +2,15 @@
 title: "Encoded but Exposed: Language Embeddings can Reveal More Than They Should in Recommender Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21713"
 tags: ["语言嵌入", "隐私泄露", "推荐系统"]
 ---
 
 # Encoded but Exposed: Language Embeddings can Reveal More Than They Should in Recommender Systems
 
-论文发现推荐系统物品嵌入可被余弦相似度攻击高精度还原物品身份，并传播至用户重识别。
+证明推荐系统中物品语言嵌入可被余弦相似度攻击高排名还原身份，并可传播到用户重识别，混淆描述存在效用权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.21713)
 

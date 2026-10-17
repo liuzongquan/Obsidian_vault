@@ -2,15 +2,15 @@
 title: "LLMON: An LLM-native Markup Language to Leverage Structure and Semantics at the LLM Interface"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-15T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.22519"
 tags: ["LLMON", "标记语言", "提示注入"]
 ---
 
 # LLMON: An LLM-native Markup Language to Leverage Structure and Semantics at the LLM Interface
 
-提出面向LLM的原生标记语言LLMON，将结构语义元数据自然传达给模型，用于训练与推理以提升准确性、安全与安全性。
+提出LLM原生标记语言LLMON，区分指令与数据并携带语义元数据，用于训练、提示与推理以提升准确性和安全性。
 
 [阅读原文](https://arxiv.org/abs/2603.22519)
 

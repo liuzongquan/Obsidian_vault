@@ -2,15 +2,15 @@
 title: "Open-world AI: a Tale of Three Requirements"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20782"
-tags: ["开放世界", "推理时学习", "表征"]
+tags: ["开放世界", "推理时学习", "表示学习"]
 ---
 
 # Open-world AI: a Tale of Three Requirements
 
-论证开放世界AI需推理时学习、丰富表征与预测性解耦三项要求，8B以内模型未满足者随相关数据累积反而退化。
+论文从开放世界任务推导出推理时学习、丰富表示与预测解耦三项要求，并在 8B 以内语言模型上验证。
 
 [阅读原文](https://arxiv.org/abs/2610.20782)
 

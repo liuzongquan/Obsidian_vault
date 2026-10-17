@@ -2,15 +2,15 @@
 title: "Contextual Probability and Operational Minimality in Tug-of-War Decision Making"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 66
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.10034"
 tags: ["Tug-of-War", "上下文概率", "量子决策"]
 ---
 
 # Contextual Probability and Operational Minimality in Tug-of-War Decision Making
 
-通过Tug-of-War决策框架推导最小语义修复条件，构建量子TOW仪器并给出上下文性见证。
+从Tug-of-War决策原理推导最小语义修复与上下文概率出现条件，并构造量子TOW装置突破非contextuality界。
 
 [阅读原文](https://arxiv.org/abs/2601.10034)
 

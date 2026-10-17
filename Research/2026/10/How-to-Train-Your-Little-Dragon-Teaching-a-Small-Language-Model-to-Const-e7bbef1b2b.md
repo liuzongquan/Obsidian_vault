@@ -3,14 +3,14 @@ title: "How to Train Your Little Dragon: Teaching a Small Language Model to Cons
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20980"
-tags: ["Little Dragon", "GPU优化脚本", "8B模型"]
+tags: ["Little Dragon", "GPU内核优化", "8B模型"]
 ---
 
 # How to Train Your Little Dragon: Teaching a Small Language Model to Construct and Refine GPU Optimization Scripts
 
-训练8B模型生成并改进GPU优化脚本，构造与改进正确率分别达91.27%与92.01%。
+训练8B小模型生成并改进GPU优化脚本，正确率超91%并在多数任务上快于多个前沿大模型。
 
 [阅读原文](https://arxiv.org/abs/2610.20980)
 

@@ -2,15 +2,15 @@
 title: "Momentum, Commentary Tone, and Earnings Surprise in LLM Financial Forecasts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22043"
-tags: ["财务预测", "评论语调", "动量"]
+tags: ["LLM财务预测", "动量", "盈利超预期"]
 ---
 
 # Momentum, Commentary Tone, and Earnings Surprise in LLM Financial Forecasts
 
-论文用合成财报测试6个模型，发现语调与动量的影响常超过EPS超预期。
+构造合成财报测试六款模型，发现评论语调与动量对LLM财务预测的影响在多数模型中超过EPS意外。
 
 [阅读原文](https://arxiv.org/abs/2610.22043)
 

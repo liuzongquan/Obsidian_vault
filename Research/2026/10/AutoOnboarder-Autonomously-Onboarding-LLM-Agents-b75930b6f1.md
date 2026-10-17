@@ -2,15 +2,15 @@
 title: "AutoOnboarder: Autonomously Onboarding LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21218"
-tags: ["AutoOnboarder", "Agent上手", "成本"]
+tags: ["AutoOnboarder", "Agent适配", "成本优化"]
 ---
 
 # AutoOnboarder: Autonomously Onboarding LLM Agents
 
-AutoOnboarder让Onboarder编码Agent自动调优模型、提示与harness，在基因组表单任务上以最高29倍更低成本匹配基线。
+论文提出 AutoOnboarder 自动调优模型、提示与 harness，在基因测序表单任务上以最多低 29 倍成本追平 Gemini 3.5 Flash。
 
 [阅读原文](https://arxiv.org/abs/2610.21218)
 

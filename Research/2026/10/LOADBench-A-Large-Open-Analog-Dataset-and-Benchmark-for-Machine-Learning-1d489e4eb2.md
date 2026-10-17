@@ -2,15 +2,15 @@
 title: "LOADBench: A Large Open Analog Dataset and Benchmark for Machine Learning in IC Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21591"
-tags: ["LOADBench", "模拟IC", "开源数据集"]
+tags: ["LOADBench", "模拟IC设计", "数据集"]
 ---
 
 # LOADBench: A Large Open Analog Dataset and Benchmark for Machine Learning in IC Design
 
-发布含百余种运放拓扑的开源模拟IC数据集与六项标准化机器学习基准。
+开源含百余种运放拓扑的数据集与六项标准化基准任务，供模拟IC设计的机器学习研究。
 
 [阅读原文](https://arxiv.org/abs/2610.21591)
 

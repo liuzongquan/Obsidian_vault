@@ -2,15 +2,15 @@
 title: "Bridging the Gap: Converting Read Text to Conversational Dialogue"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 68
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.18001"
-tags: ["PACC", "语音转换", "HiFi-GAN"]
+tags: ["PACC", "朗读转对话", "HiFi-GAN"]
 ---
 
 # Bridging the Gap: Converting Read Text to Conversational Dialogue
 
-提出PACC方法将朗读语音转为自然对话语音，提升自然度与MOS评分。
+提出PACC方法用HiFi-GAN与韵律调整将朗读语音转为自然对话语音。
 
 [阅读原文](https://arxiv.org/abs/2605.18001)
 

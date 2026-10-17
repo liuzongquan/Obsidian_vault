@@ -2,15 +2,15 @@
 title: "Wolof-Adapted Industry-Ready Open-Weight Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20824"
-tags: ["Wolof", "开源权重", "多语言适配"]
+tags: ["Wolof", "开源权重", "指令微调"]
 ---
 
 # Wolof-Adapted Industry-Ready Open-Weight Language Models
 
-发布0.6B-14B适配沃洛夫语的开源权重模型，8B与14B接近更大商用系统。
+发布0.6B-14B沃洛夫语开源权重模型，在63项任务上表现良好且保持多语言能力。
 
 [阅读原文](https://arxiv.org/abs/2610.20824)
 

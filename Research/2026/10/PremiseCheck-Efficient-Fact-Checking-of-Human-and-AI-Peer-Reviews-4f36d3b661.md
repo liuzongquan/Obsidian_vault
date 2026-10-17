@@ -2,15 +2,15 @@
 title: "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21046"
-tags: ["PremiseCheck", "事实核查", "ReviewFact"]
+tags: ["PremiseCheck", "同行评审", "事实核查"]
 ---
 
 # PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews
 
-论文提出PremiseCheck与ReviewFact基准，以约一半成本接近GPT-5.5的审稿事实核查准确率。
+提出PremiseCheck框架，先由LLM将评审意见拆成显式前提再由判定模型核查，成本约为前沿模型一半。
 
 [阅读原文](https://arxiv.org/abs/2610.21046)
 

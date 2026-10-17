@@ -2,15 +2,15 @@
 title: "What Tracks Hard-Negative Transfer? A Study of Lexical and Semantic Signals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.20990"
-tags: ["难负例迁移", "词汇残差", "稠密检索"]
+tags: ["难负例", "稠密检索", "词汇残差"]
 ---
 
 # What Tracks Hard-Negative Transfer? A Study of Lexical and Semantic Signals
 
-研究难负例监督中哪些信号追踪稠密检索迁移，发现IDF加权词汇非覆盖度可复现迁移排序。
+发现IDF加权词汇残差能在全部六个骨干设置中复现难负例来源的检索迁移排序，语义统计量则无法复现。
 
 [阅读原文](https://arxiv.org/abs/2603.20990)
 

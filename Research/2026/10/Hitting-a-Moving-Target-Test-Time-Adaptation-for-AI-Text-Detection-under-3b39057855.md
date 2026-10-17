@@ -2,15 +2,15 @@
 title: "Hitting a Moving Target: Test-Time Adaptation for AI Text Detection under Continual Distribution Shift"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.25152"
-tags: ["AI文本检测", "测试时适应", "分布偏移"]
+tags: ["AI文本检测", "测试时适应", "分布漂移"]
 ---
 
 # Hitting a Moving Target: Test-Time Adaptation for AI Text Detection under Continual Distribution Shift
 
-提出利用推理时同质性的测试时适应方法，在持续分布偏移下提升AI文本检测鲁棒性。
+利用推理时样本同质性做测试时适应，Pangram仅检出27.0%对抗AI文本，其方法达93.3%。
 
 [阅读原文](https://arxiv.org/abs/2606.25152)
 

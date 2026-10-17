@@ -2,15 +2,15 @@
 title: "Self-Programmed Execution for Language-Model Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.06898"
-tags: ["自编程执行", "Spell", "智能体编排"]
+tags: ["Spell", "自编程执行", "Agent编排"]
 ---
 
 # Self-Programmed Execution for Language-Model Agents
 
-提出自编程执行SPE，让模型补全本身作为编排程序，并设计Lisp方言Spell，前沿模型可上下文学习完成智能体任务。
+提出自编程执行SPE与可自我改写重求值的Lisp方言Spell，未训练的前沿模型可上下文学会并完成复杂Agent任务。
 
 [阅读原文](https://arxiv.org/abs/2605.06898)
 

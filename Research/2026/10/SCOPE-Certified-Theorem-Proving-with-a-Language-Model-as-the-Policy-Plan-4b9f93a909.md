@@ -3,14 +3,14 @@ title: "SCOPE: Certified Theorem Proving with a Language Model as the Policy Pla
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 84
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.08319"
-tags: ["SCOPE", "定理证明", "算子规划"]
+tags: ["SCOPE", "定理证明", "Lean"]
 ---
 
 # SCOPE: Certified Theorem Proving with a Language Model as the Policy Planner
 
-提出SCOPE用语言模型规划算子、符号引擎执行、编译器渲染证明，218题认证191题，远优于7B证明器。
+让LM只做算子规划、符号引擎执行数值计算，135M模型在218题Lean证明集上认证87.6%，远超7B证明模型。
 
 [阅读原文](https://arxiv.org/abs/2610.08319)
 

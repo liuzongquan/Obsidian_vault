@@ -2,15 +2,15 @@
 title: "Can LLMs Tell Stories Out of Order? A Corpus and Benchmark for Nonlinear Narrative Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21468"
-tags: ["非线性叙事", "故事图", "基准"]
+tags: ["非线性叙事", "基准", "故事生成"]
 ---
 
 # Can LLMs Tell Stories Out of Order? A Corpus and Benchmark for Nonlinear Narrative Generation
 
-论文发布83部作品的非线性叙事基准，发现模型默认更倾向按时间顺序讲故事。
+构建83部作品的非线性叙事基准，发现19个模型默认更倾向按时间顺序讲述，读者更偏好依故事图写成的版本。
 
 [阅读原文](https://arxiv.org/abs/2610.21468)
 

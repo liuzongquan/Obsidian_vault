@@ -2,15 +2,15 @@
 title: "Agent Gym: A Framework for Continuous Evaluation and Evolution of LLM Agents Through Human-in-the-Loop Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.15591"
-tags: ["Agent Gym", "持续评估", "人在回路"]
+tags: ["Agent Gym", "人在回路", "上线后校正"]
 ---
 
 # Agent Gym: A Framework for Continuous Evaluation and Evolution of LLM Agents Through Human-in-the-Loop Feedback
 
-提出Agent Gym框架包装现有LLM Agent，提供持续评估与演化循环，支持专家自然语言验证新修正规则。
+用宪法层、运行时校正与学习闭环实现Agent部署后持续评估与行为修正，附发票处理开源参考实现。
 
 [阅读原文](https://arxiv.org/abs/2608.15591)
 

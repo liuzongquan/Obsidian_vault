@@ -2,15 +2,15 @@
 title: "CoSTA: Compressed Speech Token Adaptation for Efficient Spoken Dialogue Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21143"
-tags: ["CoSTA", "语音对话", "token压缩"]
+tags: ["CoSTA", "语音对话", "压缩token"]
 ---
 
 # CoSTA: Compressed Speech Token Adaptation for Efficient Spoken Dialogue Models
 
-论文提出CoSTA解耦生成与合成token空间，语音token生成速度提升约1.7倍。
+提出兼容性保持的CoSTA框架解耦生成与合成token空间，语音token生成速度提升约1.7倍。
 
 [阅读原文](https://arxiv.org/abs/2610.21143)
 

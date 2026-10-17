@@ -2,15 +2,15 @@
 title: "Minimal Witness Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.07226"
 tags: ["MWRL", "最小见证", "强化学习"]
 ---
 
 # Minimal Witness Reinforcement Learning
 
-提出最小见证强化学习MWRL，利用成功提议集合覆盖率分配信用，从验证器反馈恢复最小见证。
+将最小充分见证识别形式化，提出MWRL从验证器反馈学习完整见证族。
 
 [阅读原文](https://arxiv.org/abs/2610.07226)
 

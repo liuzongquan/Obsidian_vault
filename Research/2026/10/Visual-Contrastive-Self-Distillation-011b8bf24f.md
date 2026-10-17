@@ -2,15 +2,15 @@
 title: "Visual Contrastive Self-Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.21556"
-tags: ["VCSD", "自蒸馏", "视觉对比"]
+tags: ["VCSD", "在线自蒸馏", "视觉对比"]
 ---
 
 # Visual Contrastive Self-Distillation
 
-提出视觉对比自蒸馏VCSD，利用原图与擦除控制图概率差，Qwen3-VL七基准聚合提升至76.26%。
+用原图与内容擦除图的分布差异构造自蒸馏信号，Qwen3-VL-8B七基准总分由72.51%升至76.26%。
 
 [阅读原文](https://arxiv.org/abs/2607.21556)
 

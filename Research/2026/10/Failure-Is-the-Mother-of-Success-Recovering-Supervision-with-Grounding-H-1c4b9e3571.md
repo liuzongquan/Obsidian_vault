@@ -2,15 +2,15 @@
 title: "Failure Is the Mother of Success: Recovering Supervision with Grounding Hindsight"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21018"
-tags: ["RSHD", "GRPO", "失败回放"]
+tags: ["RSHD", "GRPO", "失败重放"]
 ---
 
 # Failure Is the Mother of Success: Recovering Supervision with Grounding Hindsight
 
-提出回放选择式事后蒸馏RSHD，将全失败的GRPO样本经纠错笔记重解验证后转为监督，跨模型与领域稳定提升。
+论文提出 RSHD，把失败尝试改写为纠正提示并按重放成功率准入，从全失败组中恢复监督并优于 GRPO。
 
 [阅读原文](https://arxiv.org/abs/2610.21018)
 

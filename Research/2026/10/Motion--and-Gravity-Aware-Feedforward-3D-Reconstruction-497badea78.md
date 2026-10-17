@@ -2,15 +2,15 @@
 title: "Motion- and Gravity-Aware Feedforward 3D Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22177"
-tags: ["3D重建", "运动先验", "重力先验"]
+tags: ["3D重建", "运动先验", "特权信息"]
 ---
 
 # Motion- and Gravity-Aware Feedforward 3D Reconstruction
 
-将运动光流与重力方向作为特权信息注入前馈Transformer，提升动态场景3D重建精度与鲁棒性。
+以残差光流与重力方向作为训练期特权信息注入前馈Transformer，动态与弱几何场景重建精度提升。
 
 [阅读原文](https://arxiv.org/abs/2610.22177)
 

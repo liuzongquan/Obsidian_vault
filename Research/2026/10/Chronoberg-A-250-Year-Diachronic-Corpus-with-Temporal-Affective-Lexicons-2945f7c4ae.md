@@ -2,15 +2,15 @@
 title: "Chronoberg: A 250-Year Diachronic Corpus with Temporal Affective Lexicons for Language Model Analysis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.22360"
-tags: ["Chronoberg", "历时语料库", "情感词典"]
+tags: ["Chronoberg", "历时语料", "情感词典"]
 ---
 
 # Chronoberg: A 250-Year Diachronic Corpus with Temporal Affective Lexicons for Language Model Analysis
 
-发布覆盖250年英语书籍的Chronoberg语料库及时间情感词典，揭示LLM语义历时变化困难。
+发布跨越250年英文书籍的时序语料与情感词典，揭示现代LLM难以处理词义历时变化并需时序感知训练。
 
 [阅读原文](https://arxiv.org/abs/2509.22360)
 

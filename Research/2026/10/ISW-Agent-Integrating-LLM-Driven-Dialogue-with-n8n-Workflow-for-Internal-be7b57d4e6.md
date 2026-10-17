@@ -2,15 +2,15 @@
 title: "ISW-Agent: Integrating LLM-Driven Dialogue with n8n Workflow for Internal Solitary Wave Remote Sensing Image Processing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21502"
 tags: ["ISW-Agent", "n8n工作流", "遥感"]
 ---
 
 # ISW-Agent: Integrating LLM-Driven Dialogue with n8n Workflow for Internal Solitary Wave Remote Sensing Image Processing
 
-ISW-Agent将LLM对话与n8n工作流结合处理内孤立波遥感，120条指令下严格任务匹配率94.2%。
+ISW-Agent融合LLM对话与n8n工作流处理内孤立波遥感图像，中文指令匹配率94.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.21502)
 

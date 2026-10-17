@@ -3,14 +3,14 @@ title: "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21270"
-tags: ["医疗Agent", "升级可靠", "基准"]
+tags: ["升级可靠性", "医疗Agent", "工作流状态"]
 ---
 
 # Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures
 
-构建400个医疗工作流片段基准审计升级可靠性，模型干净准确率0.97但在冲突下漏掉32-97%的必要升级。
+论文用 400 个合成医疗工作流评估升级可靠性，模型干净准确率 0.97 但漏掉 32%–97% 的必要升级。
 
 [阅读原文](https://arxiv.org/abs/2610.21270)
 

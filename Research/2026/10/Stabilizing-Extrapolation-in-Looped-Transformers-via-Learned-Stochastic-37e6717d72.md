@@ -2,15 +2,15 @@
 title: "Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29983"
-tags: ["随机停止", "长度泛化", "循环模型"]
+tags: ["循环Transformer", "随机停机", "长度外推"]
 ---
 
 # Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping
 
-研究循环Transformer长度泛化中的OOD方差，发现随机化循环次数和RL-Halting可稳定预测。
+将循环Transformer外推方差归因于长度与循环数伪相关，训练时随机化循环数并学习停机可显著稳定OOD表现。
 
 [阅读原文](https://arxiv.org/abs/2606.29983)
 

@@ -2,15 +2,15 @@
 title: "STAMP: Symmetric Temporal Averaging Message Passing for Domain Adaptation in Chronologically Split Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2411.10957"
 tags: ["STAMP", "时序图", "域适应"]
 ---
 
 # STAMP: Symmetric Temporal Averaging Message Passing for Domain Adaptation in Chronologically Split Graphs
 
-提出STAMP时序均衡消息传递，缓解按时间切分图的分布偏移，在ogbn-arxiv和ogbn-mag达SOTA。
+提出时间戳均衡的对称时间平均消息传递，缓解时序划分图分布的漂移，ogbn-arxiv与ogbn-mag达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2411.10957)
 

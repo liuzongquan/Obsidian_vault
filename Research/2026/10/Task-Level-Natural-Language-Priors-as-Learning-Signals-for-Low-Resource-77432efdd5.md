@@ -2,15 +2,15 @@
 title: "Task-Level Natural Language Priors as Learning Signals for Low-Resource LLM Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.02244"
-tags: ["PGT", "对比先验引导", "低资源训练"]
+tags: ["PGT", "任务级先验", "少样本微调"]
 ---
 
 # Task-Level Natural Language Priors as Learning Signals for Low-Resource LLM Training
 
-提出Prior-Guided Tuning与CPS，将任务级自然语言先验作为训练信号，在Jigsaw子组Macro F1提升10.7点。
+提出用正负先验条件损失注入任务级自然语言先验，误导性诊断建议下准确率提升8.2个百分点。
 
 [阅读原文](https://arxiv.org/abs/2609.02244)
 

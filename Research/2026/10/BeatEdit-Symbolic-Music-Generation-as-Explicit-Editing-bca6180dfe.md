@@ -2,15 +2,15 @@
 title: "BeatEdit: Symbolic Music Generation as Explicit Editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.11124"
-tags: ["BeatEdit", "符号音乐生成", "编辑式生成"]
+tags: ["BeatEdit", "符号音乐", "编辑式生成"]
 ---
 
 # BeatEdit: Symbolic Music Generation as Explicit Editing
 
-提出BeatEdit首个基于显式编辑的符号音乐生成框架，在纠错、伴奏编辑和补全上优于基线。
+首个基于显式编辑操作的符号音乐生成框架，三类编辑密度任务上精度与听感优于自回归和扩散方法。
 
 [阅读原文](https://arxiv.org/abs/2607.11124)
 

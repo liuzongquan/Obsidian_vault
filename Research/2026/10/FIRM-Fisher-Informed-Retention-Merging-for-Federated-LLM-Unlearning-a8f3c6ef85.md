@@ -2,15 +2,15 @@
 title: "FIRM: Fisher-Informed Retention Merging for Federated LLM Unlearning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21720"
-tags: ["FIRM", "联邦遗忘", "Fisher统计"]
+tags: ["FIRM", "联邦遗忘", "Fisher"]
 ---
 
 # FIRM: Fisher-Informed Retention Merging for Federated LLM Unlearning
 
-论文提出FIRM单轮联邦LLM遗忘聚合框架，用Fisher统计抑制幅度爆炸，在WMDP等提升保留效用。
+提出单轮联邦LLM遗忘聚合框架FIRM，用客户端Fisher统计构造归一化基础合并与保留敏感参数投影。
 
 [阅读原文](https://arxiv.org/abs/2610.21720)
 

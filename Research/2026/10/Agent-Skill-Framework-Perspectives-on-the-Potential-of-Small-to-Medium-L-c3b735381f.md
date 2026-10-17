@@ -2,15 +2,15 @@
 title: "Agent Skill Framework: Perspectives on the Potential of Small to Medium Language Models in Industrial Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.16653"
-tags: ["Agent技能", "中小模型", "工业部署"]
+tags: ["Agent技能", "中小模型", "GPU成本"]
 ---
 
 # Agent Skill Framework: Perspectives on the Potential of Small to Medium Language Models in Industrial Environments
 
-大规模评估Agent技能框架在270M至80B开源模型上的效果，30B至80B获益明显，小模型常选错技能。
+大规模实证评估skill范式在270M-80B开源模型上的效果，发现极小模型难以正确检索技能，30B以上收益明显。
 
 [阅读原文](https://arxiv.org/abs/2602.16653)
 

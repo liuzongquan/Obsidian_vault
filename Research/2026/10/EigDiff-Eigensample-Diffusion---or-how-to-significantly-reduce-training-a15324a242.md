@@ -2,15 +2,15 @@
 title: "EigDiff: Eigensample Diffusion - or how to significantly reduce training dataset size with marginal performance variation?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20999"
-tags: ["EigDiff", "特征样本", "数据集压缩"]
+tags: ["EigDiff", "扩散模型", "训练数据缩减"]
 ---
 
 # EigDiff: Eigensample Diffusion - or how to significantly reduce training dataset size with marginal performance variation?
 
-提出EigDiff用CLIP空间特征样本选子集，训练数据最多减少14倍而性能变化很小。
+利用CLIP空间特征向量挑选代表性样本，EigDiff将扩散模型训练数据最多减少14倍且性能变化有限。
 
 [阅读原文](https://arxiv.org/abs/2610.20999)
 

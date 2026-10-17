@@ -2,15 +2,15 @@
 title: "D-DOIT: Training-free Adaptation of Discrete Diffusion via Doob's h-Transform"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04938"
-tags: ["D-DOIT", "离散扩散", "Doob变换"]
+tags: ["D-DOIT", "离散扩散", "免训练适配"]
 ---
 
 # D-DOIT: Training-free Adaptation of Discrete Diffusion via Doob's h-Transform
 
-提出免训练离散扩散适应方法D-DOIT，通过Doob变换重加权反向转移，在DNA和蛋白设计上领先。
+提出免训练D-DOIT，用离散Doob h变换引导离散扩散采样，在DNA设计与蛋白逆折叠上优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.04938)
 

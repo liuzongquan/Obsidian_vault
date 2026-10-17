@@ -2,15 +2,15 @@
 title: "INTERVenE: Temporal-Abstraction-Interval Based Transformers for Short-Horizon Medical Event Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.29901"
-tags: ["INTERVenE", "临床时间抽象", "MIMIC-IV"]
+tags: ["INTERVenE", "EHR", "时间抽象"]
 ---
 
 # INTERVenE: Temporal-Abstraction-Interval Based Transformers for Short-Horizon Medical Event Prediction
 
-提出基于知识时间抽象的Transformer架构INTERVenE，在MIMIC-IV上AUROC达0.901。
+以知识驱动时间抽象token流为输入构建Transformer，MIMIC-IV 57078次入院上AUROC 0.901、AUPRC 0.672。
 
 [阅读原文](https://arxiv.org/abs/2608.29901)
 

@@ -2,15 +2,15 @@
 title: "Efficient Pairwise Difference Learning: A Comparative Study of Encoding Strategies and Training Pair Selection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21644"
-tags: ["PDC", "编码策略", "配对选择"]
+tags: ["成对差分学习", "编码策略", "分类"]
 ---
 
 # Efficient Pairwise Difference Learning: A Comparative Study of Encoding Strategies and Training Pair Selection
 
-论文系统比较成对差分学习的编码与配对选择，上三角配对省约40%时间且精度损失可忽略。
+系统比较成对差分学习的四种编码与四种配对选择策略，发现三元组绝对差编码最优且上三角配对省约40%时间。
 
 [阅读原文](https://arxiv.org/abs/2610.21644)
 

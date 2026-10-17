@@ -2,15 +2,15 @@
 title: "Improving Environment-Agnostic Coding Agents: The Role of Scaffolding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22289"
-tags: ["编码智能体", "脚手架", "ARC-AGI-3"]
+tags: ["代码智能体", "脚手架", "ARC-AGI-3"]
 ---
 
 # Improving Environment-Agnostic Coding Agents: The Role of Scaffolding
 
-研究环境无关编码智能体，发现开发者提供的流程脚手架仍显著影响表现。
+在多环境评估环境无关的Codex智能体，发现开发者提供的流程脚手架仍带来明显收益。
 
 [阅读原文](https://arxiv.org/abs/2610.22289)
 

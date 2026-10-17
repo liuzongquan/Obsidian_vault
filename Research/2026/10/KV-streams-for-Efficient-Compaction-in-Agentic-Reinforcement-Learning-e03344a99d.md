@@ -2,15 +2,15 @@
 title: "KV-streams for Efficient Compaction in Agentic Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 84
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.35750"
-tags: ["KV-streams", "上下文压缩", "智能体RL"]
+tags: ["KV-streams", "上下文压缩", "2.6-5倍加速"]
 ---
 
 # KV-streams for Efficient Compaction in Agentic Reinforcement Learning
 
-提出KV-streams，流式传递KV缓存而非每次压缩后清空，兼容多种压缩，训练吞吐提升2.6-5倍。
+提出KV-streams流式保留KV缓存，使三类上下文压缩策略训练提速2.6至5倍。
 
 [阅读原文](https://arxiv.org/abs/2609.35750)
 

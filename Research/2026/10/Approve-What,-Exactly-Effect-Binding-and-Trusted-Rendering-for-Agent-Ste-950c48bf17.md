@@ -2,15 +2,15 @@
 title: "Approve What, Exactly? Effect Binding and Trusted Rendering for Agent Step-Up Authorization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21063"
-tags: ["Agent授权", "ASU", "AP2"]
+tags: ["ASU", "Agent授权", "审批绑定"]
 ---
 
 # Approve What, Exactly? Effect Binding and Trusted Rendering for Agent Step-Up Authorization
 
-论文审计12类审批攻击，提出ASU网关，伪造叙述攻击成功率由0.54降至0.03。
+提出ASU网关用规范效果描述渲染审批卡并由passkey签名，将伪造叙述攻击成功率从0.54降至0.03。
 
 [阅读原文](https://arxiv.org/abs/2610.21063)
 

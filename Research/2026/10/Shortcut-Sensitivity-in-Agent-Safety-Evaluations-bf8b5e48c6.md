@@ -2,15 +2,15 @@
 title: "Shortcut Sensitivity in Agent-Safety Evaluations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22243"
-tags: ["捷径审计", "安全评测", "TS-Guard"]
+tags: ["捷径审计", "智能体安全评测", "护栏"]
 ---
 
 # Shortcut Sensitivity in Agent-Safety Evaluations
 
-提出三级捷径审计框架，发现Agent安全评测数据中的表征线索会实质改变守卫判定。
+三级捷径审计显示评测数据的表面线索可显著改变护栏决策与测得的安全性能。
 
 [阅读原文](https://arxiv.org/abs/2610.22243)
 

@@ -2,15 +2,15 @@
 title: "From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21767"
-tags: ["PhysClosureBench", "物理研究", "研究闭环"]
+tags: ["PhysClosureBench", "科研智能体", "物理研究"]
 ---
 
 # From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research
 
-发布50项物理研究任务的PhysClosureBench，7个前沿模型最高仅32.7%达成完全闭环。
+提出50项物理研究任务基准，前沿模型Claude-Opus-5仅32.7%达到完整研究闭环。
 
 [阅读原文](https://arxiv.org/abs/2610.21767)
 

@@ -2,15 +2,15 @@
 title: "LCPNet: Latent Consistent Proximal Unfolding Network for Infrared Small Target Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.04603"
-tags: ["LCPNet", "红外小目标检测", "深度展开"]
+tags: ["LCPNet", "红外小目标", "展开网络"]
 ---
 
 # LCPNet: Latent Consistent Proximal Unfolding Network for Infrared Small Target Detection
 
-提出潜在一致近端展开网络LCPNet，在潜空间展开并引入共享优化记忆，提升红外小目标检测。
+提出隐空间一致近端展开网络检测红外小目标，低秩先验在隐空间展开，四个公开基准上低虚警且效率有竞争力。
 
 [阅读原文](https://arxiv.org/abs/2607.04603)
 

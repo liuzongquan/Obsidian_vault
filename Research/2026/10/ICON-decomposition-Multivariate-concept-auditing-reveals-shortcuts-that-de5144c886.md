@@ -2,15 +2,15 @@
 title: "ICON decomposition: Multivariate concept auditing reveals shortcuts that neural networks rely on"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.26083"
-tags: ["ICON", "概念审计", "捷径学习"]
+tags: ["ICON", "捷径学习", "概念审计"]
 ---
 
 # ICON decomposition: Multivariate concept auditing reveals shortcuts that neural networks rely on
 
-提出ICON分解审计神经网络概念依赖，条件方差分解区分真实驱动概念与仅编码的相关概念。
+提出ICON把中间表示方差按概念与结果条件分解，比线性探针更准确地分离模型真正依赖的捷径概念。
 
 [阅读原文](https://arxiv.org/abs/2608.26083)
 

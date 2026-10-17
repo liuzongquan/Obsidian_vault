@@ -2,15 +2,15 @@
 title: "X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21450"
-tags: ["X-Fly", "空中VLN", "全chunk"]
+tags: ["X-Fly", "空中导航", "视觉语言导航"]
 ---
 
 # X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation
 
-论文提出X-Fly分阶段训练框架，test-seen成功率74.18%，远超全chunk行为克隆的16.45%。
+提出分阶段训练的X-Fly实现全块空中视觉语言导航，test-seen成功率74.18%远超全块行为克隆的16.45%。
 
 [阅读原文](https://arxiv.org/abs/2610.21450)
 

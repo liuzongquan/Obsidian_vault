@@ -2,15 +2,15 @@
 title: "Temporal Specification Guidance for Text-to-Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20822"
 tags: ["TSG", "时序逻辑", "文生视频"]
 ---
 
 # Temporal Specification Guidance for Text-to-Video Generation
 
-TSG将时序约束写成形式化时序逻辑目标引导视频采样，在5个模型上将时序约束满足率较CFG提升9.5-20个百分点。
+论文提出免训练时序规格引导 TSG，用可微时序逻辑分数引导去噪，在 220 条提示上比 CFG 提升 9.5–20 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.20822)
 

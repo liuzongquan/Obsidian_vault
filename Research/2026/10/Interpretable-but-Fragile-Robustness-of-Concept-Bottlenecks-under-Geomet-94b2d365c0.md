@@ -3,14 +3,14 @@ title: "Interpretable but Fragile? Robustness of Concept Bottlenecks under Geome
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.38625"
-tags: ["概念瓶颈", "鲁棒性", "可解释性"]
+tags: ["概念瓶颈", "鲁棒性", "扰动评估"]
 ---
 
 # Interpretable but Fragile? Robustness of Concept Bottlenecks under Geometric-Semantic Perturbations
 
-通过生成器框架比较标准分类器和概念瓶颈模型鲁棒性，发现可解释性不必然带来鲁棒性。
+提出生成器评估框架，比较概念瓶颈模型在几何与语义扰动下的经验及可认证鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2609.38625)
 

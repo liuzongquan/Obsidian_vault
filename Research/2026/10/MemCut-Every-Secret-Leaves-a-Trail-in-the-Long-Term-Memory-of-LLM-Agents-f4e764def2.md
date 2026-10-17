@@ -2,15 +2,15 @@
 title: "MemCut: Every Secret Leaves a Trail in the Long-Term Memory of LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21405"
 tags: ["MemCut", "记忆遗忘", "隐私"]
 ---
 
 # MemCut: Every Secret Leaves a Trail in the Long-Term Memory of LLM Agents
 
-提出MemCut基准评测LLM Agent按用户请求遗忘的能力，456个秘密带完整证据链，现有删除基线仍有39-76%残留可恢复。
+论文发布 MemCut 基准衡量 Agent 长期记忆的用户请求遗忘能力，现有删除基线仍残留 39%–76% 恢复率。
 
 [阅读原文](https://arxiv.org/abs/2610.21405)
 

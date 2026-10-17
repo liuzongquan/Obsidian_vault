@@ -2,15 +2,15 @@
 title: "Selection Is Not Learning: Choosing Model Futures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22029"
-tags: ["HeirCommit", "自演化模型", "继承决策"]
+tags: ["HeirCommit", "自进化模型", "EvoHeir"]
 ---
 
 # Selection Is Not Learning: Choosing Model Futures
 
-论文指出自演化模型的选择-更新鸿沟，HeirCommit把有害更新占比降低68–83%。
+指出自进化LLM的「选择即学习」偏差，提出用新题评估决定是否继承权重，EvoHeir数学均分较Agent0高5.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.22029)
 

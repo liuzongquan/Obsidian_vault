@@ -2,15 +2,15 @@
 title: "Evaluating Inquiry Learning in LLM-Based Agents: Hypothesizing, Reasoning, and Exploration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21604"
-tags: ["探究学习", "假设生成", "LLM智能体"]
+tags: ["探究学习", "LLM智能体", "Countdown"]
 ---
 
 # Evaluating Inquiry Learning in LLM-Based Agents: Hypothesizing, Reasoning, and Exploration
 
-构建交互式探究评测框架，发现LLM探索与假设迭代能力有限，教学式引导可提升表现。
+构建交互式数学环境评估LLM智能体的探究能力，发现内在探究与假设细化能力有限。
 
 [阅读原文](https://arxiv.org/abs/2610.21604)
 

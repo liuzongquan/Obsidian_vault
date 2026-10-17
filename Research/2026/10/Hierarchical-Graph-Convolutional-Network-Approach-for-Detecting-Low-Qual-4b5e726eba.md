@@ -2,15 +2,15 @@
 title: "Hierarchical Graph Convolutional Network Approach for Detecting Low-Quality Documents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-16T12:00:00+08:00"
+score: 66
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21350"
-tags: ["HGCN", "低质文档", "一致性检测"]
+tags: ["HGCN", "低质文档检测", "一致性"]
 ---
 
 # Hierarchical Graph Convolutional Network Approach for Detecting Low-Quality Documents
 
-提出层次图卷积网络检测文档内部不一致与标题正文不符，自建数据集准确率91.20%，公开数据集92.00%。
+论文提出层级图卷积网络检测文档内部不一致与标题正文不符，自建数据集准确率 91.20%。
 
 [阅读原文](https://arxiv.org/abs/2610.21350)
 

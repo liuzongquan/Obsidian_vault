@@ -2,15 +2,15 @@
 title: "TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22099"
-tags: ["TIPS", "扩散语言模型", "推理时策略"]
+tags: ["TIPS", "扩散语言模型", "测试时策略"]
 ---
 
 # TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models
 
-提出60万参数TIPS控制器，通过强化学习选择扩散语言模型反掩码位置，GSM8K准确率提升12.1点。
+TIPS用约60万参数控制器学习扩散LM的揭示与重掩码，GSM8K/MATH-500准确率超最强基线约12个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.22099)
 

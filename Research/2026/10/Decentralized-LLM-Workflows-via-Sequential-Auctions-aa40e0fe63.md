@@ -2,15 +2,15 @@
 title: "Decentralized LLM Workflows via Sequential Auctions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22201"
-tags: ["去中心化市场", "序贯拍卖", "LLM工作流"]
+tags: ["顺序拍卖", "去中心化LLM", "竞价算法"]
 ---
 
 # Decentralized LLM Workflows via Sequential Auctions
 
-研究去中心化市场中异构智能体通过序贯拍卖完成多步任务，四种投标算法在三种拍卖协议下维持利润与任务成功率。
+把多步任务求解组织为自利Agent的顺序拍卖市场，比较四种竞价算法在三种拍卖协议下的利润与任务成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.22201)
 

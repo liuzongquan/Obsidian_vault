@@ -2,15 +2,15 @@
 title: "Do Agents Need a New Kind of Paper? SPRA: Structured Paper Representation for Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21424"
-tags: ["SPRA", "论文表示", "Schema-RAG"]
+tags: ["SPRA", "结构化论文表示", "Schema-RAG"]
 ---
 
 # Do Agents Need a New Kind of Paper? SPRA: Structured Paper Representation for Agents
 
-提出面向Agent的结构化论文表示SPRA，覆盖逾百万AI论文，科学问答较段落检索提升0.381/5且token消耗显著降低。
+论文提出面向 Agent 的结构化论文表示 SPRA，覆盖百万篇 AI 论文，源条件科学问答提升 0.381/5 且 token 减少 28.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.21424)
 

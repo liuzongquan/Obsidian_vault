@@ -2,15 +2,15 @@
 title: "DemoStream: Batched Task-and-Motion-Plan Optimization for Automated Learning from Demonstration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22020"
-tags: ["DemoStream", "TAMP", "示教学习"]
+tags: ["DemoStream", "TAMP", "行为克隆"]
 ---
 
 # DemoStream: Batched Task-and-Motion-Plan Optimization for Automated Learning from Demonstration
 
-论文提出DemoStream，批量TAMP采样与约束满足，真机每小时采集66条演示。
+DemoStream用批量任务与运动规划采样优化示范质量，真机每小时采集66条示范并提升行为克隆成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.22020)
 

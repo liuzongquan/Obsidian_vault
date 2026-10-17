@@ -2,15 +2,15 @@
 title: "Memorilla: Latent Semantic Memory for LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21375"
-tags: ["Memorilla", "记忆token", "FactKG"]
+tags: ["Memorilla", "记忆token", "长文本"]
 ---
 
 # Memorilla: Latent Semantic Memory for LLMs
 
-论文提出记忆系统Memorilla，仅用16个记忆token在8个基准中5个最佳，FactKG达84.33%。
+提出Memorilla用16个查询相关记忆token编码文档集，8个基准中5个最优，FactKG达84.33%且token少108倍。
 
 [阅读原文](https://arxiv.org/abs/2610.21375)
 

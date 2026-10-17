@@ -2,15 +2,15 @@
 title: "Witness Overlap: Directional Provenance Inside Open-Weight Model Families"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.31784"
-tags: ["模型溯源", "方向性判定", "Witness Overlap"]
+tags: ["模型溯源", "方向判定", "权重派生"]
 ---
 
 # Witness Overlap: Directional Provenance Inside Open-Weight Model Families
 
-提出Witness Overlap训练无关白盒测试判断模型亲子方向，176个checkpoint上95.3%亲子决策定向正确。
+提出免训练白盒测试判断权重派生方向，176个checkpoint上95.3%的父子关系判断正确。
 
 [阅读原文](https://arxiv.org/abs/2609.31784)
 

@@ -2,15 +2,15 @@
 title: "TensorDex: A Compact, Tensor-Centric Storage System for Modern AI Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.17104"
-tags: ["TensorDex", "张量级压缩", "模型存储"]
+tags: ["TensorDex", "增量压缩", "模型存储"]
 ---
 
 # TensorDex: A Compact, Tensor-Centric Storage System for Modern AI Models
 
-提出张量中心无损存储系统TensorDex，在Hugging Face模型上降低存储70.5%。
+提出张量粒度无损增量压缩存储系统，在2890个Hugging Face模型上减少70.5%存储占用，压缩吞吐22.9GB/s。
 
 [阅读原文](https://arxiv.org/abs/2604.17104)
 

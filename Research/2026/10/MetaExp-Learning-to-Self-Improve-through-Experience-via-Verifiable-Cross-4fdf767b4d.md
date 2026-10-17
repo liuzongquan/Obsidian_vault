@@ -2,15 +2,15 @@
 title: "MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 83
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21492"
-tags: ["MetaExp", "经验学习", "跨任务"]
+tags: ["MetaExp", "经验学习", "Qwen3.5-122B"]
 ---
 
 # MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling
 
-提出MetaExp用可控跨任务结构训练经验学习能力，在4956条轨迹上微调Qwen3.5-122B，SpreadsheetBench提升8.5分、AutomationBench提升14.8分。
+提出MetaExp用可验证跨任务环境训练经验学习能力，SpreadsheetBench提升8.5分。
 
 [阅读原文](https://arxiv.org/abs/2610.21492)
 

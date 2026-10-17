@@ -2,15 +2,15 @@
 title: "The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20665"
-tags: ["RealtimeBench", "实时Agent", "TORSI"]
+tags: ["RealtimeBench", "TORSI", "实时Agent"]
 ---
 
 # The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock
 
-提出RealtimeBench在游戏持续运行下评测Agent，并用TORSI双时间尺度自学将Jev得分从13.51提至24.19。
+论文提出 RealtimeBench 在游戏持续运行时评测 Agent，并用双时间尺度离线递归自我改进将 Jev 得分从 13.51 提到 24.19。
 
 [阅读原文](https://arxiv.org/abs/2610.20665)
 

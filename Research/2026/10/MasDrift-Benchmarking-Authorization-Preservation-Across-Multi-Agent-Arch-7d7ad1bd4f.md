@@ -2,15 +2,15 @@
 title: "MasDrift: Benchmarking Authorization Preservation Across Multi-Agent Architectures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07556"
-tags: ["MasDrift", "多智能体授权", "约束漂移"]
+tags: ["MasDrift", "多Agent授权", "基准"]
 ---
 
 # MasDrift: Benchmarking Authorization Preservation Across Multi-Agent Architectures
 
-发布MasDrift基准，用600个良性任务评估多智能体授权保持，发现中心化层级完成率更高。
+发布600项任务的多智能体授权保持基准，集中式层级完成率93.9-98.6%，但越权动作占2.7-19.8%。
 
 [阅读原文](https://arxiv.org/abs/2608.07556)
 

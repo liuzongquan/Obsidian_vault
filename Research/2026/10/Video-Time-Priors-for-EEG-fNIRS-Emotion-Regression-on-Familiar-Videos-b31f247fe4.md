@@ -2,15 +2,15 @@
 title: "Video-Time Priors for EEG-fNIRS Emotion Regression on Familiar Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.03618"
-tags: ["脑电", "fNIRS", "情绪回归"]
+tags: ["EEG-fNIRS", "情绪回归", "视频时间先验"]
 ---
 
 # Video-Time Priors for EEG-fNIRS Emotion Regression on Familiar Videos
 
-研究视频时间先验与EEG-fNIRS融合对连续情绪回归，发现生理信号增量价值小且因参与者与视频而异。
+在熟悉视频的情绪回归中对比生理信号与仅用视频时间先验，融合模型MAE 29.01，几乎等于先验单独的29.06。
 
 [阅读原文](https://arxiv.org/abs/2610.03618)
 

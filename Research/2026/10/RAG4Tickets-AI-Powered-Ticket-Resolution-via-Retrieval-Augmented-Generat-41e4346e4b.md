@@ -2,15 +2,15 @@
 title: "RAG4Tickets: AI-Powered Ticket Resolution via Retrieval-Augmented Generation on JIRA and GitHub Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.08667"
-tags: ["RAG4Tickets", "JIRA", "工单解决"]
+tags: ["RAG", "JIRA", "工单解决"]
 ---
 
 # RAG4Tickets: AI-Powered Ticket Resolution via Retrieval-Augmented Generation on JIRA and GitHub Data
 
-提出RAG框架整合JIRA与GitHub数据，为工单解决提供检索式建议，提升准确率与知识复用。
+结合Sentence-Transformer与FAISS检索JIRA工单和GitHub PR，由LLM生成有证据支撑的可解释解决建议。
 
 [阅读原文](https://arxiv.org/abs/2510.08667)
 

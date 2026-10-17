@@ -2,15 +2,15 @@
 title: "Adaptive Duration Model for Text Speech Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.22612"
-tags: ["时长预测", "语音合成", "零样本TTS"]
+tags: ["时长预测", "TTS", "音素对齐"]
 ---
 
 # Adaptive Duration Model for Text Speech Alignment
 
-提出音素级时长预测框架，提升语音文本对齐精度和零样本TTS对提示音频不匹配的鲁棒性。
+提出音素级时长预测框架，提升文本语音对齐精度并增强零样本TTS对提示音频不匹配的鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2507.22612)
 

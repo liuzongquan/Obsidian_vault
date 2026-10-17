@@ -2,15 +2,15 @@
 title: "CoTranslator: Reverse to Forward Chain-of-Thought Translator for Reasoning Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20828"
-tags: ["CoTranslator", "推理蒸馏", "逆向CoT"]
+tags: ["CoTranslator", "推理蒸馏", "反向CoT"]
 ---
 
 # CoTranslator: Reverse to Forward Chain-of-Thought Translator for Reasoning Distillation
 
-提出CoTranslator将逆向CoT转为类正向验证数据，平均准确率最高提升5.82个百分点。
+CoTranslator把反向CoT翻译成前向分布，以35.9%算力保留95%拒绝采样的平均准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.20828)
 

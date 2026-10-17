@@ -2,15 +2,15 @@
 title: "CIM-Embed: Learning Instruction-Conditioned Multimodal Embeddings for Clustering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21805"
-tags: ["CIM-Embed", "指令条件聚类", "多模态嵌入"]
+tags: ["CIM-Embed", "指令条件聚类", "ProductMIC"]
 ---
 
 # CIM-Embed: Learning Instruction-Conditioned Multimodal Embeddings for Clustering
 
-提出CIM-Embed学习指令条件多模态嵌入用于聚类，并构建ProductMIC基准。
+提出学习指令条件多模态聚类嵌入的CIM-Embed，并构建ProductMIC评测基准。
 
 [阅读原文](https://arxiv.org/abs/2610.21805)
 

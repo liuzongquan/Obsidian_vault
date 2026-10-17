@@ -2,15 +2,15 @@
 title: "When Reasoning Is Not Enough: Proactive Inquiry for Cross-Modal Safety in Multimodal Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22068"
-tags: ["SAFE-PRO", "跨模态安全", "主动提问"]
+tags: ["SAFE-PRO", "多模态安全", "澄清提问"]
 ---
 
 # When Reasoning Is Not Enough: Proactive Inquiry for Cross-Modal Safety in Multimodal Large Language Models
 
-提出SAFE-PRO用风险条件不确定性触发澄清提问，提升多模态模型跨模态安全性。
+SAFE-PRO用风险条件不确定性决定何时追问安全澄清问题，并显著降低过度拒答。
 
 [阅读原文](https://arxiv.org/abs/2610.22068)
 

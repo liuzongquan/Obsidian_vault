@@ -2,15 +2,15 @@
 title: "From Migration to Calibration: Aligning Agents with Deployment Requirements"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.35149"
-tags: ["Agent校准", "部署迁移", "验收契约"]
+tags: ["Agent迁移", "部署校准", "验收门槛"]
 ---
 
 # From Migration to Calibration: Aligning Agents with Deployment Requirements
 
-提出Agent部署迁移到校准的方法论，划分基础能力、技术精度与用户上下文需求，但确认性验证仍未完成。
+方法论提案，提出Agent迁移与部署校准的三类需求标准与四项调节手段，确认性验证尚未完成。
 
 [阅读原文](https://arxiv.org/abs/2609.35149)
 

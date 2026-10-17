@@ -2,15 +2,15 @@
 title: "Agentic-Priors: Using Large Language Models to Address the Cold Start Problem in Preference Elicitation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21938"
-tags: ["Agentic-Priors", "偏好冷启动", "多项logit"]
+tags: ["Agentic-Priors", "冷启动", "偏好推断"]
 ---
 
 # Agentic-Priors: Using Large Language Models to Address the Cold Start Problem in Preference Elicitation
 
-论文提出Agentic-Priors，用LLM表达新用户权衡作为先验，冷启动准确率提升5–40个点。
+提出Agentic-Priors让LLM以可解释权衡陈述构造先验，冷启动准确率较无信息先验提升5-40个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.21938)
 

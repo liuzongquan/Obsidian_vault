@@ -2,15 +2,15 @@
 title: "Full-Duplex Interaction with Speech, Expressions and Gestures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21452"
 tags: ["ELLSA 2", "全双工对话", "手势生成"]
 ---
 
 # Full-Duplex Interaction with Speech, Expressions and Gestures
 
-论文提出端到端全双工对话模型ELLSA 2，联合优化语音交互与流式手势表情生成。
+提出端到端全双工对话模型ELLSA 2，联合优化语音交互与流式手势表情生成并引入语义模板引导。
 
 [阅读原文](https://arxiv.org/abs/2610.21452)
 

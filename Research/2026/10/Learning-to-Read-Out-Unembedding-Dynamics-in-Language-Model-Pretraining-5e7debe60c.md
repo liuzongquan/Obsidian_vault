@@ -2,15 +2,15 @@
 title: "Learning to Read Out: Unembedding Dynamics in Language Model Pretraining"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21025"
-tags: ["unembedding", "Pythia", "readout轨迹"]
+tags: ["unembedding", "预训练", "读出矩阵"]
 ---
 
 # Learning to Read Out: Unembedding Dynamics in Language Model Pretraining
 
-论文提出参数轨迹交叉编码，定位Pythia预训练0.4–1.1%区间readout重组窗口。
+提出参数轨迹交叉编码追踪读出矩阵动态，发现模型隐状态早于输出读出即可编码任务信息。
 
 [阅读原文](https://arxiv.org/abs/2610.21025)
 

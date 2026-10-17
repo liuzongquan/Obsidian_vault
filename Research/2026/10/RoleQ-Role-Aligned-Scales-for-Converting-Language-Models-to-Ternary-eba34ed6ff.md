@@ -2,15 +2,15 @@
 title: "RoleQ: Role-Aligned Scales for Converting Language Models to Ternary"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21808"
 tags: ["RoleQ", "三值量化", "1.59bit"]
 ---
 
 # RoleQ: Role-Aligned Scales for Converting Language Models to Ternary
 
-提出RoleQ按功能角色放置量化尺度，数小时GPU将模型转为1.59bit三值权重。
+RoleQ按Transformer单元功能角色放置量化尺度，数小时GPU即可把模型转成1.59比特三值权重。
 
 [阅读原文](https://arxiv.org/abs/2610.21808)
 

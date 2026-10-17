@@ -2,15 +2,15 @@
 title: "Time to Fake It: Continual Machine Learning Intensifies Unfairness in Deepfake Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21974"
-tags: ["深度伪造检测", "持续学习", "公平性"]
+tags: ["深度伪造", "持续学习", "公平性"]
 ---
 
 # Time to Fake It: Continual Machine Learning Intensifies Unfairness in Deepfake Detection
 
-论文追踪11种生成方法的持续训练，发现准确率下降通常加剧不公平，公平改善随时间稀少。
+在11种深度伪造生成方法的时间序列上持续训练检测器，发现准确率下降通常加剧不公平且公平改善稀少。
 
 [阅读原文](https://arxiv.org/abs/2610.21974)
 

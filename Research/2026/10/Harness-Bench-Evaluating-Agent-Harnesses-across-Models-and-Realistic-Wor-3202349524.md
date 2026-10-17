@@ -2,15 +2,15 @@
 title: "Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27922"
-tags: ["Harness-Bench", "Agent评测", "执行轨迹"]
+tags: ["执行框架", "Agent评测", "沙箱任务"]
 ---
 
 # Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows
 
-发布Harness-Bench诊断Agent harness配置，106个沙盒任务5194条轨迹显示能力应报告在模型-harness配置层。
+构建106个沙箱任务评估harness配置影响，5194条轨迹显示能力应归到模型-框架组合层面而非单一模型。
 
 [阅读原文](https://arxiv.org/abs/2605.27922)
 

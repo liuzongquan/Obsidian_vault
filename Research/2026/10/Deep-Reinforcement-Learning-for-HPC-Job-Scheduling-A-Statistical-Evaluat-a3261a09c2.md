@@ -3,14 +3,14 @@ title: "Deep Reinforcement Learning for HPC Job Scheduling: A Statistical Evalua
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21008"
-tags: ["HPC调度", "深度强化学习", "Slurm"]
+tags: ["DRL", "HPC调度", "Slurm"]
 ---
 
 # Deep Reinforcement Learning for HPC Job Scheduling: A Statistical Evaluation
 
-在两条Slurm真实负载上统计评估六种DRL调度策略，仅异构轨迹上MaskablePPO优于带掩码随机对照。
+论文在两种 Slurm 真实负载上统计比较六种 DRL 调度，发现多数掩码方法未显著优于随机对照。
 
 [阅读原文](https://arxiv.org/abs/2610.21008)
 

@@ -2,15 +2,15 @@
 title: "Mine, Sample, Render: Test-Time Diversity Alignment Of Generative Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21185"
 tags: ["MSR", "测试时多样性", "生成模型"]
 ---
 
 # Mine, Sample, Render: Test-Time Diversity Alignment Of Generative Models
 
-提出Mine-Sample-Render将多样性外化为语料采样过程，在天气报告、用户模拟、网页设计与文生图等任务上提升分布对齐。
+论文提出 Mine-Sample-Render 测试时方法，从语料挖掘类别模式再采样渲染，提升生成输出的分布对齐与多样性。
 
 [阅读原文](https://arxiv.org/abs/2610.21185)
 

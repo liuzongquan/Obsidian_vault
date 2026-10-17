@@ -2,15 +2,15 @@
 title: "Representation Redistribution in Sparse Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21240"
-tags: ["稀疏自编码器", "RSS", "安全读出"]
+tags: ["SAE", "稀疏自编码器", "RSS"]
 ---
 
 # Representation Redistribution in Sparse Autoencoders
 
-论文提出重分布敏感度分数RSS，识别可复现特征重分布，安全读出失败AUROC达0.935/0.958。
+提出重分布敏感度分数RSS，在27个稀疏自编码器上识别可复现的特征重分布并量化其对下游读出的影响。
 
 [阅读原文](https://arxiv.org/abs/2610.21240)
 

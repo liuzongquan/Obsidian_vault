@@ -2,15 +2,15 @@
 title: "ReText: Text Boosts Generalization in Image-Based Person Re-identification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.05785"
-tags: ["ReText", "行人重识别", "视觉语言模型"]
+tags: ["ReText", "行人重识别", "文本监督"]
 ---
 
 # ReText: Text Boosts Generalization in Image-Based Person Re-identification
 
-提出ReText利用VLM生成文本描述并联合训练，提升跨域行人重识别泛化能力。
+用微调VLM为多摄像头数据集补文本描述，以文本监督、图文匹配与图像重建增强跨域行人重识别泛化。
 
 [阅读原文](https://arxiv.org/abs/2602.05785)
 

@@ -2,15 +2,15 @@
 title: "OntoAct: Hypothesis-Based Neuro-Symbolic Agents through Ontological Abstraction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21983"
 tags: ["OntoAct", "神经符号", "本体抽象"]
 ---
 
 # OntoAct: Hypothesis-Based Neuro-Symbolic Agents through Ontological Abstraction
 
-提出本体抽象驱动的神经符号智能体OntoAct，并构建隐性故障维修基准Tacit-FLE。
+OntoAct将经验抽象为本体公理，LLM提假设、符号验证器校验条件并指导后续行动。
 
 [阅读原文](https://arxiv.org/abs/2610.21983)
 

@@ -2,15 +2,15 @@
 title: "Reinforcement Learning-driven Diffusion Models: Language, Vision, and Beyond"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21539"
 tags: ["扩散模型", "强化学习", "综述"]
 ---
 
 # Reinforcement Learning-driven Diffusion Models: Language, Vision, and Beyond
 
-首次系统综述强化学习驱动的扩散模型，并剖析奖励设计脆弱性等三大瓶颈。
+综述强化学习驱动的扩散模型后训练，并剖析奖励设计脆弱等三大落地瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2610.21539)
 

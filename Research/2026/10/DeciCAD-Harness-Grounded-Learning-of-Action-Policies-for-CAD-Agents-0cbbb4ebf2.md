@@ -2,15 +2,15 @@
 title: "DeciCAD: Harness-Grounded Learning of Action Policies for CAD Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21755"
-tags: ["DeciCAD", "CAD智能体", "harness"]
+tags: ["DeciCAD", "CAD智能体", "在线RL"]
 ---
 
 # DeciCAD: Harness-Grounded Learning of Action Policies for CAD Agents
 
-构建CAD领域原生harness与学习管线，DeciCAD提升F1与IoU并减少45-88%输出token。
+DeciCAD构建CAD原生动作环境并训练策略，F1升至0.788且输出token减少45-88%。
 
 [阅读原文](https://arxiv.org/abs/2610.21755)
 

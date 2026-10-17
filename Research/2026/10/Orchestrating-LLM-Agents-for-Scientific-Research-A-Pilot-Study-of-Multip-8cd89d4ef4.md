@@ -2,15 +2,15 @@
 title: "Orchestrating LLM Agents for Scientific Research: A Pilot Study of Multiple Choice Question (MCQ) Generation and Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.18891"
-tags: ["LLM智能体", "MCQ生成", "AI科研工作流"]
+tags: ["LLM Agent", "选择题生成", "科研工作流"]
 ---
 
 # Orchestrating LLM Agents for Scientific Research: A Pilot Study of Multiple Choice Question (MCQ) Generation and Evaluation
 
-报告人协调多个LLM智能体生成和评估SAT数学选择题的试点，生成题表面质量高但深度与难度有差距。
+人类协调多个LLM智能体完成1071道SAT数学题的抽取、对齐与生成，并按24项标准评估；生成题未达专家题等效。
 
 [阅读原文](https://arxiv.org/abs/2602.18891)
 

@@ -2,15 +2,15 @@
 title: "Probing Negation Understanding in Vision-Language Models With Object Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20852"
-tags: ["否定理解", "注意力分析", "视觉语言模型"]
+tags: ["否定理解", "视觉语言模型", "注意力分析"]
 ---
 
 # Probing Negation Understanding in Vision-Language Models With Object Attention
 
-通过注意力与人类眼动对比分析VLM否定处理，发现模型并不遵循类人注意模式。
+分析视觉语言模型处理否定时的注意力模式，发现其不像人类那样转移注意且依赖注意力外机制。
 
 [阅读原文](https://arxiv.org/abs/2610.20852)
 

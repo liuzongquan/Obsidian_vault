@@ -2,19 +2,19 @@
 title: "Co-Evolving Acting and Forecasting for Language Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-15T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20597"
-tags: ["CoPE", "语言智能体", "动作预测"]
+tags: ["CoPE", "多步动作预测", "样本效率"]
 ---
 
 # Co-Evolving Acting and Forecasting for Language Agents
 
-提出CoPE用多步动作目标联合训练策略，在五个基准上优于GRPO并提升样本效率。
+在成功轨迹上加入多步动作预测辅助目标实现行动与预测共同进化，ScienceWorld样本效率最高为GRPO的2倍。
 
 [阅读原文](https://arxiv.org/abs/2610.20597)
 
 ## 内容
 
-arXiv:2610.20597v2 Announce Type: new
+arXiv:2610.20597v2 Announce Type: replace
 Abstract: Training language agents is bottlenecked by the high cost of long-horizon rollouts, yet standard agentic reinforcement learning (RL) learns only from a terminal scalar reward, leaving the supervision in intermediate steps largely unused. Prior work exploits this supervision through value targets that estimate per-step success probabilities or observation targets that fit environment response. Both are hard to construct well: (1) value targets come from the same single scalar signal for each step in the trajectory, and (2) observation targets, such as web pages and terminal logs, are long and noisy and reach only one step ahead. We propose CoPE, which adds a third kind of multi-step action targets. On successful on-policy trajectories, CoPE trains the policy backbone to generate the action sequences that follows each history. Each action is also supervised when forecast from the preceding histories, forming a temporal ensemble that the shared backbone absorbs during training, and this enables acting and forecasting to co-evolve. The policy still acts one step at a time at inference, with no overhead. Across five benchmarks (ALFWorld, ScienceWorld, WebShop, $\tau^2$-bench, and AppWorld), CoPE (1) achieves stronger aggregate performance than GRPO and RL baselines with predictive auxiliary targets across simulated environments, while improving overall performance on both realistic applications; (2) delivers up to $1.9\times$ and $2.0\times$ higher sample efficiency than ECHO and GRPO, respectively, on ScienceWorld; and (3) achieves these gains with a single policy backbone, without additional models, separate pretraining, or inference overhead. The codebase is available at https://github.com/ulab-uiuc/CoPE.

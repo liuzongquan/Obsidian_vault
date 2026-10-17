@@ -2,15 +2,15 @@
 title: "From Simulated Citizens to Simulated Deliberation: Challenges in Representation and Interaction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.07573"
-tags: ["审议模拟", "公众意见", "LLM智能体"]
+tags: ["审议仿真", "意见演化", "LLM Agent"]
 ---
 
 # From Simulated Citizens to Simulated Deliberation: Challenges in Representation and Interaction
 
-评估六种LLM模拟公众审议，发现智能体意见过度集中且难以复现真实民意与互动驱动变化，建议用于呈现论点。
+用六种LLM与真实民调检验Agent审议仿真，发现难以复现真实人群意见分布与讨论驱动的态度变化。
 
 [阅读原文](https://arxiv.org/abs/2609.07573)
 

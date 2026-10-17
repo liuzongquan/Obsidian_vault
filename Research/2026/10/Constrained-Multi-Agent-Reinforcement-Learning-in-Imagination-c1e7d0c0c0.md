@@ -3,14 +3,14 @@ title: "Constrained Multi-Agent Reinforcement Learning in Imagination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21319"
-tags: ["CA-MAMBA", "多智能体RL", "世界模型"]
+tags: ["CA-MAMBA", "多智能体", "世界模型"]
 ---
 
 # Constrained Multi-Agent Reinforcement Learning in Imagination
 
-提出在世界模型中预测代价的约束多智能体RL方法CA-MAMBA，在SMAC上交互量仅为基线1/10至1/20。
+论文在多智能体世界模型中预测代价，CA-MAMBA 在同等预算下取得基线 2.8–12 倍的 MAMuJoCo 奖励。
 
 [阅读原文](https://arxiv.org/abs/2610.21319)
 

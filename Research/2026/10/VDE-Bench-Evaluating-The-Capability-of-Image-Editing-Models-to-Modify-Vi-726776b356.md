@@ -2,15 +2,15 @@
 title: "VDE Bench: Evaluating The Capability of Image Editing Models to Modify Visual Documents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.00122"
-tags: ["VDE Bench", "文档图像编辑", "视觉基准"]
+tags: ["VDE Bench", "图像编辑", "视觉文档"]
 ---
 
 # VDE Bench: Evaluating The Capability of Image Editing Models to Modify Visual Documents
 
-发布VDE Bench，含3,506个中英文文档图像编辑样本，评测文本和表格区域局部修改能力。
+发布3506例中英文文档图像指令编辑基准，含文本与表格区域编辑及结构化OCR标注，评测区域与整页保真。
 
 [阅读原文](https://arxiv.org/abs/2602.00122)
 

@@ -2,15 +2,15 @@
 title: "ChaosBench-Logic v2: Evaluating LLM Logical Reasoning over Dynamical Systems at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.24305"
-tags: ["ChaosBench", "逻辑推理", "动力系统"]
+tags: ["ChaosBench-Logic", "逻辑推理", "动力系统"]
 ---
 
 # ChaosBench-Logic v2: Evaluating LLM Logical Reasoning over Dynamical Systems at Scale
 
-发布40,886题动力系统逻辑推理基准ChaosBench-Logic v2，发现前沿模型状态转变推理接近随机。
+发布含40886题的动力学系统逻辑推理基准，14个模型中区制转换推理仍接近随机（MCC 0.05）。
 
 [阅读原文](https://arxiv.org/abs/2605.24305)
 

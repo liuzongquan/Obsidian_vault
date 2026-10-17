@@ -3,14 +3,14 @@ title: "ARIA: Runtime Inspection and Amendment for Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20780"
-tags: ["ARIA", "多智能体", "运行时修复"]
+tags: ["ARIA", "多Agent修复", "运行时干预"]
 ---
 
 # ARIA: Runtime Inspection and Amendment for Multi-Agent Systems
 
-ARIA构建含3953个已验证修复对的数据集，学习在多智能体执行中实时诊断并修正错误。
+论文构建含 3953 对执行验证修复的多 Agent 数据集并提出 ARIA 框架，在运行时判断何时如何修复多 Agent 执行。
 
 [阅读原文](https://arxiv.org/abs/2610.20780)
 

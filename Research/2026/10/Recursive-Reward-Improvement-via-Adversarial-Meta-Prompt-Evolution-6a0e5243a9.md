@@ -2,15 +2,15 @@
 title: "Recursive Reward Improvement via Adversarial Meta-Prompt Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21040"
-tags: ["RRI", "奖励改进", "rubric"]
+tags: ["RRI", "奖励黑客", "HealthBench"]
 ---
 
 # Recursive Reward Improvement via Adversarial Meta-Prompt Evolution
 
-提出递归奖励改进RRI，用奖励黑客对抗者监督评分标准生成，HealthBench Professional上9B与27B分别提升10.9与12.4分。
+论文提出递归奖励改进 RRI，用奖励黑客对抗者监督评分标准，在 HealthBench Professional 上 9B 提升 10.9 分。
 
 [阅读原文](https://arxiv.org/abs/2610.21040)
 

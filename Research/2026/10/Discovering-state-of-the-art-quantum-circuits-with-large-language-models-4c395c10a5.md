@@ -2,15 +2,15 @@
 title: "Discovering state-of-the-art quantum circuits with large language models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22367"
-tags: ["量子电路", "LLM进化搜索", "可逆计算"]
+tags: ["量子电路", "LLM进化搜索", "Toffoli数"]
 ---
 
 # Discovering state-of-the-art quantum circuits with large language models
 
-提出LLM进化框架发现量子电路，在八项任务中七项显著减少Toffoli和量子比特数，并发现模逆新架构。
+用LLM提出电路、独立评估器打分的进化框架，8个任务中7个显著降低Toffoli与量子比特数。
 
 [阅读原文](https://arxiv.org/abs/2610.22367)
 

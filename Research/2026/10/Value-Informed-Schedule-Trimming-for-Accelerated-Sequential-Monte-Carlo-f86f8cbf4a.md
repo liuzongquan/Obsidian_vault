@@ -2,15 +2,15 @@
 title: "Value-Informed Schedule Trimming for Accelerated Sequential Monte Carlo Guidance in Discrete Diffusion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20669"
-tags: ["VISTA", "离散扩散", "稀疏引导"]
+tags: ["VISTA", "离散扩散", "SMC引导"]
 ---
 
 # Value-Informed Schedule Trimming for Accelerated Sequential Monte Carlo Guidance in Discrete Diffusion
 
-VISTA免训练自动选择引导时间步，在文本、生物序列与图像任务上多数优于手工稀疏调度，毒性文本延迟降5.35倍。
+论文提出免训练方法 VISTA，用动态规划挑选引导时间步，毒性文本生成延迟从 204 秒降至 38 秒。
 
 [阅读原文](https://arxiv.org/abs/2610.20669)
 

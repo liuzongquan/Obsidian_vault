@@ -2,15 +2,15 @@
 title: "Planning Commitment of LLM under Partial Observability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21108"
-tags: ["规划承诺", "部分可观测", "PDDL"]
+tags: ["部分可观测", "规划承诺", "LLM规划"]
 ---
 
 # Planning Commitment of LLM under Partial Observability
 
-研究LLM规划器在部分可观测下的承诺长度，激进承诺失败多、保守承诺API调用多，并探索可调混合策略。
+论文比较激进与保守的 LLM 规划承诺策略，发现二者准确率相近，激进策略失败更多但在先验有效时可高效重规划。
 
 [阅读原文](https://arxiv.org/abs/2610.21108)
 

@@ -2,15 +2,15 @@
 title: "A Jury, Not an Electorate: Label-Free Reliability Estimation for Ensembles of Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21085"
-tags: ["模型集成", "EM可靠性", "无标签评估"]
+tags: ["模型集成", "可靠性估计", "EM"]
 ---
 
 # A Jury, Not an Electorate: Label-Free Reliability Estimation for Ensembles of Language Models
 
-论文将多模型集成建模为陪审团，用EM从无标签答案分布估计可靠性，性能与标签拟合相当。
+将多模型集成建模为陪审团，用EM从无标签答案一致性中估计各专家可靠度，效果接近有标签拟合。
 
 [阅读原文](https://arxiv.org/abs/2610.21085)
 

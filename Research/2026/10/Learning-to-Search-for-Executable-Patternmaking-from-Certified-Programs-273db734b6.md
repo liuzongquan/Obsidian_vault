@@ -2,15 +2,15 @@
 title: "Learning to Search for Executable Patternmaking from Certified Programs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21579"
-tags: ["SemDraft", "缝纫纸样", "程序搜索"]
+tags: ["SemDraft", "服装纸样", "程序搜索"]
 ---
 
 # Learning to Search for Executable Patternmaking from Certified Programs
 
-论文提出SemDraft，从前后纸样对中搜索并认证可执行打版程序，学习排序器认证63/80例。
+提出SemDraft从成对前后纸样中搜索可验证的编辑程序，学到的排序器在1000次搜索内认证63-64个案例。
 
 [阅读原文](https://arxiv.org/abs/2610.21579)
 

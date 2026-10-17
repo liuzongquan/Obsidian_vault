@@ -2,15 +2,15 @@
 title: "GraphCompliance: Structure-Aware Regulatory Compliance through Policy-Context Graph Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.26309"
-tags: ["GraphCompliance", "合规检测", "策略图对齐"]
+tags: ["合规评估", "策略图", "图对齐"]
 ---
 
 # GraphCompliance: Structure-Aware Regulatory Compliance through Policy-Context Graph Alignment
 
-提出GraphCompliance，将法规与上下文表示为图并对齐，在EU2UK等数据集MCC最高0.802。
+用策略图与上下文图对齐做监管合规判断，三个数据集MCC为0.802、0.682与0.793。
 
 [阅读原文](https://arxiv.org/abs/2510.26309)
 

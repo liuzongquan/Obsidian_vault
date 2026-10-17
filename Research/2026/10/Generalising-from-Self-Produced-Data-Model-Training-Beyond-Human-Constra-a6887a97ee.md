@@ -2,15 +2,15 @@
 title: "Generalising from Self-Produced Data: Model Training Beyond Human Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2504.04711"
-tags: ["自产数据", "模型自训练", "GRPO"]
+tags: ["自产数据", "自我改进", "GRPO"]
 ---
 
 # Generalising from Self-Produced Data: Model Training Beyond Human Constraints
 
-提出AI模型通过环境交互自主生成并验证知识，以不可博弈数值奖励引导学习，减少人工基准依赖。
+提出以不可博弈的数值奖励引导Agent自我生成策略与代码并再训练的框架，属概念性路线图。
 
 [阅读原文](https://arxiv.org/abs/2504.04711)
 

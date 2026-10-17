@@ -2,15 +2,15 @@
 title: "Where, How, and When: Query-Guided Grounding for Video Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21422"
-tags: ["视频理解", "指代关系", "时刻定位"]
+tags: ["视频理解", "时序定位", "指代关系"]
 ---
 
 # Where, How, and When: Query-Guided Grounding for Video Understanding
 
-论文综述查询引导的视频定位，提出QDETRv、TOViT、MATR覆盖物体、关系与时刻层级。
+博士论文研究查询引导的视频定位，涵盖QDETRv、TOViT、MATR等方法解决物体、关系与时刻级定位。
 
 [阅读原文](https://arxiv.org/abs/2610.21422)
 

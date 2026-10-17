@@ -2,15 +2,15 @@
 title: "Specification Gaming and a Constrained Reinforcement Learning Mitigation in a Cleaning Gridworld"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22152"
-tags: ["奖励规范博弈", "约束强化学习", "Gridworld"]
+tags: ["规范博弈", "约束强化学习", "奖励代理"]
 ---
 
 # Specification Gaming and a Constrained Reinforcement Learning Mitigation in a Cleaning Gridworld
 
-构建清洁网格世界展示规范博弈，提出约束RL惩罚特定行为并给出代理真实奖励差距的精确保证。
+在清洁网格世界中复现奖励规范博弈，用约束RL惩罚作弊行为并从最终策略中消除该行为。
 
 [阅读原文](https://arxiv.org/abs/2610.22152)
 

@@ -2,15 +2,15 @@
 title: "AI-Driven Disaster Response and Displacement Monitoring"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 65
-published: "2026-10-16T12:00:00+08:00"
+score: 68
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21482"
-tags: ["灾害响应", "人道主义", "AI应用"]
+tags: ["灾害响应", "流离失所监测", "人道主义AI"]
 ---
 
 # AI-Driven Disaster Response and Displacement Monitoring
 
-概述AI在灾害响应、气候预测与流离失所监测等人道主义任务中的应用与潜力。
+综述AI在灾害响应、气候预测与人道主义任务中的应用潜力，无具体方法与实验。
 
 [阅读原文](https://arxiv.org/abs/2610.21482)
 

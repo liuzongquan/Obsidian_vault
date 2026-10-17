@@ -2,15 +2,15 @@
 title: "Generative Recursive Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.19376"
-tags: ["GRAM", "递归推理", "概率多轨迹"]
+tags: ["GRAM", "递归推理", "潜变量生成"]
 ---
 
 # Generative Recursive Reasoning
 
-提出GRAM将递归潜变量推理变为概率多轨迹计算，支持多假设与推理时扩展，在结构化推理与约束满足任务优于确定性基线。
+GRAM把递归潜状态推理变为多轨迹概率计算，支持推理深度与并行采样扩展，在结构化推理任务上优于确定性基线。
 
 [阅读原文](https://arxiv.org/abs/2605.19376)
 

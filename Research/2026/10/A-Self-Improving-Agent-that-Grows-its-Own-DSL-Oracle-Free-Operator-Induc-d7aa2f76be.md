@@ -2,15 +2,15 @@
 title: "A Self-Improving Agent that Grows its Own DSL: Oracle-Free Operator Induction for Exact Question Answering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20809"
-tags: ["DSL", "算子归纳", "自改进"]
+tags: ["DSL自扩展", "算子归纳", "精确问答"]
 ---
 
 # A Self-Improving Agent that Grows its Own DSL: Oracle-Free Operator Induction for Exact Question Answering
 
-提出无标注自改进Agent自行生成DSL算子，仅靠双重实现一致与守恒律准入，在两个新领域将可答问题集扩大十倍以上。
+论文让单一冻结模型在无奖励无答案键下自造 DSL 算子，准入规则在独立参照下拒绝了全部 138 个有缺陷算子变体。
 
 [阅读原文](https://arxiv.org/abs/2610.20809)
 

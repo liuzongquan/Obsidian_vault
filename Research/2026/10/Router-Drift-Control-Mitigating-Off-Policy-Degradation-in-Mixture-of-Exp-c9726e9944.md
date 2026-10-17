@@ -2,15 +2,15 @@
 title: "Router Drift Control: Mitigating Off-Policy Degradation in Mixture-of-Experts Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21682"
-tags: ["Router Drift", "MoE", "强化学习"]
+tags: ["RDC", "MoE", "路由漂移"]
 ---
 
 # Router Drift Control: Mitigating Off-Policy Degradation in Mixture-of-Experts Reinforcement Learning
 
-论文提出Router Drift Control按路由分歧过滤高漂移响应，异步RL下AIME峰值准确率提升5.5点。
+提出路由器漂移控制RDC按rollout与训练路由分歧过滤高漂移响应，异步训练下AIME均值峰值准确率超TIS 5.5分。
 
 [阅读原文](https://arxiv.org/abs/2610.21682)
 

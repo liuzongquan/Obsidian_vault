@@ -2,15 +2,15 @@
 title: "AirPASS: Over-the-Air Federated Learning via Pinching Antenna Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 66
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.06768"
-tags: ["AirPASS", "空中联邦学习", "可捏天线"]
+tags: ["空中联邦学习", "pinching天线", "波束成形"]
 ---
 
 # AirPASS: Over-the-Air Federated Learning via Pinching Antenna Systems
 
-研究可捏天线系统下的空中联邦学习，提出交替优化联合设备选择、波束成形和天线位置。
+研究多波导夹持天线系统的空中联邦学习，提出交替优化框架联合设备选择、接收波束成形与天线位置。
 
 [阅读原文](https://arxiv.org/abs/2607.06768)
 

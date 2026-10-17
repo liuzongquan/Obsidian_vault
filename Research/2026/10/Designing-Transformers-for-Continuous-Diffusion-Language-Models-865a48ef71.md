@@ -2,15 +2,15 @@
 title: "Designing Transformers for Continuous Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22330"
-tags: ["LangDiT", "连续扩散语言模型", "GenPPL"]
+tags: ["LangDiT", "连续扩散语言模型", "生成困惑度"]
 ---
 
 # Designing Transformers for Continuous Diffusion Language Models
 
-提出LangDiT架构，将连续扩散语言模型生成困惑度降至11.33的新SOTA。
+提出面向连续扩散语言模型的LangDiT架构，OpenWebText上生成困惑度降至21.72。
 
 [阅读原文](https://arxiv.org/abs/2610.22330)
 

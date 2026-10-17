@@ -2,15 +2,15 @@
 title: "On the Privacy of LLMs: An Ablation Study"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.02255"
-tags: ["LLM隐私", "消融研究", "成员推断"]
+tags: ["隐私消融", "成员推断", "数据抽取"]
 ---
 
 # On the Privacy of LLMs: An Ablation Study
 
-对LLM四类隐私攻击进行统一威胁模型和消融，揭示成员推断、属性推断、数据提取和后门的不同敏感性。
+统一威胁模型下系统消融四类LLM隐私攻击，发现成员推断依赖数据特性、数据抽取随模型规模与数据重复度上升。
 
 [阅读原文](https://arxiv.org/abs/2605.02255)
 

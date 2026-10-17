@@ -2,15 +2,15 @@
 title: "KULTURE Bench: A Benchmark for Assessing Language Model in Korean Cultural Context"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2412.07251"
-tags: ["KULTURE", "韩语文化", "评测基准"]
+tags: ["KULTURE Bench", "韩语文化", "文化评测"]
 ---
 
 # KULTURE Bench: A Benchmark for Assessing Language Model in Korean Cultural Context
 
-提出面向韩国文化的KULTURE Bench，评测模型在文化新闻、习语与诗歌上的理解能力。
+提出面向韩国文化的评测框架KULTURE Bench，覆盖文化新闻、成语与诗歌，显示模型文化理解仍不足。
 
 [阅读原文](https://arxiv.org/abs/2412.07251)
 

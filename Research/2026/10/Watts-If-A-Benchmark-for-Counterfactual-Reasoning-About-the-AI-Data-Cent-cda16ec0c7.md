@@ -2,15 +2,15 @@
 title: "Watts If? A Benchmark for Counterfactual Reasoning About the AI Data Center Buildout"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21397"
-tags: ["DCBench-440", "数据中心", "反事实推理"]
+tags: ["DCBench-440", "反事实推理", "数据中心"]
 ---
 
 # Watts If? A Benchmark for Counterfactual Reasoning About the AI Data Center Buildout
 
-发布AI数据中心建设反事实推理基准DCBench-440，生成式准确率12.5-71.5%，列出决策门全部可用动作时无模型超过4.0%。
+论文发布 DCBench-440 评估 LLM 对 AI 数据中心建设决策的反事实推理，生成式准确率 12.5%–71.5%，动作列举几乎全错。
 
 [阅读原文](https://arxiv.org/abs/2610.21397)
 

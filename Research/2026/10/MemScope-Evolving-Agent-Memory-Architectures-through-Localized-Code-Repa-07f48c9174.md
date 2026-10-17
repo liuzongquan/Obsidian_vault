@@ -2,15 +2,15 @@
 title: "MemScope: Evolving Agent Memory Architectures through Localized Code Repair"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21170"
-tags: ["MemScope", "记忆架构", "代码修复"]
+tags: ["MemScope", "记忆架构", "局部代码修复"]
 ---
 
 # MemScope: Evolving Agent Memory Architectures through Localized Code Repair
 
-MemScope用Patch Agent依据执行轨迹做局部代码修复进化记忆架构，GAIA达86.67%，ALFWorld未见任务从50.75%升至71.64%。
+论文提出 MemScope 依据执行轨迹做局部代码修复演化记忆架构，GAIA 准确率 86.67%，代码改动中位数仅 4.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.21170)
 

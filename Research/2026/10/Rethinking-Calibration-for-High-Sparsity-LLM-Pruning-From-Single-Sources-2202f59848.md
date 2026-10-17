@@ -2,15 +2,15 @@
 title: "Rethinking Calibration for High-Sparsity LLM Pruning: From Single Sources to Capability Coverage"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.03328"
 tags: ["LLM剪枝", "校准集", "能力覆盖"]
 ---
 
 # Rethinking Calibration for High-Sparsity LLM Pruning: From Single Sources to Capability Coverage
 
-将高稀疏LLM剪枝校准视为能力覆盖问题，提出Balanced和IGSP，在60%稀疏度下提升能力保留。
+把高稀疏剪枝的校准集设计视为能力覆盖问题，四路均衡混合在60%稀疏下比C4高18.8个百分点。
 
 [阅读原文](https://arxiv.org/abs/2606.03328)
 

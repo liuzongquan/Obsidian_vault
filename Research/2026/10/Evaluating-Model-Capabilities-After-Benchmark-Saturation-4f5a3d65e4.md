@@ -3,14 +3,14 @@ title: "Evaluating Model Capabilities After Benchmark Saturation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20667"
-tags: ["基准饱和", "轨迹评估", "能力预测"]
+tags: ["基准饱和", "成绩单分析", "能力预测"]
 ---
 
 # Evaluating Model Capabilities After Benchmark Saturation
 
-研究基准饱和后能否用解题轨迹评估模型能力，成对评判将预测误差较仅用分数降低5.3倍。
+论文用历史基准模拟饱和，发现饱和后解题 transcript 仍含能力信息，成对评判可将预测误差降低 5.3 倍。
 
 [阅读原文](https://arxiv.org/abs/2610.20667)
 

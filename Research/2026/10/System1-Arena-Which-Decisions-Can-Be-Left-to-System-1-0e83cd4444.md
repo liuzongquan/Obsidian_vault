@@ -2,15 +2,15 @@
 title: "System1-Arena: Which Decisions Can Be Left to System 1?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21244"
-tags: ["System1-Arena", "Jev", "决策基准"]
+tags: ["System1-Arena", "System-1", "决策基准"]
 ---
 
 # System1-Arena: Which Decisions Can Be Left to System 1?
 
-论文发布System1-Arena，含92k问题与138个闭环环境，最大System-1模型以四分之一延迟匹配快速LLM。
+发布System1-Arena基准含92k问题与138个闭环环境，评估30个模型比较System-1与推理式决策。
 
 [阅读原文](https://arxiv.org/abs/2610.21244)
 

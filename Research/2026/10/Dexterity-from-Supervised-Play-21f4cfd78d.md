@@ -2,15 +2,15 @@
 title: "Dexterity from Supervised Play"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22340"
-tags: ["监督玩耍", "灵巧操作", "世界模型"]
+tags: ["DSP", "灵巧操作", "监督玩耍"]
 ---
 
 # Dexterity from Supervised Play
 
-提出DSP框架，机器人从人类玩耍行为克隆后自主收集数据训练世界模型，真实世界成功率超事后行为克隆69.6%。
+机器人由数分钟人类玩耍示范学习策略并自主采集数小时数据训练世界模型，真机成功率比事后行为克隆高69.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.22340)
 

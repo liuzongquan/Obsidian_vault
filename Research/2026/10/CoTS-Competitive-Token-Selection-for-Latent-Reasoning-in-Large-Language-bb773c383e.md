@@ -2,15 +2,15 @@
 title: "CoTS: Competitive Token Selection for Latent Reasoning in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20642"
-tags: ["CoTS", "潜在推理", "竞争选择"]
+tags: ["CoTS", "隐式推理", "令牌选择"]
 ---
 
 # CoTS: Competitive Token Selection for Latent Reasoning in Large Language Models
 
-提出免训练框架CoTS，按token级候选竞争动态分配离散承诺与软探索。
+CoTS按前两候选概率竞争连续调节隐式推理强度，无需阈值且不增前向开销。
 
 [阅读原文](https://arxiv.org/abs/2610.20642)
 

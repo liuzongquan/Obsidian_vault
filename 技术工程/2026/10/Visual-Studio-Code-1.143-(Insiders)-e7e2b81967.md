@@ -10,7 +10,7 @@ tags: ["VS Code", "1.143", "Insiders"]
 
 # Visual Studio Code 1.143 (Insiders)
 
-微软发布Visual Studio Code 1.143 Insiders版本更新说明。
+Visual Studio Code 1.143 Insiders 版本发布，介绍最新功能与改进。
 
 [阅读原文](https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.143-(insiders))
 

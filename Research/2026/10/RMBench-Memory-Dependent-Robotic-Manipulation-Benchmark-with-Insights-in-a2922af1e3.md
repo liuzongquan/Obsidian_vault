@@ -2,15 +2,15 @@
 title: "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.01229"
-tags: ["RMBench", "记忆策略", "机器人操作"]
+tags: ["RMBench", "记忆操作", "机器人策略"]
 ---
 
 # RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design
 
-提出RMBench记忆依赖机器人操作基准和策略Mem-0，揭示现有策略的记忆能力局限。
+发布含9项记忆复杂度分级任务的机器人操作基准与模块化策略Mem-0，揭示现有策略的记忆相关缺陷。
 
 [阅读原文](https://arxiv.org/abs/2603.01229)
 

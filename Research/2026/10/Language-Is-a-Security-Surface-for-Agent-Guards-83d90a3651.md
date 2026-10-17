@@ -2,15 +2,15 @@
 title: "Language Is a Security Surface for Agent Guards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22244"
-tags: ["Agent安全", "多语言守卫", "LinguaGuardBench"]
+tags: ["Agent护栏", "多语言", "误报率"]
 ---
 
 # Language Is a Security Surface for Agent Guards
 
-构建LinguaGuardBench，发现多数小型与专用Agent守卫在翻译后改变判定，阿姆哈拉语误翻率最高。
+构建多语言护栏基准，发现多数小型与专用Agent护栏在指令翻译后判定翻转，小语种误报最高升5个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.22244)
 

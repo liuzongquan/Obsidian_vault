@@ -2,15 +2,15 @@
 title: "GraphACM: Graph-based Action Consistency Measurement for Uncertainty Quantification in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22031"
-tags: ["GraphACM", "行为一致性", "不确定性量化"]
+tags: ["GraphACM", "不确定性量化", "行为一致性"]
 ---
 
 # GraphACM: Graph-based Action Consistency Measurement for Uncertainty Quantification in LLM Agents
 
-提出图结构框架度量LLM智能体行为一致性，任务成功预测AUROC达0.811。
+GraphACM用动作标注图度量智能体行为一致性，任务成功预测AUROC达0.811。
 
 [阅读原文](https://arxiv.org/abs/2610.22031)
 

@@ -2,15 +2,15 @@
 title: "Symbolic Mechanistic Data Attribution: Tracing Training Influence to Learned Behavioral Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29171"
-tags: ["SMDA", "数据归因", "机械可解释性"]
+tags: ["SMDA", "数据归因", "SAE"]
 ---
 
 # Symbolic Mechanistic Data Attribution: Tracing Training Influence to Learned Behavioral Policies
 
-提出符号机械数据归因SMDA，将SFT样本影响分解到SAE特征路径，剔除干扰后准确率提升4.5点。
+用SAE特征上岭回归分解SFT样本对行为策略的影响，定位并剔除干扰样本后准确率最高提升4.5个百分点。
 
 [阅读原文](https://arxiv.org/abs/2606.29171)
 

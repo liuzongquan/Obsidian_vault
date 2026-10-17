@@ -2,15 +2,15 @@
 title: "Constructing and Evaluating Clinical Reasoning Trajectories for Medical Agent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05090"
-tags: ["MedTraj", "临床推理轨迹", "医疗Agent"]
+tags: ["MedTraj", "临床推理轨迹", "CECMed"]
 ---
 
 # Constructing and Evaluating Clinical Reasoning Trajectories for Medical Agent
 
-提出MedTraj构建与评估临床推理轨迹，按五维打分并做步骤过滤，CECMed重疾评估正确率翻倍且幻觉降87%。
+MedTraj把医疗推理轨迹结构化并按五维评分，质量加权上下文使CECMed正确率近翻倍、幻觉降87%。
 
 [阅读原文](https://arxiv.org/abs/2609.05090)
 

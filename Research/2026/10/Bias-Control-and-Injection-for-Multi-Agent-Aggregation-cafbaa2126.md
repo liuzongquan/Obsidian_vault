@@ -2,15 +2,15 @@
 title: "Bias Control and Injection for Multi-Agent Aggregation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21290"
-tags: ["多智能体聚合", "偏差控制", "测试时"]
+tags: ["多Agent聚合", "偏差注入", "投票"]
 ---
 
 # Bias Control and Injection for Multi-Agent Aggregation
 
-提出无需验证数据的测试时聚合框架，通过偏差控制与偏差注入在多智能体聚合与辩论中提升准确率与token效率。
+论文提出测试时聚合框架，用偏差控制改善初选、用偏差注入作为可靠性信号，优于无先验聚合方法。
 
 [阅读原文](https://arxiv.org/abs/2610.21290)
 

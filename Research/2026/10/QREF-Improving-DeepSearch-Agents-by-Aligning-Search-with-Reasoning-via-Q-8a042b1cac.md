@@ -2,15 +2,15 @@
 title: "QREF: Improving DeepSearch Agents by Aligning Search with Reasoning via Query Refinement and Evidence Filtering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21512"
 tags: ["QREF", "DeepSearch", "查询精炼"]
 ---
 
 # QREF: Improving DeepSearch Agents by Aligning Search with Reasoning via Query Refinement and Evidence Filtering
 
-提出可插拔的查询精炼与证据过滤模块QREF，在不改架构前提下使WebSailor平均Pass@1相对提升33.55%。
+QREF以查询精炼与证据过滤改进DeepSearch智能体，Pass@1相对提升33.55%。
 
 [阅读原文](https://arxiv.org/abs/2610.21512)
 

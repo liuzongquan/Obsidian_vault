@@ -2,15 +2,15 @@
 title: "Decoding Naturalistic Speech from fMRI with Temporal Modeling and Multimodal Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22049"
 tags: ["NOEMA", "fMRI", "语音解码"]
 ---
 
 # Decoding Naturalistic Speech from fMRI with Temporal Modeling and Multimodal Alignment
 
-论文提出NOEMA时序卷积解码器，从fMRI检索自然语音片段，top10命中率超42%。
+NOEMA用时间卷积解码器对齐fMRI与文本、音频、语音联合嵌入，2000候选检索中top10命中率超42%。
 
 [阅读原文](https://arxiv.org/abs/2610.22049)
 

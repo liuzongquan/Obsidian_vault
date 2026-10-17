@@ -2,15 +2,15 @@
 title: "DST-Net: Decomposed Spatio-Temporal Network for Time Series Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21123"
-tags: ["DST-Net", "时序预测", "潜在图"]
+tags: ["DST-Net", "时序预测", "图建模"]
 ---
 
 # DST-Net: Decomposed Spatio-Temporal Network for Time Series Forecasting
 
-论文提出分解时空网络DST-Net，趋势分支用潜在图、季节分支用高斯多尺度注意力。
+提出分解时空网络DST-Net，趋势分支用潜在图建模、季节分支用高斯多尺度注意力提升时序预测。
 
 [阅读原文](https://arxiv.org/abs/2610.21123)
 

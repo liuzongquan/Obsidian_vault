@@ -2,15 +2,15 @@
 title: "From Signals to Transfer: A Factorised Study of Probe-Based Uncertainty Estimation in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27679"
-tags: ["不确定性估计", "探针", "LLM幻觉"]
+tags: ["不确定性估计", "探针", "分布偏移"]
 ---
 
 # From Signals to Transfer: A Factorised Study of Probe-Based Uncertainty Estimation in Large Language Models
 
-对基于探针的LLM不确定性估计进行因子化研究，发现分布偏移下结构化压缩特征更鲁棒。
+在匹配条件下因子化研究探针式不确定性估计，发现原始隐状态域内最强，分布偏移下结构化压缩特征更稳健。
 
 [阅读原文](https://arxiv.org/abs/2606.27679)
 

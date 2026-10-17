@@ -2,15 +2,15 @@
 title: "LEASH: Uncertainty-Aware Weak-to-Strong Escalation and Oversight for Computer-Use Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22280"
-tags: ["LEASH", "弱到强升级", "计算机使用智能体"]
+tags: ["LEASH", "计算机使用智能体", "不确定性升级"]
 ---
 
 # LEASH: Uncertainty-Aware Weak-to-Strong Escalation and Oversight for Computer-Use Agents
 
-提出LEASH按潜不确定性升级到强模型，OSWorld成功率73.66%且成本降19.2%。
+LEASH用弱模型隐状态不确定性决定何时升级到强模型，成本降19.2%而成功率持平。
 
 [阅读原文](https://arxiv.org/abs/2610.22280)
 

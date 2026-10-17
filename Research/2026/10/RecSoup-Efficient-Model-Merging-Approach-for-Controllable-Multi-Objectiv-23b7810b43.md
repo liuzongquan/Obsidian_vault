@@ -3,14 +3,14 @@ title: "RecSoup: Efficient Model Merging Approach for Controllable Multi-Objecti
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 75
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21220"
-tags: ["RecSoup", "模型融合", "多目标推荐"]
+tags: ["RecSoup", "模型合并", "多目标推荐"]
 ---
 
 # RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation
 
-论文提出RecSoup两阶段模型融合方法，推理延迟比参数生成方法快165–228倍。
+提出两阶段RecSoup通过剪枝与自适应参数合并实现可控多目标推荐，推理延迟快165-228倍。
 
 [阅读原文](https://arxiv.org/abs/2610.21220)
 

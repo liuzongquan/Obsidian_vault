@@ -2,15 +2,15 @@
 title: "3DCodeVerse: Exploring 3D Worlds as Code"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22341"
-tags: ["3DCodeVerse", "3D代码生成", "验证框架"]
+tags: ["3DCodeVerse", "3D代码生成", "多Agent"]
 ---
 
 # 3DCodeVerse: Exploring 3D Worlds as Code
 
-发布3DCodeVerse生态，含200万可执行3D代码数据集与多智能体框架，人类评估中90%胜Claude Design。
+构建含200万条可执行3D代码的数据集与多Agent验证框架，微调开源模型显著提升3D编码能力。
 
 [阅读原文](https://arxiv.org/abs/2610.22341)
 

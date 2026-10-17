@@ -2,15 +2,15 @@
 title: "Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22139"
-tags: ["RADAR", "置信度校准", "风险分解"]
+tags: ["RADAR", "置信度校准", "可靠性审计"]
 ---
 
 # Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence
 
-提出RADAR框架，用探针锚定等渗校准修复并审计LLM置信度。
+RADAR分离置信度修复、采纳决策与残差诊断，提出探针锚定的保序校准方法。
 
 [阅读原文](https://arxiv.org/abs/2610.22139)
 

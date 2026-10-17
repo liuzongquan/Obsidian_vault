@@ -2,15 +2,15 @@
 title: "CF-AVSS: A Coarse-to-Fine Audio-Visual Speech Separation Framework with Target-Speaker Refinement and Post-Fusion for Real-World AVSE Challenge"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21773"
-tags: ["CF-AVSS", "音视频分离", "AVSE挑战"]
+tags: ["CF-AVSS", "音视频分离", "挑战赛"]
 ---
 
 # CF-AVSS: A Coarse-to-Fine Audio-Visual Speech Separation Framework with Target-Speaker Refinement and Post-Fusion for Real-World AVSE Challenge
 
-论文提出由粗到细两阶段音视频语音增强框架，在ISCSLP 2026挑战Track1并列第一，CER最低。
+提出由粗到细两阶段音视频语音分离框架，在ISCSLP 2026真实场景挑战赛两赛道CER最低为12.31%与14.79%。
 
 [阅读原文](https://arxiv.org/abs/2610.21773)
 

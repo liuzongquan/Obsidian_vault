@@ -2,15 +2,15 @@
 title: "Learning from Interaction Experience via Localized Context Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21427"
-tags: ["LoCD", "上下文蒸馏", "交互经验"]
+tags: ["LoCD", "局部上下文蒸馏", "经验学习"]
 ---
 
 # Learning from Interaction Experience via Localized Context Distillation
 
-提出局部化上下文蒸馏LoCD，仅由教师重生成学生轨迹中需修正片段，在数学、代码与Agent任务上稳定优于强基线。
+论文提出局部上下文蒸馏 LoCD，只让教师重写学生轨迹中的关键片段，在数学、代码与 Agent 任务上稳定优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.21427)
 

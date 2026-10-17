@@ -2,15 +2,15 @@
 title: "Atomic Proximal Policy Optimization for Electric Robo-Taxi Dispatch and Charger Allocation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2502.13392"
-tags: ["Atomic-PPO", "电动出租车", "充电桩分配"]
+tags: ["Atomic-PPO", "无人出租车", "充电调度"]
 ---
 
 # Atomic Proximal Policy Optimization for Electric Robo-Taxi Dispatch and Charger Allocation
 
-提出Atomic-PPO分解动作空间，优化电动Robo-Taxi调度与充电桩配置，基于纽约真实数据评估系统性能。
+用原子动作分解的PPO求解电动Robotaxi派单、调度与充电，基于纽约真实出行数据得到接近最优的策略。
 
 [阅读原文](https://arxiv.org/abs/2502.13392)
 

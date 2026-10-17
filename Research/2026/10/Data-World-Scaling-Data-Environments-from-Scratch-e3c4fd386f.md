@@ -2,15 +2,15 @@
 title: "Data World: Scaling Data Environments from Scratch"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21656"
-tags: ["Data World", "数据智能体", "RL-zero"]
+tags: ["Data World", "数据环境", "Qwen3.6-35B"]
 ---
 
 # Data World: Scaling Data Environments from Scratch
 
-提出Data World多智能体数据环境合成引擎，并RL-zero训练出DataWorld-35B-A3B。
+Data World多智能体引擎从机制合成数据环境与任务，RL训练在DataWorld-Bench提升7.06分。
 
 [阅读原文](https://arxiv.org/abs/2610.21656)
 

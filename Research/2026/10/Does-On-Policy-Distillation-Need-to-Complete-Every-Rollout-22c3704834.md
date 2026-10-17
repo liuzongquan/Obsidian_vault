@@ -2,15 +2,15 @@
 title: "Does On-Policy Distillation Need to Complete Every Rollout?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21337"
 tags: ["STOPD", "在线蒸馏", "IPW"]
 ---
 
 # Does On-Policy Distillation Need to Complete Every Rollout?
 
-论文提出随机截断在线蒸馏STOPD，减少25–48%生成token，训练加速1.3–2.2倍。
+提出STOPD随机截断学生轨迹并用分块逆概率加权纠偏，减少25-48%生成token并获1.3-2.2倍加速。
 
 [阅读原文](https://arxiv.org/abs/2610.21337)
 

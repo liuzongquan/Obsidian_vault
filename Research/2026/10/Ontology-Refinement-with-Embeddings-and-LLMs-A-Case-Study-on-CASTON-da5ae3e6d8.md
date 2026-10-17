@@ -2,15 +2,15 @@
 title: "Ontology Refinement with Embeddings and LLMs: A Case Study on CASTON"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-16T12:00:00+08:00"
+score: 68
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21466"
-tags: ["本体精炼", "嵌入", "CASTON"]
+tags: ["本体精炼", "CASTON", "嵌入模型"]
 ---
 
 # Ontology Refinement with Embeddings and LLMs: A Case Study on CASTON
 
-在铸造型领域本体CASTON上结合嵌入模型与LLM做轻量本体修复，六项高置信替换全部被两位领域专家接受。
+论文在铸造领域本体 CASTON 上结合微调本体嵌入与 LLM 做本体精炼，六个高置信修复建议均被两名专家接受。
 
 [阅读原文](https://arxiv.org/abs/2610.21466)
 

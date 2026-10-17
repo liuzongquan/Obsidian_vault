@@ -2,15 +2,15 @@
 title: "Multi-Agent Transactive Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19911"
-tags: ["MATM", "智能体记忆", "轨迹复用"]
+tags: ["MATM", "轨迹记忆", "跨Agent复用"]
 ---
 
 # Multi-Agent Transactive Memory
 
-提出多智能体交易记忆MATM，共享存储与检索智能体轨迹，在ALFWorld与WebArena提升下游任务并减少交互步数。
+提出多Agent交易记忆，把Agent轨迹存入共享库供其他Agent检索，ALFWorld与WebArena上提升表现并减少交互步数。
 
 [阅读原文](https://arxiv.org/abs/2606.19911)
 

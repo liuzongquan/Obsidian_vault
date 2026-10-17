@@ -2,15 +2,15 @@
 title: "Learning Intrinsic Dynamics in Latent World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21612"
-tags: ["世界模型", "Concat IDM", "动作可预测性"]
+tags: ["世界模型", "动作可预测性", "Push-T"]
 ---
 
 # Learning Intrinsic Dynamics in Latent World Models
 
-以动作可预测性为归纳偏置，Concat IDM将Push-T规划成功率从9.1%提升至77.2%。
+提出Concat IDM以动作可预测性为归纳偏置，Push-T规划成功率从9.1%升至77.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.21612)
 

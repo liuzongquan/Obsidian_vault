@@ -2,15 +2,15 @@
 title: "When Judges Agree and Are Wrong: Consistency-Accuracy Dissociation as a Blind Spot for Label-Free Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21128"
-tags: ["自一致性", "标签无关评估", "judge偏差"]
+tags: ["自一致性", "评估盲区", "LLM评判"]
 ---
 
 # When Judges Agree and Are Wrong: Consistency-Accuracy Dissociation as a Blind Spot for Label-Free Evaluation
 
-论文发现60%错误答案落在高一致性区，77.7%为完全答案坍缩，一致性不能代理正确性。
+在四个金融问答数据集上发现60%错误答案落在高一致性区，且77.7%为完全答案坍缩，暴露无标签评估盲区。
 
 [阅读原文](https://arxiv.org/abs/2610.21128)
 

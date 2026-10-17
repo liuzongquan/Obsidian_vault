@@ -2,15 +2,15 @@
 title: "Provably Efficient Risk-Sensitive Offline Reinforcement Learning via Optimized Certainty Equivalents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21870"
 tags: ["离线RL", "风险敏感", "OCE"]
 ---
 
 # Provably Efficient Risk-Sensitive Offline Reinforcement Learning via Optimized Certainty Equivalents
 
-论文研究OCE风险敏感离线RL，给出动态与静态两种形式的悲观值迭代算法及上下界。
+用优化确定性等价类研究离线风险敏感RL，为动态与静态OCE给出悲观值迭代算法及上下界。
 
 [阅读原文](https://arxiv.org/abs/2610.21870)
 

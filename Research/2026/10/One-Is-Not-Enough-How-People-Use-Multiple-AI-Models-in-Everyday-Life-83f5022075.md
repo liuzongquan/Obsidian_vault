@@ -2,15 +2,15 @@
 title: "One Is Not Enough: How People Use Multiple AI Models in Everyday Life"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.26107"
-tags: ["多模型使用", "日记研究", "人机交互"]
+tags: ["多模型使用", "日记研究", "MLLM协作"]
 ---
 
 # One Is Not Enough: How People Use Multiple AI Models in Everyday Life
 
-通过日记研究与访谈，揭示用户如何在多个大模型间建立主次层级与切换模式。
+通过日记研究与访谈发现用户会在多个多模态大模型间建立主次层级与个性化切换模式。
 
 [阅读原文](https://arxiv.org/abs/2603.26107)
 

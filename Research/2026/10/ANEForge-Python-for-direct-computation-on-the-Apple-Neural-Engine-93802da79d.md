@@ -2,15 +2,15 @@
 title: "ANEForge: Python for direct computation on the Apple Neural Engine"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.17090"
-tags: ["ANEForge", "Apple ANE", "Python编程"]
+tags: ["ANEForge", "Apple神经引擎", "Python包"]
 ---
 
 # ANEForge: Python for direct computation on the Apple Neural Engine
 
-发布ANEForge，无需CoreML直接编程Apple神经引擎，支持融合注意力和训练反向传播。
+发布绕过CoreML直接编程Apple神经引擎的Python包，支持前向反向与优化器常驻，ResNet-18前向0.33ms。
 
 [阅读原文](https://arxiv.org/abs/2606.17090)
 

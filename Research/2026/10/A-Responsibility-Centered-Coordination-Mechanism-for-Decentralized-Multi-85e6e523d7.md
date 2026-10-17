@@ -3,14 +3,14 @@ title: "A Responsibility-Centered Coordination Mechanism for Decentralized Multi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21243"
-tags: ["RCM", "责任协调", "去中心多智能体"]
+tags: ["RCM", "多智能体", "责任协调"]
 ---
 
 # A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems
 
-论文提出以责任为中心的协调机制RCM，任务性能提升最多18.7分。
+提出以责任为中心的协调机制RCM，用承诺耦合任务委托与责任，任务表现最多提升18.7分。
 
 [阅读原文](https://arxiv.org/abs/2610.21243)
 

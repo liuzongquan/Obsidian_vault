@@ -2,15 +2,15 @@
 title: "Realtime-Bench: Can Frontier Models Solve Real-time Interactive Problems?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22155"
 tags: ["Realtime-Bench", "实时交互", "时序约束"]
 ---
 
 # Realtime-Bench: Can Frontier Models Solve Real-time Interactive Problems?
 
-提出Realtime-Bench评测实时交互任务，最优模型成功率仅44%。
+提出Realtime-Bench评估模型在严格时限下的实时交互，最佳成功率仅44%。
 
 [阅读原文](https://arxiv.org/abs/2610.22155)
 

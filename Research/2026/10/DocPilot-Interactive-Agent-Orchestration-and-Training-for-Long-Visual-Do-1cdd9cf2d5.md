@@ -2,15 +2,15 @@
 title: "DocPilot: Interactive Agent Orchestration and Training for Long Visual Document Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21327"
-tags: ["DocPilot", "长文档理解", "Agent训练"]
+tags: ["DocPilot", "长文档理解", "Agent编排"]
 ---
 
 # DocPilot: Interactive Agent Orchestration and Training for Long Visual Document Understanding
 
-DocPilot以页面导航与细粒度证据定位编排长文档问答，并将能力蒸馏至4B模型，在四个基准上逼近更大模型。
+论文提出 DocPilot 文档 Agent 框架与课程式训练，DocPilot-4B 在多个长文档基准上可与更大模型竞争。
 
 [阅读原文](https://arxiv.org/abs/2610.21327)
 

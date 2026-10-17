@@ -2,15 +2,15 @@
 title: "Amplitude-Only FFN Intervention for Tool-Structured LLM Inference: Method, Gated Evaluation Protocol, and Cross-Model Empirical Results"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.11183"
-tags: ["FFN干预", "工具调用", "Amplitude"]
+tags: ["Amplitude Gating", "FFN干预", "工具调用"]
 ---
 
 # Amplitude-Only FFN Intervention for Tool-Structured LLM Inference: Method, Gated Evaluation Protocol, and Cross-Model Empirical Results
 
-研究Amplitude Gating推理时FFN干预，在Qwen上提升部分工具调用端点，但效果有限且未显著。
+推理时对FFN激活坐标做幅度门控干预，Qwen3.5-9B上两个函数调用端点提升约2.6个百分点，未达统计显著。
 
 [阅读原文](https://arxiv.org/abs/2607.11183)
 

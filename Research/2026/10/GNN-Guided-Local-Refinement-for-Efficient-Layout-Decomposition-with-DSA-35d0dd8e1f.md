@@ -2,15 +2,15 @@
 title: "GNN-Guided Local Refinement for Efficient Layout Decomposition with DSA-MP"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22214"
-tags: ["DSA-MP", "布局分解", "图神经网络"]
+tags: ["DSA-MP", "版图分解", "图神经网络"]
 ---
 
 # GNN-Guided Local Refinement for Efficient Layout Decomposition with DSA-MP
 
-提出融合DSA边距约束的冲突图模型与GNN引导局部精修，提升光刻布局分解质量。
+构建含DSA模板边距约束的冲突图模型，并用GNN引导局部细化实现更快版图分解。
 
 [阅读原文](https://arxiv.org/abs/2610.22214)
 

@@ -2,15 +2,15 @@
 title: "SoK: Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.19705"
-tags: ["FARSIGHT", "金融LLM交易", "智能体安全"]
+tags: ["交易Agent", "FARSIGHT", "安全审计"]
 ---
 
 # SoK: Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes
 
-系统化分析15个金融LLM交易方案，发现无一对鲁棒性或安全性获满分，开源代码普遍缺模型外风控。
+系统化梳理15个金融交易Agent方案，发现稳健性与安全机制普遍缺失，并审计开源代码。
 
 [阅读原文](https://arxiv.org/abs/2609.19705)
 

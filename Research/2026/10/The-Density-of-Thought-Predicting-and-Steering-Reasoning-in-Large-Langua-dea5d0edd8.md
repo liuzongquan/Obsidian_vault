@@ -2,15 +2,15 @@
 title: "The Density of Thought: Predicting and Steering Reasoning in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21286"
-tags: ["思维密度", "KV缓存", "推理引导"]
+tags: ["思维密度", "KV缓存引导", "推理可控"]
 ---
 
 # The Density of Thought: Predicting and Steering Reasoning in Large Language Models
 
-研究思维链步骤信息密度与正确率的关系，提出熵门控密度路由EGDR在无外部指导下提升准确率10个百分点。
+论文发现链式推理步骤信息密度与正确性相关，提出熵门控密度路由 EGDR，准确率提升 10.0 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.21286)
 

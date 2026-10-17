@@ -2,15 +2,15 @@
 title: "RSIFlow: Adaptive Self-Improvement Workflows with an Evolving Meta-Agent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21791"
-tags: ["RSIFlow", "递归自我改进", "元智能体"]
+tags: ["RSIFlow", "递归自改进", "元智能体"]
 ---
 
 # RSIFlow: Adaptive Self-Improvement Workflows with an Evolving Meta-Agent
 
-提出RSIFlow递归自我改进框架，自适应编排工作流并演化元智能体能力。
+RSIFlow以自适应工作流编排加元智能体技能进化实现自我改进，六个基准达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.21791)
 

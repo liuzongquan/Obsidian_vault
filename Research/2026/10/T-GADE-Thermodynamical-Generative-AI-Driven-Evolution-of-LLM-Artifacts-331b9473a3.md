@@ -2,15 +2,15 @@
 title: "T-GADE: Thermodynamical Generative-AI-Driven Evolution of LLM Artifacts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.12286"
-tags: ["T-GADE", "热力学进化", "LLM算子"]
+tags: ["T-GADE", "热力学进化", "装箱任务"]
 ---
 
 # T-GADE: Thermodynamical Generative-AI-Driven Evolution of LLM Artifacts
 
-提出T-GADE热力学生成式AI进化框架，用LLM做交叉与变异并引入HoxLM自修复，装箱任务400次调用胜9/10。
+T-GADE用LLM作交叉变异算子并以自由能选择，装箱任务400次调用下10组中9组优于EoH。
 
 [阅读原文](https://arxiv.org/abs/2609.12286)
 

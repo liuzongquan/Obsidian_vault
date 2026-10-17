@@ -2,15 +2,15 @@
 title: "Volition Elicitation: Operational Semantics for People and Their Machines"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 64
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.14138"
-tags: ["Volition", "多智能体事务", "操作语义"]
+tags: ["意愿守卫事务", "GLP", "智能手机应用"]
 ---
 
 # Volition Elicitation: Operational Semantics for People and Their Machines
 
-提出从意愿守卫多智能体事务到智能手机应用的抽象级联，并证明其到GLP编译的正确性。
+建立从意愿守卫多智能体原子事务到GLP的抽象级联并证其正确性，在社交图、社交网络与货币平台演示。
 
 [阅读原文](https://arxiv.org/abs/2607.14138)
 

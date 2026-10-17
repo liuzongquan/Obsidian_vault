@@ -2,15 +2,15 @@
 title: "Diviner: Agentic RCA with Human-Governed Adaptation for Large-Scale Infrastructure"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21281"
 tags: ["Diviner", "根因分析", "Meta"]
 ---
 
 # Diviner: Agentic RCA with Human-Governed Adaptation for Large-Scale Infrastructure
 
-介绍Meta部署的Agent式根因分析系统Diviner，按编码、执行、评估、适配四阶段生命周期运行。
+论文介绍 Meta 的 Agent 化根因分析系统 Diviner，以编码-执行-评估-适应四阶段生命周期组织可审计的故障定位。
 
 [阅读原文](https://arxiv.org/abs/2610.21281)
 

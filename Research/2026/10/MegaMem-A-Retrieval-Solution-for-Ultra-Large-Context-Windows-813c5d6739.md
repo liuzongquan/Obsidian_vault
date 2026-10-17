@@ -2,15 +2,15 @@
 title: "MegaMem: A Retrieval Solution for Ultra-Large Context Windows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.22137"
-tags: ["MegaMem", "超长上下文", "双视图检索"]
+tags: ["MegaMem", "超长上下文检索", "企业RAG"]
 ---
 
 # MegaMem: A Retrieval Solution for Ultra-Large Context Windows
 
-提出MegaMem源解析双视图检索，在EnterpriseRAG-Bench将Overall从68.22提至82.26，支持约6.5亿token记忆。
+MegaMem分离语义索引与生成证据，在6.5亿token企业语料上Overall从68.22升至82.26。
 
 [阅读原文](https://arxiv.org/abs/2608.22137)
 

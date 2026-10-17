@@ -2,15 +2,15 @@
 title: "MSP: Modality Self-Play for Training Multimodal LLMs Without Paired Cross-Modal Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20965"
-tags: ["MSP", "多模态自博弈", "无配对数据"]
+tags: ["MSP", "模态自博弈", "多模态LLM"]
 ---
 
 # MSP: Modality Self-Play for Training Multimodal LLMs Without Paired Cross-Modal Data
 
-提出模态自博弈MSP，用代理文本描述替代配对跨模态数据，实现零样本模态组合并在多基准达最优或接近最优。
+论文提出模态自博弈 MSP，用代理文本描述桥接未配对模态，实现无需真实配对跨模态数据的零样本模态组合。
 
 [阅读原文](https://arxiv.org/abs/2610.20965)
 

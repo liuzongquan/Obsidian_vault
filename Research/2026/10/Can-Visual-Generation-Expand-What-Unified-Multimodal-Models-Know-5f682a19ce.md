@@ -2,15 +2,15 @@
 title: "Can Visual Generation Expand What Unified Multimodal Models Know?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21459"
 tags: ["KTP", "统一多模态", "知识迁移"]
 ---
 
 # Can Visual Generation Expand What Unified Multimodal Models Know?
 
-论文提出知识迁移探针KTP，发现视觉生成训练可部分迁移为纯文本可访问的知识。
+提出知识迁移探测KTP，发现图像生成训练可让统一多模态模型获得文本监督未覆盖的新知识并通过对齐提升可及性。
 
 [阅读原文](https://arxiv.org/abs/2610.21459)
 

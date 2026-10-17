@@ -2,15 +2,15 @@
 title: "Cross-Embodiment Causal Transfer from Human Videos to Robot Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21798"
-tags: ["因果束", "跨具身迁移", "机器人操作"]
+tags: ["CBST", "跨具身", "人类视频"]
 ---
 
 # Cross-Embodiment Causal Transfer from Human Videos to Robot Manipulation
 
-论文提出因果束引导的子任务迁移CBST，从人类视频学习可迁移知识，提升机器人操作成功率。
+提出因果束引导的子任务迁移CBST，从人类视频学表示并以机器人示范接地，提升机器人操作任务成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.21798)
 

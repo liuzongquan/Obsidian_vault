@@ -2,15 +2,15 @@
 title: "OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21074"
 tags: ["OmicsBench", "生物信息学", "多轮基准"]
 ---
 
 # OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics
 
-提出长时程多轮生物信息学基准OmicsBench，97个任务含662子任务，12模型三harness均未接近饱和。
+论文发布 OmicsBench 长程多轮生物信息学基准，97 个任务拆为 662 子任务，12 个模型平均得分 0.43–0.57。
 
 [阅读原文](https://arxiv.org/abs/2610.21074)
 

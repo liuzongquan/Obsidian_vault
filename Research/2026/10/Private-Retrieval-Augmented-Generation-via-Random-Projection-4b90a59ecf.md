@@ -2,15 +2,15 @@
 title: "Private Retrieval Augmented Generation via Random Projection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22297"
-tags: ["随机投影", "RAG隐私", "数据提取"]
+tags: ["RAG隐私", "随机投影", "数据抽取攻击"]
 ---
 
 # Private Retrieval Augmented Generation via Random Projection
 
-提出用随机投影保护RAG数据存储隐私，兼顾检索性能与抗数据提取攻击。
+对库与查询嵌入施加同一随机投影，在保持检索效果的同时缓解RAG数据抽取攻击。
 
 [阅读原文](https://arxiv.org/abs/2610.22297)
 

@@ -2,15 +2,15 @@
 title: "Believed but Not Said: Measuring Hidden Belief Collapse in Multi-Agent LLM Discussions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22138"
-tags: ["信念坍缩", "多智能体讨论", "对抗攻击"]
+tags: ["多智能体讨论", "信念塌陷", "对抗智能体"]
 ---
 
 # Believed but Not Said: Measuring Hidden Belief Collapse in Multi-Agent LLM Discussions
 
-十智能体讨论实验显示单个对抗智能体即可使44.8%良性智能体接受错误答案，且私下认同多于公开表态。
+十智能体讨论中植入一至三个对抗者，良性智能体最终采信错误答案比例升至44.8%-60.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.22138)
 

@@ -2,15 +2,15 @@
 title: "CARA: Causally Guided Retrieval Agent for Question Answering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22017"
-tags: ["CARA", "因果检索", "知识图谱问答"]
+tags: ["CARA", "因果检索", "图问答"]
 ---
 
 # CARA: Causally Guided Retrieval Agent for Question Answering
 
-提出免训练因果引导检索智能体CARA，用后果性与必要性评估证据的因果相关性。
+CARA以因果相关性（后果性与必要性）引导知识图谱检索智能体，减少检索操作并提升问答质量。
 
 [阅读原文](https://arxiv.org/abs/2610.22017)
 

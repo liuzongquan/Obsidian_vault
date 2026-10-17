@@ -2,15 +2,15 @@
 title: "Forecast lead time and the timing of crew deployment for weather-driven power outages using AI weather models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20918"
-tags: ["AI气象模型", "停电预测", "抢修调度"]
+tags: ["GraphCast", "停电预测", "提前期"]
 ---
 
 # Forecast lead time and the timing of crew deployment for weather-driven power outages using AI weather models
 
-用GraphCast与FourCastNet评估预报提前期对停电抢修队伍部署价值的影响。
+用GraphCast与FourCastNet预报评估停电预测在不同提前期下对抢修队伍部署的价值。
 
 [阅读原文](https://arxiv.org/abs/2610.20918)
 

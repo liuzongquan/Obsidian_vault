@@ -3,14 +3,14 @@ title: "When Reasoning Traces Conflict with Evidence: How Answer Configuration S
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20805"
 tags: ["推理轨迹", "证据跟随", "答案配置"]
 ---
 
 # When Reasoning Traces Conflict with Evidence: How Answer Configuration Shapes Evidence Following
 
-研究推理轨迹与当前证据冲突时的取舍，独立作答调用比继续自身思维提升证据跟随29.9至60.6个百分点。
+论文对比推理轨迹延续与独立作答两种配置，独立作答在证据冲突时跟随当前证据的比例高出 29.9–60.6 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.20805)
 

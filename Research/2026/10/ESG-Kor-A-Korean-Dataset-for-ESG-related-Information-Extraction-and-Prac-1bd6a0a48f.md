@@ -3,14 +3,14 @@ title: "ESG-Kor: A Korean Dataset for ESG-related Information Extraction and Pra
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21368"
 tags: ["ESG-Kor", "韩语数据集", "信息抽取"]
 ---
 
 # ESG-Kor: A Korean Dataset for ESG-related Information Extraction and Practical Use Cases
 
-论文构建韩语ESG数据集ESG-Kor，含118,946句人工标注并验证分类与中小企业应用。
+构建含118,946句的韩语ESG信息抽取数据集ESG-Kor并验证多种韩语预训练模型分类效果。
 
 [阅读原文](https://arxiv.org/abs/2610.21368)
 

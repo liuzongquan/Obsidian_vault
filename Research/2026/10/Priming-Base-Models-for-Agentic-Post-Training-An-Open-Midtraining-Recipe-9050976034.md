@@ -2,15 +2,15 @@
 title: "Priming Base Models for Agentic Post-Training: An Open Midtraining Recipe"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 85
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22019"
-tags: ["midtraining", "Nemotron", "SWE-bench"]
+tags: ["Nemotron", "midtraining", "SWE-bench"]
 ---
 
 # Priming Base Models for Agentic Post-Training: An Open Midtraining Recipe
 
-论文公开面向智能体后训练的midtraining配方，Nemotron 3.5 Lightning上SWE-bench Verified由60.7升至64.5。
+公开面向Agentic后训练的midtraining配方，256K上下文训练使Nemotron 3.5的SWE-bench Verified从60.7提升到64.5。
 
 [阅读原文](https://arxiv.org/abs/2610.22019)
 

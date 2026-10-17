@@ -2,15 +2,15 @@
 title: "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Orchestration and Compaction in Data Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20959"
-tags: ["数据智能体", "上下文工程", "行为分组"]
+tags: ["语义层", "编排", "数据Agent"]
 ---
 
 # Same Context, Different Agents: A Behavioral Study of Semantic Layers, Orchestration and Compaction in Data Agents
 
-研究语义层、编排与压缩三种上下文工程技术的效果，指出效果依赖智能体行为分组。
+在7个LLM、1514个长程任务上分析语义层、编排、压缩三种上下文技术对数据Agent行为与准确率的影响。
 
 [阅读原文](https://arxiv.org/abs/2610.20959)
 

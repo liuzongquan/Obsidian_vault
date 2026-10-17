@@ -2,15 +2,15 @@
 title: "T2-z: Test-Time Optimization of Environment Latents for Robotic World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22364"
-tags: ["T2-z", "环境潜变量", "机器人世界模型"]
+tags: ["T2-z", "世界模型", "环境潜变量"]
 ---
 
 # T2-z: Test-Time Optimization of Environment Latents for Robotic World Models
 
-提出T2-Z测试时优化环境潜变量，无需监督环境因素，物体预测误差从15.20降至7.00，动作成功率升至72.96%。
+T2-z在测试时优化环境潜变量，物体预测误差从15.20降至7.00，动作成功率从33.73%升至72.96%。
 
 [阅读原文](https://arxiv.org/abs/2610.22364)
 

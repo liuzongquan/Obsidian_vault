@@ -2,15 +2,15 @@
 title: "Evaluating Multimodal LLMs as Generalist Vision-Language-Action Agents for Drone Control: Commanding, Approaching, Tracking and Searching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.01404"
-tags: ["DroneCATS", "无人机控制", "MLLM评测"]
+tags: ["DroneCATS", "无人机", "MLLM"]
 ---
 
 # Evaluating Multimodal LLMs as Generalist Vision-Language-Action Agents for Drone Control: Commanding, Approaching, Tracking and Searching
 
-发布DroneCATS基准，评测十个MLLM控制无人机执行指令、接近、跟踪和搜索，并扩展真实飞行。
+发布覆盖目标可见性、运动、多机与指挥官-子智能体的无人机控制基准，微调的2B模型真机飞行优于前沿模型。
 
 [阅读原文](https://arxiv.org/abs/2609.01404)
 

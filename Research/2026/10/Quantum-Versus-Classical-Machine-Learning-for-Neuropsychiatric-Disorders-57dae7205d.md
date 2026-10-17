@@ -3,14 +3,14 @@ title: "Quantum Versus Classical Machine Learning for Neuropsychiatric Disorders
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21344"
-tags: ["量子ML", "功能连接", "神经精神"]
+tags: ["量子机器学习", "功能连接", "留站点验证"]
 ---
 
 # Quantum Versus Classical Machine Learning for Neuropsychiatric Disorders: A Feature-Matched Multi-Cohort Evaluation
 
-以特征匹配方式比较量子与经典模型在四个神经精神队列上的表现，284组对比中量子模型未持续优于经典。
+论文在四个精神疾病队列上做特征匹配对比，量子核与经典核准确率差异在 1.4 个百分点内，无一致优势。
 
 [阅读原文](https://arxiv.org/abs/2610.21344)
 

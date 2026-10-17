@@ -2,15 +2,15 @@
 title: "Reliable Knowledge Acquisition for Continual Learning Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21739"
 tags: ["RIKA", "持续学习", "知识准入"]
 ---
 
 # Reliable Knowledge Acquisition for Continual Learning Agents
 
-论文提出RIKA，结合四级知识提取与证据式知识准入，在持续学习基准六个任务流上均最优。
+提出RIKA分层抽取事实、概念、程序与元认知知识并以证据准入，在六条任务流四个骨干上总分最高。
 
 [阅读原文](https://arxiv.org/abs/2610.21739)
 

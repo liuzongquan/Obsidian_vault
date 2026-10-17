@@ -2,15 +2,15 @@
 title: "Scientific feedback reveals productive regimes beyond training conventions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.15756"
-tags: ["科学反馈", "反应条件选择", "搜索分布"]
+tags: ["科学反馈", "搜索分布", "反应条件"]
 ---
 
 # Scientific feedback reveals productive regimes beyond training conventions
 
-研究科学性能反馈可将生成模型搜索分布导向训练惯例之外的更高产区域，并在两类实验中验证。
+实验显示科学性能反馈可让模型搜索分布越过人工约定，实测反应中非训练配体选择概率由0.29升至0.70-0.71。
 
 [阅读原文](https://arxiv.org/abs/2512.15756)
 

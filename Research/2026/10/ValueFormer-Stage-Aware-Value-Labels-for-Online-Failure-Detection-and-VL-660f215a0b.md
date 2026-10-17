@@ -2,15 +2,15 @@
 title: "ValueFormer: Stage-Aware Value Labels for Online Failure Detection and VLA Post-Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.02958"
-tags: ["ValueFormer", "VLA后训练", "失败检测"]
+tags: ["ValueFormer", "VLA", "失败检测"]
 ---
 
 # ValueFormer: Stage-Aware Value Labels for Online Failure Detection and VLA Post-Training
 
-提出ValueFormer输出逐帧价值信号用于失败检测和VLA后训练，检测精度从0.38升至0.82。
+用阶段标注生成连续非单调逐帧价值标签，错误检测AP由0.38升至0.82，双臂装配站完成率70%升至85%。
 
 [阅读原文](https://arxiv.org/abs/2608.02958)
 

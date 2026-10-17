@@ -2,15 +2,15 @@
 title: "A primer on evaluation methods for large language models in healthcare"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.14819"
-tags: ["医疗LLM", "评测方法", "临床评估"]
+tags: ["医疗LLM", "评估方法", "综述"]
 ---
 
 # A primer on evaluation methods for large language models in healthcare
 
-综述医疗LLM评测方法，涵盖研究设计、统计、能力评测和临床应用，强调与问题对齐。
+综述医疗LLM评估方法，覆盖研究设计、统计方法、能力与临床应用评估。
 
 [阅读原文](https://arxiv.org/abs/2609.14819)
 

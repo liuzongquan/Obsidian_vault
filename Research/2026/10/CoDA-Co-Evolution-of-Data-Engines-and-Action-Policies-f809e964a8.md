@@ -2,15 +2,15 @@
 title: "CoDA: Co-Evolution of Data Engines and Action Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22362"
-tags: ["CoDA", "数据引擎", "机器人策略"]
+tags: ["CoDA", "数据引擎", "LIBERO-Pro"]
 ---
 
 # CoDA: Co-Evolution of Data Engines and Action Policies
 
-提出CoDA，让仿真数据引擎与动作策略通过异构记忆共同进化，OOD成功率从5.3%提升至27.6%。
+CoDA让仿真数据引擎与动作策略共同进化，LIBERO-Pro上15轮训练将位置扰动成功率从25%提升到84%。
 
 [阅读原文](https://arxiv.org/abs/2610.22362)
 

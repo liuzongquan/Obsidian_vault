@@ -2,15 +2,15 @@
 title: "Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.24965"
-tags: ["Jev", "科学决策", "语义选择"]
+tags: ["Jev", "语义决策", "科学工作流"]
 ---
 
 # Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences
 
-评估Jev作为科学工作流语义决策组件，在20个选择上语义正确率匹配最佳且延迟最低。
+评估Jev作为科学语义决策组件，在十个案例中比较十二种模型配置的语义选择与下游结果。
 
 [阅读原文](https://arxiv.org/abs/2609.24965)
 

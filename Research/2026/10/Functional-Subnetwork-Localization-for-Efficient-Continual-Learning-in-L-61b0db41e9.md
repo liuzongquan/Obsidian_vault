@@ -2,15 +2,15 @@
 title: "Functional Subnetwork Localization for Efficient Continual Learning in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21537"
-tags: ["持续学习", "灾难性遗忘", "功能子网络"]
+tags: ["持续学习", "功能子网", "灾难性遗忘"]
 ---
 
 # Functional Subnetwork Localization for Efficient Continual Learning in Large Language Models
 
-通过梯度归因定位功能子网络，提出CiMEO缓解LLM持续学习中的灾难性遗忘。
+用梯度归因定位功能子网络并限制参数更新，缓解LLM持续学习中的灾难性遗忘。
 
 [阅读原文](https://arxiv.org/abs/2610.21537)
 

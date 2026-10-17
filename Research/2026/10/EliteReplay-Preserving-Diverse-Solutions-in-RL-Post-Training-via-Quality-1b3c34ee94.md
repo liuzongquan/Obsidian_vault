@@ -2,15 +2,15 @@
 title: "EliteReplay: Preserving Diverse Solutions in RL Post-Training via Quality-Diversity Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22290"
-tags: ["EliteReplay", "质量多样性", "RL后训练"]
+tags: ["EliteReplay", "质量多样性", "text-to-SQL"]
 ---
 
 # EliteReplay: Preserving Diverse Solutions in RL Post-Training via Quality-Diversity Search
 
-提出EliteReplay结合GRPO与精英档案，提升pass@128并保留解法多样性。
+EliteReplay用质量多样性精英档案配合GRPO，保留解法多样性并多产出77%不同正确策略。
 
 [阅读原文](https://arxiv.org/abs/2610.22290)
 

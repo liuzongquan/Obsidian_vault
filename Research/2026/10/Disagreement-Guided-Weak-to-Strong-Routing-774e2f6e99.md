@@ -2,15 +2,15 @@
 title: "Disagreement-Guided Weak-to-Strong Routing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22245"
-tags: ["弱到强路由", "模型分歧", "无监督"]
+tags: ["弱到强路由", "模型分歧", "无监督信号"]
 ---
 
 # Disagreement-Guided Weak-to-Strong Routing
 
-提出基于模型分歧的弱到强路由方法，无需真值监督即可权衡成本与准确率。
+用模型间分歧作为无需真值标签的路由信号，在智能体与单轮任务中平衡成本与准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.22245)
 

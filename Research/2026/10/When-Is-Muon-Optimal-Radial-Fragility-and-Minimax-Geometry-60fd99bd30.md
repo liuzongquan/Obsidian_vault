@@ -2,15 +2,15 @@
 title: "When Is Muon Optimal? Radial Fragility and Minimax Geometry"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21549"
-tags: ["Muon", "极小极大几何", "径向脆弱性"]
+tags: ["Muon", "优化器", "极小极大"]
 ---
 
 # When Is Muon Optimal? Radial Fragility and Minimax Geometry
 
-论文提出随机半径各向同性曲率模型RR-ICM，揭示Muon曲率解释的径向脆弱性并给出极小极大刻画。
+引入随机半径各向同性曲率模型，证明平均曲率解释的径向脆弱性并给出Muon极向方向的极小极大变分刻画。
 
 [阅读原文](https://arxiv.org/abs/2610.21549)
 

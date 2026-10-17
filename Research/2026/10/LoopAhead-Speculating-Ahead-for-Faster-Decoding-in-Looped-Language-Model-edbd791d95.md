@@ -2,15 +2,15 @@
 title: "LoopAhead: Speculating Ahead for Faster Decoding in Looped Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-16T12:00:00+08:00"
+score: 83
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21594"
-tags: ["LoopAhead", "投机解码", "循环Transformer"]
+tags: ["LoopAhead", "推测解码", "循环Transformer"]
 ---
 
 # LoopAhead: Speculating Ahead for Faster Decoding in Looped Language Models
 
-提出LoopAhead投机解码框架，循环Transformer解码最高提速7.82倍。
+LoopAhead为循环Transformer设计前瞻推测解码，最高达7.82倍解码加速且保持输出分布。
 
 [阅读原文](https://arxiv.org/abs/2610.21594)
 

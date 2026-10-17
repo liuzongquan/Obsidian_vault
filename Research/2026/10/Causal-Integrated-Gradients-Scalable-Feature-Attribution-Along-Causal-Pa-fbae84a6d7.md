@@ -2,15 +2,15 @@
 title: "Causal Integrated Gradients: Scalable Feature Attribution Along Causal Paths"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22126"
-tags: ["CIG", "因果归因", "特征归因"]
+tags: ["因果积分梯度", "特征归因", "可扩展"]
 ---
 
 # Causal Integrated Gradients: Scalable Feature Attribution Along Causal Paths
 
-提出因果积分梯度CIG，沿因果图路径分解归因，在合成与单细胞数据中匹配真因果效应。
+提出沿因果图路径积分的CIG/CEG归因方法，在合成、单细胞与干扰素数据上更准确识别上游驱动因子且计算更低。
 
 [阅读原文](https://arxiv.org/abs/2610.22126)
 

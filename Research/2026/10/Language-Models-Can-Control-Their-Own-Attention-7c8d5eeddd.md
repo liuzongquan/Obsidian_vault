@@ -2,15 +2,15 @@
 title: "Language Models Can Control Their Own Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.02737"
-tags: ["DA注意力", "稀疏注意力", "KV缓存"]
+tags: ["Declarative Attention", "稀疏注意力", "KV缓存"]
 ---
 
 # Language Models Can Control Their Own Attention
 
-提出Declarative Attention，让模型声明需关注区域，减少45.8% attended tokens，准确率略降。
+让模型在思维链中声明需关注的上下文区域，Gemma-4-31B与Qwen-3.6-27B分别减少45.8%、19.6%注意力token，精度仅降1.4/2.1个百分点。
 
 [阅读原文](https://arxiv.org/abs/2609.02737)
 

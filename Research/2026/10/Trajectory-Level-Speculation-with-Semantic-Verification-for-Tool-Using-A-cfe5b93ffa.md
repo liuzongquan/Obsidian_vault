@@ -2,15 +2,15 @@
 title: "Trajectory-Level Speculation with Semantic Verification for Tool-Using Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21463"
-tags: ["SpecAgent", "推测执行", "工具智能体"]
+tags: ["SpecAgent", "推测解码", "工具Agent"]
 ---
 
 # Trajectory-Level Speculation with Semantic Verification for Tool-Using Agents
 
-论文提出SpecAgent，弱模型起草、强模型评审，τ²-Bench成功率接近强模型且内存与延迟约减半。
+提出SpecAgent让弱模型执行只读工具调用起草步骤、强模型一次预填校验，τ²-Bench成功率接近强模型且耗时减半。
 
 [阅读原文](https://arxiv.org/abs/2610.21463)
 

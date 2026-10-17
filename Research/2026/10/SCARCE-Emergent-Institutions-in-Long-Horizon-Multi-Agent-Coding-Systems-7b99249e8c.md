@@ -2,15 +2,15 @@
 title: "SCARCE: Emergent Institutions in Long-Horizon Multi-Agent Coding Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21029"
-tags: ["SCARCE", "多智能体", "协商策略"]
+tags: ["SCARCE", "多智能体", "涌现规范"]
 ---
 
 # SCARCE: Emergent Institutions in Long-Horizon Multi-Agent Coding Systems
 
-论文构建SCARCE框架，发现长时程编码智能体自发形成声誉与互惠等非正式制度。
+构建多智能体编码竞技场SCARCE，发现Agent在长程任务中自发形成以声誉与互惠为基础的制度性规范。
 
 [阅读原文](https://arxiv.org/abs/2610.21029)
 

@@ -3,14 +3,14 @@ title: "FedSumUp: User-Auditable Privacy-Aware Representation Sharing for Resour
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21194"
-tags: ["FedSumUp", "联邦学习", "隐私压缩"]
+tags: ["FedSumUp", "联邦学习", "隐私"]
 ---
 
 # FedSumUp: User-Auditable Privacy-Aware Representation Sharing for Resource-Constrained Federated Intelligence
 
-论文提出FedSumUp联邦表示共享，重建PSNR低至8.56dB，客户端耗时最多减少96.5%。
+提出FedSumUp用可学习有损压缩器生成紧凑可解释表示，客户端运行时最多降96.5%并降低重建风险。
 
 [阅读原文](https://arxiv.org/abs/2610.21194)
 

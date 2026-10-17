@@ -2,15 +2,15 @@
 title: "Words Speak Louder Than Code: Investigating Cognitive Heuristics in LLM-Based Code Vulnerability Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.30587"
-tags: ["代码漏洞检测", "认知启发式", "框架效应"]
+tags: ["认知启发式", "漏洞检测", "框架效应"]
 ---
 
 # Words Speak Louder Than Code: Investigating Cognitive Heuristics in LLM-Based Code Vulnerability Detection
 
-首次系统研究LLM代码漏洞检测中的认知启发式，发现框架、锚定和光环效应均影响判断。
+首次系统研究LLM漏洞检测中的三种认知启发式偏差，框架效应平均敏感度33.2%，概念验证攻击可抑制97%已检出漏洞。
 
 [阅读原文](https://arxiv.org/abs/2606.30587)
 

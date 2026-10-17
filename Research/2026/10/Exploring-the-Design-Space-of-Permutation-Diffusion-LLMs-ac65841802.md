@@ -2,15 +2,15 @@
 title: "Exploring the Design Space of Permutation Diffusion LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20635"
-tags: ["排列扩散", "扩散语言模型", "推荐重排"]
+tags: ["排列扩散", "扩散LLM", "推荐重排序"]
 ---
 
 # Exploring the Design Space of Permutation Diffusion LLMs
 
-系统比较三种排列扩散LLM参数化方式，在推荐重排任务上评测有效性。
+比较三种排列扩散LLM参数化方式，在亚马逊三领域推荐重排序任务上评估。
 
 [阅读原文](https://arxiv.org/abs/2610.20635)
 

@@ -2,15 +2,15 @@
 title: "Change the Number, Change the Answer: Assessing Rating Scale Sensitivity in LLM-Based Text Scoring"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22187"
-tags: ["评分量表", "LLM文本打分", "量表敏感性"]
+tags: ["量表敏感性", "LLM文本打分", "构念测量"]
 ---
 
 # Change the Number, Change the Answer: Assessing Rating Scale Sensitivity in LLM-Based Text Scoring
 
-系统研究LLM文本评分对量表设计的敏感性，单一设计变更使归一化分数平均偏移约0.10，约20%文本类别改变。
+系统测试量表格式、点数与符号对LLM打分的影响，改变单一设计平均使归一化分数偏移约0.10、约20%文本换类。
 
 [阅读原文](https://arxiv.org/abs/2610.22187)
 

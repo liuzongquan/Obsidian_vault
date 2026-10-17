@@ -2,15 +2,15 @@
 title: "Tail-Replay: Escaping the Curse of Linear Attention in Prefix Caching for Hybrid LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.30310"
-tags: ["Tail-Replay", "前缀缓存", "混合LLM"]
+tags: ["Tail-Replay", "前缀缓存", "线性注意力"]
 ---
 
 # Tail-Replay: Escaping the Curse of Linear Attention in Prefix Caching for Hybrid LLMs
 
-提出Tail-Replay前缀缓存，通过重放短后缀重建循环状态，32K前缀下首token提速9.1-14.3倍。
+只缓存全注意力KV、命中时重放短后缀重建线性注意力状态，5-10%重放预算保留92.8-99.9%质量，32K前缀提速9.1-14.3倍。
 
 [阅读原文](https://arxiv.org/abs/2608.30310)
 

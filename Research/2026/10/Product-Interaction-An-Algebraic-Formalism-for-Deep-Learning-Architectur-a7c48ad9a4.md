@@ -2,15 +2,15 @@
 title: "Product Interaction: An Algebraic Formalism for Deep Learning Architectures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.02573"
-tags: ["乘法交互", "架构统一", "代数形式化"]
+tags: ["乘积交互", "代数形式化", "架构设计"]
 ---
 
 # Product Interaction: An Algebraic Formalism for Deep Learning Architectures
 
-提出Product Interactions代数形式化，统一卷积、注意力、状态空间和等变网络，并构建新动力学层。
+提出把架构设计代数化的乘积交互形式，统一卷积、注意力与Mamba，并构造CIFAR-10上精度与吞吐更优的层。
 
 [阅读原文](https://arxiv.org/abs/2602.02573)
 

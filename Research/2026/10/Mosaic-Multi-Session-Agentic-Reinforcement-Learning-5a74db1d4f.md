@@ -2,15 +2,15 @@
 title: "Mosaic: Multi-Session Agentic Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22174"
-tags: ["Mosaic", "多会话智能体", "智能体RL"]
+tags: ["Mosaic", "多会话RL", "BrowseComp"]
 ---
 
 # Mosaic: Multi-Session Agentic Reinforcement Learning
 
-提出多会话智能体RL方法Mosaic，用分层优势优化会话贡献，BrowseComp上优于广播基线且用更少会话。
+提出多会话Agentic RL设定与Mosaic分层优势估计，BrowseComp上优于会话级广播且平均用更少会话。
 
 [阅读原文](https://arxiv.org/abs/2610.22174)
 

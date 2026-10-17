@@ -3,14 +3,14 @@ title: "A Multi-Tiered AI Accessibility Model (MAIAM): Proportionate Access and 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20921"
-tags: ["MAIAM", "AI访问分级", "安全"]
+tags: ["MAIAM", "分级访问", "前沿AI安全"]
 ---
 
 # A Multi-Tiered AI Accessibility Model (MAIAM): Proportionate Access and Capability Limits for Comprehensive Frontier AI Safety
 
-提出AI访问多层级模型MAIAM，按目的、安全与能力分级授权，并论证开放权重会丧失全部发布后安全杠杆。
+论文提出多层级 AI 可及性模型 MAIAM，按用途与能力分级授权访问，主张权重公开会丧失发布后所有安全杠杆。
 
 [阅读原文](https://arxiv.org/abs/2610.20921)
 

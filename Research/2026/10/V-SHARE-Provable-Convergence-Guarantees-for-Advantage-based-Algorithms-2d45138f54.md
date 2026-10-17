@@ -2,15 +2,15 @@
 title: "V-SHARE: Provable Convergence Guarantees for Advantage-based Algorithms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21448"
-tags: ["V-SHARE", "优势函数", "收敛保证"]
+tags: ["V-SHARE", "优势学习", "收敛保证"]
 ---
 
 # V-SHARE: Provable Convergence Guarantees for Advantage-based Algorithms
 
-论文提出V-SHARE优势值学习算法，首次给出优势类算法的渐近与非渐近收敛保证。
+提出优势型价值学习算法V-SHARE，首次给出渐近收敛与非渐近有限样本保证并分析收缩-方差权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.21448)
 

@@ -2,15 +2,15 @@
 title: "OnBodyAI - Why the Next AI Needs a Body"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 68
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21137"
-tags: ["OnBodyAI", "可穿戴LLM", "工业panel"]
+tags: ["OnBodyAI", "可穿戴", "具身"]
 ---
 
 # OnBodyAI - Why the Next AI Needs a Body
 
-论文OnBodyAI主张下一代AI需要身体，源自UbiComp/ISWC 2026工业panel的十条论点。
+基于UbiComp/ISWC 2026工业论坛演讲，阐述OnBodyAI概念及LLM获得身体所需的研究方向。
 
 [阅读原文](https://arxiv.org/abs/2610.21137)
 

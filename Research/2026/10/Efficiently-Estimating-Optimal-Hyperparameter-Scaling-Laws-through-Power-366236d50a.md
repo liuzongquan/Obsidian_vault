@@ -2,15 +2,15 @@
 title: "Efficiently Estimating Optimal Hyperparameter Scaling Laws through Power-Law Entropy Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.01431"
 tags: ["PLES", "超参数缩放律", "贝叶斯优化"]
 ---
 
 # Efficiently Estimating Optimal Hyperparameter Scaling Laws through Power-Law Entropy Search
 
-提出Power-Law Entropy Search，以多保真贝叶斯优化减少缩放律不确定性，算力不到网格搜索十分之一。
+提出幂律熵搜索的多保真贝叶斯优化方法，用不到网格搜索十分之一算力估出准确的最优超参数缩放律。
 
 [阅读原文](https://arxiv.org/abs/2609.01431)
 

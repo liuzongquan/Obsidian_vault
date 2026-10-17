@@ -2,15 +2,15 @@
 title: "In-Context Learning Before Specialisation: Theory of Learning in a Solvable Topic Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21901"
-tags: ["上下文学习", "主题模型", "样本复杂度"]
+tags: ["上下文学习", "主题模型", "学习理论"]
 ---
 
 # In-Context Learning Before Specialisation: Theory of Learning in a Solvable Topic Model
 
-论文在可解主题模型中给出学习理论，预测上下文预测器早出现、专用预测器在token超参数量后出现。
+在可解主题模型中给出学习理论，预测上下文内预测器早期出现、专用预测器在数据量超参数后才出现。
 
 [阅读原文](https://arxiv.org/abs/2610.21901)
 

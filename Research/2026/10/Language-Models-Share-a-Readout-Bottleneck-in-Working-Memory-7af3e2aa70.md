@@ -2,15 +2,15 @@
 title: "Language Models Share a Readout Bottleneck in Working Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21176"
-tags: ["N-back任务", "工作记忆", "干扰假说"]
+tags: ["工作记忆", "N-back", "读出瓶颈"]
 ---
 
 # Language Models Share a Readout Bottleneck in Working Memory
 
-论文在15个LLM中验证N-back错误源于读出干扰而非定位精度，支持人类工作记忆干扰解释。
+在15个LLM上发现N-back任务失误源于读出时的干扰而非定位，抑制非目标项字母身份可提升敏感度。
 
 [阅读原文](https://arxiv.org/abs/2610.21176)
 

@@ -3,14 +3,14 @@ title: "OTel: Open Telco AI Datasets, Benchmarks, and Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.07766"
-tags: ["OTel", "电信AI", "开源数据集"]
+tags: ["OTel", "电信数据集", "1600万下载"]
 ---
 
 # OTel: Open Telco AI Datasets, Benchmarks, and Models
 
-发布Open Telco开放电信AI资源，含数据集、基准与30个后训练基线，模型下载超1600万次，嵌入检索NDCG@10达93.1%。
+发布开放电信AI数据集与30个全参后训练基线，嵌入检索NDCG@10达93.1%，模型累计下载超1600万次。
 
 [阅读原文](https://arxiv.org/abs/2610.07766)
 

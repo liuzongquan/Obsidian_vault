@@ -2,15 +2,15 @@
 title: "LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21362"
-tags: ["LTM", "VLA记忆", "RoboMME"]
+tags: ["LTM", "VLA", "机器人记忆"]
 ---
 
 # LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models
 
-论文提出潜在转移记忆LTM，RoboMME成功率58.54%，真机计数任务由11.25%升至82.5%。
+提出潜在转移记忆LTM，在RoboMME达58.54%成功率，真机计数任务成功率由11.25%升至82.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.21362)
 

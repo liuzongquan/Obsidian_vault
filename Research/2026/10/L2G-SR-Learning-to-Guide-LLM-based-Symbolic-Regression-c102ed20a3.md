@@ -3,14 +3,14 @@ title: "L2G-SR: Learning to Guide LLM-based Symbolic Regression"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20685"
 tags: ["L2G-SR", "符号回归", "结构验证器"]
 ---
 
 # L2G-SR: Learning to Guide LLM-based Symbolic Regression
 
-L2G-SR用树编辑距离训练结构验证器引导LLM符号回归，在LLM-SRBench上取得最优数值拟合与方程级准确率。
+论文提出 L2G-SR，用树编辑距离训练结构验证器引导 LLM 符号回归，在 LLM-SRBench 上取得最佳拟合与方程准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.20685)
 

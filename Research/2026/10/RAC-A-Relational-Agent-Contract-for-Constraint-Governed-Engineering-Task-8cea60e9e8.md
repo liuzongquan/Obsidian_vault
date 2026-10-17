@@ -3,14 +3,14 @@ title: "RAC: A Relational Agent Contract for Constraint-Governed Engineering Tas
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20935"
-tags: ["RAC", "工程Agent", "约束"]
+tags: ["RAC", "工程Agent", "约束满足"]
 ---
 
 # RAC: A Relational Agent Contract for Constraint-Governed Engineering Tasks
 
-提出关系型Agent契约RAC，在PCB布局布线与修复任务上九模型平均干净通过率90.9%，高于基线74.0%。
+论文提出关系型 Agent 契约 RAC，PCB 放置路由修复九模型平均清洁通过率 90.9%，强基线为 74.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.20935)
 

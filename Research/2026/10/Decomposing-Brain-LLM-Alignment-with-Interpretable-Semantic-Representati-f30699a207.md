@@ -2,15 +2,15 @@
 title: "Decomposing Brain-LLM Alignment with Interpretable Semantic Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21508"
-tags: ["SCRIBE", "脑对齐", "语义表征"]
+tags: ["脑-LLM对齐", "LLaMA2-7B", "语义表征"]
 ---
 
 # Decomposing Brain-LLM Alignment with Interpretable Semantic Representations
 
-用可解释语义表征SCRIBE分解LLaMA2-7B与大脑对齐，发现共享方差为主，具体性高的语义属性共享方差更大。
+用SCRIBE分解LLaMA2-7B与fMRI脑响应的对齐，发现共享方差在全脑占主导。
 
 [阅读原文](https://arxiv.org/abs/2610.21508)
 

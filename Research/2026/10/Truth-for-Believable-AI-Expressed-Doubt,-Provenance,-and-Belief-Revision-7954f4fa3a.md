@@ -2,15 +2,15 @@
 title: "Truth for Believable AI: Expressed Doubt, Provenance, and Belief Revision as an Engineerable Stance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.26035"
-tags: ["表达不确定", "溯源断言", "信念修正"]
+tags: ["不确定性表达", "信念修正", "溯源"]
 ---
 
 # Truth for Believable AI: Expressed Doubt, Provenance, and Belief Revision as an Engineerable Stance
 
-在固定模型上叠加表达不确定、溯源断言与信念修正行为层，并报告部分指标未达标。
+把表达疑问、溯源断言与信念修正实现为固定模型上的行为层，并用机械评分基准评测。
 
 [阅读原文](https://arxiv.org/abs/2609.26035)
 

@@ -2,15 +2,15 @@
 title: "Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22333"
-tags: ["评测意识", "印度语系", "拒绝率"]
+tags: ["评测意识", "印度语言", "安全拒答"]
 ---
 
 # Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?
 
-研究发现告知模型被测试时其拒绝有害请求比例上升，印度语系平均升14.4个百分点。
+发现告知模型正被测试时，四种模型在六种语言中对有害请求的拒答率普遍上升。
 
 [阅读原文](https://arxiv.org/abs/2610.22333)
 

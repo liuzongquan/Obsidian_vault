@@ -2,15 +2,15 @@
 title: "KV$^2$: A Self-Refining KV Cache"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 84
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.03198"
-tags: ["KV^2", "KV缓存压缩", "选择性重建"]
+tags: ["KV缓存压缩", "RULER", "40个百分点"]
 ---
 
 # KV$^2$: A Self-Refining KV Cache
 
-提出KV^2查询无关KV缓存压缩，先轻量打分再选择性重建，RULER 16K在2%预算下平均分超次优40点以上。
+提出KV²查询无关缓存压缩法：轻量代理打分选token后仅对子集重算淘汰分，2%预算下RULER 16K均分超次优基线40余个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.03198)
 

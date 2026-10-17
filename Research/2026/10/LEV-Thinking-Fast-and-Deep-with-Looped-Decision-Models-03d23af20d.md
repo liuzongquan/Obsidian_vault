@@ -3,14 +3,14 @@ title: "LEV: Thinking Fast and Deep with Looped Decision Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20951"
-tags: ["LEV", "循环决策模型", "JevBench"]
+tags: ["LEV", "循环决策模型", "按需深度"]
 ---
 
 # LEV: Thinking Fast and Deep with Looped Decision Models
 
-LEV通过循环复用层加深决策深度而非生成token，2.6B模型在JevBench上从深度1的63.2%升至深度4的76.2%。
+论文提出循环决策模型 LEV，2.6B 模型在 JevBench 上深度 1 到 4 准确率从 63.2% 升至 76.2%，按需深度省 15%–24% 算力。
 
 [阅读原文](https://arxiv.org/abs/2610.20951)
 

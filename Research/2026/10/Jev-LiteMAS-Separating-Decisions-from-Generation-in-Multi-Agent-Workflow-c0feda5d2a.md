@@ -2,15 +2,15 @@
 title: "Jev-LiteMAS: Separating Decisions from Generation in Multi-Agent Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21411"
-tags: ["Jev-LiteMAS", "多智能体", "决策模型"]
+tags: ["Jev-LiteMAS", "决策模型", "多Agent"]
 ---
 
 # Jev-LiteMAS: Separating Decisions from Generation in Multi-Agent Workflows
 
-Jev-LiteMAS用轻量决策模型承担路由与评审，减少12.7-54.6%生成式LLM token，准确率损失控制在1.34个百分点内。
+论文提出 Jev-LiteMAS 用轻量决策模型承担路由与审查，生成 token 减少 12.7%–54.6%，准确率差距 1.34 个百分点内。
 
 [阅读原文](https://arxiv.org/abs/2610.21411)
 

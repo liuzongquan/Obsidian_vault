@@ -2,15 +2,15 @@
 title: "CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21914"
 tags: ["CodeHealth", "代码评审", "token成本"]
 ---
 
 # CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests
 
-论文预注册研究465个智能体PR，发现CodeHealth每升1点智能体评审token成本降3.5–6.1%。
+对465个Agent撰写PR的预注册研究发现CodeHealth每提高1点，多Agent评审修复token成本降3.5-6.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.21914)
 

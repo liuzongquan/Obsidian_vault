@@ -2,15 +2,15 @@
 title: "Knowledge That Is Linear Before Fine-Tuning Generalizes After It"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22300"
-tags: ["线性可读性", "知识泛化", "微调"]
+tags: ["线性可读性", "事实泛化", "微调"]
 ---
 
 # Knowledge That Is Linear Before Fine-Tuning Generalizes After It
 
-研究发现预训练中关系线性可读性可预测微调后对新主体的泛化，十一模型70关系相关系数达0.87至0.92。
+11个模型70种关系实验显示，预训练表征中关系的线性可读性强烈预测微调后新关系泛化，相关系数0.87-0.92。
 
 [阅读原文](https://arxiv.org/abs/2610.22300)
 

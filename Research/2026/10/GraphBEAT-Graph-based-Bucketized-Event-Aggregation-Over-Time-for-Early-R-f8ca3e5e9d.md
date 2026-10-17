@@ -2,15 +2,15 @@
 title: "GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22014"
-tags: ["GraphBEAT", "时序图", "癌症早筛"]
+tags: ["GraphBEAT", "胃肠癌风险", "时序图"]
 ---
 
 # GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers
 
-论文提出基于时间桶图的GraphBEAT，在三种消化道癌症风险分层上优于GNN与Transformer，算力减少250倍。
+GraphBEAT将电子病历事件分桶构建患者时序图，在12/24/36个月提前胃肠癌风险分层中优于GNN与Transformer基线。
 
 [阅读原文](https://arxiv.org/abs/2610.22014)
 

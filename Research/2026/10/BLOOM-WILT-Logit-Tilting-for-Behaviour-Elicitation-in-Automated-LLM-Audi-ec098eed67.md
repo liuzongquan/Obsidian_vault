@@ -2,15 +2,15 @@
 title: "BLOOM-WILT: Logit Tilting for Behaviour Elicitation in Automated LLM Auditing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.31105"
-tags: ["BLOOM-WILT", "LLM审计", "Logit倾斜"]
+tags: ["BLOOM-WILT", "模型审计", "logit混合"]
 ---
 
 # BLOOM-WILT: Logit Tilting for Behaviour Elicitation in Automated LLM Auditing
 
-提出BLOOM-WILT审计管线，通过多轮策略修订与logit混合诱导稀有行为，32个设置中30个优于基线。
+用多轮策略修正与输出分布混合诱导罕见行为，32个模型-行为设置中30个优于基线。
 
 [阅读原文](https://arxiv.org/abs/2608.31105)
 

@@ -2,15 +2,15 @@
 title: "Loud and Clear: Making Visual Evidence Count in Multimodal Document RAG"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21318"
-tags: ["LoC", "多模态RAG", "视觉token"]
+tags: ["LoC", "多模态RAG", "视觉证据"]
 ---
 
 # Loud and Clear: Making Visual Evidence Count in Multimodal Document RAG
 
-论文发现检索页面证据未被充分利用，提出Loud and Clear，在SciEGQA等超越ColQwen3。
+发现多模态文档RAG证据利用不足，提出LoC以高分辨率页面加相关区域OCR，三个基准均超强基线。
 
 [阅读原文](https://arxiv.org/abs/2610.21318)
 

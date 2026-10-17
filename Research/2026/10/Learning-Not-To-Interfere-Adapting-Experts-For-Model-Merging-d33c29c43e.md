@@ -2,15 +2,15 @@
 title: "Learning Not To Interfere: Adapting Experts For Model Merging"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.13467"
-tags: ["模型融合", "跨任务干扰", "RI"]
+tags: ["模型合并", "跨任务干扰", "专家解耦"]
 ---
 
 # Learning Not To Interfere: Adapting Experts For Model Merging
 
-提出轻量适配框架RI，通过将专家模型功能正交化降低跨任务干扰，融合性能提升最多3.8%。
+定义跨任务干扰并提出轻量适配方法RI，仅用无标注辅助数据解耦专家，合并性能最高提升3.8%。
 
 [阅读原文](https://arxiv.org/abs/2603.13467)
 

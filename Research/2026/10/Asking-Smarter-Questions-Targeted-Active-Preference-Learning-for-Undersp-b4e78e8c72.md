@@ -2,15 +2,15 @@
 title: "Asking Smarter Questions: Targeted Active Preference Learning for Underspecified Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22285"
-tags: ["主动偏好学习", "奖励学习", "用户研究"]
+tags: ["主动偏好学习", "奖励学习", "人机交互"]
 ---
 
 # Asking Smarter Questions: Targeted Active Preference Learning for Underspecified Rewards
 
-提出针对欠指定奖励的主动偏好学习，用信息先验和解释聚焦问题，低查询场景提升最高30.8%。
+把机器人自身的不确定性转成定向偏好询问并附解释，低查询预算下奖励恢复优于标准基线最多30.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.22285)
 

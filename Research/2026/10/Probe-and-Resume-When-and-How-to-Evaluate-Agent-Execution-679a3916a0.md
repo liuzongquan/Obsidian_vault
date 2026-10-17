@@ -3,14 +3,14 @@ title: "Probe-and-Resume: When and How to Evaluate Agent Execution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21088"
-tags: ["Probe-and-Resume", "终端Agent", "critic"]
+tags: ["Probe-and-Resume", "Terminal-Bench", "测试时搜索"]
 ---
 
 # Probe-and-Resume: When and How to Evaluate Agent Execution
 
-提出Probe-and-Resume仅在Agent自认完成时调用critic探测环境隐藏状态，Terminal-Bench 2.1成功率较MCTS提升8.4个百分点。
+论文发现 MCTS 批评器效果有限，提出仅在终点调用批评器并允许探查状态，Terminal-Bench 2.1 成功率提升 8.4 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.21088)
 

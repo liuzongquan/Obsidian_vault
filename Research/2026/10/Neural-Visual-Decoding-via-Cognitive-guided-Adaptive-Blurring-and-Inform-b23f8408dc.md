@@ -2,15 +2,15 @@
 title: "Neural Visual Decoding via Cognitive guided Adaptive Blurring and Information Constrained Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16418"
-tags: ["CAIA", "EEG视觉解码", "信息瓶颈"]
+tags: ["CAIA", "EEG解码", "脑到图像"]
 ---
 
 # Neural Visual Decoding via Cognitive guided Adaptive Blurring and Information Constrained Alignment
 
-提出CAIA，通过认知引导自适应模糊和信息约束对齐，提升EEG零样本脑到图像检索准确率。
+提出认知引导自适应模糊与信息约束对齐框架，提升零样本脑到图像检索的主题相关与跨被试Top-1准确率。
 
 [阅读原文](https://arxiv.org/abs/2605.16418)
 

@@ -2,15 +2,15 @@
 title: "PanoDiff-SR: Synthesizing Dental Panoramic Radiographs using Diffusion and Super-resolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.09227"
-tags: ["PanoDiff-SR", "牙科全景片", "扩散模型"]
+tags: ["PanoDiff-SR", "扩散模型", "牙科影像"]
 ---
 
 # PanoDiff-SR: Synthesizing Dental Panoramic Radiographs using Diffusion and Super-resolution
 
-提出两阶段扩散加超分框架PanoDiff-SR，生成高分辨率牙科全景X光片，专家辨伪准确率68.5%。
+两阶段扩散加超分生成1024×512全景牙科X光片，六位专家区分真假准确率仅68.5%，接近随机。
 
 [阅读原文](https://arxiv.org/abs/2507.09227)
 

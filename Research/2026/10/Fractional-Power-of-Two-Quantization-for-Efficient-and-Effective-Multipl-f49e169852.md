@@ -3,14 +3,14 @@ title: "Fractional Power-of-Two Quantization for Efficient and Effective Multipl
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21257"
-tags: ["FPoT", "4-bit量化", "无乘法器"]
+tags: ["FPoT", "量化", "无乘法推理"]
 ---
 
 # Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference
 
-论文提出分数幂次量化FPoT，Llama-3-8B常识推理较PoT提升8.72%，仅落后整数基线0.4个点。
+提出分数幂次二量化FPoT实现4比特权重无乘法LLM推理，Llama-3-8B零样本常识推理较PoT基线提升8.72%。
 
 [阅读原文](https://arxiv.org/abs/2610.21257)
 

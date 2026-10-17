@@ -2,15 +2,15 @@
 title: "Harmful Partial Interventions and Benign Leakage in Concept-based Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21750"
-tags: ["概念模型", "干预伤害", "单调目标"]
+tags: ["概念模型", "干预伤害", "泄漏"]
 ---
 
 # Harmful Partial Interventions and Benign Leakage in Concept-based Models
 
-论文证明充分性与局部性不足以保证概念干预有效，提出单调干预目标减少部分干预伤害。
+证明充分性与局部化不足以保证概念干预有效，提出单调干预目标显著降低部分干预伤害。
 
 [阅读原文](https://arxiv.org/abs/2610.21750)
 

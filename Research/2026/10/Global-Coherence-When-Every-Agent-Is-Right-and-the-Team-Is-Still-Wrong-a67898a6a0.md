@@ -2,15 +2,15 @@
 title: "Global Coherence: When Every Agent Is Right and the Team Is Still Wrong - A Local-to-Global Semantic Foundation for Multi-Agent Collaboration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.02036"
-tags: ["全局一致性", "多智能体", "共享状态"]
+tags: ["全局一致性", "多Agent协作", "共享状态"]
 ---
 
 # Global Coherence: When Every Agent Is Right and the Team Is Still Wrong - A Local-to-Global Semantic Foundation for Multi-Agent Collaboration
 
-提出全局一致性理论框架与观察混叠不可能定理，实验显示隐藏关键事件时前沿模型仅随机水平，恢复事实后达40/40。
+提出观测别名不可能性定理与局部到全局运行时语义，论证多Agent协作所需状态须由harness持有与提交管控。
 
 [阅读原文](https://arxiv.org/abs/2610.02036)
 

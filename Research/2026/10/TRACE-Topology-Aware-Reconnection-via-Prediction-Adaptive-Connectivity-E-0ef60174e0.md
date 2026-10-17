@@ -2,15 +2,15 @@
 title: "TRACE: Topology-Aware Reconnection via Prediction-Adaptive Connectivity Enforcement for Thin-Structure Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22210"
-tags: ["TRACE", "细结构分割", "拓扑感知"]
+tags: ["TRACE", "细结构分割", "拓扑监督"]
 ---
 
 # TRACE: Topology-Aware Reconnection via Prediction-Adaptive Connectivity Enforcement for Thin-Structure Segmentation
 
-提出拓扑感知目标TRACE，按预测自适应监督局部重连瓶颈，在六个2D/3D基准提升连通性与分割精度。
+TRACE用预测自适应的骨架连接监督，在六个2D/3D基准上改善细长结构连通性且训练开销低。
 
 [阅读原文](https://arxiv.org/abs/2610.22210)
 

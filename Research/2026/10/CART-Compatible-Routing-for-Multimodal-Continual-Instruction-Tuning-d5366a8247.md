@@ -2,15 +2,15 @@
 title: "CART: Compatible Routing for Multimodal Continual Instruction Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22137"
-tags: ["CART", "多模态持续学习", "路由专家"]
+tags: ["CART", "多模态持续学习", "专家路由"]
 ---
 
 # CART: Compatible Routing for Multimodal Continual Instruction Tuning
 
-提出CART兼容路由协调投影器与语言模型适配，缓解多模态持续指令微调遗忘。
+CART用任务专家加权混合协调投影器与语言模型适配，缓解多模态持续指令微调的遗忘。
 
 [阅读原文](https://arxiv.org/abs/2610.22137)
 

@@ -2,15 +2,15 @@
 title: "Reference-Guided Turn-Taking Style Transfer for Full-Duplex Spoken Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20763"
-tags: ["全双工语音", "轮次转换", "主动向量"]
+tags: ["话轮转换", "全双工语音", "风格迁移"]
 ---
 
 # Reference-Guided Turn-Taking Style Transfer for Full-Duplex Spoken Language Models
 
-发现全双工语音模型的主动向量，可读取并调节发言比例并迁移说话人轮次风格。
+定位全双工语音模型中的主动性向量，可用短参考录音迁移说话人话轮转换风格。
 
 [阅读原文](https://arxiv.org/abs/2610.20763)
 

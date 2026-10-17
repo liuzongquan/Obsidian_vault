@@ -2,15 +2,15 @@
 title: "Optimal Hydra: Model Heterogeneous Federated Learning for LLMs using Data-Informed Hydra-Nets"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20753"
-tags: ["联邦学习", "异构模型", "注意力头选择"]
+tags: ["Optimal Hydra", "联邦学习", "异构子网"]
 ---
 
 # Optimal Hydra: Model Heterogeneous Federated Learning for LLMs using Data-Informed Hydra-Nets
 
-提出Optimal Hydra异构联邦学习框架，按客户端数据选择层与注意力头进行微调。
+Optimal Hydra结合全局层选择与客户端注意力头选择，为LLM微调构建数据定制的异构联邦子网。
 
 [阅读原文](https://arxiv.org/abs/2610.20753)
 

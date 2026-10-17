@@ -2,15 +2,15 @@
 title: "Circuit Claims Depend on What Is Extracted and How It Is Compared"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.18921"
-tags: ["电路提取", "机械可解释性", "Lean预测"]
+tags: ["电路提取", "机制可解释性", "Lean"]
 ---
 
 # Circuit Claims Depend on What Is Extracted and How It Is Compared
 
-研究电路提取发现，报告哪种电路及如何比较决定电路声明，行为保持不能唯一确定解释。
+在合成Lean策略预测任务上比较三类电路提取对象，发现组件重叠常接近随机，电路级结论依赖提取与比较方式。
 
 [阅读原文](https://arxiv.org/abs/2607.18921)
 

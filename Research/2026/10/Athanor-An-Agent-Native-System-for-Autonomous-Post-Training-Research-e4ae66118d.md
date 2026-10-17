@@ -2,15 +2,15 @@
 title: "Athanor: An Agent-Native System for Autonomous Post-Training Research"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 86
-published: "2026-10-16T12:00:00+08:00"
+score: 85
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21055"
-tags: ["Athanor", "自主后训练", "Claude Opus"]
+tags: ["Athanor", "自动后训练", "Claude Opus 5.5"]
 ---
 
 # Athanor: An Agent-Native System for Autonomous Post-Training Research
 
-Athanor让四个Claude Opus 5.5智能体104小时自主后训练Qwen3-4B-Base，开发集15.9升至67.3，held-out集9.2升至48.2。
+论文构建 Athanor 系统，四个 Claude Opus 5.5 Agent 在 104 小时内自主将 Qwen3-4B-Base 从 15.9 提升至 67.3。
 
 [阅读原文](https://arxiv.org/abs/2610.21055)
 

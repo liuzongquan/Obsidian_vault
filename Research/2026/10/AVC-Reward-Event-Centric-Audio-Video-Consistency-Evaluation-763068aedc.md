@@ -2,15 +2,15 @@
 title: "AVC-Reward: Event-Centric Audio-Video Consistency Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22321"
 tags: ["AVC-Reward", "音视频一致性", "奖励模型"]
 ---
 
 # AVC-Reward: Event-Centric Audio-Video Consistency Evaluation
 
-提出事件中心AVC-Reward，评估音视频全局、事件与属性一致性，作为在线RL信号提升联合生成模型一致性。
+提出事件级音视频一致性评估框架与AVC-Bench，AVC-Reward与人类判断对齐最好，可作在线RL信号。
 
 [阅读原文](https://arxiv.org/abs/2610.22321)
 

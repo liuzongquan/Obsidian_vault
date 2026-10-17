@@ -2,15 +2,15 @@
 title: "Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22192"
-tags: ["Terminal-RSI", "递归自改进", "终端智能体"]
+tags: ["Terminal-RSI", "终端智能体", "自我改写"]
 ---
 
 # Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine
 
-提出Terminal-RSI递归自改进终端智能体，Terminal-Bench 2.1达86.52%。
+Terminal-RSI交替递归自我改写与策略精炼，在多个Terminal-Bench上显著提升成绩。
 
 [阅读原文](https://arxiv.org/abs/2610.22192)
 

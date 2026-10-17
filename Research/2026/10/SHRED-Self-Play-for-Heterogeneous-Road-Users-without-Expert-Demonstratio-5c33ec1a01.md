@@ -2,15 +2,15 @@
 title: "SHRED: Self-Play for Heterogeneous Road-Users without Expert Demonstrations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20866"
-tags: ["SHRED", "异质自博弈", "交通仿真"]
+tags: ["SHRED", "自博弈", "交通仿真"]
 ---
 
 # SHRED: Self-Play for Heterogeneous Road-Users without Expert Demonstrations
 
-提出SHRED无专家示范异质自博弈框架，联合训练车辆行人骑行者并提升交通真实性。
+SHRED让车辆、行人、骑行者从随机初始化异构自博弈学习，无需专家示范即在WOSAC与InterPlan领先。
 
 [阅读原文](https://arxiv.org/abs/2610.20866)
 

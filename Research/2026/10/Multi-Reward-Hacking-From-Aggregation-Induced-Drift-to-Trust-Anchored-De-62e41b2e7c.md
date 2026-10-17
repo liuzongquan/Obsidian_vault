@@ -2,15 +2,15 @@
 title: "Multi-Reward Hacking: From Aggregation-Induced Drift to Trust-Anchored Defense"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21404"
-tags: ["多奖励hack", "TAG", "GRPO"]
+tags: ["TAG", "多奖励", "奖励攻击"]
 ---
 
 # Multi-Reward Hacking: From Aggregation-Induced Drift to Trust-Anchored Defense
 
-论文揭示对称聚合导致主任务性能下降，提出TAG，Qwen3-4B上pass@4由0.220升至0.581。
+揭示对称多奖励聚合导致辅助奖励压过主任务，提出信任锚定门控TAG，Qwen3-4B上pass@4由0.220升至0.581。
 
 [阅读原文](https://arxiv.org/abs/2610.21404)
 

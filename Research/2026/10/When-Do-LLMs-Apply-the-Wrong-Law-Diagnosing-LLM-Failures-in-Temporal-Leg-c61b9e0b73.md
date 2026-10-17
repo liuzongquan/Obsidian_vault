@@ -2,15 +2,15 @@
 title: "When Do LLMs Apply the Wrong Law? Diagnosing LLM Failures in Temporal Legal Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.14610"
-tags: ["TALD", "法律时间推理", "LLM评测"]
+tags: ["TALD-Bench", "时间法律推理", "新旧法适用"]
 ---
 
 # When Do LLMs Apply the Wrong Law? Diagnosing LLM Failures in Temporal Legal Reasoning
 
-形式化法律适用版本判定任务TALD，构建5.19万中国民事判决基准，发现LLM强偏向新法且时间提示可改善。
+提出时效适用法判定任务与5.2万份判决基准，发现LLM强烈偏向新法，旧法案例准确率不足25%。
 
 [阅读原文](https://arxiv.org/abs/2608.14610)
 

@@ -2,15 +2,15 @@
 title: "Learning to Steer LLM Agents and Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22316"
-tags: ["目标漂移", "LLM智能体", "GRPO"]
+tags: ["目标漂移", "Steering Agent", "GRPO"]
 ---
 
 # Learning to Steer LLM Agents and Multi-Agent Systems
 
-提出steering agent在线监督LLM智能体执行，用RL联合训练快慢路径，提升单/多智能体性能与效率。
+训练steering agent实时监测并干预单/多Agent目标漂移，快慢双路径用成对排序与GRPO联合优化。
 
 [阅读原文](https://arxiv.org/abs/2610.22316)
 

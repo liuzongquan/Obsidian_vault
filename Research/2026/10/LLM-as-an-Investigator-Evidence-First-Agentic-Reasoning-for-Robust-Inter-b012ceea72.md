@@ -2,15 +2,15 @@
 title: "LLM-as-an-Investigator: Evidence-First Agentic Reasoning for Robust Interactive Problem Diagnosis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.13220"
-tags: ["证据优先", "交互诊断", "SIA"]
+tags: ["SIA", "交互诊断", "假设检验"]
 ---
 
 # LLM-as-an-Investigator: Evidence-First Agentic Reasoning for Robust Interactive Problem Diagnosis
 
-提出LLM-as-an-Investigator证据优先方法SIA，用诊断、假设与反事实调查者减少过早结论，基于303技术论坛帖构建语料。
+提出证据优先的排查Agent，用诊断、假设与反事实三个模块共享调查状态，基于303条技术论坛帖构建评测。
 
 [阅读原文](https://arxiv.org/abs/2606.13220)
 

@@ -2,15 +2,15 @@
 title: "Amortizing Sequential Experimental Design in Reasoning LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20832"
-tags: ["贝叶斯实验设计", "信息增益", "摊销BED"]
+tags: ["贝叶斯实验设计", "信息增益", "Twenty Questions"]
 ---
 
 # Amortizing Sequential Experimental Design in Reasoning LLMs
 
-提出用信息增益奖励训练LLM推理以摊销序列贝叶斯实验设计，以更低成本超越基线。
+用信息增益奖励训练LLM的序贯实验设计推理，在二十问与临床对话基准上见效。
 
 [阅读原文](https://arxiv.org/abs/2610.20832)
 

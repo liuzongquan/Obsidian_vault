@@ -2,15 +2,15 @@
 title: "Multi-task Neural Diffusion Processes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.03419"
-tags: ["MT-NDPs", "多任务回归", "扩散过程"]
+tags: ["神经扩散过程", "多任务回归", "少样本适应"]
 ---
 
 # Multi-task Neural Diffusion Processes
 
-提出多任务神经扩散过程MT-NDPs，通过任务编码器实现条件概率回归和少样本适应。
+引入任务编码器扩展神经扩散过程以支持任务条件回归与少样本适应，风电与考试成绩数据上提升预测精度。
 
 [阅读原文](https://arxiv.org/abs/2510.03419)
 

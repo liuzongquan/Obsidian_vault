@@ -2,15 +2,15 @@
 title: "Replicable Dueling Bandits"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20908"
-tags: ["对决老虎机", "可复现性", "次线性遗憾"]
+tags: ["对决赌博机", "可复现性", "遗憾界"]
 ---
 
 # Replicable Dueling Bandits
 
-提出首批可复现对决老虎机算法，在多种反馈假设下取得次线性遗憾界。
+提出首批可复现对决赌博机算法，在放宽随机传递性条件下取得亚线性遗憾。
 
 [阅读原文](https://arxiv.org/abs/2610.20908)
 

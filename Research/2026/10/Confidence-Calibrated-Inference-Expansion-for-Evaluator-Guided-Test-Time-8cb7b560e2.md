@@ -3,14 +3,14 @@ title: "Confidence-Calibrated Inference Expansion for Evaluator-Guided Test-Time
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20836"
-tags: ["测试时推理", "置信校准", "计算分配"]
+tags: ["置信度校准", "测试时推理", "算力分配"]
 ---
 
 # Confidence-Calibrated Inference Expansion for Evaluator-Guided Test-Time Reasoning
 
-将评估器引导推理建模为算力感知三动作控制，校准后的控制器在效用提升同时降低约30%和16%在线算力。
+论文将评测器引导推理建模为三动作控制器，校准动作置信度后在线算力降低约 30% 与 16%。
 
 [阅读原文](https://arxiv.org/abs/2610.20836)
 

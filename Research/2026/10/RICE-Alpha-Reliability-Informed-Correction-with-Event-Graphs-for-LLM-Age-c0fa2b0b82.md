@@ -2,15 +2,15 @@
 title: "RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.34004"
 tags: ["RICE-Alpha", "事件图", "股票预测"]
 ---
 
 # RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting
 
-提出点对点股票打分框架RICE-Alpha，美股港股净夏普分别达1.656与1.725。
+RICE-Alpha用事件图与可靠性校准残差修正做股票打分，美港市场净夏普达1.656与1.725。
 
 [阅读原文](https://arxiv.org/abs/2609.34004)
 

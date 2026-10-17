@@ -2,15 +2,15 @@
 title: "Independent Data-Integrity Verification for LLM-Driven Functional Coverage Closure in Hardware Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21570"
-tags: ["覆盖率闭合", "LLM智能体", "RTL验证"]
+tags: ["覆盖率收敛", "硬件验证", "LLM Agent"]
 ---
 
 # Independent Data-Integrity Verification for LLM-Driven Functional Coverage Closure in Hardware Design
 
-论文描述一个覆盖率闭合智能体，在三类RTL设计上8轮内将覆盖率提升至100%。
+描述小型覆盖率收敛Agent，覆盖率取自仿真自导出报告并用独立记分板校验数据完整性，三个RTL设计均达100%。
 
 [阅读原文](https://arxiv.org/abs/2610.21570)
 

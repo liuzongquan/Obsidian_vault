@@ -2,15 +2,15 @@
 title: "FDE-Gym: The Last Mile of AI Delivery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22350"
-tags: ["FDE-Gym", "客户交付", "Agent基准"]
+tags: ["FDE-Gym", "交付基准", "客户场景"]
 ---
 
 # FDE-Gym: The Last Mile of AI Delivery
 
-发布95项客户交付任务基准FDE-Gym，最强配置均分仅0.56、仅解决14项。
+提出FDE-Gym 95项端到端交付任务基准，最佳配置均分0.56、仅解决14项任务。
 
 [阅读原文](https://arxiv.org/abs/2610.22350)
 

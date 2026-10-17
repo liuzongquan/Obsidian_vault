@@ -2,15 +2,15 @@
 title: "Money-Mule Detection as a Relational Learning Problem: A Study on the RBIH NFPC Dataset"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 70
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21314"
-tags: ["洗钱检测", "异构图", "RBIH"]
+tags: ["洗钱检测", "异构图", "RBIH数据集"]
 ---
 
 # Money-Mule Detection as a Relational Learning Problem: A Study on the RBIH NFPC Dataset
 
-将银行关系模式视为异构图直接对账户打分，在RBIH四亿笔交易数据上以83%精度召回九成钱骡账户。
+论文将账户级洗钱识别建模为异构图学习，在 4 亿笔交易的 RBIH 数据上以 83% 精确率召回九成骡子账户。
 
 [阅读原文](https://arxiv.org/abs/2610.21314)
 

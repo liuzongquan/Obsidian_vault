@@ -2,15 +2,15 @@
 title: "Entertain, then Cancel: How Thinking Makes Reasoning Models Read Some and Or Literally"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21204"
-tags: ["标量蕴含", "推理模型", "思考时长"]
+tags: ["思考长度", "会话含义", "some/or"]
 ---
 
 # Entertain, then Cancel: How Thinking Makes Reasoning Models Read Some and Or Literally
 
-研究发现增加思考会让模型按字面逻辑解读some与or，取消其会话含义，并提出推理时补救方法恢复蕴含。
+论文发现增加思考会让推理模型按字面理解 some 与 or 并取消其会话含义，早期解读提前作答可恢复这些推断。
 
 [阅读原文](https://arxiv.org/abs/2610.21204)
 

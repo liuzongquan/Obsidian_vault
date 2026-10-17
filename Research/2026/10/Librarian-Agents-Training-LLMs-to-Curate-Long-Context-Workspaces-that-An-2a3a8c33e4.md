@@ -2,15 +2,15 @@
 title: "Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22273"
-tags: ["Librarian代理", "长上下文", "工作区整理"]
+tags: ["工作区构建", "长上下文", "强化学习"]
 ---
 
 # Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries
 
-提出Librarian Agents，用强化学习训练构建者智能体预组织文件工作区，BrowseComp-Plus超基线33点。
+训练builder agent预先把文档重构为分层文件工作区，BrowseComp-Plus上比最强检索与预计算基线高33个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.22273)
 

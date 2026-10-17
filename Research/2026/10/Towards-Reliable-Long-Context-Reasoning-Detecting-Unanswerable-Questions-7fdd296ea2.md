@@ -2,15 +2,15 @@
 title: "Towards Reliable Long-Context Reasoning: Detecting Unanswerable Questions via FactGuard"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2504.05607"
-tags: ["FactGuard", "长上下文", "不可回答问题"]
+tags: ["FactGuard", "不可回答问题", "长上下文"]
 ---
 
 # Towards Reliable Long-Context Reasoning: Detecting Unanswerable Questions via FactGuard
 
-提出FactGuard工作流和25,220例长上下文基准，检测不可回答问题，训练后准确率达81.17%。
+构建含25220例、最长128K上下文的不可回答问题基准，用其训练后模型准确率由71.62%升至81.17%。
 
 [阅读原文](https://arxiv.org/abs/2504.05607)
 

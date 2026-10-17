@@ -2,15 +2,15 @@
 title: "GRADS: Graph-Regulated Agentic Data Synthesis with Controllable Difficulty"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21167"
-tags: ["GRADS", "图引导", "数据合成"]
+tags: ["GRADS", "数据合成", "深度研究Agent"]
 ---
 
 # GRADS: Graph-Regulated Agentic Data Synthesis with Controllable Difficulty
 
-GRADS以证据依赖图引导多跳数据合成并控制难度，训练后4B模型在软件工程上匹敌Sonnet 4、在科研与安全域超越。
+论文提出图引导的 Agent 数据合成框架 GRADS，可控难度生成任务，4B 模型在软件工程上追平 Sonnet 4。
 
 [阅读原文](https://arxiv.org/abs/2610.21167)
 

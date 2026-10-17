@@ -2,15 +2,15 @@
 title: "ReasonUni: Reasoning-Augmented Reconstruction Advances Unified Multimodal Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20781"
 tags: ["ReasonUni", "统一多模态", "TreeGRPO"]
 ---
 
 # ReasonUni: Reasoning-Augmented Reconstruction Advances Unified Multimodal Models
 
-提出推理增强重建后训练框架ReasonUni与TreeGRPO，同步提升理解与生成能力。
+ReasonUni将推理增强的重建式后训练与树状GRPO结合，同时提升理解与生成能力。
 
 [阅读原文](https://arxiv.org/abs/2610.20781)
 

@@ -2,15 +2,15 @@
 title: "DINO-FIL: Multi-Layer Transformer Fusion for Generative Inpainting Forgery Localization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21780"
 tags: ["DINO-FIL", "伪造定位", "DINOv3"]
 ---
 
 # DINO-FIL: Multi-Layer Transformer Fusion for Generative Inpainting Forgery Localization
 
-论文提出DINO-FIL多层级Transformer融合框架，跨数据集生成图像伪造定位优于基线。
+提出DINO-FIL用DINOv3多层特征加轻量融合解码器做像素级生成图像伪造定位，跨数据集优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.21780)
 

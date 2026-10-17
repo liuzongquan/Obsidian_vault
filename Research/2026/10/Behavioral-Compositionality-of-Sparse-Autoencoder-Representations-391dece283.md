@@ -2,15 +2,15 @@
 title: "Behavioral Compositionality of Sparse Autoencoder Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21261"
-tags: ["SAE", "行为可加性", "SAR"]
+tags: ["SAE", "可组合性", "SAR"]
 ---
 
 # Behavioral Compositionality of Sparse Autoencoder Representations
 
-论文提出SAE可加性残差SAR，发现SAE坐标支持较可组合的行为描述，但需成对交互项。
+提出SAE可加性残差SAR，发现学习到的SAE坐标比随机旋转更具可组合性但仍需成对交互项。
 
 [阅读原文](https://arxiv.org/abs/2610.21261)
 

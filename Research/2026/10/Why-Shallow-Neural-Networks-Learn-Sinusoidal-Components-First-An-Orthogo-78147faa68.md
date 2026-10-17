@@ -2,15 +2,15 @@
 title: "Why Shallow Neural Networks Learn Sinusoidal Components First: An Orthogonal Polynomial Dynamics Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21964"
-tags: ["频谱偏置", "正交多项式", "F-principle"]
+tags: ["频谱偏好", "正交多项式", "F-principle"]
 ---
 
 # Why Shallow Neural Networks Learn Sinusoidal Components First: An Orthogonal Polynomial Dynamics Framework
 
-论文用正交多项式动力学框架解释浅层网络先学正弦低频分量的频谱偏置。
+用正交多项式基展开傅里叶级数并分析动力学矩阵特征结构，解释浅层网络为何先学正弦型低频分量。
 
 [阅读原文](https://arxiv.org/abs/2610.21964)
 

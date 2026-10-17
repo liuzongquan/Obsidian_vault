@@ -2,15 +2,15 @@
 title: "Uncovering Grounding IDs: How External Cues Shape Multi-Modal Binding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.24072"
-tags: ["GroundingID", "多模态对齐", "视觉提示"]
+tags: ["Grounding IDs", "LVLM", "跨模态对齐"]
 ---
 
 # Uncovering Grounding IDs: How External Cues Shape Multi-Modal Binding
 
-发现符号或网格线等外部视觉提示可诱导Grounding IDs，增强LVLM跨模态对齐并减少幻觉。
+发现符号、网格线等外部视觉线索会在模型内产生Grounding IDs，增强跨模态注意力并减少幻觉。
 
 [阅读原文](https://arxiv.org/abs/2509.24072)
 

@@ -2,15 +2,15 @@
 title: "Mallea: Building, Steering, and Memorizing Worlds with Coding Agent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21283"
-tags: ["Mallea", "代码世界模型", "记忆"]
+tags: ["Mallea", "代码世界模型", "视觉记忆"]
 ---
 
 # Mallea: Building, Steering, and Memorizing Worlds with Coding Agent
 
-Mallea用编码Agent从文本构建可编辑的代码世界模型，并统一对象结构、行为修订与视觉纹理记忆。
+论文提出 Mallea 系统，用编程 Agent 从文本构建可编辑可操控的世界，并为白盒对象保留可复用纹理记忆。
 
 [阅读原文](https://arxiv.org/abs/2610.21283)
 

@@ -2,15 +2,15 @@
 title: "CriticaLLM: Using LLMs as Autonomous Game Master for Tabletop Role-Playing Games"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21525"
 tags: ["CriticaLLM", "TTRPG", "游戏主持人"]
 ---
 
 # CriticaLLM: Using LLMs as Autonomous Game Master for Tabletop Role-Playing Games
 
-提出CriticaLLM框架，让LLM全自动担任桌游跑团主持人并生成剧情与战斗流程。
+提出CriticaLLM框架让LLM全自动担任桌游主持人，并由真实玩家评测剧情多样性。
 
 [阅读原文](https://arxiv.org/abs/2610.21525)
 

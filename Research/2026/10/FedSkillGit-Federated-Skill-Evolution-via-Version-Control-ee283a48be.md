@@ -3,14 +3,14 @@ title: "FedSkillGit: Federated Skill Evolution via Version Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21348"
-tags: ["FedSkillGit", "联邦技能", "版本控制"]
+tags: ["FedSkillGit", "联邦学习", "技能演化"]
 ---
 
 # FedSkillGit: Federated Skill Evolution via Version Control
 
-FedSkillGit以补丁提交替代整文档更新实现联邦技能进化，在三数据集上最多超越基线22%并接近集中式进化。
+论文提出 FedSkillGit，用补丁提交与两阶段隐私过滤替代整文档上传，效果最高超出基线 22% 并接近集中式演化。
 
 [阅读原文](https://arxiv.org/abs/2610.21348)
 

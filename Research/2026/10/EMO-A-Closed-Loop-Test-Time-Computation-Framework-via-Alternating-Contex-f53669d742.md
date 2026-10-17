@@ -2,15 +2,15 @@
 title: "EMO: A Closed-Loop Test-Time Computation Framework via Alternating Context Optimization and Logits Steering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22160"
-tags: ["EMO", "测试时计算", "Logit引导"]
+tags: ["EMO", "测试时计算", "logits引导"]
 ---
 
 # EMO: A Closed-Loop Test-Time Computation Framework via Alternating Context Optimization and Logits Steering
 
-提出免训练EMO框架，交替上下文优化与logit修正，40个设置中39个优于零样本，平均提升9.1点。
+EMO交替做上下文估计与置信约束的logit修正，8模型6基准40个设置中39个提升，平均+9.10个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.22160)
 

@@ -2,15 +2,15 @@
 title: "Multi-SFT: Permissively-Licensed Multilingual Instruction-Following"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22086"
-tags: ["Multi-SFT", "多语指令微调", "商用许可"]
+tags: ["Multi-SFT", "多语指令数据", "商用许可"]
 ---
 
 # Multi-SFT: Permissively-Licensed Multilingual Instruction-Following
 
-发布商用许可多语指令微调数据集Multi-SFT，含50万条数据，九模型评测安全任务优势。
+发布商用许可的50万条五语种指令数据，微调九个模型在13项基准上与官方指令版相当，安全任务优势明显。
 
 [阅读原文](https://arxiv.org/abs/2610.22086)
 

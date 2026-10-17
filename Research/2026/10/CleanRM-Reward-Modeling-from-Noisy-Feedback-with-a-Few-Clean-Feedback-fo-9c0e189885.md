@@ -3,14 +3,14 @@ title: "CleanRM: Reward Modeling from Noisy Feedback with a Few Clean Feedback f
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21138"
-tags: ["CleanRM", "奖励模型", "噪声反馈"]
+tags: ["CleanRM", "噪声奖励", "RLHF"]
 ---
 
 # CleanRM: Reward Modeling from Noisy Feedback with a Few Clean Feedback for RLHF
 
-CleanRM用少量干净反馈经最优传输校准样本级噪声比，理论上对干净风险无偏并提升下游RLHF对齐。
+论文提出 CleanRM，用少量干净反馈经最优传输校准样本级噪声率，理论上对干净风险无偏并提升下游 RLHF 对齐。
 
 [阅读原文](https://arxiv.org/abs/2610.21138)
 

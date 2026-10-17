@@ -2,15 +2,15 @@
 title: "Plan Before You Trade: Inference-Time Optimization for RL Trading Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.12653"
-tags: ["FinPILOT", "推理时优化", "RL交易"]
+tags: ["FinPILOT", "推理时优化", "投资组合"]
 ---
 
 # Plan Before You Trade: Inference-Time Optimization for RL Trading Agents
 
-提出FinPILOT推理时策略优化框架，利用价格预测调整预训练交易策略，30个设置中28个提升总回报。
+提出基于价格预测的推理时策略优化插件，30个设置中28个提升总收益、27个提升夏普比率。
 
 [阅读原文](https://arxiv.org/abs/2605.12653)
 

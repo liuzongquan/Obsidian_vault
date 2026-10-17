@@ -2,15 +2,15 @@
 title: "Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21182"
-tags: ["潜在CoT", "推理分析", "分类法"]
+tags: ["潜空间CoT", "推理分类", "COCONUT"]
 ---
 
 # Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning
 
-系统检验潜在思维链是否真正参与推理，发现部分任务中删链几乎不影响答案，并提出统一分类法区分链条表征与使用方式。
+论文在 21 个模型-任务配置上分析潜空间链式推理，提出区分链所表征内容与模型如何使用链的分类体系。
 
 [阅读原文](https://arxiv.org/abs/2610.21182)
 

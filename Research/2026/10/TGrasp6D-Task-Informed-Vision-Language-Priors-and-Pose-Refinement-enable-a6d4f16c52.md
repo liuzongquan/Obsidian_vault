@@ -2,15 +2,15 @@
 title: "TGrasp6D: Task-Informed Vision-Language Priors and Pose Refinement enable Zero-Shot Task-Oriented 6DoF Grasping"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20901"
-tags: ["TGrasp6D", "任务导向抓取", "6DoF"]
+tags: ["TGrasp6D", "6DoF抓取", "零样本"]
 ---
 
 # TGrasp6D: Task-Informed Vision-Language Priors and Pose Refinement enable Zero-Shot Task-Oriented 6DoF Grasping
 
-提出TGrasp6D零样本生成任务导向6DoF抓取，TaskGrasp成功率94%。
+TGrasp6D用视觉语言先验加姿态优化实现零样本任务导向6DoF抓取，TaskGrasp成功率94%。
 
 [阅读原文](https://arxiv.org/abs/2610.20901)
 

@@ -2,15 +2,15 @@
 title: "StepSafe: Learning Timely Intervention with Context-Aware Safety Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20960"
-tags: ["StepSafe", "Agent安全", "步级干预"]
+tags: ["StepSafe", "Agent安全护栏", "及时干预"]
 ---
 
 # StepSafe: Learning Timely Intervention with Context-Aware Safety Reasoning
 
-提出ASPO训练框架与StepSafe护栏，在五个Agent安全基准上取得开源护栏最优安全-效用表现。
+论文提出 StepSafe 步骤级安全推理护栏，在五个 Agent 安全基准上 Youden's J 达 53.0。
 
 [阅读原文](https://arxiv.org/abs/2610.20960)
 

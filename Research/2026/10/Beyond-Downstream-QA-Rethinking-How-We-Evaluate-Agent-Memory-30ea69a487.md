@@ -2,15 +2,15 @@
 title: "Beyond Downstream QA: Rethinking How We Evaluate Agent Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22209"
-tags: ["Agent记忆", "FEB-30", "评测基准"]
+tags: ["FEB-30", "Agent记忆", "评测基准"]
 ---
 
 # Beyond Downstream QA: Rethinking How We Evaluate Agent Memory
 
-提出FEB-30基准诊断Agent记忆，发现内外在评测平均差16个百分点，记忆操作分类正确率仅20%。
+提出FEB-30事实演化轨迹基准，发现Agent记忆的内在与外在评估平均相差16个百分点，记忆操作分类仅20%正确。
 
 [阅读原文](https://arxiv.org/abs/2610.22209)
 

@@ -2,15 +2,15 @@
 title: "Design the Feedback, Not Just the Reward: Environments for Open-Ended Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.27906"
-tags: ["开放式RL", "层次奖励", "GRPO"]
+tags: ["开放式RL", "GRPO", "rubric评测"]
 ---
 
 # Design the Feedback, Not Just the Reward: Environments for Open-Ended Reinforcement Learning
 
-提出为开放式任务设计反馈环境，结合rubric与层次奖励并引导GRPO token权重，Web应用生成达41.25%通过率。
+以rubric锚定评估并把失败归因转成token级权重，Web应用生成上MiniAppBench通过率41.25%。
 
 [阅读原文](https://arxiv.org/abs/2608.27906)
 

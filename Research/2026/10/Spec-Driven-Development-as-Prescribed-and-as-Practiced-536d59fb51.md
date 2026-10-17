@@ -2,15 +2,15 @@
 title: "Spec-Driven Development as Prescribed and as Practiced"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.25202"
-tags: ["SDD", "AI编程智能体", "规范驱动开发"]
+tags: ["规范驱动开发", "编码Agent", "SpecMine"]
 ---
 
 # Spec-Driven Development as Prescribed and as Practiced
 
-通过Reddit、访谈和73,030个仓库研究规范驱动开发，发现其增加规划成本但提升智能体可靠性。
+通过Reddit讨论、21位从业者访谈与73030个仓库的470795份规范文件，研究规范驱动开发的实际做法与成本。
 
 [阅读原文](https://arxiv.org/abs/2608.25202)
 

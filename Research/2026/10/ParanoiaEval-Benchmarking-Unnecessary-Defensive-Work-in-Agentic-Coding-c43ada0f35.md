@@ -2,15 +2,15 @@
 title: "ParanoiaEval: Benchmarking Unnecessary Defensive Work in Agentic Coding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.08662"
-tags: ["ParanoiaEval", "风险处理", "编码Agent"]
+tags: ["ParanoiaEval", "编码Agent", "风险处理"]
 ---
 
 # ParanoiaEval: Benchmarking Unnecessary Defensive Work in Agentic Coding
 
-发布ParanoiaEval评估编码Agent风险处理，200个证据控制任务对，发现不必要风险处理占11.2%-58.7%。
+提出首个编码Agent风险处理基准，200对证据控制任务显示11.2%-58.7%运行存在不必要的防御性处理。
 
 [阅读原文](https://arxiv.org/abs/2610.08662)
 

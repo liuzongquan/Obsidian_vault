@@ -2,15 +2,15 @@
 title: "KACE: Knowledge-Adaptive Context Engineering for Mathematical Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00532"
-tags: ["KACE", "上下文工程", "数学推理"]
+tags: ["KACE", "上下文工程", "AIME 2025"]
 ---
 
 # KACE: Knowledge-Adaptive Context Engineering for Mathematical Reasoning
 
-提出KACE按题目难度与领域选择学习知识卡片并分配推理预算，MATH-HARD达77.3%，AIME 2025达61.1%。
+KACE按难度分层并按领域检索知识卡片，MATH-HARD达77.3%、AIME 2025达61.1%且求解调用更少。
 
 [阅读原文](https://arxiv.org/abs/2606.00532)
 

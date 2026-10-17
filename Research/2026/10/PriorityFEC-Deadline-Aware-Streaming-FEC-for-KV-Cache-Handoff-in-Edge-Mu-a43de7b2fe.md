@@ -2,15 +2,15 @@
 title: "PriorityFEC: Deadline-Aware Streaming FEC for KV-Cache Handoff in Edge Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21390"
-tags: ["PriorityFEC", "KV缓存", "边缘多智能体"]
+tags: ["PriorityFEC", "KV缓存", "边缘推理"]
 ---
 
 # PriorityFEC: Deadline-Aware Streaming FEC for KV-Cache Handoff in Edge Multi-Agent Systems
 
-论文提出PriorityFEC，结合KV重要性与自适应流式FEC，在严格TTFT截止下提升任务质量。
+提出PriorityFEC按效用排序KV块并做反馈自适应流式FEC，在TTFT截止约束下提升边缘多Agent任务质量。
 
 [阅读原文](https://arxiv.org/abs/2610.21390)
 

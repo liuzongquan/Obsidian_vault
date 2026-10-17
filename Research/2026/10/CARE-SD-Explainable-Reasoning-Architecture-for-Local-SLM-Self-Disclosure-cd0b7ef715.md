@@ -2,15 +2,15 @@
 title: "CARE-SD: Explainable Reasoning Architecture for Local SLM Self-Disclosure Analysis in Textual Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21151"
-tags: ["CARE-SD", "SLM", "自我披露分析"]
+tags: ["CARE-SD", "小模型", "自披露分析"]
 ---
 
 # CARE-SD: Explainable Reasoning Architecture for Local SLM Self-Disclosure Analysis in Textual Data
 
-论文提出四模块CARE-SD架构，Llama 3B宏F1由0.80升至0.88，无支撑论断减少60%。
+提出四模块架构CARE-SD提升本地小模型分析网络安全访谈自披露的准确性与证据可靠性。
 
 [阅读原文](https://arxiv.org/abs/2610.21151)
 

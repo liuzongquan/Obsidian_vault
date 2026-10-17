@@ -2,15 +2,15 @@
 title: "LLMR: Knowledge Distillation with a Large Language Model-Induced Reward"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2409.12500"
 tags: ["LLMR", "知识蒸馏", "LLM奖励"]
 ---
 
 # LLMR: Knowledge Distillation with a Large Language Model-Induced Reward
 
-提出基于LLM诱导奖励的知识蒸馏方法LLMR，在对话生成和摘要任务上优于传统KD。
+提出由大模型诱导奖励函数的知识蒸馏方法LLMR，在对话生成与摘要任务上稳定优于传统蒸馏。
 
 [阅读原文](https://arxiv.org/abs/2409.12500)
 

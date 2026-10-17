@@ -2,15 +2,15 @@
 title: "WorkflowPerturb: Calibrated Stress Tests for Evaluating Multi-Agent Workflow Metrics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.17990"
-tags: ["工作流扰动", "多智能体", "评测校准"]
+tags: ["工作流评测", "指标校准", "多Agent"]
 ---
 
 # WorkflowPerturb: Calibrated Stress Tests for Evaluating Multi-Agent Workflow Metrics
 
-发布WorkflowPerturb基准，含4973个金标准工作流与44757个扰动变体，分析多智能体工作流指标敏感性与校准。
+发布含4973条黄金工作流与44757个扰变体的基准，用于校准多Agent工作流评估指标的敏感度。
 
 [阅读原文](https://arxiv.org/abs/2602.17990)
 

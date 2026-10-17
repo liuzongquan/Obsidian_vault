@@ -2,15 +2,15 @@
 title: "MemSyco-Bench: Benchmarking Sycophancy in Agent Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.01071"
-tags: ["MemSyco", "智能体记忆", "谄媚"]
+tags: ["MemSyco-Bench", "记忆谄媚", "Agent记忆"]
 ---
 
 # MemSyco-Bench: Benchmarking Sycophancy in Agent Memory
 
-提出MemSyco-Bench，评估智能体记忆引发的谄媚问题，覆盖拒绝记忆、范围、冲突、更新和个性化。
+发布评估Agent记忆引发谄媚的基准，覆盖拒绝记忆作证、范围遵从、冲突消解、记忆更新与个性化五类任务。
 
 [阅读原文](https://arxiv.org/abs/2607.01071)
 

@@ -2,15 +2,15 @@
 title: "Active Learning of Fractional-Order Viscoelastic Model Parameters for Realistic Haptic Rendering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-16T12:00:00+08:00"
+score: 68
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.00667"
-tags: ["分数阶模型", "触觉渲染", "人在回路"]
+tags: ["分数阶粘弹性", "触觉渲染", "人类在环"]
 ---
 
 # Active Learning of Fractional-Order Viscoelastic Model Parameters for Realistic Haptic Rendering
 
-用主动学习与人机在回路优化分数阶黏弹性模型参数，提升触觉渲染真实感。
+用主动学习与人类在环优化分数阶粘弹性模型参数，提升医疗模拟器触觉渲染真实感。
 
 [阅读原文](https://arxiv.org/abs/2512.00667)
 

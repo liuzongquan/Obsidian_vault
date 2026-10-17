@@ -2,15 +2,15 @@
 title: "AI Alignment From Social Choice Perspectives"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.21550"
-tags: ["AI对齐", "社会选择", "反馈聚合"]
+tags: ["社会选择", "反馈聚合", "对齐综述"]
 ---
 
 # AI Alignment From Social Choice Perspectives
 
-综述社会选择理论视角下的AI对齐，分析人类反馈聚合失败模式与处理分歧的设计空间。
+从社会选择理论视角综述人类反馈聚合问题，指出现有对齐流程的失败模式与处理分歧的设计空间。
 
 [阅读原文](https://arxiv.org/abs/2606.21550)
 

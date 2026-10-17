@@ -2,15 +2,15 @@
 title: "PREPING: Zero-Task Agent Memory Construction via Self-Practice"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.13880"
-tags: ["PREPING", "Agent记忆", "自练习"]
+tags: ["PREPING", "Agent记忆", "合成练习"]
 ---
 
 # PREPING: Zero-Task Agent Memory Construction via Self-Practice
 
-提出Preping，在无目标任务前通过提议者引导自生成练习构建程序性记忆，AppWorld部署成本降低2.99倍。
+PREPING用提议器引导的合成自练习在无目标任务前构建程序性记忆，部署成本比在线记忆低2-3倍。
 
 [阅读原文](https://arxiv.org/abs/2605.13880)
 

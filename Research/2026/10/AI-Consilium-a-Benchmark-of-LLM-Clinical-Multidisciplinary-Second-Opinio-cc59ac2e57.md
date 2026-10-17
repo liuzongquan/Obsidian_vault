@@ -2,15 +2,15 @@
 title: "AI Consilium: a Benchmark of LLM Clinical Multidisciplinary Second Opinions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22298"
-tags: ["AI Consilium", "临床会诊", "LLM基准"]
+tags: ["AI Consilium", "临床多学科", "LLM评测"]
 ---
 
 # AI Consilium: a Benchmark of LLM Clinical Multidisciplinary Second Opinions
 
-构建AI Consilium基准评估LLM临床多学科二次意见，结构化最终报告在七/八个流程中平均分更高。
+用300例NEJM-MedQA构建LLM多学科会诊基准，结构化报告在8条管线中7条得分更高，GPT-5.6-Sol各维度居首。
 
 [阅读原文](https://arxiv.org/abs/2610.22298)
 

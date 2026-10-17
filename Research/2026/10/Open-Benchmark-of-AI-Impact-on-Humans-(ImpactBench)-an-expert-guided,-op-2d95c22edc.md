@@ -2,15 +2,15 @@
 title: "Open Benchmark of AI Impact on Humans (ImpactBench): an expert-guided, open platform for the holistic evaluation of AI impact on humans"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20690"
-tags: ["ImpactBench", "AI影响", "多轮对话评测"]
+tags: ["ImpactBench", "AI影响评估", "评测平台"]
 ---
 
 # Open Benchmark of AI Impact on Humans (ImpactBench): an expert-guided, open platform for the holistic evaluation of AI impact on humans
 
-发布ImpactBench开放平台，用809项指标在4.8万轮对话中评估AI对人的多维度影响。
+发布ImpactBench平台，用809项指标在48540段对话上评估十个前沿模型对人的影响。
 
 [阅读原文](https://arxiv.org/abs/2610.20690)
 

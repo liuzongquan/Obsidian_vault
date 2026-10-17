@@ -2,15 +2,15 @@
 title: "The Delegation Dilemma: Economies of Scale, Accountability, and Polycentric Governance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21746"
-tags: ["委托治理", "多中心", "LLM模拟"]
+tags: ["委托治理", "多中心", "LLM仿真"]
 ---
 
 # The Delegation Dilemma: Economies of Scale, Accountability, and Polycentric Governance
 
-论文研究内生委托的规模-问责权衡，用LLM智能体模拟发现多中心结构反复出现但流动。
+用重复博弈与LLM智能体仿真研究委托的规模-问责权衡，发现多中心治理反复涌现但呈集中、剥削、退出与重组循环。
 
 [阅读原文](https://arxiv.org/abs/2610.21746)
 

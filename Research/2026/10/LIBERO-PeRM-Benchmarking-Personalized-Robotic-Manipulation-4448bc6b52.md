@@ -2,15 +2,15 @@
 title: "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22372"
-tags: ["LIBERO-PeRM", "个性化操作", "VLA策略"]
+tags: ["LIBERO-PeRM", "个性化操作", "VLA"]
 ---
 
 # LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation
 
-发布LIBERO-PeRM个性化机器人操作基准，含312任务，发现当前VLA零样本个性化困难，SFT可使偏好可学。
+提出个性化机器人操作基准共312个任务，发现现有VLA策略零样本个性化能力弱但SFT可学会偏好。
 
 [阅读原文](https://arxiv.org/abs/2610.22372)
 

@@ -2,15 +2,15 @@
 title: "Language-Based Agent Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.12863"
-tags: ["LBAC", "智能体控制", "类型系统"]
+tags: ["LBAC", "Agent控制", "类型检查"]
 ---
 
 # Language-Based Agent Control
 
-提出LBAC语言智能体控制，让智能体生成类型良好程序再执行，统一保证访问、溯源和信息流策略。
+提出语言式Agent控制编程模型，要求Agent生成类型良好的程序，不安全程序在执行前被类型检查器拒绝。
 
 [阅读原文](https://arxiv.org/abs/2605.12863)
 

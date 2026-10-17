@@ -2,15 +2,15 @@
 title: "JEPA-DNA: Grounding Genomic Foundation Models through Joint-Embedding Predictive Architectures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.17162"
-tags: ["JEPA-DNA", "基因组基础模型", "联合嵌入预测"]
+tags: ["JEPA-DNA", "基因组基础模型", "线性探针"]
 ---
 
 # JEPA-DNA: Grounding Genomic Foundation Models through Joint-Embedding Predictive Architectures
 
-提出JEPA-DNA，将联合嵌入预测架构融入生成式训练，在17个基因组任务提升线性探针与零样本性能。
+JEPA-DNA在生成目标外加入联合嵌入预测监督，17项基因组任务线性探针与零样本性能一致提升。
 
 [阅读原文](https://arxiv.org/abs/2602.17162)
 

@@ -2,15 +2,15 @@
 title: "Decoding What iOS Location Services Send to Apple: An LLM Is an Unreliable Analyst but a Useful Toolmaker"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21597"
-tags: ["iOS定位服务", "protobuf", "逆向工程"]
+tags: ["protobuf", "逆向工程", "LLM工具"]
 ---
 
 # Decoding What iOS Location Services Send to Apple: An LLM Is an Unreliable Analyst but a Useful Toolmaker
 
-论文用前沿模型逆向iOS定位服务protobuf，发现直接使用不可靠，但可写可靠分析工具Extractor。
+用前沿模型重建iOS定位服务protobuf模式多数含错，但LLM可写出经可验证的Extractor工具可靠恢复模式。
 
 [阅读原文](https://arxiv.org/abs/2610.21597)
 

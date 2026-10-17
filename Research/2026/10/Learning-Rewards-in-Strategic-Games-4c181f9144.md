@@ -2,15 +2,15 @@
 title: "Learning Rewards in Strategic Games"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21912"
-tags: ["逆强化学习", "策略可辨识", "Stackelberg"]
+tags: ["逆强化学习", "Stackelberg", "奖励学习"]
 ---
 
 # Learning Rewards in Strategic Games
 
-论文提出主动逆强化学习算法，在双人重复Stackelberg博弈中达到K^{-1/2}极小极大学习率。
+提出策略可辨识性问题并给出主动逆强化学习算法，在双人重复Stackelberg博弈中获得K^-1/2量级保证。
 
 [阅读原文](https://arxiv.org/abs/2610.21912)
 

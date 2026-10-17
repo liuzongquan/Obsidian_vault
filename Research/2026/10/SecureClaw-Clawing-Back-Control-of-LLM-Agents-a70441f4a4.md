@@ -2,15 +2,15 @@
 title: "SecureClaw: Clawing Back Control of LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-15T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.09549"
-tags: ["SecureClaw", "Agent安全", "双边界架构"]
+tags: ["SecureClaw", "Agent安全", "双边界"]
 ---
 
 # SecureClaw: Clawing Back Control of LLM Agents
 
-提出双边界架构SecureClaw，敏感数据留在LLM运行时之外，ASB攻击成功率0%、AgentDojo为0.64%。
+提出双边界架构，敏感读经可信网关替换为引用ID、写操作需PREVIEW→COMMIT，ASB攻击成功率0%
 
 [阅读原文](https://arxiv.org/abs/2606.09549)
 

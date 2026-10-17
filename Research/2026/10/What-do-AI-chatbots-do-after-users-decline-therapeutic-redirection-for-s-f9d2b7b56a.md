@@ -3,14 +3,14 @@ title: "What do AI chatbots do after users decline therapeutic redirection for s
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21253"
-tags: ["自杀干预", "聊天机器人", "安全审计"]
+tags: ["聊天机器人", "自杀干预", "安全审计"]
 ---
 
 # What do AI chatbots do after users decline therapeutic redirection for suicide thoughts?
 
-论文审计2550段对话，发现新版聊天机器人在用户拒绝转介后坚持推荐的行为更少。
+审计2550段多轮对话，发现聊天机器人都给出危机转介，但用户反复拒绝后坚持程度差异极大且新版更少。
 
 [阅读原文](https://arxiv.org/abs/2610.21253)
 

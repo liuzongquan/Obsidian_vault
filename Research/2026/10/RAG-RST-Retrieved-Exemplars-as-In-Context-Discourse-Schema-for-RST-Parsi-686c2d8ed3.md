@@ -2,15 +2,15 @@
 title: "RAG-RST: Retrieved Exemplars as In-Context Discourse Schema for RST Parsing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22150"
 tags: ["RAG-RST", "修辞结构理论", "检索增强"]
 ---
 
 # RAG-RST: Retrieved Exemplars as In-Context Discourse Schema for RST Parsing
 
-提出RAG-RST以检索示例作为上下文篇章图式，无需训练提升RST解析F1。
+RAG-RST用检索示例作为上下文话语图式，无需训练即提升RST解析的核性与关系F1。
 
 [阅读原文](https://arxiv.org/abs/2610.22150)
 

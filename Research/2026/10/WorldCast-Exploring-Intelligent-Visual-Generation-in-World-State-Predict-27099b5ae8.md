@@ -2,15 +2,15 @@
 title: "WorldCast: Exploring Intelligent Visual Generation in World State Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20731"
-tags: ["WorldCast", "世界状态预测", "视觉生成"]
+tags: ["WorldCast", "世界状态预测", "多模态生成"]
 ---
 
 # WorldCast: Exploring Intelligent Visual Generation in World State Prediction
 
-提出320例WorldCast基准评估多步世界状态预测，GPT-Image-2.5系统得分72.8。
+提出WorldCast基准评估多步世界状态预测，GPT-Image-2.5系统得分72.8领先。
 
 [阅读原文](https://arxiv.org/abs/2610.20731)
 

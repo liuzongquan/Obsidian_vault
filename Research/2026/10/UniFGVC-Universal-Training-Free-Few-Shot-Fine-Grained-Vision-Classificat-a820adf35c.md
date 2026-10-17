@@ -2,15 +2,15 @@
 title: "UniFGVC: Universal Training-Free Few-Shot Fine-Grained Vision Classification via Attribute-Aware Multimodal Retrieval"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.04136"
 tags: ["UniFGVC", "少样本分类", "多模态检索"]
 ---
 
 # UniFGVC: Universal Training-Free Few-Shot Fine-Grained Vision Classification via Attribute-Aware Multimodal Retrieval
 
-提出免训练框架UniFGVC，将少样本细粒度分类转为属性感知多模态检索，在12个数据集上领先。
+提出免训练的多模态检索式少样本细粒度分类框架，12个数据集上超越少样本CLIP方法与部分全监督MLLM。
 
 [阅读原文](https://arxiv.org/abs/2508.04136)
 

@@ -2,19 +2,19 @@
 title: "Retrieval Over Training: Similarity search-based Model Selection for Time Series Anomaly Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-15T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20243"
 tags: ["RAMSAD", "时序异常检测", "模型选择"]
 ---
 
 # Retrieval Over Training: Similarity search-based Model Selection for Time Series Anomaly Detection
 
-提出基于检索的RAMSAD框架，通过相似序列检索为时序异常检测选择最优检测器，在分布外场景更鲁棒。
+提出RAMSAD用相似性检索为新时序选择异常检测器，在OOD设置下更稳健且成本更低。
 
 [阅读原文](https://arxiv.org/abs/2610.20243)
 
 ## 内容
 
-arXiv:2610.20243v2 Announce Type: cross
+arXiv:2610.20243v2 Announce Type: replace-cross
 Abstract: Anomaly detection is a fundamental task for time-series analytics, with important implications for the downstream performance of many applications. Despite the large number of anomaly detection methods proposed in the literature, recent benchmark studies have shown that no single detector performs best across highly heterogeneous time series. Therefore, a practical and scalable solution is to develop a model-selection method that, for a given time series, selects the anomaly detector most likely to perform well. Nevertheless, the model selection approaches proposed in the literature suffer from a significant drop in accuracy when applied in Out-of-Distribution (OOD) settings. In this paper, we tackle the aforementioned limitation and propose RAMSAD, a retrieval-based framework for model selection in time-series anomaly detection. Given a new time series, our method queries a knowledge base of previously observed instances, retrieves the top-k most similar series, and transfers detector recommendations from their performance profiles. The framework can operate with standard similarity measures as well as embedding-based representations. Our results show that RAMSAD outperforms existing baselines in In-Distribution (ID) settings and is the most robust selector in OOD, where, when selecting a small subset of detectors, it matches or exceeds ensembles that run the entire detector pool, at a fraction of their cost. Overall, we demonstrate that similarity-based retrieval constitutes a strong and efficient foundation for model selection in time-series anomaly detection.

@@ -2,15 +2,15 @@
 title: "DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22130"
 tags: ["DropKV", "KV缓存淘汰", "Triton核"]
 ---
 
 # DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction
 
-提出DropKV解耦残差输出扰动做KV缓存淘汰，评分核提速19.8倍。
+DropKV解耦残差输出扰动做KV缓存淘汰，评分核提速19.8倍、端到端预填提速9.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.22130)
 

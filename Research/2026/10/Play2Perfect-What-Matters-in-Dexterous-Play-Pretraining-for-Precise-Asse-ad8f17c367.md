@@ -2,15 +2,15 @@
 title: "Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.26428"
-tags: ["Play2Perfect", "灵巧装配", "机器人预训练"]
+tags: ["Play2Perfect", "灵巧装配", "玩耍预训练"]
 ---
 
 # Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?
 
-提出Play2Perfect强化学习框架，通过玩耍预训练获取操作先验，0.5mm间隙插入实现60%零样本迁移。
+通过多物体多目标的玩耍式RL预训练获得抓取等可复用先验，装配微调样本效率比从头训练高33倍，0.5mm间隙插成功率60%。
 
 [阅读原文](https://arxiv.org/abs/2606.26428)
 

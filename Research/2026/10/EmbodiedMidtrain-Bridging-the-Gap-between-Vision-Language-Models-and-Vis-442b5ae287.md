@@ -2,15 +2,15 @@
 title: "EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.20012"
-tags: ["VLA中间训练", "EmbodiedMT", "机器人操作"]
+tags: ["EmbodiedMidtrain", "VLA", "中间训练"]
 ---
 
 # EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training
 
-提出EmbodiedMidtrain数据引擎和中间训练，弥合VLM与VLA分布差距，持续提升VLA性能。
+用轻量邻近估计器筛选与VLA对齐的VLM样本构建1M中训练集，跨骨干的仿真与真机VLA性能均一致提升。
 
 [阅读原文](https://arxiv.org/abs/2604.20012)
 

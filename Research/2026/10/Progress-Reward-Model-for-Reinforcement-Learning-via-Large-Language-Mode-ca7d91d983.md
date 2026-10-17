@@ -2,15 +2,15 @@
 title: "Progress Reward Model for Reinforcement Learning via Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22056"
-tags: ["PRM4RL", "进度奖励", "机器人控制"]
+tags: ["PRM4RL", "进度奖励", "稀疏奖励RL"]
 ---
 
 # Progress Reward Model for Reinforcement Learning via Large Language Models
 
-提出PRM4RL结合任务规划与稠密进度奖励，提升稀疏奖励下机器人控制策略优化。
+PRM4RL用LLM分解子任务并构建进度奖励模型，为稀疏奖励RL提供有理论保证的密集信号。
 
 [阅读原文](https://arxiv.org/abs/2610.22056)
 

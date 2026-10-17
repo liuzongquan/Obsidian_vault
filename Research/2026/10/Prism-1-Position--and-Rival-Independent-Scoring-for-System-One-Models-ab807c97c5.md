@@ -2,15 +2,15 @@
 title: "Prism-1: Position- and Rival-Independent Scoring for System One Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22066"
-tags: ["Prism-1", "位置无关", "Luce公理"]
+tags: ["Prism-1", "顺序不变性", "Luce公理"]
 ---
 
 # Prism-1: Position- and Rival-Independent Scoring for System One Models
 
-提出Prism-1使选项打分位置与对手无关，满足位置不变性与Luce选择公理。
+Prism-1让每个选项独立成块打分，一次前向实现与顺序和对手无关的决策。
 
 [阅读原文](https://arxiv.org/abs/2610.22066)
 

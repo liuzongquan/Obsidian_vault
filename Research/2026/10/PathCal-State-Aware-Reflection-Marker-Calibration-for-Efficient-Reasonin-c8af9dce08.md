@@ -2,15 +2,15 @@
 title: "PathCal: State-Aware Reflection-Marker Calibration for Efficient Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.23074"
-tags: ["PathCal", "反思标记", "推理控制"]
+tags: ["PathCal", "反思标记", "推理长度"]
 ---
 
 # PathCal: State-Aware Reflection-Marker Calibration for Efficient Reasoning
 
-提出免训练PathCal控制器，利用continue/revision标记竞争调整固定延续偏置，改善数学推理准确率与长度权衡。
+PathCal用续写、修正与另寻三类标记的即时竞争调节logit，改善数学推理的准确率-长度权衡。
 
 [阅读原文](https://arxiv.org/abs/2605.23074)
 

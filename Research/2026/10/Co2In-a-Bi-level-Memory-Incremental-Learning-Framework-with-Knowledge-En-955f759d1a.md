@@ -2,15 +2,15 @@
 title: "Co2In: a Bi-level Memory Incremental Learning Framework with Knowledge Encoding, Consolidation, and Integration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21804"
-tags: ["增量学习", "双层记忆", "知识整合"]
+tags: ["Co2In", "增量学习", "双层记忆"]
 ---
 
 # Co2In: a Bi-level Memory Incremental Learning Framework with Knowledge Encoding, Consolidation, and Integration
 
-受人类记忆启发提出Co2In双层记忆增量学习框架，在多数据集取得SOTA。
+提出仿人脑双层记忆的增量学习框架Co2In，在CIFAR与Tiny-ImageNet上达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.21804)
 

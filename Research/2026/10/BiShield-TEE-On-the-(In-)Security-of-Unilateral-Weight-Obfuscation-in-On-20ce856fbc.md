@@ -2,15 +2,15 @@
 title: "BiShield-TEE: On the (In-)Security of Unilateral Weight Obfuscation in On-Device TEE-Shielded LLM Partition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21565"
 tags: ["BiShield-TEE", "TEE", "权重混淆"]
 ---
 
 # BiShield-TEE: On the (In-)Security of Unilateral Weight Obfuscation in On-Device TEE-Shielded LLM Partition
 
-论文指出单边权重混淆的解确定性漏洞，提出双边框架BiShield-TEE将攻击准确率压至黑盒基线。
+揭示端侧TEE单边权重混淆的解确定性漏洞，提出双边混淆框架BiShield-TEE把攻击精度压回黑盒基线。
 
 [阅读原文](https://arxiv.org/abs/2610.21565)
 

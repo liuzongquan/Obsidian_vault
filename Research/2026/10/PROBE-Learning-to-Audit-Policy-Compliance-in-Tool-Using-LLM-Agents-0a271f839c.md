@@ -2,15 +2,15 @@
 title: "PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22124"
-tags: ["PROBE", "策略合规", "智能体审计"]
+tags: ["PROBE", "策略合规审计", "工具调用"]
 ---
 
 # PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents
 
-提出PROBE训练审计智能体，通过多轮工具对话探测工具型Agent的策略违规。
+PROBE训练LLM审计员以真实用户身份多轮探测，揭示工具型智能体的策略违规。
 
 [阅读原文](https://arxiv.org/abs/2610.22124)
 

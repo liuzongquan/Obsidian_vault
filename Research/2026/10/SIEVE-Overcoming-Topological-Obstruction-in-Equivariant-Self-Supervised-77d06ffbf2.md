@@ -2,15 +2,15 @@
 title: "SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21087"
-tags: ["SIEVE", "SE(3)等变", "点云MAE"]
+tags: ["SIEVE", "等变网络", "点云"]
 ---
 
 # SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning
 
-论文指出点云掩码自编码与SE(3)等变网络存在拓扑冲突，提出SIEVE用球面投影掩码规避坍缩。
+揭示3D点云掩码自编码与SE(3)等变网络的拓扑冲突，提出SIEVE以球面投影掩码规避该问题。
 
 [阅读原文](https://arxiv.org/abs/2610.21087)
 

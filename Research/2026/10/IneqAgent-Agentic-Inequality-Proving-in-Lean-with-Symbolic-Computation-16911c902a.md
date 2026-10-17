@@ -3,14 +3,14 @@ title: "IneqAgent: Agentic Inequality Proving in Lean with Symbolic Computation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20681"
 tags: ["IneqAgent", "Lean4", "不等式证明"]
 ---
 
 # IneqAgent: Agentic Inequality Proving in Lean with Symbolic Computation
 
-IneqAgent结合LLM与符号计算在Lean4证明不等式，用DeepSeek-V4-Flash解出186题中175题（94.09%）。
+论文提出 IneqAgent 结合 LLM 与符号计算在 Lean4 中证明不等式，四个基准上 186 题解出 175 题（94.09%）。
 
 [阅读原文](https://arxiv.org/abs/2610.20681)
 

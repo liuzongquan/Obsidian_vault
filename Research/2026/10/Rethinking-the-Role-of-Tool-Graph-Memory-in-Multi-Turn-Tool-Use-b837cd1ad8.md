@@ -2,15 +2,15 @@
 title: "Rethinking the Role of Tool Graph Memory in Multi-Turn Tool Use"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21571"
-tags: ["工具图记忆", "多轮工具调用", "文本洞察"]
+tags: ["工具图记忆", "多轮工具", "LLM Agent"]
 ---
 
 # Rethinking the Role of Tool Graph Memory in Multi-Turn Tool Use
 
-论文评估工具图记忆，发现其收益多来自额外计算，改存文本洞察更有效且几乎无额外调用。
+在9个模型与2个基准上发现工具图记忆收益有限且代价翻倍，改存为文本洞见效果更好且几乎不增调用。
 
 [阅读原文](https://arxiv.org/abs/2610.21571)
 

@@ -2,15 +2,15 @@
 title: "DataKernelBench: Can LLMs Optimize Database Queries on GPUs?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.25061"
-tags: ["DataKernel", "GPU数据库", "LLM内核优化"]
+tags: ["DataKernelBench", "SQL", "CUDA"]
 ---
 
 # DataKernelBench: Can LLMs Optimize Database Queries on GPUs?
 
-发布DataKernelBench，评估LLM将SQL转为TorchPlan并优化CUDA/Triton内核，最佳提速2.11倍。
+将SQL转为TorchPlan程序评测LLM生成数据库内核，TPC-H SF10上最优全查询CUDA配置相对基线加速2.11倍。
 
 [阅读原文](https://arxiv.org/abs/2608.25061)
 

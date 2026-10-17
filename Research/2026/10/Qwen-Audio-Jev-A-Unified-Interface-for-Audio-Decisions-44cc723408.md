@@ -2,15 +2,15 @@
 title: "Qwen-Audio-Jev: A Unified Interface for Audio Decisions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21614"
-tags: ["Qwen-Audio-Jev", "Jev决策头", "语音决策"]
+tags: ["Qwen-Audio-Jev", "音频决策", "Jev"]
 ---
 
 # Qwen-Audio-Jev: A Unified Interface for Audio Decisions
 
-论文提出音频决策统一接口Qwen-Audio-Jev，推理加速约20倍，MMAU-mini达78.70%。
+为Qwen-Audio加Jev决策头统一选择、判断与打分，MMAU-mini达78.70%且推理约提速20倍。
 
 [阅读原文](https://arxiv.org/abs/2610.21614)
 

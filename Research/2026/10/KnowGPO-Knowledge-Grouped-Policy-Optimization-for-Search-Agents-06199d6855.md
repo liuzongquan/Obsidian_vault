@@ -2,15 +2,15 @@
 title: "KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22331"
 tags: ["KnowGPO", "搜索智能体", "过程奖励"]
 ---
 
 # KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents
 
-提出KnowGPO按已获取知识对齐轨迹，为深度搜索智能体提供环境锚定过程奖励。
+KnowGPO按已获知识状态分组轨迹并提供过程奖励，比GRPO等基线高3.8-4.2分。
 
 [阅读原文](https://arxiv.org/abs/2610.22331)
 

@@ -2,15 +2,15 @@
 title: "Training-Free On-Policy Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22236"
-tags: ["免训练蒸馏", "On-Policy蒸馏", "模型融合"]
+tags: ["免训练蒸馏", "on-policy蒸馏", "Olmo 3"]
 ---
 
 # Training-Free On-Policy Distillation
 
-提出免训练在策略蒸馏，仅用前向传播和最小二乘解融合专家模型，在七个数学与代码基准保留大部分增益。
+证明同源专家可免训练做on-policy蒸馏：逐层最小二乘融合只需前向计算，保留各专家在数学与代码基准多数增益。
 
 [阅读原文](https://arxiv.org/abs/2610.22236)
 

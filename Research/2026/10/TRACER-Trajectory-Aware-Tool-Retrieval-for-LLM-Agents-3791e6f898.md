@@ -2,15 +2,15 @@
 title: "TRACER: Trajectory-Aware Tool Retrieval for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21267"
-tags: ["TRACER", "工具检索", "trie索引"]
+tags: ["TRACER", "工具检索", "Agent"]
 ---
 
 # TRACER: Trajectory-Aware Tool Retrieval for LLM Agents
 
-论文提出轨迹感知工具检索TRACER，工具选择准确率提升4.7点、输入token减少80%。
+提出轨迹感知工具检索TRACER，仅暴露128个工具中的5个即提升GPT-5.4工具选择4.7分并省80%输入token。
 
 [阅读原文](https://arxiv.org/abs/2610.21267)
 

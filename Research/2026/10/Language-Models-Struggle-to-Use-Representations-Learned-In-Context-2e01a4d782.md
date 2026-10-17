@@ -2,15 +2,15 @@
 title: "Language Models Struggle to Use Representations Learned In-Context"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.04212"
-tags: ["上下文表征", "自适应世界建模", "LLM局限"]
+tags: ["上下文表示", "自适应世界建模", "LLM"]
 ---
 
 # Language Models Struggle to Use Representations Learned In-Context
 
-研究发现LLM难以灵活使用上下文学习到的新语义表征，即使潜在编码存在，也难完成下游任务。
+实验表明开源模型与前沿推理模型虽在上下文中编码新语义，却难以灵活部署这些表示完成下游任务。
 
 [阅读原文](https://arxiv.org/abs/2602.04212)
 

@@ -2,15 +2,15 @@
 title: "Anvil: Scaling Embodied Spatial Intelligence through Knowledge Recirculation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21882"
-tags: ["Anvil", "具身空间智能", "知识回流"]
+tags: ["Anvil", "空间智能", "9B模型"]
 ---
 
 # Anvil: Scaling Embodied Spatial Intelligence through Knowledge Recirculation
 
-论文提出Anvil框架与9B模型Anvil-MOPD，7个基准平均超Qwen3.5-9B 9.29点。
+提出具身空间智能框架Anvil，含数据飞轮、基准与9B蒸馏学生模型，七项公开基准平均超Qwen3.5-9B 9.29分。
 
 [阅读原文](https://arxiv.org/abs/2610.21882)
 

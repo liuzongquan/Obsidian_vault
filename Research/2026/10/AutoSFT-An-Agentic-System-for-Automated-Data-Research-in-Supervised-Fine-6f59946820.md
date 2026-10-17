@@ -2,15 +2,15 @@
 title: "AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22194"
 tags: ["AutoSFT", "数据研究", "多智能体"]
 ---
 
 # AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning
 
-提出AutoSFT多智能体系统，自动执行SFT数据调整、剪枝、修复与合成。
+AutoSFT用多智能体系统自动化SFT数据研究，覆盖比例调整、剪枝、修复与合成四类动作。
 
 [阅读原文](https://arxiv.org/abs/2610.22194)
 

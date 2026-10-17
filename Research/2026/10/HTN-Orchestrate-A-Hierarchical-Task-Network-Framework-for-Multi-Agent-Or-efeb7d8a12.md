@@ -2,15 +2,15 @@
 title: "HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22195"
-tags: ["HTN-Orchestrate", "层级任务网络", "多智能体编排"]
+tags: ["HTN-Orchestrate", "多智能体编排", "分层任务网络"]
 ---
 
 # HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration
 
-提出HTN-Orchestrate两层编排框架，BrowseComp准确率达89.73%。
+HTN-Orchestrate用分层任务网络分离全局规划与局部执行，BrowseComp达89.73%。
 
 [阅读原文](https://arxiv.org/abs/2610.22195)
 

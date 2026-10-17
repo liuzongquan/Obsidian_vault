@@ -2,15 +2,15 @@
 title: "A team of Gemini 4 Argon agents beats Minecraft"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 85
-published: "2026-10-16T12:00:00+08:00"
+score: 84
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22319"
 tags: ["Gemini 4 Argon", "Minecraft", "多智能体"]
 ---
 
 # A team of Gemini 4 Argon agents beats Minecraft
 
-四个Gemini 4 Argon智能体自主协作，27小时14分击败末影龙，实现Minecraft端到端自动通关。
+四个Gemini 4 Argon智能体自主编写2783个程序，27小时击败末影龙，首次端到端通关Minecraft。
 
 [阅读原文](https://arxiv.org/abs/2610.22319)
 

@@ -2,15 +2,15 @@
 title: "When Does Muon Actually Win? A Paired Data-, Time-, and Tuning-Budget Benchmark"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21555"
-tags: ["Muon", "AdamW", "预算基准"]
+tags: ["Muon", "AdamW", "基准对比"]
 ---
 
 # When Does Muon Actually Win? A Paired Data-, Time-, and Tuning-Budget Benchmark
 
-论文在数据、时间与调参预算下配对比较Muon与AdamW，两者在视觉与语言上的时间归一化收益不同。
+在数据、时间与调参预算下配对比较Muon与AdamW，等数据下Muon验证损失AUC降3.25-22.44%但耗时占比更高。
 
 [阅读原文](https://arxiv.org/abs/2610.21555)
 

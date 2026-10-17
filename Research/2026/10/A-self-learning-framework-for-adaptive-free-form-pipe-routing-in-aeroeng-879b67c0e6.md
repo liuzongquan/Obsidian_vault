@@ -2,15 +2,15 @@
 title: "A self-learning framework for adaptive free-form pipe routing in aeroengines"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2504.03669"
-tags: ["SLPR", "管道布线", "PPO"]
+tags: ["SLPR", "管路布线", "PPO"]
 ---
 
 # A self-learning framework for adaptive free-form pipe routing in aeroengines
 
-提出基于PPO的自学习方法SLPR，优化航空发动机自由曲面管道布线，优于三个基线。
+基于PPO的自学习方法优化航空发动机自由曲面管路布线，静态与动态设计环境下均优于三个代表性基线。
 
 [阅读原文](https://arxiv.org/abs/2504.03669)
 

@@ -2,15 +2,15 @@
 title: "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents Self-Evolution in Open Worlds"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20786"
-tags: ["EvolvingBrain", "技能系统", "开放世界"]
+tags: ["EvolvingBrain", "技能自进化", "开放世界Agent"]
 ---
 
 # EvolvingBrain: An Adaptive Skill System for Multi-modal Agents Self-Evolution in Open Worlds
 
-提出EvolvingBrain用分层技能自进化与状态感知自适应执行，在VAB-Minecraft与DiscoveryWorld提升成功率。
+论文提出 EvolvingBrain 分层技能自进化与状态感知执行，在 Minecraft 与 DiscoveryWorld 上提升开放世界任务成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.20786)
 

@@ -2,15 +2,15 @@
 title: "ReviewPilot: A Multi-Agent System for Screening and Data Extraction in Systematic Reviews"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21042"
-tags: ["ReviewPilot", "PRISMA", "多智能体"]
+tags: ["ReviewPilot", "系统综述", "多智能体"]
 ---
 
 # ReviewPilot: A Multi-Agent System for Screening and Data Extraction in Systematic Reviews
 
-论文提出对话式多智能体系统ReviewPilot自动化PRISMA流程，筛选F1达0.776。
+提出多智能体系统ReviewPilot自动化PRISMA流程，筛查宏F1达0.776、抽取F1达0.788且可溯源。
 
 [阅读原文](https://arxiv.org/abs/2610.21042)
 

@@ -2,15 +2,15 @@
 title: "Mind the Delay: Latency-aware Query Routing for Heterogeneous LLM pools"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.18253"
-tags: ["BEAR", "延迟感知路由", "TTFT预测"]
+tags: ["BEAR", "TTFT预测", "LLM路由"]
 ---
 
 # Mind the Delay: Latency-aware Query Routing for Heterogeneous LLM pools
 
-提出BEA估计器预测TTFT约5%误差，设计BEAR路由同时平衡准确率、成本与延迟，目标内效用提升63%。
+BEA以批量演进回放预测首token时延误差约5%、耗时0.1ms，BEAR据此做延迟感知路由，时延内效用提升63%。
 
 [阅读原文](https://arxiv.org/abs/2607.18253)
 

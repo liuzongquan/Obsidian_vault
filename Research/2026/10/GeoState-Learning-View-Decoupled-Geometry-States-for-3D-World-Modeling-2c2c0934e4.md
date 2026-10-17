@@ -2,15 +2,15 @@
 title: "GeoState: Learning View-Decoupled Geometry States for 3D World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22343"
-tags: ["GeoState", "视图解耦", "3D世界模型"]
+tags: ["GeoState", "3D世界模型", "视角解耦"]
 ---
 
 # GeoState: Learning View-Decoupled Geometry States for 3D World Modeling
 
-提出视图解耦几何状态GeoState，分离场景状态与相机观测，在Waymo优于先前3D世界模型并零样本泛化。
+GeoState把场景状态演化与相机视角解耦，Waymo上优于既有3D世界模型并零样本泛化到KITTI与nuScenes。
 
 [阅读原文](https://arxiv.org/abs/2610.22343)
 

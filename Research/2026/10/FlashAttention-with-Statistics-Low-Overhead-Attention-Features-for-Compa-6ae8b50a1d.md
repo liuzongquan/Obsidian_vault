@@ -2,15 +2,15 @@
 title: "FlashAttention with Statistics: Low-Overhead Attention Features for Compact Hallucination Detectors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21483"
 tags: ["FlashAttention", "幻觉检测", "注意力统计"]
 ---
 
 # FlashAttention with Statistics: Low-Overhead Attention Features for Compact Hallucination Detectors
 
-在FlashAttention流程内累加注意力统计以构建紧凑幻觉检测器，H100上2K token仅增16%延迟，探针F1优于零样本LLM评委。
+在FlashAttention中累积注意力统计量构建轻量幻觉检测器，H100上2K token仅增16%延迟。
 
 [阅读原文](https://arxiv.org/abs/2610.21483)
 

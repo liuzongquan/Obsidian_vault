@@ -2,15 +2,15 @@
 title: "Towards Better Aligned LLM Judges for Radiology Report Evaluation across Modalities and Anatomies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.03376"
-tags: ["放射报告", "LLM评审", "VERT"]
+tags: ["VERT", "放射报告评估", "LLM评审"]
 ---
 
 # Towards Better Aligned LLM Judges for Radiology Report Evaluation across Modalities and Anatomies
 
-评估LLM评审放射报告跨模态与解剖结构，提出VERT指标较GREEN提升Kendall相关最高26%，微调Qwen3-30B提速37倍。
+跨模态比较放射报告评估指标并提出VERT，与医生判断相关性较GREEN最高提升26%。
 
 [阅读原文](https://arxiv.org/abs/2604.03376)
 

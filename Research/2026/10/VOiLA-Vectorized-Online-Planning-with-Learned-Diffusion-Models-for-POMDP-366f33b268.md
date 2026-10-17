@@ -2,15 +2,15 @@
 title: "VOiLA: Vectorized Online Planning with Learned Diffusion Models for POMDP Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.19729"
-tags: ["VOiLA", "POMDP规划", "扩散模型"]
+tags: ["VOiLA", "POMDP", "扩散世界模型"]
 ---
 
 # VOiLA: Vectorized Online Planning with Learned Diffusion Models for POMDP Agents
 
-提出VOiLA，用条件扩散模型学习POMDP世界模型并蒸馏为前馈生成器，以更少数据匹配RL基线。
+用条件扩散学习POMDP转移与观测采样器并蒸馏加速，三个基准上以不到10%训练数据媲美RL方法并迁移真机。
 
 [阅读原文](https://arxiv.org/abs/2606.19729)
 

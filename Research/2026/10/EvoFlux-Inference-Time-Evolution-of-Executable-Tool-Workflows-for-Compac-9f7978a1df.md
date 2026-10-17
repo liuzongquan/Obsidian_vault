@@ -2,15 +2,15 @@
 title: "EvoFlux: Inference-Time Evolution of Executable Tool Workflows for Compact Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.12674"
-tags: ["EvoFlux", "工具工作流", "小模型Agent"]
+tags: ["EvoFlux", "工具调用", "MCP-Bench"]
 ---
 
 # EvoFlux: Inference-Time Evolution of Executable Tool Workflows for Compact Agents
 
-提出EvoFlux推理时进化修复工具调用图，在MCP-Bench上将小模型执行成功率从约3%提升至17-24%。
+EvoFlux在推理时用执行错误进化修复小型模型的工具调用计划，MCP-Bench成功率从约3%升至17-24%。
 
 [阅读原文](https://arxiv.org/abs/2606.12674)
 

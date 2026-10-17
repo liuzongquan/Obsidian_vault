@@ -2,15 +2,15 @@
 title: "Multi-sourced AI Tutor for Non-Native English Speaker Students"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-16T12:00:00+08:00"
+score: 72
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22163"
-tags: ["AI助教", "RAG", "双语回答"]
+tags: ["AI助教", "RAG", "双语答疑"]
 ---
 
 # Multi-sourced AI Tutor for Non-Native English Speaker Students
 
-构建面向非英语母语学生的多源RAG AI助教，91条提问中83.52%回答正确。
+面向非英语母语学生的多源RAG助教支持双语作答与术语表，91条提问中83.5%回答正确。
 
 [阅读原文](https://arxiv.org/abs/2610.22163)
 

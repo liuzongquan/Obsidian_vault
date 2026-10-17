@@ -2,15 +2,15 @@
 title: "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 76
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21514"
-tags: ["Poison Valleys", "代码修复", "错误假设"]
+tags: ["Poison Valleys", "代码修复", "路径依赖"]
 ---
 
 # Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair
 
-论文追踪代码修复的路径依赖失败，错误机制从假设移到计划使失败率增28.9–32.2%。
+提出Poison Valleys诊断方法，追踪错误假设到代码机制与失败形式，发现假设移入计划后失败率增约30%。
 
 [阅读原文](https://arxiv.org/abs/2610.21514)
 

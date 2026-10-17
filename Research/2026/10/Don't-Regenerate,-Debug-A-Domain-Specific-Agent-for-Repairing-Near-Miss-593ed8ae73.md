@@ -2,15 +2,15 @@
 title: "Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.02712"
-tags: ["Debug Agent", "加速器内核", "LLM修复"]
+tags: ["Kernel修复", "调试Agent", "GPU"]
 ---
 
 # Don't Regenerate, Debug: A Domain-Specific Agent for Repairing Near-Miss Accelerator Kernels
 
-提出领域特定调试智能体修复近失加速器内核，Pass@1达66.7%，每次成功token少92.8%。
+针对近失加速器内核提出专用调试Agent，Debug Pass@1达66.7%，每次成功比三试重生少92.8% token。
 
 [阅读原文](https://arxiv.org/abs/2608.02712)
 

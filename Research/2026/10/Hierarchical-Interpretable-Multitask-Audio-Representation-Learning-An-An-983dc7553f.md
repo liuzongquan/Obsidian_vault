@@ -2,15 +2,15 @@
 title: "Hierarchical Interpretable Multitask Audio Representation Learning: An Analysis of Event-Scene Relationships through the Information Bottleneck"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21520"
-tags: ["音频表征", "信息瓶颈", "层次条件"]
+tags: ["声景分类", "信息瓶颈", "多任务音频"]
 ---
 
 # Hierarchical Interpretable Multitask Audio Representation Learning: An Analysis of Event-Scene Relationships through the Information Bottleneck
 
-论文研究层次化多任务音频表征，66次训练显示层次条件降低条件熵并提升互信息与聚类可分性。
+在三个骨干网络66次训练上比较声景分类与音频标注的层级条件范式，并用量化信息瓶颈与FCA做可解释分析。
 
 [阅读原文](https://arxiv.org/abs/2610.21520)
 

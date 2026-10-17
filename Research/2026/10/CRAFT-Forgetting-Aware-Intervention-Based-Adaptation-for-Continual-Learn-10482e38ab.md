@@ -2,15 +2,15 @@
 title: "CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.05732"
-tags: ["CRAFT", "持续学习", "灾难性遗忘"]
+tags: ["CRAFT", "持续学习", "低秩干预"]
 ---
 
 # CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning
 
-提出CRAFT持续学习框架，冻结LLM权重并学习隐藏表示低秩干预，提升性能并减少遗忘。
+冻结权重、学习隐表示低秩干预的持续学习框架，按输出分布判断任务相似性共享干预，减少遗忘且无需任务标签。
 
 [阅读原文](https://arxiv.org/abs/2605.05732)
 

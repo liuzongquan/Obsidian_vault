@@ -2,15 +2,15 @@
 title: "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20898"
-tags: ["多数投票奖励", "强化学习", "误差相干性"]
+tags: ["多数投票", "自生成奖励", "RL理论"]
 ---
 
 # Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL
 
-分析指出多数投票奖励有效的关键在于批次级梯度误差不相干，而非标签正确率。
+分析指出多数投票奖励误差方向不一致，批级更新与可验证奖励训练方向基本一致。
 
 [阅读原文](https://arxiv.org/abs/2610.20898)
 

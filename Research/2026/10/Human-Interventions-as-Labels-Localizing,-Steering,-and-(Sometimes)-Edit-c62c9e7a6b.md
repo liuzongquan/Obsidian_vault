@@ -2,15 +2,15 @@
 title: "Human Interventions as Labels: Localizing, Steering, and (Sometimes) Editing the Computations Behind LLM Agent Failures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21708"
-tags: ["干预标签", "机制定位", "LoRA"]
+tags: ["干预标签", "Agent失败", "可解释"]
 ---
 
 # Human Interventions as Labels: Localizing, Steering, and (Sometimes) Editing the Computations Behind LLM Agent Failures
 
-论文将人类干预视为标签，定位并引导LLM智能体多余提问失败的内部计算。
+将人工介入视为失败计算标签，学到方向可在多个模型族翻转72-100%的过度提问，并讨论权重固化差异。
 
 [阅读原文](https://arxiv.org/abs/2610.21708)
 

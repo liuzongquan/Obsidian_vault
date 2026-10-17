@@ -2,15 +2,15 @@
 title: "Judging the Judges: Confidence and Disagreement in Rubrics as Rewards"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21179"
-tags: ["RaRE", "评审集成", "GRPO"]
+tags: ["RaRE", "评判集成", "rubric奖励"]
 ---
 
 # Judging the Judges: Confidence and Disagreement in Rubrics as Rewards
 
-论文提出RaRE评审集成策略，用soft-Likert奖励与分歧掩码，在HealthBench和GPQA超过单评审。
+提出RaRE以软Likert奖励与分歧丢弃掩码做评判器集成，在HealthBench与GPQA Diamond上优于单评判。
 
 [阅读原文](https://arxiv.org/abs/2610.21179)
 

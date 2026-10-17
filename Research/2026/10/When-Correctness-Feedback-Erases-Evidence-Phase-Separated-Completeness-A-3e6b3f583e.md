@@ -3,14 +3,14 @@ title: "When Correctness Feedback Erases Evidence: Phase-Separated Completeness 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20676"
-tags: ["Verus", "规范完整性", "正确性反馈"]
+tags: ["Verus", "规格完备性", "正确性反馈"]
 ---
 
 # When Correctness Feedback Erases Evidence: Phase-Separated Completeness Auditing in Verus
 
-在12个Verus/Rust任务上发现正确性反馈会抑制证据，无反馈发现使认证见证产出从27.1%升至59.0%。
+论文在 Verus/Rust 任务上发现正确性反馈会抑制证据，无反馈发现的认证见证率为 59.0% 而对照为 27.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.20676)
 

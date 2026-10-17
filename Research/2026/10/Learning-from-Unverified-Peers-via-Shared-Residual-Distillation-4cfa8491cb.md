@@ -2,15 +2,15 @@
 title: "Learning from Unverified Peers via Shared Residual Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 81
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22080"
-tags: ["共享残差蒸馏", "自蒸馏", "AIME提升"]
+tags: ["共享残差蒸馏", "AIME", "同侪学习"]
 ---
 
 # Learning from Unverified Peers via Shared Residual Distillation
 
-提出共享残差蒸馏SRD，无需验证即可从自身轨迹学习，Qwen3-8B AIME均分升至54.44。
+提出共享残差蒸馏从无验证的同侪解答学习，Qwen3-8B的AIME均分从21.39升至54.44。
 
 [阅读原文](https://arxiv.org/abs/2610.22080)
 

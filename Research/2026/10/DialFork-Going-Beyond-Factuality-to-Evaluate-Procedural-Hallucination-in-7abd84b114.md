@@ -2,15 +2,15 @@
 title: "DialFork: Going Beyond Factuality to Evaluate Procedural Hallucination in Conversational Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21561"
-tags: ["DialFork", "程序性幻觉", "对话评测"]
+tags: ["DialFork", "程序性幻觉", "对话Agent"]
 ---
 
 # DialFork: Going Beyond Factuality to Evaluate Procedural Hallucination in Conversational Agents
 
-论文提出DialFork基准，含36,278段对话，用FlowKL与FlowScore度量对话流程偏离。
+提出DialFork基准衡量对话Agent偏离流程的程序性幻觉，含36,278段对话并提出FlowKL与FlowScore指标。
 
 [阅读原文](https://arxiv.org/abs/2610.21561)
 

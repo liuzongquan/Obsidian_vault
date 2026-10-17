@@ -2,15 +2,15 @@
 title: "TRACER: A Multimodal Harness for Patient Care in Hospitals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21266"
-tags: ["TRACER", "ICU视频", "多模态harness"]
+tags: ["TRACER", "多模态", "医院监护"]
 ---
 
 # TRACER: A Multimodal Harness for Patient Care in Hospitals
 
-论文提出免训练多模态TRACER，动作检测达84.8%，在280名患者中发现谵妄者活动更少。
+提出免训练多模态框架TRACER，将视频动作记录与临床记录分层结合，动作检测达84.8%、问答达61.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.21266)
 

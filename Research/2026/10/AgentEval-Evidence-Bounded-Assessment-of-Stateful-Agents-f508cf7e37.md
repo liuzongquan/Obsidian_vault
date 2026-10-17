@@ -2,15 +2,15 @@
 title: "AgentEval: Evidence-Bounded Assessment of Stateful Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21177"
 tags: ["AgentEval", "证据边界", "有状态Agent"]
 ---
 
 # AgentEval: Evidence-Bounded Assessment of Stateful Agents
 
-提出AgentEval以契约约束的评估记录贯穿工具执行与证据校验，实验暴露仅哈希校验漏掉的36项约束故障。
+论文提出 AgentEval 系统，用契约约束的评估记录追踪工具执行与证据，暴露仅哈希校验漏掉的 36 类绑定缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.21177)
 

@@ -3,14 +3,14 @@ title: "Retrieved but Not Read: Understanding Why Search-Augmented LLMs Fail to 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-16T12:00:00+08:00"
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21731"
-tags: ["搜索增强LLM", "证据使用", "过时答案"]
+tags: ["检索增强", "时效性", "引用忠实"]
 ---
 
 # Retrieved but Not Read: Understanding Why Search-Augmented LLMs Fail to Use Available Evidence
 
-论文发现模型常只读搜索摘要不打开页面，导致过时答案与不忠实引用，证据可用不等于被使用。
+构造训练截止后变化的时间事实，发现搜索增强LLM常只看摘要不开源页，导致过时答案与不忠实引用。
 
 [阅读原文](https://arxiv.org/abs/2610.21731)
 

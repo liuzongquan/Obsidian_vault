@@ -2,15 +2,15 @@
 title: "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.22166"
-tags: ["Life-Harness", "运行时适配", "LLM Agent"]
+tags: ["Life-Harness", "运行时harness", "Agent适配"]
 ---
 
 # Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents
 
-提出Life-Harness生命周期运行时harness，不改模型权重将失败转为可复用干预，Qwen3-4B上平均准确率超Meta-Harness 28.7点。
+Life-Harness从训练轨迹演化可复用干预而不改模型权重，七个环境平均准确率超AHE 7.5个百分点、token省68.4%。
 
 [阅读原文](https://arxiv.org/abs/2605.22166)
 

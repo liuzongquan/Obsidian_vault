@@ -2,15 +2,15 @@
 title: "RefactorPlatform: An Open-Source Harness for Controlled Evaluation of Repository-Scale Refactoring Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.04898"
-tags: ["Refactor", "重构智能体", "AST分块"]
+tags: ["RefactorPlatform", "重构Agent", "AST分块"]
 ---
 
 # RefactorPlatform: An Open-Source Harness for Controlled Evaluation of Repository-Scale Refactoring Agents
 
-发布RefactorPlatform，在100个多文件重构任务上系统比较模型、执行模式和提示特异性。
+开源RefactorPlatform评估框架，在100个重构任务上AST分块比朴素分块高25-30个百分点。
 
 [阅读原文](https://arxiv.org/abs/2609.04898)
 

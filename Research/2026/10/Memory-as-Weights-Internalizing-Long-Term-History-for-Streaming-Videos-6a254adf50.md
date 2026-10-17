@@ -2,15 +2,15 @@
 title: "Memory as Weights: Internalizing Long-Term History for Streaming Videos"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 82
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22070"
 tags: ["MaLoW", "流式视频", "LoRA记忆"]
 ---
 
 # Memory as Weights: Internalizing Long-Term History for Streaming Videos
 
-论文提出MaLoW把历史内化为LoRA权重，OVO-Bench backward提升3.9–11.8%，WidowX成功率升9.3%。
+MaLoW用循环HyperNetwork把历史视频压入固定大小LoRA权重，OVO-Bench回看任务提升3.9%-11.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.22070)
 

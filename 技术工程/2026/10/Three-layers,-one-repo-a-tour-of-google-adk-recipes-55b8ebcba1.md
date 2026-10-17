@@ -5,12 +5,12 @@ category: "技术工程"
 score: 75
 published: ""
 link: "https://developers.googleblog.com/three-layers-one-repo-a-tour-of-googleadk-recipes/"
-tags: ["ADK", "adk-recipes", "AI Agent"]
+tags: ["ADK", "adk-recipes", "Agent开发"]
 ---
 
 # Three layers, one repo: a tour of google/adk-recipes
 
-google/adk-recipes将Agent Development Kit资源整合为core、plugins、contrib三层，用于构建AI agent。
+Google 开源 adk-recipes 仓库，以 core、plugins、contrib 三层结构统一 Agent 开发参考与部署流程。
 
 [阅读原文](https://developers.googleblog.com/three-layers-one-repo-a-tour-of-googleadk-recipes/)
 

@@ -2,15 +2,15 @@
 title: "Measuring Harness-Induced Belief Divergence in Multi-Step LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.04528"
-tags: ["信念分歧", "执行Harness", "编码Agent"]
+tags: ["信念偏离", "执行harness", "代码Agent"]
 ---
 
 # Measuring Harness-Induced Belief Divergence in Multi-Step LLM Agents
 
-研究执行harness导致多步编码Agent信念分歧，提出BIWM对齐不同harness下的信念轨迹，提升可靠性。
+提出信念轨迹诊断，发现同一模型与任务下不同harness使Agent对环境信念显著偏离并影响后续动作。
 
 [阅读原文](https://arxiv.org/abs/2607.04528)
 

@@ -2,15 +2,15 @@
 title: "Tool-Augmented Large Language Models for Reliable Medical Calculation from Patient Notes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 75
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21477"
-tags: ["MedCalc-Bench", "工具增强", "医疗计算"]
+tags: ["MedCalc-Bench", "工具增强", "医学计算"]
 ---
 
 # Tool-Augmented Large Language Models for Reliable Medical Calculation from Patient Notes
 
-提出工具增强LLM框架从病历文本做医学计算，在MedCalc-Bench上最终答案准确率86.73%，较一次性提示高24.0个百分点。
+论文提出工具增强 LLM 框架从病历文本做医学计算，在 MedCalc-Bench 上最终答案准确率 86.73%，超一次性提示 24 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.21477)
 

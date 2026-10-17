@@ -2,15 +2,15 @@
 title: "X-RIC: An Agentic RAN-Intelligent Controller Benchmark for Enhancing Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-16T12:00:00+08:00"
+score: 74
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22269"
-tags: ["X-RIC", "O-RAN", "智能控制器"]
+tags: ["X-RIC", "O-RAN", "电信大模型"]
 ---
 
 # X-RIC: An Agentic RAN-Intelligent Controller Benchmark for Enhancing Reinforcement Learning
 
-提出X-RIC将智能体AI引入O-RAN控制器，运营成本降低89%并加快收敛。
+X-RIC把智能体推理与强化学习引入O-RAN近实时RIC，运营成本降89%、收敛快75%。
 
 [阅读原文](https://arxiv.org/abs/2610.22269)
 

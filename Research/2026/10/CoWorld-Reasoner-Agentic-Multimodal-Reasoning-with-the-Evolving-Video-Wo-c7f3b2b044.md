@@ -2,15 +2,15 @@
 title: "CoWorld Reasoner: Agentic Multimodal Reasoning with the Evolving Video World Model-Driven Harness"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-16T12:00:00+08:00"
+score: 79
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21910"
-tags: ["CoWorld", "视频世界模型", "多模态推理"]
+tags: ["CoWorld Reasoner", "视频世界模型", "多模态推理"]
 ---
 
 # CoWorld Reasoner: Agentic Multimodal Reasoning with the Evolving Video World Model-Driven Harness
 
-提出CoWorld Reasoner，以视频世界模型为统一视觉推理引擎，七项基准均提升。
+CoWorld Reasoner把视频世界模型工具化为视觉推理引擎，MMSI相对提升11.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.21910)
 

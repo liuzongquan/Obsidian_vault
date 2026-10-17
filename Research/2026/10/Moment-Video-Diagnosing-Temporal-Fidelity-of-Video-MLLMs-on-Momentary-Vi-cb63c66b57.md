@@ -2,15 +2,15 @@
 title: "Moment-Video: Diagnosing Temporal Fidelity of Video MLLMs on Momentary Visual Events"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 77
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02522"
-tags: ["Moment-Video", "视频MLLM", "瞬时事件"]
+tags: ["Moment-Video", "视频MLLM", "时序保真"]
 ---
 
 # Moment-Video: Diagnosing Temporal Fidelity of Video MLLMs on Momentary Visual Events
 
-发布Moment-Video基准，含1,000个人工验证视频QA对，评测MLLM对短暂关键视觉事件的时间保真度。
+发布1000例聚焦瞬时视觉事件的视频QA基准，评测34个模型，最佳Seed-2.0-Pro仅39.6%总体准确率。
 
 [阅读原文](https://arxiv.org/abs/2606.02522)
 

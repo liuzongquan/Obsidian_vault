@@ -2,15 +2,15 @@
 title: "Uncertainty Quantification in Pairwise Difference Learning for Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-16T12:00:00+08:00"
+score: 71
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21554"
 tags: ["成对差分学习", "不确定性", "分类"]
 ---
 
 # Uncertainty Quantification in Pairwise Difference Learning for Classification
 
-论文提出分类的成对差分学习PDL及元学习技术，并扩展aleatoric与epistemic不确定性度量。
+为成对差分学习分类提出元学习方案，并将偶然与认知不确定性分解扩展到该设定进行实证评估。
 
 [阅读原文](https://arxiv.org/abs/2610.21554)
 

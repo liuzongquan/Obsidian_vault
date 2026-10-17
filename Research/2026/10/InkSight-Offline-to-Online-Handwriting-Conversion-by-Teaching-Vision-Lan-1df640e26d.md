@@ -2,15 +2,15 @@
 title: "InkSight: Offline-to-Online Handwriting Conversion by Teaching Vision-Language Models to Read and Write"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-16T12:00:00+08:00"
+score: 80
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2402.05804"
-tags: ["InkSight", "手写转换", "视觉语言模型"]
+tags: ["InkSight", "手写去渲染", "VLM"]
 ---
 
 # InkSight: Offline-to-Online Handwriting Conversion by Teaching Vision-Language Models to Read and Write
 
-提出InkSight结合读写先验将离线手写照片转为数字墨水，在HierText上87%样本被视为有效轨迹。
+结合阅读与书写先验训练VLM，将任意照片中的离线手写转换为数字墨迹，87%样本被评为人手描摹有效。
 
 [阅读原文](https://arxiv.org/abs/2402.05804)
 

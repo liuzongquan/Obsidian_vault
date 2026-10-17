@@ -2,15 +2,15 @@
 title: "When is a better LLM worth paying for? Stochastic Optimization with Switching Mixed-Fidelity Oracles"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 78
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21139"
-tags: ["LLM数据策展", "切换oracle", "随机优化"]
+tags: ["混合保真度", "LLM成本", "随机优化"]
 ---
 
 # When is a better LLM worth paying for? Stochastic Optimization with Switching Mixed-Fidelity Oracles
 
-论文研究混合保真度oracle下的随机优化，给出自适应切换策略降低LLM调用成本。
+研究何时值得为更强LLM付费，提出混合保真度随机优化算法自适应切换模型保真度以降低总成本。
 
 [阅读原文](https://arxiv.org/abs/2610.21139)
 

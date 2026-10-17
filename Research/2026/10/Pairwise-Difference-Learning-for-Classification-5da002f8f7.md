@@ -2,15 +2,15 @@
 title: "Pairwise Difference Learning for Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-16T12:00:00+08:00"
+score: 73
+published: "2026-10-17T12:00:00+08:00"
 link: "https://arxiv.org/abs/2406.20031"
-tags: ["PDL", "成对差分学习", "分类元学习"]
+tags: ["成对差异学习", "元学习", "分类器"]
 ---
 
 # Pairwise Difference Learning for Classification
 
-将成对差分学习扩展至分类，学习预测实例对结果差异并平均，大规模实验优于现有方法并发布Python包。
+将成对差异学习扩展到分类，用成对样本上的二分类诱导元学习分类器，大规模实验显示预测性能优于现有方法。
 
 [阅读原文](https://arxiv.org/abs/2406.20031)
 
