@@ -2,15 +2,15 @@
 title: "Agent Anomaly Detection, now in Private Preview on the Gemini Enterprise Agent Platform"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 77
 published: ""
 link: "https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform/"
-tags: ["Agent异常检测", "OpenTelemetry", "OWASP"]
+tags: ["Agent异常检测", "Gemini Enterprise", "OpenTelemetry"]
 ---
 
 # Agent Anomaly Detection, now in Private Preview on the Gemini Enterprise Agent Platform
 
-Gemini企业Agent平台推出Agent异常检测私有预览，基于OpenTelemetry轨迹识别行为风险且不增加延迟。
+Gemini企业Agent平台私有预览异常检测，旁路分析OTel链路识别越权与逻辑异常。
 
 [阅读原文](https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform/)
 

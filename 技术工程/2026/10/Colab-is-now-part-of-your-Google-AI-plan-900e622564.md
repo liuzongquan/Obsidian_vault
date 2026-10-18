@@ -5,12 +5,12 @@ category: "技术工程"
 score: 70
 published: ""
 link: "https://developers.googleblog.com/colab-is-now-part-of-your-google-ai-plan/"
-tags: ["Colab", "Google AI计划", "Premium GPU"]
+tags: ["Colab", "Google AI", "GPU额度"]
 ---
 
 # Colab is now part of your Google AI plan
 
-Google Colab纳入Google AI订阅计划，订阅者可获优先加速器、Premium GPU和后台执行。
+Google Colab并入Google AI订阅，订阅者获优先加速器、高级GPU与后台执行能力。
 
 [阅读原文](https://developers.googleblog.com/colab-is-now-part-of-your-google-ai-plan/)
 

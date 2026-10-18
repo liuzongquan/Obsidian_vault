@@ -2,15 +2,15 @@
 title: "Autonomous LLM post-training with Tunix on TPUs"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 81
+score: 80
 published: ""
 link: "https://developers.googleblog.com/autonomous-llm-post-training-with-tunix-on-tpus/"
-tags: ["autofinetune", "Tunix", "GRPO"]
+tags: ["autofinetune", "Tunix", "TPU后训练"]
 ---
 
 # Autonomous LLM post-training with Tunix on TPUs
 
-autofinetune项目用AI Agent全自动完成LLM后训练，包括SFT与GRPO，可自动提交验证过的超参优化。
+autofinetune用Agent自动完成SFT与GRPO后训练，在TPU上实现无人干预的调参与实验提交。
 
 [阅读原文](https://developers.googleblog.com/autonomous-llm-post-training-with-tunix-on-tpus/)
 

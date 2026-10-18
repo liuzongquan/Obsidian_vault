@@ -2,15 +2,15 @@
 title: "Why client SDK generation belongs in the open"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 70
+score: 65
 published: ""
 link: "https://developers.googleblog.com/why-client-sdk-generation-belongs-in-the-open/"
-tags: ["Speakeasy", "OpenAPI", "SDK开源"]
+tags: ["OpenAPI", "SDK生成", "AGPLv3"]
 ---
 
 # Why client SDK generation belongs in the open
 
-Google与Speakeasy合作以AGPLv3开源OpenAPI代码生成套件，支持多语言SDK与SSE流式生成。
+Google与Speakeasy将OpenAPI代码生成套件以AGPLv3开源，支持多语言SDK与MCP文档服务器。
 
 [阅读原文](https://developers.googleblog.com/why-client-sdk-generation-belongs-in-the-open/)
 

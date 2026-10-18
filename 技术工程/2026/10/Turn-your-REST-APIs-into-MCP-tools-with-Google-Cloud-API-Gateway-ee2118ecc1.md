@@ -2,15 +2,15 @@
 title: "Turn your REST APIs into MCP tools with Google Cloud API Gateway"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 76
+score: 75
 published: ""
 link: "https://developers.googleblog.com/turn-your-rest-apis-into-mcp-tools-with-google-cloud-api-gateway/"
-tags: ["API Gateway", "MCP Server", "OpenAPI"]
+tags: ["MCP", "API Gateway", "REST转MCP"]
 ---
 
 # Turn your REST APIs into MCP tools with Google Cloud API Gateway
 
-Google Cloud API Gateway可作原生远程MCP服务器，通过OpenAPI注解将REST接口转为Agent工具。
+Google Cloud API Gateway成为原生MCP服务器，加注解即可把REST接口转为Agent可调用工具。
 
 [阅读原文](https://developers.googleblog.com/turn-your-rest-apis-into-mcp-tools-with-google-cloud-api-gateway/)
 

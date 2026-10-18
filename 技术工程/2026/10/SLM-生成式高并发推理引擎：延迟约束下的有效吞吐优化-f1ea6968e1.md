@@ -5,12 +5,12 @@ category: "技术工程"
 score: 84
 published: ""
 link: "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"
-tags: ["SLM推理引擎", "AOTInductor", "有效MFU 67%"]
+tags: ["SLM推理引擎", "吞吐提升10倍", "Prefill-Only"]
 ---
 
 # SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化
 
-美团提出面向有界生成负载的SLM推理框架，Prefill-only有效MFU达67%，吞吐较SGLang提升10倍。
+美团为有界生成负载自研推理框架，20ms内时延下有效MFU达67%，吞吐超SGLang十倍。
 
 [阅读原文](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html)
 

@@ -2,15 +2,15 @@
 title: "Announcing MCP support in Apigee hybrid: agentic tools that run in your own cluster"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 77
+score: 75
 published: ""
 link: "https://developers.googleblog.com/announcing-mcp-support-in-apigee-hybrid-agentic-tools-that-run-in-your-own-cluster/"
-tags: ["Apigee", "MCP支持", "Kubernetes"]
+tags: ["Apigee hybrid", "MCP", "Agent工具"]
 ---
 
 # Announcing MCP support in Apigee hybrid: agentic tools that run in your own cluster
 
-Apigee hybrid 1.17.0新增原生MCP支持，让Agent工具执行完全运行在自有Kubernetes集群内。
+Apigee hybrid 1.17.0原生支持MCP，数据面可运行在自有K8s集群内，请求不出基础设施。
 
 [阅读原文](https://developers.googleblog.com/announcing-mcp-support-in-apigee-hybrid-agentic-tools-that-run-in-your-own-cluster/)
 

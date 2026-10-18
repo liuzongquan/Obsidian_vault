@@ -2,15 +2,15 @@
 title: "Agent评测漫谈 —— 由浅入深讲解Agent评测"
 source: "美团技术团队"
 category: "技术工程"
-score: 78
+score: 72
 published: ""
 link: "https://tech.meituan.com/2026/08/07/Agent-Evaluation.html"
-tags: ["Agent评测", "Trajectory Evaluation", "观测"]
+tags: ["Agent评测", "Trajectory", "观测"]
 ---
 
 # Agent评测漫谈 —— 由浅入深讲解Agent评测
 
-美团公开Agent评测科普文章，系统讲解评测体系构建与长程Agent框架带来的评测变化。
+美团公开内部Agent评测科普文，讲解结果、过程、效率、风险四层评测与Trace观测体系。
 
 [阅读原文](https://tech.meituan.com/2026/08/07/Agent-Evaluation.html)
 

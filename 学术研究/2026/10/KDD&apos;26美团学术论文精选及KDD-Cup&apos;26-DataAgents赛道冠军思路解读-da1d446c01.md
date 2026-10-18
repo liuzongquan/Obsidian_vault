@@ -2,15 +2,15 @@
 title: "KDD&apos;26美团学术论文精选及KDD Cup&apos;26 DataAgents赛道冠军思路解读"
 source: "美团技术团队"
 category: "学术研究"
-score: 80
+score: 78
 published: ""
 link: "https://tech.meituan.com/2026/08/13/KDD-2026-meituan-papers.html"
-tags: ["KDD 2026", "MTFM", "DataAgents冠军"]
+tags: ["KDD 2026", "DataAgents", "MTFM"]
 ---
 
 # KDD&apos;26美团学术论文精选及KDD Cup&apos;26 DataAgents赛道冠军思路解读
 
-美团分享8篇KDD 2026收录论文，并解读KDD Cup 2026 DataAgents赛道夺冠思路。
+美团精选8篇KDD 2026论文，覆盖推荐大模型、奖励建模与Agent搜索，并获KDD Cup冠军。
 
 [阅读原文](https://tech.meituan.com/2026/08/13/KDD-2026-meituan-papers.html)
 

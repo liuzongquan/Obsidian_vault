@@ -2,15 +2,15 @@
 title: "下一代搜索智能体评测基准！美团开源LoHoSearch，用知识图谱校准AI能力认知"
 source: "美团技术团队"
 category: "技术工程"
-score: 82
+score: 80
 published: ""
 link: "https://tech.meituan.com/2026/07/24/LongCat-LoHoSearch.html"
-tags: ["LoHoSearch", "搜索智能体基准", "知识图谱"]
+tags: ["LoHoSearch", "Search Agent", "知识图谱"]
 ---
 
 # 下一代搜索智能体评测基准！美团开源LoHoSearch，用知识图谱校准AI能力认知
 
-美团LongCat团队开源LoHoSearch搜索智能体评测基准，基于762万实体知识图谱自动出题544道，GPT-5.5准确率34.74%。
+美团开源Search Agent基准LoHoSearch，基于762万实体知识图谱自动出题，GPT-5.5准确率34.74%。
 
 [阅读原文](https://tech.meituan.com/2026/07/24/LongCat-LoHoSearch.html)
 
