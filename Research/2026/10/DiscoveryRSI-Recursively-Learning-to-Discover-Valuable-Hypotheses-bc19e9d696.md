@@ -1,0 +1,20 @@
+---
+title: "DiscoveryRSI: Recursively Learning to Discover Valuable Hypotheses"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 83
+published: "2026-10-19T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.23839"
+tags: ["DiscoveryRSI", "假设发现", "DFM-Bench"]
+---
+
+# DiscoveryRSI: Recursively Learning to Discover Valuable Hypotheses
+
+DiscoveryRSI用多智能体演化与递归学习生成研究假设，并发布DFM-Bench；假设质量由4.86升至5.39。
+
+[阅读原文](https://arxiv.org/abs/2610.23839)
+
+## 内容
+
+arXiv:2610.23839v1 Announce Type: new
+Abstract: Scientific discovery requires developing worthwhile hypotheses into practical investigations, yet learning from this evolving research process remains challenging. We introduce an operational definition of valuable and testable research hypotheses: evidence-grounded claims about consequential uncertainties, coupled with feasible investigations, explicit decision criteria, and alternative explanations. Our DiscoveryRSI framework develops hypothesis trees through multi-agent evolutionary search, compiles selected investigations into executable Harbor tasks, and recursively learns through three mechanisms: hypothesis credit optimization attributes scientific assessments to documented research contributions; harness replay identifies productive strategies and recurring failures to refine research workflows; and rediscovery applies accepted improvements to new investigations, generating further experience for subsequent learning. We also introduce DFM-Bench, which provides comprehensive assessment of hypothesis quality and cumulative research progress at the levels of hypotheses, revisions, development paths and research runs. Across four life-science domains, automated evaluation shows that hypothesis quality rises from 4.86 for the base model to 5.39 after two rounds of self-improvement, with the large gains in falsifiability and data resolvability. We further validate hypothesis quality through expert review, comparing our DiscoveryRSI-27B with other research agents. Preliminary human assessments show that DiscoveryRSI-27B scores higher than GPT-6 Luna on hypothesis importance and whether claims are plausible and evidence-bounded. DiscoveryRSI-27B achieved a 6.3% rate of hypothesis correspondence with research published after the model cutoff, largely outperform GPT-6 with 2.5% and Claude Opus 5 with 2.3%, while delivering greater human-rated improvement along research paths.

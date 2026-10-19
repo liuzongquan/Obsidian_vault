@@ -1,0 +1,20 @@
+---
+title: "Think More or Read More? A Token-Budget Theory of Reasoning with Shared Context"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-10-19T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.23246"
+tags: ["Token预算", "多Agent辩论", "自反思"]
+---
+
+# Think More or Read More? A Token-Budget Theory of Reasoning with Shared Context
+
+论文提出共享上下文token预算理论，预测多Agent辩论最优规模并解释自一致性优势。
+
+[阅读原文](https://arxiv.org/abs/2610.23246)
+
+## 内容
+
+arXiv:2610.23246v1 Announce Type: new
+Abstract: Reasoning systems increasingly improve answers by incorporating additional context into the model's input, from multi-agent debate, where agents read their peers' responses, to self-refinement, where a model revisits its own drafts. In these systems, communication consumes context as one agent's output becomes another's input. We study the regime where token reading and generation draw on one fixed token window, so every token spent reading is a token that cannot be spent reasoning. We develop a \textbf{token-budget theory} that formalizes this trade-off, modeling accuracy as a function of the reasoning budget remaining after reading and aggregating votes with a Condorcet jury model that permits correlated errors. For multi-agent debate, the theory gives a closed-form prediction for the optimal number of agents. This quantity is estimated from single-agent measurements, allowing the optimal group size to be determined without running debate, and the same accounting extends to a heterogeneous set of different models. We empirically verify our theory and show that, at the predicted group size, our method outperforms strong baselines under the tightest calibration spend, where debate-calibrated rules can afford only one or two questions. Self-refinement obeys the same accounting, with its own draft in place of a peer message. The theory further predicts that communication pays only when the gain in the accuracy ceiling exceeds the reasoning room spent on reading, with this condition tightening as the window shrinks. Across five open models and four reasoning tasks, self-consistency matches or beats deployed debate at $93$\% of $980$ matched window-and-group-size settings, with the gap being largest under tight windows and nearly disappearing at a loose one, consistent with the theory. Under a shared window, how much room a model has left to \textit{think matters more than what it reads}.

@@ -1,0 +1,20 @@
+---
+title: "Referring Multi-Object Tracking with Diverse Dynamic Expressions"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 74
+published: "2026-10-19T12:00:00+08:00"
+link: "https://arxiv.org/abs/2406.05039"
+tags: ["TempRMOT", "多目标跟踪", "Refer-KITTI-V2"]
+---
+
+# Referring Multi-Object Tracking with Diverse Dynamic Expressions
+
+提出指代多目标跟踪任务与Refer-KITTI-V2基准，含9758条语言提示，TempRMOT在两个基准上达到最优。
+
+[阅读原文](https://arxiv.org/abs/2406.05039)
+
+## 内容
+
+arXiv:2406.05039v3 Announce Type: replace-cross
+Abstract: Referring understanding is a fundamental task that bridges natural language and visual content by localizing objects described in free-form expressions. However, existing works are constrained by limited language expressiveness, lacking the capacity to model object dynamics in spatial numbers and temporal states. To address these limitations, we introduce a new and general referring understanding task, termed referring multi-object tracking (RMOT). Its core idea is to employ a language expression as a semantic cue to guide the prediction of multi-object tracking, comprehensively accounting for variations in object quantity and temporal semantics. Along with RMOT, we introduce a RMOT benchmark named Refer-KITTI-V2, featuring scalable and diverse language expressions. To efficiently generate high-quality annotations covering object dynamics with minimal manual effort, we propose a semi-automatic labeling pipeline that formulates a total of 9,758 language prompts. In addition, we propose TempRMOT, an elegant end-to-end Transformer-based framework for RMOT. At its core is a query-driven Temporal Enhancement Module that represents each object as a Transformer query, enabling long-term spatial-temporal interactions with other objects and past frames to efficiently refine these queries. TempRMOT achieves state-of-the-art performance on both Refer-KITTI and Refer-KITTI-V2, demonstrating the effectiveness of our approach. The source code and dataset is available at https://github.com/zyn213/TempRMOT.

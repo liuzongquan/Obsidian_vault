@@ -1,0 +1,20 @@
+---
+title: "\"You\" Is Not Toxic: How LLM Labelers Rewrite the Web's Conversation Laws"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-10-19T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.23446"
+tags: ["标注偏差", "毒性判定", "Threadsafe"]
+---
+
+# "You" Is Not Toxic: How LLM Labelers Rewrite the Web's Conversation Laws
+
+在125万条评论上发现LLM标注器把第二人称当作毒性，制造人类标注中不存在的线程深度毒性规律。
+
+[阅读原文](https://arxiv.org/abs/2610.23446)
+
+## 内容
+
+arXiv:2610.23446v1 Announce Type: cross
+Abstract: What the Web community believes about toxic conversations, such as that toxicity rises in longer and deeper threads, was measured mostly with Google's Perspective API, which is shutting down; large language models (LLMs) will make the next measurements. We find that LLM labelers mistake second-person address for toxicity, and that this one bias manufactures laws that human labels do not show. On 1.25 million news comments with crowd labels, Claude Haiku flags 12% of the non-toxic comments that contain no "you" and 51% of those with four or more; a single crowd rater flags 6% and 10%. Deeper replies address someone more often, so under Haiku toxicity rises with reply depth (+0.93 percentage points per level), while under the crowd's labels it slightly declines (-0.12). Rewriting "you" in the third person removes two thirds of the false rise; flagging only as many comments as the crowd does not remove it, and showing Haiku the parent comment enlarges it. All seven LLMs we test over-flag "you", and at the crowd's flag rate, without the parent, any false rise of the open ones vanishes at a fixed number of second-person words; Haiku also over-flags "you" on Reddit, Gab and Wikipedia talk pages. Agreement with human labels does not reveal the bias: we prove that a fixed Cohen's kappa leaves a law nearly unconstrained. We therefore certify the law instead of the labeler. Threadsafe uses the labeler's scores to choose which comments human raters label and to predict the others, and corrects the predictions with the human labels; linear laws are estimated without bias whatever the labeler does. In simulated audits its intervals for the laws keep nominal coverage from 250 labels on, where uniform-sample methods such as PPI++ fall short, and at 1,000 to 8,000 labels are 0.75 times as wide as those of design-based supervised learning (DSL); a thousand human labels rule out Haiku's rising law.

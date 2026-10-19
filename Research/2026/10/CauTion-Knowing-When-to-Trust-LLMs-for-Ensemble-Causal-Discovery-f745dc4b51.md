@@ -1,0 +1,20 @@
+---
+title: "CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-10-19T12:00:00+08:00"
+link: "https://arxiv.org/abs/2606.03602"
+tags: ["CauTion", "因果发现", "LLM可靠性"]
+---
+
+# CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery
+
+提出CauTion，以多算法共识筛选边并用无标注信任校准决定LLM仲裁范围，六个数据集上优于纯数据与LLM增强基线。
+
+[阅读原文](https://arxiv.org/abs/2606.03602)
+
+## 内容
+
+arXiv:2606.03602v2 Announce Type: replace-cross
+Abstract: Causal discovery from observational data remains challenging due to the fundamental limitations of purely statistical methods, such as statistical distinguishability within equivalence classes and sensitivity to finite sample sizes. While large language models (LLMs) offer a promising source of domain knowledge to complement statistical inference, existing LLM-augmented methods are vulnerable to LLM errors and incur high token costs. Moreover, reliance on a single data-centric algorithm can make results sensitive to algorithm-specific biases. To address these limitations, we propose CauTion, a framework that reliably integrates LLM domain knowledge into an ensemble of statistical causal discovery algorithms through consensus filtering and LLM reliability estimation. CauTion proceeds in three stages. First, an algorithm ensemble utilizes a consensus voting to resolve up to 96% of edges on which algorithms agree, achieving near-perfect accuracy on the filtered consensus edges. Second, a trust-calibrated arbitration mechanism estimates the relative reliability of the LLM and the algorithms via an annotation-free trust calibration procedure, which is then utilized to govern a trust-weighted voting process that restricts LLM arbitration exclusively to edges with unreliable algorithmic evidence. Third, a cycle repair step is applied to guarantee the final causal graph is validly acyclic. Experiments on six datasets demonstrate that CauTion consistently outperforms both data-centric and LLM-augmented baselines, with larger gains on larger graphs and strong robustness to LLM errors. Code is available at https://github.com/OpenCausaLab/CauTion.
