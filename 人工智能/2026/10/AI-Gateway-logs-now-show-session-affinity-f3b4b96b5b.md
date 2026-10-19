@@ -2,15 +2,15 @@
 title: "AI Gateway logs now show session affinity"
 source: "Vercel News"
 category: "人工智能"
-score: 74
-published: "2026-10-18T04:03:00+08:00"
+score: 70
+published: "2026-10-19T04:03:00+08:00"
 link: "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity"
-tags: ["AI Gateway", "会话亲和性", "缓存命中率"]
+tags: ["AI Gateway", "会话亲和", "缓存命中"]
 ---
 
 # AI Gateway logs now show session affinity
 
-Vercel AI Gateway 日志新增 Sessions 视图，按会话分组请求并展示会话亲和路由、成本和缓存命中率。
+Vercel AI Gateway日志新增Sessions视图，展示会话亲和路由、缓存命中率与成本。
 
 [阅读原文](https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity)
 
