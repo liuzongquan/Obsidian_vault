@@ -2,7 +2,7 @@
 title: "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 82
+score: 83
 published: ""
 link: "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
 tags: ["MTFM", "推荐基座模型", "KDD 2026"]
@@ -10,7 +10,7 @@ tags: ["MTFM", "推荐基座模型", "KDD 2026"]
 
 # MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践
 
-美团MTFM统一外卖多业务精排，订单量提升2.06%~6.68%，推理成本降24%，被KDD 2026收录。
+美团提出统一推荐基座大模型 MTFM，外卖多业务订单提升 2.06%~6.68%，推理成本降 24%。
 
 [阅读原文](https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html)
 

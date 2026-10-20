@@ -10,7 +10,7 @@ tags: ["Olmo 3 7B", "MaxText", "57.4% MFU"]
 
 # Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs
 
-MaxText在TPU上复现Olmo 3 7B预训练，MFU达57.4%，并靠留出验证捕获数据加载记忆化Bug。
+MaxText 在 TPU 上复现 Olmo 3 7B 预训练，MFU 达 57.4%，并发现数据加载器记忆化 bug。
 
 [阅读原文](https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus/)
 

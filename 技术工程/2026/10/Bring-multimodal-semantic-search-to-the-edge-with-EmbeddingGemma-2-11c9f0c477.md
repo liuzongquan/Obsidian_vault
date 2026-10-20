@@ -2,15 +2,15 @@
 title: "Bring multimodal semantic search to the edge with EmbeddingGemma 2"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 81
+score: 80
 published: ""
 link: "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/"
-tags: ["EmbeddingGemma 2", "端侧检索", "MediaPipe"]
+tags: ["EmbeddingGemma 2", "端侧检索", "740M"]
 ---
 
 # Bring multimodal semantic search to the edge with EmbeddingGemma 2
 
-7.4亿参数开放权重模型EmbeddingGemma 2落地端侧，支持文本图像视频音频统一向量检索。
+EmbeddingGemma 2 以 740M 开放权重支持端侧多模态语义检索，可用 MediaPipe 与 LiteRT 部署。
 
 [阅读原文](https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/)
 

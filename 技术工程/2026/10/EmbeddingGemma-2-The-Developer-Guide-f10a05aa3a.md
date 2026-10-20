@@ -2,15 +2,15 @@
 title: "EmbeddingGemma 2: The Developer Guide"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 80
+score: 84
 published: ""
 link: "https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/"
-tags: ["EmbeddingGemma 2", "多模态嵌入", "Matryoshka"]
+tags: ["EmbeddingGemma 2", "多模态嵌入", "768维"]
 ---
 
 # EmbeddingGemma 2: The Developer Guide
 
-Google发布开源多模态嵌入模型EmbeddingGemma 2，768维统一空间支持动态维度截断至128维。
+Google 发布 EmbeddingGemma 2 开发指南，开源多模态嵌入模型把五种模态统一映射到 768 维空间。
 
 [阅读原文](https://developers.googleblog.com/embeddinggemma-2-the-developer-guide/)
 
