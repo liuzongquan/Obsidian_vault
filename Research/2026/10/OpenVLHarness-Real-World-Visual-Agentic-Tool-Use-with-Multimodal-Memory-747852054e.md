@@ -1,0 +1,20 @@
+---
+title: "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-20T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.26860"
+tags: ["OpenVLHarness", "多模态记忆", "工具调用"]
+---
+
+# OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory
+
+提出OpenVLHarness，结合能力层与持久多模态记忆，22个基准平均分提升9.7–12.6点。
+
+[阅读原文](https://arxiv.org/abs/2610.26860)
+
+## 内容
+
+arXiv:2610.26860v1 Announce Type: cross
+Abstract: Multimodal large language models (MLLMs) have made rapid progress on visual reasoning, yet many tasks require evidence that is difficult to obtain through internal reasoning alone: our controlled study on 22 benchmarks shows that simply increasing the inference budget of the base model yields only modest gains. Such tasks demand grounded perception, external knowledge, and numerical measurements obtained through heterogeneous tools, whose outputs must be made interpretable to the model and retained across reasoning steps. We introduce OpenVLHarness, a multimodal reasoning harness organized around a capability layer and persistent multimodal memory. The capability layer combines task-level tool interfaces with evidence rendering, providing consistent access to heterogeneous backends and converting their outputs into model-readable observations. Persistent multimodal memory retains the corresponding images, structured data, and web references as addressable artifacts throughout each query. A coding interface executes generated programs over stored data, enabling computations that combine results from multiple tools. Together, these mechanisms support an iterative process of acquiring, inspecting, and composing multimodal evidence. Evaluated on 22 benchmarks with eight open and proprietary backbones, OpenVLHarness improves average scores by 9.7-12.6 points over matched no-tool baselines, including +11.2 with Qwen3-VL-8B, +9.7 with Kimi K3, and +9.9 with GPT-6 Astra. With GPT-6 Luna at medium reasoning effort, OpenVLHarness outperforms the base model, Codex, and Visual Sketchpad at maximum effort by 7.7-8.5 points while incurring at most 37% of their model-token cost.

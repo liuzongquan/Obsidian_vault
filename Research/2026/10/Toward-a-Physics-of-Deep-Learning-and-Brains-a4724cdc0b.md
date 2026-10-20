@@ -1,0 +1,20 @@
+---
+title: "Toward a Physics of Deep Learning and Brains"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-10-20T12:00:00+08:00"
+link: "https://arxiv.org/abs/2509.22649"
+tags: ["临界性", "神经网络动力学", "雪崩标度"]
+---
+
+# Toward a Physics of Deep Learning and Brains
+
+将神经元雪崩方程用于深度网络，发现学习最佳处于准临界区，最大磁化率比临界点更预测学习。
+
+[阅读原文](https://arxiv.org/abs/2509.22649)
+
+## 内容
+
+arXiv:2509.22649v2 Announce Type: replace-cross
+Abstract: Deep neural networks and brains both learn and share superficial similarities: processing nodes are likened to neurons and adjustable weights are likened to modifiable synapses. But can a unified theoretical framework be found to underlie them both? Here we show that the equations used to describe neuronal avalanches in living brains can also be applied to cascades of activity in deep neural networks. These equations are derived from non-equilibrium statistical physics and show that deep neural networks learn best when poised between absorbing and active phases. Because these networks are strongly driven by inputs, however, they do not operate at a true critical point but within a quasi-critical regime -- one that still approximately satisfies crackling noise scaling relations. By training networks with different initializations, we show that maximal susceptibility is a more reliable predictor of learning than proximity to the critical point itself. This provides a blueprint for engineering improved network performance. Finally, using finite-size scaling we identify distinct universality classes, including Barkhausen noise and directed percolation. This theoretical framework demonstrates that universal features are shared by both biological and artificial neural networks.

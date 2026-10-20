@@ -1,0 +1,20 @@
+---
+title: "PhysLDM: Latent Diffusion for High-Fidelity Deformable Simulation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 80
+published: "2026-10-20T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.07609"
+tags: ["PhysLDM", "潜扩散", "可形变仿真"]
+---
+
+# PhysLDM: Latent Diffusion for High-Fidelity Deformable Simulation
+
+提出PhysLDM，用时空VAE与潜扩散一次性预测可形变体仿真轨迹，达78倍token压缩与约2.48mm重建精度，并可零样本泛化到未见数据集。
+
+[阅读原文](https://arxiv.org/abs/2610.07609)
+
+## 内容
+
+arXiv:2610.07609v3 Announce Type: replace
+Abstract: Neural simulation of high-fidelity deformable bodies is a foundational challenge in computer graphics and physical AI. Long-horizon prediction for high-resolution 3D volumetric meshes is hard: autoregressive methods are prone to error accumulation, while direct multi-frame prediction at native resolution is computationally prohibitive. This motivates a compact spatiotemporal latent representation, which is largely unexplored for mesh-based volumetric physics. Meanwhile, it remains unclear whether deterministic regression or generative diffusion is the more suitable predictive paradigm. To address these coupled challenges, we introduce PhysLDM, a unified latent-diffusion paradigm for one-shot deformable simulation. Its core is a holistic spatiotemporal VAE that avoids the "staircase" artifacts of standard temporal compression (e.g., video VAEs), achieving ~2.48 mm reconstruction precision on meter-scale scenes at up to 78x token compression. Based on this reliable latent space, we systematically compare regression and diffusion methods. Our experiments uncover a key modeling insight: complex deformable dynamics are often chaotic, and in this regime deterministic regression tends to produce non-physical averages, whereas diffusion better models their distribution. Accordingly, we employ a latent diffusion model that effectively learns from chaotic data to generate physically plausible trajectories. Trained purely kinematically on an Objaverse-scale dataset, a single PhysLDM generalizes zero-shot to unseen OOD datasets. Its differentiability further enables efficient solution of inverse problems and higher-order design optimization. To our knowledge, PhysLDM is the first high-fidelity spatiotemporal autoencoder and latent-diffusion paradigm for volumetric deformable dynamics, offering a scalable and robust approach to neural simulation. Project Page: https://yucrazing.github.io/physldm/
