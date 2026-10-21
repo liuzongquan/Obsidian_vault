@@ -1,0 +1,26 @@
+---
+title: "Upgrade your PHP installs immediately to protect against php2shell"
+source: "Jeff Geerling"
+category: "人工智能"
+score: 68
+published: "2026-10-21T22:10:00+08:00"
+link: "https://www.jeffgeerling.com/blog/2026/php-vulnerability-php2shell/"
+tags: ["PHP漏洞", "php2shell", "紧急升级"]
+---
+
+# Upgrade your PHP installs immediately to protect against php2shell
+
+Jeff Geerling提醒PHP用户立即升级到修复版本，以规避两个9.2分的远程代码执行漏洞。
+
+[阅读原文](https://www.jeffgeerling.com/blog/2026/php-vulnerability-php2shell/)
+
+## 内容
+
+This morning, two critical PHP Security Advisories were published:
+
+* [RCE via OOM corruption](https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w) (9.2/10)
+* [RCE via stale global state](https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp) (9.2/10)
+
+If you're running PHP for any service, you need to upgrade immediately to 8.2.35, 8.3.36, 8.4.27, or 8.5.12. And if you use Remi's repos on RedHat-derivative Linux distros, you [need to switch to official repos temporarily](https://x.com/ThePHPF/status/2112828424486056183) as Remi's on vacation and can't update his community repo. (Reminds me of [xkcd 2347](https://xkcd.com/2347/)).
+
+I'm glad I finished [migrating this website from a PHP-based CMS to Hugo](https://www.jeffgeerling.com/blog/2026/migrated-to-hugo/) earlier this year—having a static website and a minimal commenting system saves on hosting costs *and* dramatically reduces attack surfaces. Especially in this era of AI tooling making exploit discovery easier.
