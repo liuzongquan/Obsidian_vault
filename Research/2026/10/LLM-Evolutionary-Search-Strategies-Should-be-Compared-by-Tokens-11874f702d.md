@@ -1,16 +1,16 @@
 ---
 title: "LLM Evolutionary Search Strategies Should be Compared by Tokens"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23977"
-tags: ["进化搜索", "token预算", "评测指标"]
+tags: ["进化搜索", "token预算", "评测口径"]
 ---
 
 # LLM Evolutionary Search Strategies Should be Compared by Tokens
 
-复现600次运行发现按提案数比较掩盖算力差异，令牌对齐后进化搜索在15个任务方法对中12个优势降至5%以内。
+用token而非候选数重算LLM进化搜索成本，等token预算下进化相对独立采样的优势多在5%以内。
 
 [阅读原文](https://arxiv.org/abs/2610.23977)
 

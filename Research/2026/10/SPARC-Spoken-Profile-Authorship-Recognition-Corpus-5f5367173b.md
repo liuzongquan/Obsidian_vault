@@ -2,15 +2,15 @@
 title: "SPARC: Spoken Profile Authorship Recognition Corpus"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25265"
-tags: ["SPARC", "说话人识别", "语音匿名"]
+tags: ["SPARC", "说话人验证", "转写文本"]
 ---
 
 # SPARC: Spoken Profile Authorship Recognition Corpus
 
-发布SPARC语料库，含超1.25万说话人，评测显示LLM仅凭转写文本即可区分说话人。
+发布SPARC语音作者识别语料，含1.25万说话人，发现LLM仅凭转写文本即可区分同说话人对。
 
 [阅读原文](https://arxiv.org/abs/2610.25265)
 

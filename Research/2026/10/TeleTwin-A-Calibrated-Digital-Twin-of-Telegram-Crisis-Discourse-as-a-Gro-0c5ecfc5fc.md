@@ -2,15 +2,15 @@
 title: "TeleTwin: A Calibrated Digital Twin of Telegram Crisis Discourse as a Ground-Truth Testbed for Detecting LLM-Powered Information Operations"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23944"
-tags: ["TeleTwin", "数字孪生", "Telegram"]
+tags: ["TeleTwin", "信息行动", "数字孪生"]
 ---
 
 # TeleTwin: A Calibrated Digital Twin of Telegram Crisis Discourse as a Ground-Truth Testbed for Detecting LLM-Powered Information Operations
 
-用107万条Telegram消息构建危机话语数字孪生TeleTwin，用于检测LLM信息行动。
+构建Telegram危机话语的数字孪生TeleTwin，用于检测LLM驱动信息行动，发现模拟背景语义同质性过高致检测失效。
 
 [阅读原文](https://arxiv.org/abs/2610.23944)
 

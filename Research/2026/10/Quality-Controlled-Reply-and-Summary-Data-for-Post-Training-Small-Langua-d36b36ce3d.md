@@ -2,15 +2,15 @@
 title: "Quality-Controlled Reply and Summary Data for Post-Training Small Language Models in AI Call-Screening Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25458"
-tags: ["小语言模型", "通话筛选", "LoRA"]
+tags: ["AI通话筛选", "小语言模型", "LoRA"]
 ---
 
 # Quality-Controlled Reply and Summary Data for Post-Training Small Language Models in AI Call-Screening Agents
 
-构建3395通合成通话数据训练小模型，回复合格率升至94-97%，摘要合格率升至43-72%。
+构建3395通合成通话监督数据，训练共享LoRA适配器，使0.6-4B模型回复合格率从21-54%升至94-97%。
 
 [阅读原文](https://arxiv.org/abs/2610.25458)
 

@@ -2,15 +2,15 @@
 title: "Rethinking BPE: Merge Selection as Model Selection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26225"
-tags: ["BPE", "词表选择", "模型选择"]
+tags: ["BPE", "分词器", "模型选择"]
 ---
 
 # Rethinking BPE: Merge Selection as Model Selection
 
-将BPE合并预算视为模型选择问题，用信息论准则选词表，缩小模型规模且性能基本不降。
+将BPE合并预算选择建模为统计模型选择问题，用信息论准则选取合并集，合成数据可改善低资源分词器。
 
 [阅读原文](https://arxiv.org/abs/2610.26225)
 

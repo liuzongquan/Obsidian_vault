@@ -2,15 +2,15 @@
 title: "AudioScorer: Learning Question-Aware Token Relevance for Large Audio Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26258"
-tags: ["AudioScorer", "音频token剪枝", "LALM"]
+tags: ["AudioScorer", "音频Token", "剪枝"]
 ---
 
 # AudioScorer: Learning Question-Aware Token Relevance for Large Audio Language Models
 
-提出AudioScorer按问题为音频token打分，10%保留率下10项任务中7项取得最优或并列最优。
+提出问题感知音频token评分器，10%保留率下在7/10任务达最佳或并列最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.26258)
 

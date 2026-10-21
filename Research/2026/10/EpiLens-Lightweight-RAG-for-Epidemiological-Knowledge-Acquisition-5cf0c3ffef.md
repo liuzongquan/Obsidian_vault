@@ -2,15 +2,15 @@
 title: "EpiLens: Lightweight RAG for Epidemiological Knowledge Acquisition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26730"
 tags: ["EpiLens", "流行病学", "RAG"]
 ---
 
 # EpiLens: Lightweight RAG for Epidemiological Knowledge Acquisition
 
-发布开源RAG工具EpiLens，对2297篇流行病学论文分类并抽取数据且链接原文出处。
+发布轻量开源RAG工具EpiLens，对2297篇流行病学论文做分类与证据溯源，无需任务训练即匹配监督基线。
 
 [阅读原文](https://arxiv.org/abs/2610.26730)
 

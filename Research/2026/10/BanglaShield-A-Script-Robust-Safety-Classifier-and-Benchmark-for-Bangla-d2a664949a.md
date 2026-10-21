@@ -3,14 +3,14 @@ title: "BanglaShield: A Script-Robust Safety Classifier and Benchmark for Bangla
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 72
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24288"
-tags: ["BanglaShield", "孟加拉语", "安全分类器"]
+tags: ["BanglaShield", "安全分类器", "罗马化文本"]
 ---
 
 # BanglaShield: A Script-Robust Safety Classifier and Benchmark for Bangla Native, Romanized, and Code-Mixed Prompts
 
-发布BanglaShield孟加拉语多书写形式安全分类基准与模型，微调编码器宏F1达87.8，显著优于LLM分类器。
+论文发布孟加拉语安全分级数据集与分类器，指出主流 LLM 将 47% 不安全原生文本判为安全，罗马化后升至 63.4%，自有模型宏 F1 达 87.8。
 
 [阅读原文](https://arxiv.org/abs/2610.24288)
 

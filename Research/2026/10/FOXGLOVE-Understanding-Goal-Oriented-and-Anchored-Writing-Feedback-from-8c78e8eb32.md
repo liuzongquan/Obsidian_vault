@@ -2,15 +2,15 @@
 title: "FOXGLOVE: Understanding Goal-Oriented and Anchored Writing Feedback from Experts and LLMs on Argumentative Essays"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.06271"
 tags: ["FOXGLOVE", "写作反馈", "议论文"]
 ---
 
 # FOXGLOVE: Understanding Goal-Oriented and Anchored Writing Feedback from Experts and LLMs on Argumentative Essays
 
-发布FOXGLOVE数据集比较写作教师与四个前沿LLM的反馈，指出LLM评分优势多来自更长的评论。
+构建696条教师与1644条LLM反馈的FOXGLOVE数据集，比较双方在目标与句子锚定上的差异。
 
 [阅读原文](https://arxiv.org/abs/2606.06271)
 

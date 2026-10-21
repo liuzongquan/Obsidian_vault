@@ -2,15 +2,15 @@
 title: "Preservation and loss of algorithmic structure in experimental diffusion of joint-action norms"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24150"
-tags: ["社会规范", "程序合成", "文化演化"]
+tags: ["社会规范扩散", "程序合成", "交互修复"]
 ---
 
 # Preservation and loss of algorithmic structure in experimental diffusion of joint-action norms
 
-用程序合成刻画新型社会规范的实验扩散，发现继承程序在跨变体交互中简化，交互性修复可部分抵消该压力。
+论文用程序合成刻画新社会规范在人群扩散中的过程，发现继承的复杂程序会在变体相遇时简化丢失，而交互修复可抵消该压力。
 
 [阅读原文](https://arxiv.org/abs/2610.24150)
 

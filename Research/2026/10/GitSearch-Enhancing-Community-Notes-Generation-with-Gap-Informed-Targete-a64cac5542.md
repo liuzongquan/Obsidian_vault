@@ -3,14 +3,14 @@ title: "GitSearch: Enhancing Community Notes Generation with Gap-Informed Target
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 76
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.08945"
-tags: ["GitSearch", "社区笔记", "缺口检索"]
+tags: ["GitSearch", "社区笔记", "事实核查"]
 ---
 
 # GitSearch: Enhancing Community Notes Generation with Gap-Informed Targeted Search
 
-提出GitSearch以信息缺口为检索目标生成社区笔记，人工有用性比无约束搜索高0.43、59%成对比较获胜。
+提出缺口引导定向搜索生成社区笔记，在PolBench上人类好评提升0.43并胜出59%对比。
 
 [阅读原文](https://arxiv.org/abs/2602.08945)
 

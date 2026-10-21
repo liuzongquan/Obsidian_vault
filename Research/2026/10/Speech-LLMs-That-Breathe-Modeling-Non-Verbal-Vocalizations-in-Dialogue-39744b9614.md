@@ -3,14 +3,14 @@ title: "Speech LLMs That Breathe: Modeling Non-Verbal Vocalizations in Dialogue"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 81
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25942"
-tags: ["非语言发声", "语音LLM", "GRPO"]
+tags: ["语音LLM", "非语言发声", "GRPO"]
 ---
 
 # Speech LLMs That Breathe: Modeling Non-Verbal Vocalizations in Dialogue
 
-构建13类非语言发声对话数据集，结合多阶段微调与GRPO提升语音交互模型表现力。
+构建13类非语言发声对话数据，用多阶段微调和NVV-aware GRPO提升VocalNet与VITA-Qinyu的表达力。
 
 [阅读原文](https://arxiv.org/abs/2610.25942)
 

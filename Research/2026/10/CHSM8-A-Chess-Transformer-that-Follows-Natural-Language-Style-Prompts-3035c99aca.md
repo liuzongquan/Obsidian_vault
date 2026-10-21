@@ -1,16 +1,16 @@
 ---
 title: "CHSM8: A Chess Transformer that Follows Natural-Language Style Prompts"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25356"
 tags: ["CHSM8", "国际象棋", "风格提示"]
 ---
 
 # CHSM8: A Chess Transformer that Follows Natural-Language Style Prompts
 
-210M参数棋类Transformer按自然语言风格提示落子，DPO后风格遵循提升。
+发布2.1亿参数棋类Transformer，可按自然语言风格提示走棋，DPO后风格依从性提升。
 
 [阅读原文](https://arxiv.org/abs/2610.25356)
 

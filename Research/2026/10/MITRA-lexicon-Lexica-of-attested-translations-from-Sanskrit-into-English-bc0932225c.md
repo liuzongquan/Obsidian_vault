@@ -2,15 +2,15 @@
 title: "MITRA-lexicon: Lexica of attested translations from Sanskrit into English, Tibetan and Chinese"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25934"
-tags: ["梵语词典", "MITRA", "平行语料"]
+tags: ["MITRA-lexicon", "梵语词典", "平行语料"]
 ---
 
 # MITRA-lexicon: Lexica of attested translations from Sanskrit into English, Tibetan and Chinese
 
-发布MITRA-lexicon，含218万词条的梵英藏汉翻译词典与1040万条例句对齐。
+发布MITRA-lexicon六部方向词典，含218万词条和1040万条有句对的用例，覆盖梵英藏汉翻译。
 
 [阅读原文](https://arxiv.org/abs/2610.25934)
 

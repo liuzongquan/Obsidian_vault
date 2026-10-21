@@ -1,16 +1,16 @@
 ---
 title: "Long Listening Thoughts: Eliciting Open Auditory Reasoning with Deliberative Perception and Cognitive Refinement"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24409"
 tags: ["LLT", "音频推理", "Qwen2.5-Omni"]
 ---
 
 # Long Listening Thoughts: Eliciting Open Auditory Reasoning with Deliberative Perception and Cognitive Refinement
 
-构建LLT音频推理后训练数据集160万条，使Qwen2.5-Omni-7B在MMAU、MMAR、MMSU分别提升6.7/7.0/5.4点。
+提出构建听觉推理数据集的LLT框架，用160万条推理轨迹训练Qwen2.5-Omni-7B，MMAU等基准显著提升。
 
 [阅读原文](https://arxiv.org/abs/2610.24409)
 

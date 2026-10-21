@@ -2,15 +2,15 @@
 title: "TeleASR-Amharic: A Benchmark for Robust Amharic ASR in Realistic Telecommunication Conditions"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26448"
-tags: ["TeleASR", "阿姆哈拉语", "电信噪声"]
+tags: ["TeleASR-Amharic", "阿姆哈拉语", "ASR鲁棒性"]
 ---
 
 # TeleASR-Amharic: A Benchmark for Robust Amharic ASR in Realistic Telecommunication Conditions
 
-发布电信场景阿姆哈拉语ASR基准，严重退化下最佳模型WER从0.23升至0.79。
+发布阿姆哈拉语电信场景ASR基准，严重退化下最佳模型WER由0.23升至0.79，针对性增广可相对降低23.6%错误。
 
 [阅读原文](https://arxiv.org/abs/2610.26448)
 

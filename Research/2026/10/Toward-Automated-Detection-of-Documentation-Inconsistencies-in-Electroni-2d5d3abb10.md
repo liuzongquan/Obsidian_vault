@@ -2,15 +2,15 @@
 title: "Toward Automated Detection of Documentation Inconsistencies in Electronic Health Records"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.22954"
-tags: ["电子病历", "文档不一致", "Gemini"]
+tags: ["EHR", "文档矛盾", "Gemini 2.5"]
 ---
 
 # Toward Automated Detection of Documentation Inconsistencies in Electronic Health Records
 
-用两阶段LLM流水线筛查3000份出院小结，保留3461个候选，抽样中94.4%经临床裁定有效。
+用两阶段LLM流水线筛查3000份出院小结，抽样268例中94.4%经裁定为有效不一致。
 
 [阅读原文](https://arxiv.org/abs/2607.22954)
 

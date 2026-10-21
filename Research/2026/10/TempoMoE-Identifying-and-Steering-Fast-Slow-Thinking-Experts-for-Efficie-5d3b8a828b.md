@@ -3,14 +3,14 @@ title: "TempoMoE: Identifying and Steering Fast-Slow Thinking Experts for Effici
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25999"
-tags: ["TempoMoE", "快慢思考", "MoE路由"]
+tags: ["TempoMoE", "多模态MoE", "快慢思考"]
 ---
 
 # TempoMoE: Identifying and Steering Fast-Slow Thinking Experts for Efficient Multimodal Reasoning
 
-发现MoE快慢思考对应不同专家路由，提出免训练TempoMoE，准确率升2.6分、token降35.4%。
+发现多模态MoE快慢思考专家路由差异，提出免训练TempoMoE，准确率最高提升2.6分、token减少35.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.25999)
 

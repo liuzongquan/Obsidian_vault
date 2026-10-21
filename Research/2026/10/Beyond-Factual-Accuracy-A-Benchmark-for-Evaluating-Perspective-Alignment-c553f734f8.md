@@ -2,15 +2,15 @@
 title: "Beyond Factual Accuracy: A Benchmark for Evaluating Perspective Alignment in LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 69
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25087"
 tags: ["PerspectiveBench", "视角对齐", "RAG"]
 ---
 
 # Beyond Factual Accuracy: A Benchmark for Evaluating Perspective Alignment in LLMs
 
-提出PerspectiveBench基准与视角对齐分数，发现模型能包含目标内容但难以排除未被请求的视角，RAG也无法纠正。
+提出PerspectiveBench和PAS指标，发现LLM能纳入目标内容但难以排除未请求视角，RAG也无法解决漂移。
 
 [阅读原文](https://arxiv.org/abs/2610.25087)
 

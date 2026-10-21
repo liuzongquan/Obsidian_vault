@@ -2,15 +2,15 @@
 title: "EmotiQ: A Quantum Residual Specialist Framework for Text Emotion Classification"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25549"
-tags: ["EmotiQ", "量子残差", "情感分类"]
+tags: ["EmotiQ", "量子残差专家", "情感分类"]
 ---
 
 # EmotiQ: A Quantum Residual Specialist Framework for Text Emotion Classification
 
-提出EmotiQ量子残差专家框架，六个情感分类数据集上macro-F1平均仅提升0.0030。
+提出EmotiQ用量子模块作为残差专家辅助文本情感分类，ZZ特征图平均宏F1提升0.003。
 
 [阅读原文](https://arxiv.org/abs/2610.25549)
 

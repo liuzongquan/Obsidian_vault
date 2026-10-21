@@ -2,15 +2,15 @@
 title: "Teacher Supervision, Fixed Representations and Calibration: Exact Risk Calculations for Candidate-Scoring Decision Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26797"
-tags: ["教师监督", "校准", "候选打分"]
+tags: ["决策模型", "教师监督", "校准"]
 ---
 
 # Teacher Supervision, Fixed Representations and Calibration: Exact Risk Calculations for Candidate-Scoring Decision Models
 
-用高斯代理精确计算候选打分决策模型的风险，指出学生继承的教师偏差无法靠更多数据或校准消除。
+精确风险分析显示教师偏差无法被更多学生数据消除，校准不能修正有偏教师。
 
 [阅读原文](https://arxiv.org/abs/2610.26797)
 

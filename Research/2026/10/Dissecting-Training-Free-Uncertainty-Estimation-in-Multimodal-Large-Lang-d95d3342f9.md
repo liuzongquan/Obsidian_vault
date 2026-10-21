@@ -2,15 +2,15 @@
 title: "Dissecting Training-Free Uncertainty Estimation in Multimodal Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.22206"
-tags: ["不确定性估计", "多模态LLM", "答案长度"]
+tags: ["不确定性估计", "MLLM", "答案长度"]
 ---
 
 # Dissecting Training-Free Uncertainty Estimation in Multimodal Large Language Models
 
-在12个MLLM和5个VQA基准上比较免训练不确定性估计方法，发现答案长度决定最优方法族。
+比较12个多模态模型与5个VQA基准上的免训练不确定性估计，提出按答案长度选择方法。
 
 [阅读原文](https://arxiv.org/abs/2609.22206)
 

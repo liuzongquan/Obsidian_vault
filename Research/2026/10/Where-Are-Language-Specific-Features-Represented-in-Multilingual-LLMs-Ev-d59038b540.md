@@ -2,15 +2,15 @@
 title: "Where Are Language-Specific Features Represented in Multilingual LLMs? Everywhere"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25505"
-tags: ["多语言LLM", "表征层", "Llama 3.2"]
+tags: ["多语言LLM", "语言特征表示", "Llama 3.2"]
 ---
 
 # Where Are Language-Specific Features Represented in Multilingual LLMs? Everywhere
 
-发现多语言LLM语言特征并非仅在首尾层，而是全层可恢复，歧义串倾向判为西班牙语。
+通过葡西细粒度分析和200+语言识别实验，挑战语言特征仅集中于首尾层的观点，发现全层可恢复语言身份。
 
 [阅读原文](https://arxiv.org/abs/2610.25505)
 

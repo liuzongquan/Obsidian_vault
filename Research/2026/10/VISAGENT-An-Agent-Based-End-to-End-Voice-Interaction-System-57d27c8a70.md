@@ -2,15 +2,15 @@
 title: "VISAGENT: An Agent-Based End-to-End Voice Interaction System"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26168"
-tags: ["VISAGENT", "语音智能体", "114热线"]
+tags: ["VISAGENT", "语音Agent", "114热线"]
 ---
 
 # VISAGENT: An Agent-Based End-to-End Voice Interaction System
 
-提出VISAGENT智能体语音系统，两级路由在数百智能体上亚秒级选路，已在中国114热线部署。
+提出端到端语音Agent系统VISAGENT，含两级路由与用户记忆，已在中国114热线实际部署验证。
 
 [阅读原文](https://arxiv.org/abs/2610.26168)
 

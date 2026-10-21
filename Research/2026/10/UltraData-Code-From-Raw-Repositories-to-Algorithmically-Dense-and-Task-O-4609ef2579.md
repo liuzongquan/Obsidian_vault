@@ -2,15 +2,15 @@
 title: "UltraData-Code: From Raw Repositories to Algorithmically Dense and Task-Oriented Code Data"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 84
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23960"
-tags: ["UltraData", "代码数据", "分层数据"]
+tags: ["UltraData-Code", "代码数据", "增量预训练"]
 ---
 
 # UltraData-Code: From Raw Repositories to Algorithmically Dense and Task-Oriented Code Data
 
-发布UltraData-Code四级代码数据，L2约400B、L3约150B token，持续预训练pass@1显著提升。
+提出四级代码数据管线UltraData-Code，L2与L3数据在1B模型上使pass@1分别提升7.80与8.42个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.23960)
 

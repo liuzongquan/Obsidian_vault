@@ -2,15 +2,15 @@
 title: "Not All Flips Are Conformity: Decomposing Stance Convergence in Multi-Agent LLM Debate"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00820"
-tags: ["多智能体辩论", "立场收敛", "GPT-4o"]
+tags: ["多智能体辩论", "立场趋同", "GPT-4o"]
 ---
 
 # Not All Flips Are Conformity: Decomposing Stance Convergence in Multi-Agent LLM Debate
 
-以匹配自我反思作对照分解多Agent辩论中的立场转变，发现37%的答案变化无需同伴信息即可发生。
+用匹配自反思对照分解多智能体辩论中的立场变化，37%答案对在无同伴信息时即改变。
 
 [阅读原文](https://arxiv.org/abs/2606.00820)
 

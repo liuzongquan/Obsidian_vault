@@ -2,15 +2,15 @@
 title: "Monsoon: Scalable Spontaneous Speech Collection for Low-Resource ASR in 50 Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26776"
-tags: ["Monsoon", "语音语料", "50语种"]
+tags: ["Monsoon", "低资源ASR", "语音采集"]
 ---
 
 # Monsoon: Scalable Spontaneous Speech Collection for Low-Resource ASR in 50 Languages
 
-提出Monsoon语音采集框架，已在50种语言收集语音，微调Whisper对话基准WER降20-44点。
+提出大规模自发语音采集框架Monsoon，覆盖50种语言，质量分级使语义WER相对下降10-39%。
 
 [阅读原文](https://arxiv.org/abs/2610.26776)
 

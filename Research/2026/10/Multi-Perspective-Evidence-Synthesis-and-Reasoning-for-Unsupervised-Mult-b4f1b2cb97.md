@@ -2,15 +2,15 @@
 title: "Multi-Perspective Evidence Synthesis and Reasoning for Unsupervised Multimodal Entity Linking"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.20283"
-tags: ["多模态实体链接", "证据合成", "无监督"]
+tags: ["多模态实体链接", "MSR-MEL", "无监督"]
 ---
 
 # Multi-Perspective Evidence Synthesis and Reasoning for Unsupervised Multimodal Entity Linking
 
-提出MSR-MEL以离线多视角证据合成加在线LLM推理，在无监督多模态实体链接上超过现有方法。
+提出MSR-MEL多视角证据合成与LLM推理框架，在多个MEL基准上优于无监督SOTA。
 
 [阅读原文](https://arxiv.org/abs/2604.20283)
 

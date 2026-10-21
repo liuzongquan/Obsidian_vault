@@ -1,16 +1,16 @@
 ---
 title: "Latent Multimodal Memory Reasoning"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23890"
-tags: ["LMMR", "多模态记忆", "稀疏自编码器"]
+tags: ["LMMR", "多模态记忆", "稀疏自编码"]
 ---
 
 # Latent Multimodal Memory Reasoning
 
-提出神经符号潜空间多模态记忆框架LMMR，用稀疏自编码概念空间构建记忆图并注入生成主干。
+提出潜空间多模态记忆推理框架LMMR，用稀疏自编码概念空间构建多模态记忆图，在Mem-Gallery与MemEye上超越基线。
 
 [阅读原文](https://arxiv.org/abs/2610.23890)
 

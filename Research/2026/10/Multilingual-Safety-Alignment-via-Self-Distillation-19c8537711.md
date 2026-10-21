@@ -1,16 +1,16 @@
 ---
 title: "Multilingual Safety Alignment via Self-Distillation"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.02971"
-tags: ["MSD", "多语言安全", "自蒸馏"]
+tags: ["多语言安全", "自蒸馏", "越狱防御"]
 ---
 
 # Multilingual Safety Alignment via Self-Distillation
 
-提出多语言自蒸馏框架，将高资源语言安全能力迁移到低资源语言，无需目标语言响应数据。
+提出多语言自蒸馏MSD，无需任何目标语言响应数据即把高资源语言安全能力迁移到低资源语言。
 
 [阅读原文](https://arxiv.org/abs/2605.02971)
 

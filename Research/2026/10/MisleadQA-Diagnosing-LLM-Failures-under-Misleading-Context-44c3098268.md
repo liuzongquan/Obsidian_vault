@@ -2,15 +2,15 @@
 title: "MisleadQA: Diagnosing LLM Failures under Misleading Context"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24851"
-tags: ["MisleadQA", "误导上下文", "问答"]
+tags: ["MisleadQA", "误导上下文", "弃答"]
 ---
 
 # MisleadQA: Diagnosing LLM Failures under Misleading Context
 
-发布MisleadQA诊断数据集，区分真实但超范围与虚假但同范围上下文，六模型在后者下出错率达75.4%。
+构建MisleadQA诊断集，发现真实但越界上下文使模型29.3%改答错误选项，加入金上下文仍难消虚假信息影响。
 
 [阅读原文](https://arxiv.org/abs/2610.24851)
 

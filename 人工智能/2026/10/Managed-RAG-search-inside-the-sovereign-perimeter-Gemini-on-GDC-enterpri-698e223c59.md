@@ -2,15 +2,15 @@
 title: "Managed RAG search inside the sovereign perimeter: Gemini on GDC enterprise search"
 source: "Google Cloud Blog"
 category: "人工智能"
-score: 78
-published: "2026-10-20T18:00:00+08:00"
+score: 76
+published: "2026-10-21T03:00:00+08:00"
 link: "https://cloud.google.com/blog/topics/hybrid-cloud/managed-rag-search-inside-the-sovereign-perimeter-gemini-on-gdc-enterprise-search/"
-tags: ["GDC企业搜索", "托管RAG", "气隙环境"]
+tags: ["Gemini on GDC", "托管RAG", "数据主权"]
 ---
 
 # Managed RAG search inside the sovereign perimeter: Gemini on GDC enterprise search
 
-Gemini在GDC气隙环境提供全托管RAG搜索，答案附引用并支持多模态、多语言查询。
+Google 在 GDC 上推出基于 NVIDIA Blackwell Ultra 的托管 RAG 企业搜索预览，全程离线运行于客户物理安全边界内。
 
 [阅读原文](https://cloud.google.com/blog/topics/hybrid-cloud/managed-rag-search-inside-the-sovereign-perimeter-gemini-on-gdc-enterprise-search/)
 
@@ -20,7 +20,7 @@ National security agencies and other sovereign and highly regulated organization
 
 The alternative has been to deploy custom agentic search inside a secure, disconnected perimeter, but until now, that meant months building and maintaining custom infrastructure — stitching together models, building speech-to-text and optical character recognition (OCR) pipelines, configuring vector databases, and managing a bespoke user interface.
 
-Today, we're excited to announce enterprise search capabilities with Gemini on [Google Distributed Cloud (GDC)](https://cloud.google.com/distributed-cloud) air-gapped to help solve the above challenges. In preview, this fully managed retrieval-augmented generation (RAG) search experience runs entirely inside your physical security perimeter, with no connection to the public internet or to Google Cloud's global infrastructure. Your teams can now upload their files into a conversation and ask Gemini to find information about it, summarize it, compare it, or translate it. Every answer cites its sources, and conversations persist between sessions.
+Today, we're excited to announce enterprise search capabilities with Gemini on [Google Distributed Cloud (GDC)](https://cloud.google.com/distributed-cloud) air-gapped accelerated by NVIDIA Blackwell Ultra to help solve the above challenges. In preview, this fully managed retrieval-augmented generation (RAG) search experience runs entirely inside your physical security perimeter, with no connection to the public internet or to Google Cloud's global infrastructure. Your teams can now upload their files into a conversation and ask Gemini to find information about it, summarize it, compare it, or translate it. Every answer cites its sources, and conversations persist between sessions.
 
 Enterprise search capabilities on GDC enable your teams to search across siloed data and unlock powerful insights. With these capabilities, you can now:
 
@@ -52,7 +52,7 @@ When the user asks a question, the state-of-the-art (SOTA) Gemini model running 
 
 ![image2](https://storage.googleapis.com/gweb-cloudblog-publish/images/image2_4I3U8T4.max-1000x1000.png)
 
-The backend then combines the question, the conversation history, and the best-matching data into a single multimodal prompt and sends it to a Gemini endpoint running on NVIDIA B300 GPUs in that same GDC deployment. Gemini is natively multimodal — it accepts text, images, audio, and video as input, so it can reason across data coming from different file types in a single context, and doesn't require separate speech-to-text and OCR models. The answer then streams back to the user with citations to the source files.
+The backend then combines the question, the conversation history, and the best-matching data into a single multimodal prompt and sends it to a Gemini endpoint running on NVIDIA HGX B300 systems in that same GDC deployment. Gemini is natively multimodal — it accepts text, images, audio, and video as input, so it can reason across data coming from different file types in a single context, and doesn't require separate speech-to-text and OCR models. The answer then streams back to the user with citations to the source files.
 
 **Persistence**
 

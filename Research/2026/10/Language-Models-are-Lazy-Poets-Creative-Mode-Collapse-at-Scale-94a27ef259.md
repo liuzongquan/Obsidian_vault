@@ -2,15 +2,15 @@
 title: "Language Models are Lazy Poets: Creative Mode Collapse at Scale"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24223"
-tags: ["诗歌生成", "模式崩溃", "多样性"]
+tags: ["诗歌生成", "模式坍缩", "大模型创作"]
 ---
 
 # Language Models are Lazy Poets: Creative Mode Collapse at Scale
 
-生成超110万首LLM诗歌，跨15种诗体与16个开放模型量化创作模式崩溃，发现词汇与韵脚被严重低度利用。
+论文用 16 个开源模型在 15 种诗体、248 个题材上生成超 110 万首诗，发现模型词汇与押韵能力充足但严重依赖少数用词与韵脚。
 
 [阅读原文](https://arxiv.org/abs/2610.24223)
 

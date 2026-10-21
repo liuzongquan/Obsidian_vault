@@ -2,15 +2,15 @@
 title: "Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25100"
-tags: ["Deep Fusion Memory", "参数化记忆", "QA"]
+tags: ["Deep Fusion Memory", "参数记忆", "QA"]
 ---
 
 # Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models
 
-提出块级参数化记忆架构DFM，训练数据构造所需检索查询减少32倍，六个QA任务优于最强基线11%-12.7%。
+提出DFM块级参数记忆，将检索块嵌入监督记忆预测并融合到隐藏状态，六个QA任务优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.25100)
 

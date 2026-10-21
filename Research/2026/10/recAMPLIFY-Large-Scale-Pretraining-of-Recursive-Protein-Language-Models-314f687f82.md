@@ -1,16 +1,16 @@
 ---
 title: "recAMPLIFY: Large-Scale Pretraining of Recursive Protein Language Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26747"
-tags: ["recAMPLIFY", "蛋白语言模型", "递归预训练"]
+tags: ["recAMPLIFY", "蛋白质语言模型", "递归预训练"]
 ---
 
 # recAMPLIFY: Large-Scale Pretraining of Recursive Protein Language Models
 
-提出recAMPLIFY，155M参数递归预训练蛋白语言模型，折叠准确率提升22.5%，并提出门控混合递归。
+提出递归预训练蛋白质语言模型，参数少56%但折叠准确率提升22.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.26747)
 

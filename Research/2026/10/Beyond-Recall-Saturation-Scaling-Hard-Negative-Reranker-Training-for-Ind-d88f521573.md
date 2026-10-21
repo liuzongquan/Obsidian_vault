@@ -2,15 +2,15 @@
 title: "Beyond Recall Saturation: Scaling Hard-Negative Reranker Training for Industrial Legal Retrieval"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24478"
-tags: ["重排序", "难负样本", "法律检索"]
+tags: ["难负例挖掘", "重排序", "法律检索"]
 ---
 
 # Beyond Recall Saturation: Scaling Hard-Negative Reranker Training for Industrial Legal Retrieval
 
-研究中文法律检索重排序训练，发现嵌入挖掘加自挖掘的难负样本流程从0.6B扩展至4B时指标最优。
+论文针对中文法律检索比较难负例策略，提出从嵌入挖掘到自挖掘的两阶段流程，训练后的 4B 重排序器在离线偏好评估中被偏好 72.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.24478)
 

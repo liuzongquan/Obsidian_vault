@@ -2,15 +2,15 @@
 title: "Behave Like Experts: Fusing Data with Semantic Knowledge for Effective and Efficient Semantic Map Construction"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 63
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25122"
-tags: ["语义地图", "语言模型知识", "SMM"]
+tags: ["语义地图", "语言模型表示", "概念相似度"]
 ---
 
 # Behave Like Experts: Fusing Data with Semantic Knowledge for Effective and Efficient Semantic Map Construction
 
-将语言模型内部表示的分布式语义知识融入语义地图构建，重排候选以提升构建效果与效率。
+将语言模型内部语义知识融入语义地图构建，在10个数据集上提升候选图搜索的准确性与效率。
 
 [阅读原文](https://arxiv.org/abs/2610.25122)
 

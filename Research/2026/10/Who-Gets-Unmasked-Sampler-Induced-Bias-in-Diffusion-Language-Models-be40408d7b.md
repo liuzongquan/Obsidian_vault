@@ -2,15 +2,15 @@
 title: "Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24795"
-tags: ["dLLM", "采样偏差", "Fork-First"]
+tags: ["扩散语言模型", "采样偏差", "Fork-First"]
 ---
 
 # Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models
 
-揭示扩散语言模型提交规则引入的采样偏差，提出Fork-First Sampling在写入前先决定分歧点以缓解刻板印象放大。
+揭示扩散语言模型提交规则会放大职业性别刻板印象，并提出Fork-First采样缓解偏差。
 
 [阅读原文](https://arxiv.org/abs/2610.24795)
 

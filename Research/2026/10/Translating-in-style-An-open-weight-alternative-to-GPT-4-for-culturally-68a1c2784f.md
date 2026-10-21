@@ -2,15 +2,15 @@
 title: "Translating in style: An open-weight alternative to GPT-4 for culturally aligned machine translation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23868"
-tags: ["混元MT", "风格翻译", "GRPO"]
+tags: ["风格翻译", "Hunyuan-MT-7B", "RASTA"]
 ---
 
 # Translating in style: An open-weight alternative to GPT-4 for culturally aligned machine translation
 
-评估Hunyuan-MT-7B作为开源风格化翻译方案，微调未见显著提升，但亲密与中文方向可匹配GPT-4。
+论文评估开源 Hunyuan-MT-7B 能否替代 GPT-4 做文化对齐的风格化翻译，发现微调未稳定提升，但在亲密与中文方向可匹敌。
 
 [阅读原文](https://arxiv.org/abs/2610.23868)
 

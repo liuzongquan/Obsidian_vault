@@ -3,14 +3,14 @@ title: "Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowled
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25425"
-tags: ["MoM", "模块化记忆", "知识注入"]
+tags: ["Mixture-of-Memories", "模块化记忆", "知识注入"]
 ---
 
 # Mixture-of-Memories: Low-Overhead Language Modeling with Modular Knowledge Injection
 
-提出Mixture-of-Memories框架，分离路由神经记忆与可写事实记忆，提升准确率与可更新性且开销低。
+提出MoM分离路由神经记忆与可写事实记忆，用预算路由按token混合，提升准确率与可更新性且低开销。
 
 [阅读原文](https://arxiv.org/abs/2610.25425)
 

@@ -2,15 +2,15 @@
 title: "AECP: Artifact-Exclusive Communication Protocol for Multi-Agent Code Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06481"
-tags: ["AECP", "多Agent代码生成", "产物通信"]
+tags: ["AECP", "多智能体", "代码生成"]
 ---
 
 # AECP: Artifact-Exclusive Communication Protocol for Multi-Agent Code Generation
 
-提出产物独占通信协议AECP把协调交给执行框架，平均测试通过率提升28.2%、耗时降16.5%。
+提出产物独占通信协议AECP，仓库级代码任务平均通过率提升28.2%并阻断恶意指令传递。
 
 [阅读原文](https://arxiv.org/abs/2610.06481)
 

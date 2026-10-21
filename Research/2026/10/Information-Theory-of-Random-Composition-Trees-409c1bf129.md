@@ -2,15 +2,15 @@
 title: "Information Theory of Random Composition Trees"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24788"
-tags: ["组合树", "熵率", "典型性"]
+tags: ["随机组合树", "熵率", "典型性"]
 ---
 
 # Information Theory of Random Composition Trees
 
-分析随机组合树模型，证明熵随根规模线性增长并具典型性，与语言熵率性质一致。
+分析随机组合树的信息论性质，证明其熵随根规模线性增长并满足典型性，与自然语言熵率特性一致。
 
 [阅读原文](https://arxiv.org/abs/2610.24788)
 

@@ -2,15 +2,15 @@
 title: "RouteWeaver: Weaving Mode Selection and Execution into Unified LLM Routing"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.19705"
 tags: ["RouteWeaver", "LLM路由", "COMET-GRPO"]
 ---
 
 # RouteWeaver: Weaving Mode Selection and Execution into Unified LLM Routing
 
-提出RouteWeaver统一模式选择与模式内执行的路由框架，平均准确率61.4%，相对提升11.03%。
+提出RouteWeaver统一模式选择与模式内模型路由，平均准确率61.4%，相对提升11.03%。
 
 [阅读原文](https://arxiv.org/abs/2610.19705)
 

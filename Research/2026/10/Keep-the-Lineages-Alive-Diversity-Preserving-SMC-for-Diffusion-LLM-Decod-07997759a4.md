@@ -1,16 +1,16 @@
 ---
 title: "Keep the Lineages Alive: Diversity-Preserving SMC for Diffusion LLM Decoding"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 81
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25932"
-tags: ["LP-SMC", "扩散LLM", "重采样"]
+tags: ["LP-SMC", "扩散LLM", "解码多样性"]
 ---
 
 # Keep the Lineages Alive: Diversity-Preserving SMC for Diffusion LLM Decoding
 
-提出LP-SMC，用Chopthin重采样加权重下限保留谱系多样性，扩散LLM推理oracle覆盖率提升1.8–25.6点。
+提出保留谱系的SMC解码，用Chopthin重采样提升扩散LLM推理覆盖率1.8-25.6点。
 
 [阅读原文](https://arxiv.org/abs/2610.25932)
 

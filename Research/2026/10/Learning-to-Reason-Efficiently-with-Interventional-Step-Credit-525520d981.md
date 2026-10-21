@@ -2,15 +2,15 @@
 title: "Learning to Reason Efficiently with Interventional Step Credit"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 84
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25876"
-tags: ["IGPO", "步骤信用", "token削减"]
+tags: ["IGPO", "干预步信用", "推理效率"]
 ---
 
 # Learning to Reason Efficiently with Interventional Step Credit
 
-提出干预式步骤信用ISC及IGPO，平均减少62%推理token并提升整体性能。
+提出干预步信用ISC及IGPO，以因果干预评估推理步重要性，平均token减少最高62%且整体性能更优。
 
 [阅读原文](https://arxiv.org/abs/2610.25876)
 

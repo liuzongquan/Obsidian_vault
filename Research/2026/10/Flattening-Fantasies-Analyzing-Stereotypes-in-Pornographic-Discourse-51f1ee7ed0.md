@@ -2,15 +2,15 @@
 title: "Flattening Fantasies: Analyzing Stereotypes in Pornographic Discourse"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 60
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25566"
 tags: ["色情话语", "刻板印象", "xHamster"]
 ---
 
 # Flattening Fantasies: Analyzing Stereotypes in Pornographic Discourse
 
-分析540万条色情平台视频标题，揭示种族刻板印象与性别表征差异，非AI主题。
+分析xHamster 540万视频标题，揭示国籍、族裔与性别在色情话语中的刻板印象与殖民权力结构。
 
 [阅读原文](https://arxiv.org/abs/2610.25566)
 

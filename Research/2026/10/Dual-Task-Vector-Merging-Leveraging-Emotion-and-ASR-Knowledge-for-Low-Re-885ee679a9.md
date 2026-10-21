@@ -2,15 +2,15 @@
 title: "Dual Task Vector Merging: Leveraging Emotion and ASR Knowledge for Low-Resource Alzheimer's Disease Detection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24870"
-tags: ["阿尔茨海默", "任务向量", "wav2vec2"]
+tags: ["任务向量", "阿尔茨海默", "wav2vec2"]
 ---
 
 # Dual Task Vector Merging: Leveraging Emotion and ASR Knowledge for Low-Resource Alzheimer's Disease Detection
 
-提出双任务向量合并，注入情感与ASR任务向量检测阿尔茨海默病，仅更新不到0.1%参数。
+提出双任务向量合并，将情绪与ASR微调得到的权重增量注入冻结wav2vec2，仅训练不足0.1%参数即提升AD检测。
 
 [阅读原文](https://arxiv.org/abs/2610.24870)
 

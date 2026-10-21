@@ -2,15 +2,15 @@
 title: "Representations in Motion: Layer-wise Rotation and Trajectory Divergence in LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25574"
-tags: ["表征旋转", "事实性", "层间轨迹"]
+tags: ["表示旋转", "事实性", "轨迹分析"]
 ---
 
 # Representations in Motion: Layer-wise Rotation and Trajectory Divergence in LLMs
 
-发现LLM说谎与诚实条件下事实性方向随层旋转，单次轨迹即可预测目标任务与行为。
+发现LLM中事实性方向随层旋转，单次试验轨迹分叉点对应聚合旋转起点，可预测目标任务与行为。
 
 [阅读原文](https://arxiv.org/abs/2610.25574)
 

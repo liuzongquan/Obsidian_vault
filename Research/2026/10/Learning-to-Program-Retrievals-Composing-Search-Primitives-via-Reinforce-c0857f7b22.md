@@ -2,15 +2,15 @@
 title: "Learning to Program Retrievals: Composing Search Primitives via Reinforcement Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 85
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24854"
-tags: ["RPL", "检索编程", "强化学习"]
+tags: ["RPL", "可编程检索", "强化学习"]
 ---
 
 # Learning to Program Retrievals: Composing Search Primitives via Reinforcement Learning
 
-提出检索程序学习RPL，让策略将搜索原语组合成带状态与控制流的程序，并引入程序变异缓解稀疏反馈。
+提出检索程序学习RPL，用程序变异探索搜索原语组合，4B模型在多跳QA上超过所有8B基线。
 
 [阅读原文](https://arxiv.org/abs/2610.24854)
 

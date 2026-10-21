@@ -2,15 +2,15 @@
 title: "ReBeCA: Causality-Inspired Behavior Analysis for Understanding the Self-Reflection of Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.06373"
-tags: ["ReBeCA", "自我反思", "因果分析"]
+tags: ["自我反思", "因果分析", "ReBeCA"]
 ---
 
 # ReBeCA: Causality-Inspired Behavior Analysis for Understanding the Self-Reflection of Language Models
 
-提出ReBeCA从agent轨迹归纳反思行为并做因果发现，在Qwen3自反思实验中定位有效行为并验证。
+提出因果启发框架识别反思行为与结果关系，并在Qwen3模型上验证行为指令影响。
 
 [阅读原文](https://arxiv.org/abs/2602.06373)
 

@@ -2,15 +2,15 @@
 title: "Discuss More, Comment Less: Boosting Automated Research via Multi-Perspective Collaborative Review"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24050"
-tags: ["圆桌评审", "多智能体", "自动科研"]
+tags: ["RoundtableReview", "多智能体评审", "自动科研"]
 ---
 
 # Discuss More, Comment Less: Boosting Automated Research via Multi-Perspective Collaborative Review
 
-提出RoundtableReview多智能体审稿框架，通过独立评审、交叉质询与加权投票提升自动科研论文质量。
+论文提出 RoundtableReview 多智能体审稿框架，通过独立评估、交叉质询与圆桌讨论生成可追溯反馈，在两个自动科研骨干模型上提升论文质量。
 
 [阅读原文](https://arxiv.org/abs/2610.24050)
 

@@ -2,15 +2,15 @@
 title: "BERT Is Already a Denoiser: Cheaply Unlocking Iterative Generation in Masked Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26601"
-tags: ["BERT", "迭代生成", "去噪"]
+tags: ["BERT", "掩码语言模型", "迭代生成"]
 ---
 
 # BERT Is Already a Denoiser: Cheaply Unlocking Iterative Generation in Masked Language Models
 
-发现冻结BERT本身具备去噪能力，普通MLM适配即可实现迭代条件生成，无需扩散训练。
+验证冻结BERT已具备去噪能力，普通MLM适配即可实现迭代条件生成，无需显式扩散训练。
 
 [阅读原文](https://arxiv.org/abs/2610.26601)
 

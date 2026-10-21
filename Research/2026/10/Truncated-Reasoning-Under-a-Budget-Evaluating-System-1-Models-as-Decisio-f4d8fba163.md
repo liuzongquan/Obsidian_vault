@@ -2,15 +2,15 @@
 title: "Truncated Reasoning Under a Budget: Evaluating System-1 Models as Decision-makers"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25768"
-tags: ["Jev", "推理预算", "决策模型"]
+tags: ["Jev", "截断推理", "预算决策"]
 ---
 
 # Truncated Reasoning Under a Budget: Evaluating System-1 Models as Decision-makers
 
-评估System-1决策模型Jev处理截断推理，1500 token预算下平均准确率提升4.1个百分点。
+将Jev作为截断推理的决策读取器，1500 token预算下准确率提升4.1个百分点，离线回放估计成本为全量34.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.25768)
 

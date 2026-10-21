@@ -2,15 +2,15 @@
 title: "The World as Viewed by 136 Countries: An Open, Curated, Annotated, and Multilingual Dataset of 118 Million State Media Articles"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24990"
-tags: ["WorldStateMedia", "国家媒体", "预训练语料"]
+tags: ["WorldStateMedia", "国家媒体", "RAG"]
 ---
 
 # The World as Viewed by 136 Countries: An Open, Curated, Annotated, and Multilingual Dataset of 118 Million State Media Articles
 
-发布WorldStateMedia数据集，含136国114种语言1.18亿篇国家媒体文章，并审计其对预训练语料与RAG的影响。
+发布1.18亿篇136国国家媒体数据集，审计发现英语网页抓取中国家媒体占比从2013年39%升至2025年93%。
 
 [阅读原文](https://arxiv.org/abs/2610.24990)
 

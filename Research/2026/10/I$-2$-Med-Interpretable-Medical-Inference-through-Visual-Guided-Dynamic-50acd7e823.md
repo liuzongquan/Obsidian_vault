@@ -2,15 +2,15 @@
 title: "I$^2$-Med: Interpretable Medical Inference through Visual-Guided Dynamic Logits Calibration"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23858"
-tags: ["I2-Med", "医学VQA", "视觉幻觉"]
+tags: ["I2-Med", "医学VQA", "logits校准"]
 ---
 
 # I$^2$-Med: Interpretable Medical Inference through Visual-Guided Dynamic Logits Calibration
 
-提出I2-Med视觉引导动态logits校准，减少医学VQA视觉幻觉且无需额外训练。
+提出免训练的可解释医学推理框架I2-Med，通过视觉引导动态调整候选词打分，减少视觉幻觉。
 
 [阅读原文](https://arxiv.org/abs/2610.23858)
 

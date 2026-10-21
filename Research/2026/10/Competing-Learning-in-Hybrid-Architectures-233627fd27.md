@@ -2,15 +2,15 @@
 title: "Competing Learning in Hybrid Architectures"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26830"
-tags: ["混合架构", "竞争学习", "检索能力"]
+tags: ["混合架构", "竞争学习", "线性递归"]
 ---
 
 # Competing Learning in Hybrid Architectures
 
-揭示混合架构中循环层与注意力的竞争学习，提出分阶段训练，1B规模下损失与检索任务提升。
+发现混合架构中循环层与注意力层存在竞争学习现象，提出分阶段训练，1B规模下语言建模与检索任务均显著改善。
 
 [阅读原文](https://arxiv.org/abs/2610.26830)
 

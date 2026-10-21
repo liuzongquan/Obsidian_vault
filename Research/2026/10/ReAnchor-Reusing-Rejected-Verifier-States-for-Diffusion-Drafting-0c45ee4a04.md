@@ -2,15 +2,15 @@
 title: "ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26531"
-tags: ["ReAnchor", "推测解码", "扩散草稿"]
+tags: ["ReAnchor", "投机解码", "扩散草稿"]
 ---
 
 # ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting
 
-提出免训练ReAnchor，复用被拒验证状态重锚扩散草稿，接受长度升15.2%、解码提速13.4%。
+提出免训练方法ReAnchor，复用验证阶段被丢弃的隐状态重锚扩散草稿，Gemma 4-12B上接受长度提升19.4%、解码提速17.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.26531)
 

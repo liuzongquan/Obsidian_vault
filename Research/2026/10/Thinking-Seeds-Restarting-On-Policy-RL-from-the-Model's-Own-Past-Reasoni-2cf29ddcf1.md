@@ -2,15 +2,15 @@
 title: "Thinking Seeds: Restarting On-Policy RL from the Model's Own Past Reasoning States"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.21476"
-tags: ["Thinking Seeds", "on-policy RL", "数学推理"]
+tags: ["Thinking Seeds", "强化学习", "推理状态"]
 ---
 
 # Thinking Seeds: Restarting On-Policy RL from the Model's Own Past Reasoning States
 
-提出Thinking Seeds用早期checkpoint轨迹作起点由当前策略续写，在数学与代码任务上优于on-policy训练。
+提出用历史检查点推理状态作为起点重启在线RL，代码生成得分从48.58提升至52.19。
 
 [阅读原文](https://arxiv.org/abs/2601.21476)
 

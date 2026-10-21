@@ -2,15 +2,15 @@
 title: "CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16839"
-tags: ["分块预填充", "KV块并集", "注意力加速"]
+tags: ["CompactAttention", "chunked prefill", "KV选择"]
 ---
 
 # CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection
 
-提出基于块并集KV选择的CompactAttention，128K上下文下比稠密注意力快2.79倍、比FlashPrefill快1.25倍。
+提出块并集KV选择的CompactAttention，128K上下文下较稠密注意力加速2.79倍。
 
 [阅读原文](https://arxiv.org/abs/2605.16839)
 

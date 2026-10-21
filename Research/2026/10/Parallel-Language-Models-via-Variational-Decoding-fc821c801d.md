@@ -3,14 +3,14 @@ title: "Parallel Language Models via Variational Decoding"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26693"
-tags: ["并行语言模型", "变分解码", "推理加速"]
+tags: ["并行生成", "变分解码", "PLM"]
 ---
 
 # Parallel Language Models via Variational Decoding
 
-提出PLM经变分界单次前向生成多token，1.3B模型质量持平自回归且推理加速2.3至5.7倍。
+提出并行语言模型一次前向生成多个一致token，1.3B模型推理加速2.3-5.7倍。
 
 [阅读原文](https://arxiv.org/abs/2610.26693)
 

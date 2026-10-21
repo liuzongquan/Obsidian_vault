@@ -1,16 +1,16 @@
 ---
 title: "Game of Phones: Harnessing Game Theory and LLMs in 'Bot Wars' to Counteract Phone Scams"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26781"
-tags: ["电话诈骗", "博弈论", "LLM反诈"]
+tags: ["反诈骗", "博弈论", "LLM智能体"]
 ---
 
 # Game of Phones: Harnessing Game Theory and LLMs in 'Bot Wars' to Counteract Phone Scams
 
-用博弈论框架让LLM在对话中学习反诈骗策略，300段模拟对话中策略选择更接近纳什均衡。
+提出博弈论框架让LLM在对话中学习反诈骗策略，比非自适应基线更接近纳什均衡。
 
 [阅读原文](https://arxiv.org/abs/2610.26781)
 

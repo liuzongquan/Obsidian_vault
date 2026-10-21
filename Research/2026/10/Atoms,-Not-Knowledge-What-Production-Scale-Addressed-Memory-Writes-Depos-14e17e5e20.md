@@ -2,15 +2,15 @@
 title: "Atoms, Not Knowledge: What Production-Scale Addressed-Memory Writes Deposit"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 84
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25317"
-tags: ["地址记忆", "键值写入", "组合推理"]
+tags: ["地址记忆", "知识注入", "组合推理"]
 ---
 
 # Atoms, Not Knowledge: What Production-Scale Addressed-Memory Writes Deposit
 
-在生产规模模型上审计哈希地址记忆写入，发现事实可精确检索但无法组合推理，覆盖随事实数骤降。
+生产规模审计哈希地址条件记忆，发现写入是可检索原子但难组合推理，覆盖从50事实98%降至1000事实12.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.25317)
 

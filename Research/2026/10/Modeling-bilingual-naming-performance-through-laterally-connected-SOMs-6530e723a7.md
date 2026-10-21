@@ -2,15 +2,15 @@
 title: "Modeling bilingual naming performance through laterally-connected SOMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 60
-published: "2026-10-20T12:00:00+08:00"
+score: 66
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24275"
-tags: ["双语词汇", "自组织映射", "命名任务"]
+tags: ["BiLex模型", "双语命名", "自组织映射"]
 ---
 
 # Modeling bilingual naming performance through laterally-connected SOMs
 
-在BiLex双语词汇模型中加入兴奋与抑制侧向连接，模拟波士顿命名测验以复现双语者命名准确率与错误类型。
+论文为 BiLex 双语词汇模型加入兴奋性与抑制性侧连接，模拟波士顿命名测验，复现西班牙语-英语双语者的命名准确率与错误类型。
 
 [阅读原文](https://arxiv.org/abs/2610.24275)
 

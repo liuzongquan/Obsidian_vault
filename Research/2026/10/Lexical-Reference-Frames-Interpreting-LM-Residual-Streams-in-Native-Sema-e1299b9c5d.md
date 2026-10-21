@@ -2,15 +2,15 @@
 title: "Lexical Reference Frames: Interpreting LM Residual Streams in Native Semantics"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.22169"
-tags: ["词汇参考系", "残差流", "可解释性"]
+tags: ["词法参考系", "残差流", "可解释性"]
 ---
 
 # Lexical Reference Frames: Interpreting LM Residual Streams in Native Semantics
 
-提出词汇参考系以模型原生语义读取隐状态，LexFrame[1]与原生读出的平均余弦相似度达0.97。
+提出词法参考系解释隐状态，与模型原生词法读出的余弦相似度达0.97并可用于归因与引导。
 
 [阅读原文](https://arxiv.org/abs/2610.22169)
 

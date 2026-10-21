@@ -2,15 +2,15 @@
 title: "Design Considerations in Low-Resource Archival OCR: A Case Study in Lakota"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25440"
-tags: ["Lakota", "OCR", "VLM后校正"]
+tags: ["Lakota OCR", "低资源OCR", "视觉语言模型"]
 ---
 
 # Design Considerations in Low-Resource Archival OCR: A Case Study in Lakota
 
-研究小规模视觉语言模型用于拉科塔语档案OCR，微调后字符错误率从17.1%降至3.9%。
+研究≤3B视觉语言模型用于拉科塔语档案OCR，35页微调将字符错误率从17.1%降至3.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.25440)
 

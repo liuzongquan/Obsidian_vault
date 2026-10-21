@@ -3,14 +3,14 @@ title: "HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26426"
-tags: ["HarnessRL", "开放RL", "评分标准"]
+tags: ["HarnessRL", "开放式RL", "rubric奖励"]
 ---
 
 # HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL
 
-提出HarnessRL，让训练支架与策略共同演化，在Rubric-Mix-10k上领先最强基线2.8-3.1分。
+提出HarnessRL训练框架，让任务采样、rollout引导与评分标准随策略共演化，在Rubric-Mix-10k上超最强基线2.8-3.1点。
 
 [阅读原文](https://arxiv.org/abs/2610.26426)
 

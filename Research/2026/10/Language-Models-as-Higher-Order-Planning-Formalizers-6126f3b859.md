@@ -2,15 +2,15 @@
 title: "Language Models as Higher-Order Planning Formalizers"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23844"
-tags: ["高阶形式化", "PDDL规划", "LLM规划"]
+tags: ["PDDL", "高阶形式化", "LLM规划"]
 ---
 
 # Language Models as Higher-Order Planning Formalizers
 
-指出现有LLM转PDDL的形式化在展开型问题上失效，提出LLM作高阶形式化器先生成程序再展开PDDL。
+提出LLM作为高阶形式化器，生成高层程序再展开为大型PDDL，缓解组合爆炸导致的规划退化。
 
 [阅读原文](https://arxiv.org/abs/2603.23844)
 

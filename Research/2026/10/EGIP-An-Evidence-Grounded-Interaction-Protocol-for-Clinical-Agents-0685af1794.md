@@ -2,15 +2,15 @@
 title: "EGIP: An Evidence-Grounded Interaction Protocol for Clinical Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24539"
 tags: ["EGIP", "临床Agent", "证据获取"]
 ---
 
 # EGIP: An Evidence-Grounded Interaction Protocol for Clinical Agents
 
-提出EGIP证据锚定交互协议，分离证据获取与最终决策，临床Agent诊断准确率提升，证据支持率由10.2%升至36.6%。
+论文提出证据落地交互协议 EGIP，分离证据采集与最终判断，在五个数据集六个模型上提升诊断准确率，经临床复核的正确且证据充分比例从 10.20% 升至 36.55%。
 
 [阅读原文](https://arxiv.org/abs/2610.24539)
 

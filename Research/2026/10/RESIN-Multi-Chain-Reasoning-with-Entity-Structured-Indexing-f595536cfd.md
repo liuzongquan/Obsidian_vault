@@ -2,15 +2,15 @@
 title: "RESIN: Multi-Chain Reasoning with Entity-Structured Indexing"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26782"
 tags: ["RESIN", "多链推理", "实体索引"]
 ---
 
 # RESIN: Multi-Chain Reasoning with Entity-Structured Indexing
 
-提出RESIN实体结构化索引多链推理，HolisQA上上下文召回82.92、答案相关性76.70。
+提出RESIN，将问题分解为单跳需求并基于实体结构检索证据，HolisQA上上下文召回82.92、答案相关性76.70。
 
 [阅读原文](https://arxiv.org/abs/2610.26782)
 

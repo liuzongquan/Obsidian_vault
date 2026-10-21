@@ -1,16 +1,16 @@
 ---
 title: "RAG Strategies for Natural Language-Based SQL Query and REST API Call Generation"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.07086"
 tags: ["RAG", "SQL生成", "REST API"]
 ---
 
 # RAG Strategies for Natural Language-Based SQL Query and REST API Call Generation
 
-评估三种免训练RAG配置用于SQL与REST API生成，检索显著优于无检索但策略依任务而异。
+在SAP银行场景比较三种免训练RAG配置，无检索时精确匹配为0%，检索后mock执行最高79.3%。
 
 [阅读原文](https://arxiv.org/abs/2602.07086)
 

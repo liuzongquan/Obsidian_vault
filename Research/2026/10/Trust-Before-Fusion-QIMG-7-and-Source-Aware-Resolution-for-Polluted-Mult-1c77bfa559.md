@@ -2,15 +2,15 @@
 title: "Trust Before Fusion: QIMG-7 and Source-Aware Resolution for Polluted Multimodal RAG"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.10798"
-tags: ["QIMG-7", "多模态RAG", "来源可信度"]
+tags: ["QIMG-7", "多模态RAG", "来源可信"]
 ---
 
 # Trust Before Fusion: QIMG-7 and Source-Aware Resolution for Polluted Multimodal RAG
 
-发布QIMG-7多模态检索污染基准，提出免训练来源感知信任解析，最佳平衡分0.816。
+发布多模态检索污染基准QIMG-7，提出免训练来源感知信任选择，平衡分达0.816。
 
 [阅读原文](https://arxiv.org/abs/2607.10798)
 

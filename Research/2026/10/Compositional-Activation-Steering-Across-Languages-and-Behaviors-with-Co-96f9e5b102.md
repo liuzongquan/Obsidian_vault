@@ -2,15 +2,15 @@
 title: "Compositional Activation Steering Across Languages and Behaviors with Contextual Gates"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 69
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24906"
 tags: ["激活引导", "多语言", "上下文门控"]
 ---
 
 # Compositional Activation Steering Across Languages and Behaviors with Contextual Gates
 
-提出上下文引导，联合训练门控自适应调节固定引导向量强度与干预交互，在多语言多行为组合上优于恒定强度方法。
+提出上下文门控联合训练，实现多语言多行为组合激活引导，优于恒定强度引导和提示基线。
 
 [阅读原文](https://arxiv.org/abs/2610.24906)
 

@@ -3,14 +3,14 @@ title: "Cognitive Map in Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 84
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25596"
-tags: ["认知地图", "关系推理", "假记忆"]
+tags: ["认知地图", "关系推理", "虚假记忆"]
 ---
 
 # Cognitive Map in Large Language Models
 
-发现十亿参数以上LLM形成类认知地图的抽象关系表征，扰动键值对可植入假记忆。
+通过关系推理和因果mosaic实验，发现十亿参数以上LLM形成类认知地图的抽象关系表示并可植入虚假记忆。
 
 [阅读原文](https://arxiv.org/abs/2610.25596)
 

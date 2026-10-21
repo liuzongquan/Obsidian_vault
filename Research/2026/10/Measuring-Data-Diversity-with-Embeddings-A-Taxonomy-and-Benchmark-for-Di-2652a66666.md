@@ -2,15 +2,15 @@
 title: "Measuring Data Diversity with Embeddings: A Taxonomy and Benchmark for Diversity Measures"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24888"
-tags: ["EmbDivBench", "数据多样性", "嵌入度量"]
+tags: ["EmbDivBench", "数据多样性", "Graph Entropy"]
 ---
 
 # Measuring Data Diversity with Embeddings: A Taxonomy and Benchmark for Diversity Measures
 
-提出21种嵌入多样性度量的分类体系与EmbDivBench基准，发现图熵整体优于常用的平均成对距离。
+提出21种嵌入多样性度量分类和EmbDivBench基准，发现Graph Entropy整体优于常用平均成对距离。
 
 [阅读原文](https://arxiv.org/abs/2610.24888)
 

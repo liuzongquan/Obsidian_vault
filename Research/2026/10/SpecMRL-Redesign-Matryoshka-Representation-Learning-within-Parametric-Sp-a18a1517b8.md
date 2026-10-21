@@ -2,15 +2,15 @@
 title: "SpecMRL: Redesign Matryoshka Representation Learning within Parametric Spectrum"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26824"
-tags: ["SpecMRL", "表征压缩", "MTEB"]
+tags: ["SpecMRL", "Matryoshka", "谱基"]
 ---
 
 # SpecMRL: Redesign Matryoshka Representation Learning within Parametric Spectrum
 
-提出SpecMRL在参数导出的谱基上做前缀读出，半维嵌入即超过全维MRL性能。
+提出SpecMRL，在Matryoshka表示学习中引入参数导出的谱基，MTEB上各压缩维度均优于MRL，半维即超全维MRL。
 
 [阅读原文](https://arxiv.org/abs/2610.26824)
 

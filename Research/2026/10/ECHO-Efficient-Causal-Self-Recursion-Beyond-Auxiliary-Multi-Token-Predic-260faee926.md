@@ -2,15 +2,15 @@
 title: "ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24766"
 tags: ["ECHO", "多token预测", "动态深度采样"]
 ---
 
 # ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction
 
-提出ECHO让主干末层预测所有多token视野，并用动态深度采样降低训练开销，推理时模型可自任草稿模型。
+提出ECHO让主干末层预测多horizon，配合动态深度采样，以一半MTP开销提升推理与代码表现。
 
 [阅读原文](https://arxiv.org/abs/2610.24766)
 

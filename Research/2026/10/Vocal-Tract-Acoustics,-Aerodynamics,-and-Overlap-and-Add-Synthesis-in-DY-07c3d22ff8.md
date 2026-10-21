@@ -2,15 +2,15 @@
 title: "Vocal-Tract Acoustics, Aerodynamics, and Overlap-and-Add Synthesis in DYNARTmo"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 60
-published: "2026-10-20T12:00:00+08:00"
+score: 64
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24490"
-tags: ["DYNARTmo", "发音合成", "声学建模"]
+tags: ["DYNARTmo", "发音建模", "重叠相加合成"]
 ---
 
 # Vocal-Tract Acoustics, Aerodynamics, and Overlap-and-Add Synthesis in DYNARTmo
 
-为动态发音模型DYNARTmo扩展声学与气动建模，用重叠相加合成德语词，感知评测仍待补。
+论文扩展发音模型 DYNARTmo 的声学与气动模块，用重叠相加合成示例德语词，作者指出独立感知评测尚待完成。
 
 [阅读原文](https://arxiv.org/abs/2610.24490)
 

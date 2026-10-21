@@ -2,19 +2,19 @@
 title: "WeAct: Dynamic Weight Switching as Agent Actions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26847"
-tags: ["WeAct", "LoRA路由", "长程智能体"]
+tags: ["WeAct", "LoRA适配器", "灾难性遗忘"]
 ---
 
 # WeAct: Dynamic Weight Switching as Agent Actions
 
-提出WeAct，把LoRA适配器选择纳入智能体动作空间，八个深度研究基准平均准确率提升6.2%。
+论文提出 WeAct，把 LoRA 适配器切换纳入 Agent 动作空间，在八个深度研究基准上较全参微调平均准确率提升 6.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.26847)
 
 ## 内容
 
-arXiv:2610.26847v1 Announce Type: cross
+arXiv:2610.26847v2 Announce Type: replace-cross
 Abstract: Long-horizon agents must learn heterogeneous capabilities from interleaved trajectories. Updating shared parameters to learn new capabilities can degrade previously acquired ones, resulting in catastrophic forgetting. As a trajectory unfolds, different stages may require different capabilities, yet conventional joint training and static adapter merging maintain a fixed parameter configuration throughout execution. We introduce WeAct (Weight-level Internal Actions), which trains independent capability-specific LoRA adapters over a frozen backbone and adds adapter selection to the agent's action space. These internal actions use the model's native tool-calling interface for on-demand capability composition in a shared context. Across eight deep-research benchmarks, Qwen3-32B with WeAct improves average accuracy by 6.2% relative to full fine-tuning counterparts despite using less compute, and by 27.5% relative to the strongest static LoRA-merging method. WeAct also supports modular continual adaptation, by adding a new code computation adapter to expand the agent's capabilities and updating the existing writing adapter to improve report quality. Both updates leave the backbone and other adapters unchanged, supporting modular continual adaptation in agents.

@@ -3,14 +3,14 @@ title: "Curriculum Learning Teaches LLMs Long-Horizon Implicit Reasoning, Up To 
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25612"
-tags: ["课程学习", "隐式推理", "Qwen3-0.6B"]
+tags: ["课程学习", "隐式推理", "前瞻深度"]
 ---
 
 # Curriculum Learning Teaches LLMs Long-Horizon Implicit Reasoning, Up To A Limit
 
-课程学习微调使Qwen3-0.6B在lookahead 256任务上达98%准确率，无课程训练仅45%。
+课程微调使Qwen3-0.6B在lookahead 256任务达98%，揭示隐式推理存在上限。
 
 [阅读原文](https://arxiv.org/abs/2610.25612)
 

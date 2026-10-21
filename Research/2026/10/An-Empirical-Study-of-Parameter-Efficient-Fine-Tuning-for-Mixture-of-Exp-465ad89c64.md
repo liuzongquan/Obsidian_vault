@@ -2,15 +2,15 @@
 title: "An Empirical Study of Parameter-Efficient Fine-Tuning for Mixture-of-Experts LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26370"
-tags: ["MoE微调", "PEFT", "LoRA"]
+tags: ["MoE", "PEFT", "LoRA"]
 ---
 
 # An Empirical Study of Parameter-Efficient Fine-Tuning for Mixture-of-Experts LLMs
 
-系统研究MoE模型的PEFT配方，发现仅适配专家模块下游表现最佳，LoRA与DoRA组合最强。
+系统研究MoE模型PEFT配方，发现仅适配专家、原生专家权重更新和LoRA/DoRA组合最优。
 
 [阅读原文](https://arxiv.org/abs/2610.26370)
 

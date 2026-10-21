@@ -2,15 +2,15 @@
 title: "Legal Guidance in the Wild: How Users Seek Legal Help in Real-World LLM Conversations"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25159"
-tags: ["法律咨询", "WildChat", "现代BERT"]
+tags: ["法律咨询", "WildChat", "查询分类"]
 ---
 
 # Legal Guidance in the Wild: How Users Seek Legal Help in Real-World LLM Conversations
 
-构建法律咨询请求多轴分类体系，标注2122段WildChat对话，发现71.1%法律相关对话寻求个性化指导。
+构建法律查询多轴分类体系并标注2122段WildChat对话，发现71.1%含法律内容对话寻求个性化指导。
 
 [阅读原文](https://arxiv.org/abs/2610.25159)
 

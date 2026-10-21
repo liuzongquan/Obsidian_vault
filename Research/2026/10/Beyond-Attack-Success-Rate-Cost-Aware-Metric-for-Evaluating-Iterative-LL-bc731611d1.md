@@ -2,15 +2,15 @@
 title: "Beyond Attack Success Rate: Cost-Aware Metric for Evaluating Iterative LLM Jailbreaks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26589"
-tags: ["越狱评估", "ASR_STEP", "调用成本"]
+tags: ["ASR_STEP", "越狱评估", "成本感知"]
 ---
 
 # Beyond Attack Success Rate: Cost-Aware Metric for Evaluating Iterative LLM Jailbreaks
 
-提出ASR_STEP指标对重复调用受害者模型罚分，GCG分数下降7.0至8.7个百分点，PAP不变。
+提出ASR_STEP惩罚重复调用受害者模型，GCG分数因折扣下降7.0-8.7点。
 
 [阅读原文](https://arxiv.org/abs/2610.26589)
 

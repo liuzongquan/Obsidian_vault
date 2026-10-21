@@ -1,16 +1,16 @@
 ---
 title: "Cross-Pollination Retrieval: Finding Transferable Ideas Across Fields in Scientific Literature"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 78
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25678"
-tags: ["跨领域检索", "CPR-Dataset", "类比迁移"]
+tags: ["跨领域检索", "CPR-Dataset", "对比微调"]
 ---
 
 # Cross-Pollination Retrieval: Finding Transferable Ideas Across Fields in Scientific Literature
 
-构建跨领域思想迁移检索数据集，对比微调使Recall@10升至0.70。
+发布跨领域迁移检索数据集CPR-Dataset，对比微调将Recall@10从0.26提升至0.70。
 
 [阅读原文](https://arxiv.org/abs/2610.25678)
 

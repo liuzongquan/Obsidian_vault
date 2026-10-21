@@ -1,16 +1,16 @@
 ---
 title: "Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25760"
-tags: ["思维链", "状态跟踪", "Agent"]
+tags: ["思维链", "状态跟踪", "智能体推理"]
 ---
 
 # Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents
 
-实验表明Agent规则遵循收益主要来自行动时生成推理而非保留旧推理。
+研究发现智能体规则遵循收益主要来自行动时生成推理，而非保留历史推理。
 
 [阅读原文](https://arxiv.org/abs/2610.25760)
 

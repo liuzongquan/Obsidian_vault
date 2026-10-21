@@ -2,15 +2,15 @@
 title: "BanglaBBQ: A Bias Benchmark for Question Answering in the Bangladeshi Context"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24764"
 tags: ["BanglaBBQ", "偏见基准", "孟加拉语"]
 ---
 
 # BanglaBBQ: A Bias Benchmark for Question Answering in the Bangladeshi Context
 
-发布孟加拉语境问答偏见基准BanglaBBQ，四个模型在语境模糊时均倾向刻板印象对象。
+构建孟加拉语问答偏见基准BanglaBBQ，发现四个评测模型在歧义语境下均偏向刻板印象。
 
 [阅读原文](https://arxiv.org/abs/2610.24764)
 

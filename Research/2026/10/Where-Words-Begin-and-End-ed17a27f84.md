@@ -2,15 +2,15 @@
 title: "Where Words Begin and End"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17782"
 tags: ["强制对齐", "Whisper LoRA", "词边界"]
 ---
 
 # Where Words Begin and End
 
-用LoRA微调Whisper预测词起止时间戳，TIMIT词边界误差11.6ms，优于此前最佳18.2ms。
+用LoRA微调Whisper预测词边界，TIMIT词边界误差11.6ms，优于已发表最佳的18.2ms。
 
 [阅读原文](https://arxiv.org/abs/2610.17782)
 

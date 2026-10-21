@@ -2,15 +2,15 @@
 title: "CARTA: Self-Supervised Reusable Transaction Embeddings via Heterogeneous Tokenization and Cross-Attention"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24920"
-tags: ["CARTA", "交易嵌入", "欺诈检测"]
+tags: ["CARTA", "交易嵌入", "自监督"]
 ---
 
 # CARTA: Self-Supervised Reusable Transaction Embeddings via Heterogeneous Tokenization and Cross-Attention
 
-提出CARTA无监督交易嵌入，16维冻结表征在1%标签下优于全量特征探针。
+提出无标签自监督交易编码器CARTA，学习16维可复用嵌入，1%标签的线性探针即超过100%标签的原始特征探针。
 
 [阅读原文](https://arxiv.org/abs/2610.24920)
 

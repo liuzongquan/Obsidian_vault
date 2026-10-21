@@ -2,15 +2,15 @@
 title: "Defending Against Dormant Poisoning Attacks Across Language and Multimodal Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24379"
-tags: ["休眠投毒", "LookAhead防御", "智能体安全"]
+tags: ["潜伏投毒", "LookAhead Defense", "Agent安全"]
 ---
 
 # Defending Against Dormant Poisoning Attacks Across Language and Multimodal Agents
 
-提出LookAhead Defense，利用安全缓冲区预览微调更新，将智能体有害行为从93.9%降至14.2%。
+发现潜伏投毒可扩展到Agent有害行为与多模态场景，提出LookAhead Defense将Agent有害行为从93.9%降至14.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.24379)
 

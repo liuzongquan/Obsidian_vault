@@ -2,15 +2,15 @@
 title: "Location, Location, Generation: Where You Ask Matters for Generative Engine Optimization"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24081"
-tags: ["生成引擎优化", "地理位置", "引用来源"]
+tags: ["GEO", "地理位置", "引用来源"]
 ---
 
 # Location, Location, Generation: Where You Ask Matters for Generative Engine Optimization
 
-审计生成式搜索的地理位置效应，ChatGPT遵循声明城市、Gemini跟随网络国家，引用源随之变化。
+受控审计发现生成式搜索引擎按不同渠道获取用户位置，ChatGPT依据声明位置、Gemini依据网络所在国，引用来源随之变化。
 
 [阅读原文](https://arxiv.org/abs/2610.24081)
 

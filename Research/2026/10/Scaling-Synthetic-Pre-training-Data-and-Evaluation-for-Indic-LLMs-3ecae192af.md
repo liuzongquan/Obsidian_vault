@@ -2,15 +2,15 @@
 title: "Scaling Synthetic Pre-training Data and Evaluation for Indic LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 85
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26006"
-tags: ["Nemotron", "Indic语料", "2.83万亿token"]
+tags: ["Indic LLM", "合成预训练", "2.83万亿token"]
 ---
 
 # Scaling Synthetic Pre-training Data and Evaluation for Indic LLMs
 
-发布约2.83万亿token的Indic合成预训练语料Nemotron-Pretraining-Indic-v1及评测套件。
+发布约2.83万亿token的Indic合成预训练语料及评测套件，持续预训练显示合成与自然文本结合提升知识推理。
 
 [阅读原文](https://arxiv.org/abs/2610.26006)
 

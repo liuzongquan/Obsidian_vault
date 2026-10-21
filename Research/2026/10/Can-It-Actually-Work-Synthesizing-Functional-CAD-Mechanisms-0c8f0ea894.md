@@ -2,15 +2,15 @@
 title: "Can It Actually Work? Synthesizing Functional CAD Mechanisms"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26861"
-tags: ["FunCADBench", "CAD设计", "物理仿真"]
+tags: ["FunCAD", "CAD智能体", "物理仿真"]
 ---
 
 # Can It Actually Work? Synthesizing Functional CAD Mechanisms
 
-提出FunCAD-Harness与FunCADBench，用仿真反馈修正CAD设计，覆盖46个机构族的多步操作。
+提出FunCAD-Harness将功能需求转为物理测试，构建46类机构基准暴露视觉不可见机械故障。
 
 [阅读原文](https://arxiv.org/abs/2610.26861)
 

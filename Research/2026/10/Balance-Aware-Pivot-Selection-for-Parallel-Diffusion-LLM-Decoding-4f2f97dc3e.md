@@ -2,15 +2,15 @@
 title: "Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26040"
-tags: ["扩散LM", "并行解码", "BPD"]
+tags: ["BPD", "扩散LLM", "并行解码"]
 ---
 
 # Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding
 
-提出BPD平衡感知解码，优先并行生成区段中心位置，实现对数级解码深度。
+提出BPD解码策略，优先在连续掩码区间选取中心支点并行解码，在LLaDA与Dream的五个推理与代码基准上评估质量效率权衡。
 
 [阅读原文](https://arxiv.org/abs/2610.26040)
 

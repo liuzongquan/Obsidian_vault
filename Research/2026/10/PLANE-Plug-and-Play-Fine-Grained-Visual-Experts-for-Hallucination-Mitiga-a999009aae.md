@@ -1,16 +1,16 @@
 ---
 title: "PLANE: Plug-and-Play Fine-Grained Visual Experts for Hallucination Mitigation in Large Vision-Language Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25146"
 tags: ["PLANE", "LVLM幻觉", "LoRA专家"]
 ---
 
 # PLANE: Plug-and-Play Fine-Grained Visual Experts for Hallucination Mitigation in Large Vision-Language Models
 
-PLANE用三个LoRA视觉专家加门控融合，降低LVLM幻觉且延迟增加小。
+提出即插即用细粒度视觉专家PLANE，用LoRA专家和门控融合降低LVLM幻觉。
 
 [阅读原文](https://arxiv.org/abs/2610.25146)
 

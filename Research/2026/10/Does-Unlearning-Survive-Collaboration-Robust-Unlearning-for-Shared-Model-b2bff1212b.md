@@ -2,15 +2,15 @@
 title: "Does Unlearning Survive Collaboration? Robust Unlearning for Shared-Model LLM Teams"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25731"
-tags: ["机器遗忘", "多智能体", "ACU"]
+tags: ["机器遗忘", "LLM团队", "ACU"]
 ---
 
 # Does Unlearning Survive Collaboration? Robust Unlearning for Shared-Model LLM Teams
 
-提出ACU方法，将共享模型团队的轨迹恢复率从41.8%降至19.3%，缓解协作下的遗忘回潮。
+发现LLM团队协作会削弱遗忘效果，提出聚合条件遗忘ACU，将TOFU全轨迹恢复率从41.8%降至19.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.25731)
 

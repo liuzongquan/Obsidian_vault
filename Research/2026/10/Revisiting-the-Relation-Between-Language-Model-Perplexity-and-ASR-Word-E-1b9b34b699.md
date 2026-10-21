@@ -2,15 +2,15 @@
 title: "Revisiting the Relation Between Language Model Perplexity and ASR Word Error Rate for Modern End-to-End Speech Recognition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.05612"
-tags: ["困惑度", "WER", "端到端ASR"]
+tags: ["困惑度", "ASR词错率", "内部语言模型"]
 ---
 
 # Revisiting the Relation Between Language Model Perplexity and ASR Word Error Rate for Modern End-to-End Speech Recognition
 
-重审现代端到端ASR中语言模型困惑度与WER的关系，指出解码器内部语言建模必须纳入解释。
+重审现代端到端ASR中困惑度与词错率关系，发现内部语言模型被扣除后趋势改变。
 
 [阅读原文](https://arxiv.org/abs/2607.05612)
 

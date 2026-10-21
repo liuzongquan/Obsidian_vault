@@ -2,15 +2,15 @@
 title: "Index SLM Technical Report"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.09885"
 tags: ["Index-1.9B", "Bilibili", "小语言模型"]
 ---
 
 # Index SLM Technical Report
 
-Bilibili发布Index-1.9B系列四个开源模型，Base在2.8万亿token上预训练，基准平均分64.92。
+B站开源Index-1.9B四个模型，基座在标准基准平均64.92分，并公开训练与消融细节。
 
 [阅读原文](https://arxiv.org/abs/2607.09885)
 

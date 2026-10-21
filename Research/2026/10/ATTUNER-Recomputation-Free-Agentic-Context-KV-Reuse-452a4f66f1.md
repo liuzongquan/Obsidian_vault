@@ -2,15 +2,15 @@
 title: "ATTUNER: Recomputation-Free Agentic Context KV Reuse"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36722"
 tags: ["ATTUNER", "KV复用", "位置无关缓存"]
 ---
 
 # ATTUNER: Recomputation-Free Agentic Context KV Reuse
 
-提出ATTUNER仅训练查询侧低秩适配器读取冻结artifact缓存，匹配全上下文预填充质量并提速3.73倍。
+提出ATTUNER仅训练不足0.05%参数适配冻结KV缓存，接近全上下文预填质量且加速3.73倍。
 
 [阅读原文](https://arxiv.org/abs/2609.36722)
 

@@ -2,15 +2,15 @@
 title: "HoloCosm: Beyond Single-Metric Benchmark Compression Across Multiple Metrics"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26714"
 tags: ["HoloCosm", "基准压缩", "多指标"]
 ---
 
 # HoloCosm: Beyond Single-Metric Benchmark Compression Across Multiple Metrics
 
-提出HoloCosm多指标基准压缩，80%压缩下平均NMAE降35.3%，Spearman升至0.915。
+提出HoloCosm多指标基准压缩方法，80%压缩率下平均NMAE降至0.236，Spearman相关由0.884升至0.915。
 
 [阅读原文](https://arxiv.org/abs/2610.26714)
 

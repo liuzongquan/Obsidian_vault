@@ -2,15 +2,15 @@
 title: "Copying Under Repetition: From Prefix Matching to Position Hashing"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26722"
-tags: ["复制任务", "位置哈希", "RoPE旋转"]
+tags: ["复制任务", "位置哈希", "RoPE"]
 ---
 
 # Copying Under Repetition: From Prefix Matching to Position Hashing
 
-提出小素数周期VO旋转的两层Transformer可在任意重复串上正确复制并终止，并给出精度不可能性证明。
+证明两层Transformer可用VO旋转与素数周期实现重复串复制，并给出softmax累积不可能性。
 
 [阅读原文](https://arxiv.org/abs/2610.26722)
 

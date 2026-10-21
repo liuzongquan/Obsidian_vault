@@ -2,15 +2,15 @@
 title: "ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20503"
-tags: ["ReaDy", "投机解码", "线性注意力"]
+tags: ["ReaDy", "推测解码", "混合线性注意力"]
 ---
 
 # ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models
 
-提出ReaDy用混合线性注意力循环状态为起草提供上下文，Qwen3.8-27B上平均解码提速3.16倍。
+提出ReaDy用混合线性注意力的循环状态为起草提供上下文，Qwen3.8-27B上解码加速3.16倍。
 
 [阅读原文](https://arxiv.org/abs/2610.20503)
 

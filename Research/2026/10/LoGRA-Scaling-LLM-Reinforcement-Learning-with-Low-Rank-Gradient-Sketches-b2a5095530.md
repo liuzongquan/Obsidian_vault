@@ -2,15 +2,15 @@
 title: "LoGRA: Scaling LLM Reinforcement Learning with Low-Rank Gradient Sketches"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06647"
-tags: ["LoGRA", "强化学习", "低秩梯度"]
+tags: ["LoGRA", "低秩梯度", "RL显存"]
 ---
 
 # LoGRA: Scaling LLM Reinforcement Learning with Low-Rank Gradient Sketches
 
-提出LoGRA用低秩梯度草图与预测KL步长控制，RL训练内存降45.7%，支持27B模型单节点稳定训练。
+提出LoGRA低秩梯度草图加预测KL步长控制，RL训练平均显存降低45.7%，单节点可训27B。
 
 [阅读原文](https://arxiv.org/abs/2610.06647)
 

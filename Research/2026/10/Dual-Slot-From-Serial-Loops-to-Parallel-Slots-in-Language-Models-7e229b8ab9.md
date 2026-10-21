@@ -2,15 +2,15 @@
 title: "Dual-Slot: From Serial Loops to Parallel Slots in Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25086"
 tags: ["Dual-Slot", "循环语言模型", "MoE"]
 ---
 
 # Dual-Slot: From Serial Loops to Parallel Slots in Language Models
 
-提出Dual-Slot将串行循环计算重组为并行潜在槽与预测槽，1B模型Pile困惑度由7.25降至7.00并保持93%以上吞吐。
+提出Dual-Slot将串行循环计算改为并行潜在与预测槽，1B模型Pile困惑度从7.25降至7.00。
 
 [阅读原文](https://arxiv.org/abs/2610.25086)
 

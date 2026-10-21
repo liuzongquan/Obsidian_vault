@@ -1,16 +1,16 @@
 ---
 title: "Multi-LLM Systems Exhibit Robust Semantic Collapse"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 82
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17193"
 tags: ["语义坍缩", "多LLM系统", "多样性"]
 ---
 
 # Multi-LLM Systems Exhibit Robust Semantic Collapse
 
-发现多LLM闭环系统出现语义坍缩，13种干预手段均无法可靠恢复语义多样性，与自回归生成内在性质相关。
+发现多LLM系统在200至1000轮交互中出现语义坍缩，13种干预手段均无法可靠恢复语义多样性。
 
 [阅读原文](https://arxiv.org/abs/2605.17193)
 

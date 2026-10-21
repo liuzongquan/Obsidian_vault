@@ -2,15 +2,15 @@
 title: "Text Dominance in Paralinguistic Conflict: Tracing Suppression Through Audio LLM Circuits"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25599"
-tags: ["音频LLM", "文本支配", "注意力阻断"]
+tags: ["音频LLM", "文本主导", "机制可解释"]
 ---
 
 # Text Dominance in Paralinguistic Conflict: Tracing Suppression Through Audio LLM Circuits
 
-测试六款音频LLM发现文本支配率达0.78，机制溯源显示冲突信息经中间token传递而非单边可切断。
+发现音频LLM在文本与副语言冲突时平均78%依赖文本，注意力敲除可部分恢复音频依据。
 
 [阅读原文](https://arxiv.org/abs/2610.25599)
 

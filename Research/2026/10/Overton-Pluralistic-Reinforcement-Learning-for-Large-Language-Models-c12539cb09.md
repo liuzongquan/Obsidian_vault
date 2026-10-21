@@ -2,15 +2,15 @@
 title: "Overton Pluralistic Reinforcement Learning for Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.20759"
-tags: ["OP-GRPO", "多元对齐", "Qwen2.5-3B"]
+tags: ["OP-GRPO", "多元对齐", "视角覆盖"]
 ---
 
 # Overton Pluralistic Reinforcement Learning for Large Language Models
 
-提出OP-GRPO以双奖励强化学习让单一LLM输出多元视角，Qwen2.5-3B在NLI上相对准确率提升37.4%。
+提出OP-GRPO双奖励强化学习，Qwen2.5-3B在NLI基准相对准确率提升37.4%。
 
 [阅读原文](https://arxiv.org/abs/2602.20759)
 

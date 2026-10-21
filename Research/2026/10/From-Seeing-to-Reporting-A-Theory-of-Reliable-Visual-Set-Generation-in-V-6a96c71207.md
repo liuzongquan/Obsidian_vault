@@ -2,15 +2,15 @@
 title: "From Seeing to Reporting: A Theory of Reliable Visual Set Generation in Vision-Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25503"
-tags: ["VLM计数", "视觉报告", "GUI定位"]
+tags: ["视觉报告", "VLM计数", "GUI定位"]
 ---
 
 # From Seeing to Reporting: A Theory of Reliable Visual Set Generation in Vision-Language Models
 
-提出FSR理论将视觉报告建模为链式推断，单次解码协议使GPT-6.1计数误差降85.2%、Claude Sonnet 5.5降98.8%。
+提出FSR视觉报告理论，在密集场景将GPT-6.1计数误差降低85.2%。
 
 [阅读原文](https://arxiv.org/abs/2610.25503)
 

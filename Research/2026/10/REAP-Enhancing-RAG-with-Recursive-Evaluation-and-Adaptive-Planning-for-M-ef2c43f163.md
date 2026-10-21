@@ -2,15 +2,15 @@
 title: "REAP: Enhancing RAG with Recursive Evaluation and Adaptive Planning for Multi-Hop Question Answering"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.09966"
-tags: ["REAP", "多跳问答", "RAG规划"]
+tags: ["REAP", "多跳问答", "RAG"]
 ---
 
 # REAP: Enhancing RAG with Recursive Evaluation and Adaptive Planning for Multi-Hop Question Answering
 
-提出REAP以子任务规划器与事实抽取器维护全局结构，在多跳QA的域内与域外设置均优于现有RAG方法。
+提出递归评估与自适应规划框架，用子任务规划器和事实抽取器提升多跳RAG推理。
 
 [阅读原文](https://arxiv.org/abs/2511.09966)
 

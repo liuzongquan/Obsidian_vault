@@ -2,15 +2,15 @@
 title: "Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25123"
-tags: ["Tether", "Agent记忆", "依赖追踪"]
+tags: ["Tether", "依赖追踪记忆", "工具Agent"]
 ---
 
 # Memories That Outlive Their Reasons: Dependency-Tethered Memory for Tool-Using LLM Agents
 
-提出Tether按写入时依赖版本绑定记忆并在失效时撤回，将上游失效对象发布率从62%降至0.3%。
+提出Tether在写入时记录结论依赖版本，读取时撤回失效结论，将上游失败对象发布率降至0.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.25123)
 

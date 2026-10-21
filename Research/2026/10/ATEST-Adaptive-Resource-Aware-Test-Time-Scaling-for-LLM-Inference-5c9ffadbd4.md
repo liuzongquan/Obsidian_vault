@@ -1,16 +1,16 @@
 ---
 title: "ATEST: Adaptive Resource-Aware Test-Time Scaling for LLM Inference"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25519"
-tags: ["ATEST", "测试时缩放", "能耗感知"]
+tags: ["ATEST", "测试时扩展", "能耗感知"]
 ---
 
 # ATEST: Adaptive Resource-Aware Test-Time Scaling for LLM Inference
 
-ATEST在线权衡采样收益与GPU能耗，负载升高时保持精度且不超预算。
+提出资源感知测试时扩展框架，按GPU负载动态停止采样，避免超能耗预算。
 
 [阅读原文](https://arxiv.org/abs/2610.25519)
 

@@ -2,15 +2,15 @@
 title: "SLA-LENS: From Classroom Transcripts to CSLA-Informed and Evidence-Linked L2 Interaction Analytics"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 70
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24259"
 tags: ["SLA-LENS", "课堂话语", "二语习得"]
 ---
 
 # SLA-LENS: From Classroom Transcripts to CSLA-Informed and Evidence-Linked L2 Interaction Analytics
 
-提出SLA-LENS框架，将二语课堂转录转为结构化教学法标注与证据关联分析，在40份西语课堂记录上验证。
+论文提出 SLA-LENS 框架，将 40 份二语西班牙语课堂转录约 2.1 万句例转为与 SLA 理论挂钩的标注与可追溯分析。
 
 [阅读原文](https://arxiv.org/abs/2610.24259)
 

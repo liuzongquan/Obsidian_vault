@@ -2,15 +2,15 @@
 title: "HERO: Harnessing Evidence for Test-time Refinement and Prompt Optimization in Program Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.19184"
-tags: ["HERO", "harness优化", "程序生成"]
+tags: ["HERO", "程序生成", "执行反馈"]
 ---
 
 # HERO: Harnessing Evidence for Test-time Refinement and Prompt Optimization in Program Generation
 
-提出HERO用执行验证的成功与失败信号做离线与测试时harness优化，pass@1提升7.6点。
+提出HERO结合离线与测试时harness优化，四个SQL与Python基准pass@1提升7.6点。
 
 [阅读原文](https://arxiv.org/abs/2610.19184)
 

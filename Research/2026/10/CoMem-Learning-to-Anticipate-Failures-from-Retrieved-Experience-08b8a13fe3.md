@@ -3,14 +3,14 @@ title: "CoMem: Learning to Anticipate Failures from Retrieved Experience"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25790"
-tags: ["CoMem", "反思记忆", "LLM智能体"]
+tags: ["CoMem", "反思记忆", "失败预测"]
 ---
 
 # CoMem: Learning to Anticipate Failures from Retrieved Experience
 
-提出CoMem，将检索到的经验作为学习记忆的输入，在数学、代码和多跳QA五基准上表现强劲。
+提出CoMem将检索经验作为参数记忆输入，学习预测失败假设，在数学代码多跳QA上表现强劲并泛化到OOD。
 
 [阅读原文](https://arxiv.org/abs/2610.25790)
 

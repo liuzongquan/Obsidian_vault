@@ -1,16 +1,16 @@
 ---
 title: "Correctness-Dependent Asymmetric Target Distributions for Self-Distillation Policy Optimization"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25973"
 tags: ["APSD", "自蒸馏", "策略优化"]
 ---
 
 # Correctness-Dependent Asymmetric Target Distributions for Self-Distillation Policy Optimization
 
-提出APSD，按正确性混合学生与自教师分布构造非对称目标，平均用2.6倍更少训练步数追平SDPO。
+提出正确性相关非对称目标APSD，混合学生与自教师分布，训练步数减少2.6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.25973)
 

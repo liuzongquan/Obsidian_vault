@@ -2,15 +2,15 @@
 title: "Rubrics Carry the Standard: Shapley Attribution for Checklist-Based LLM Judges"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24971"
-tags: ["Shapley值", "Rubric评审", "LLM评判"]
+tags: ["Rubric评审", "Shapley值", "自评审漂移"]
 ---
 
 # Rubrics Carry the Standard: Shapley Attribution for Checklist-Based LLM Judges
 
-发现评分规则内容比评审模型更能决定通过率（2%-100%），并给出全通过聚合下各项检查Shapley值的闭式解。
+用Shapley值量化清单评分项贡献，发现模型自评审会删除独有检测项并保留误判项。
 
 [阅读原文](https://arxiv.org/abs/2610.24971)
 

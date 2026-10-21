@@ -2,15 +2,15 @@
 title: "Enhancing Biomedical Named Entity Recognition via Multiple Programming Languages Instruction Tuning and Ensemble Method"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.02949"
-tags: ["MITE", "生物医学NER", "多编程语言"]
+tags: ["MITE", "BioNER", "多语言指令"]
 ---
 
 # Enhancing Biomedical Named Entity Recognition via Multiple Programming Languages Instruction Tuning and Ensemble Method
 
-提出MITE将BioNER改写为多编程语言代码形式的指令微调与集成，在三个数据集的两个上取得最佳。
+提出MITE用Python、C++、Java代码格式指令微调并实体级投票，在三个BioNER数据集中两个最优。
 
 [阅读原文](https://arxiv.org/abs/2610.02949)
 

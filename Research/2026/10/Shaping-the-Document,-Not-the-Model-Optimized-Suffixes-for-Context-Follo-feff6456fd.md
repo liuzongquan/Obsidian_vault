@@ -2,15 +2,15 @@
 title: "Shaping the Document, Not the Model: Optimized Suffixes for Context Following"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26236"
 tags: ["文档后缀", "上下文遵循", "离散搜索"]
 ---
 
 # Shaping the Document, Not the Model: Optimized Suffixes for Context Following
 
-通过离散token搜索优化文档后缀，在反事实段落上使模型几乎全部改从文档作答。
+通过离散token搜索优化文档后缀，使模型遵循文档内容而非参数知识，效果接近激活引导。
 
 [阅读原文](https://arxiv.org/abs/2610.26236)
 

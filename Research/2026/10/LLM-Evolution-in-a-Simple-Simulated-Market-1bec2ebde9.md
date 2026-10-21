@@ -1,16 +1,16 @@
 ---
 title: "LLM Evolution in a Simple Simulated Market"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24033"
-tags: ["LLM智能体", "市场模拟", "提示词进化"]
+tags: ["模拟市场", "LLM演化", "提示选择"]
 ---
 
 # LLM Evolution in a Simple Simulated Market
 
-模拟20个LLM智能体的简单市场，按token计费条件选出低准确率(10%)低token消耗的智能体，展示无定价维度上的行为漂移。
+在20个LLM Agent构成的模拟市场中演化系统提示，按token计费的市场选择出低准确率、低token消耗的智能体。
 
 [阅读原文](https://arxiv.org/abs/2610.24033)
 

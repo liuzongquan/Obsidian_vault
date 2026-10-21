@@ -2,15 +2,15 @@
 title: "Bridged Self-Distillation for On-Policy Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26397"
-tags: ["BSD", "在线策略蒸馏", "自蒸馏"]
+tags: ["BSD", "自蒸馏", "on-policy学习"]
 ---
 
 # Bridged Self-Distillation for On-Policy Learning
 
-提出Bridged Self-Distillation，用外部教师轨迹作特权上下文，统一跨tokenizer与API教师蒸馏。
+提出Bridged Self-Distillation，用学生自身条件副本作自教师，统一支持同词表、跨词表与闭源API教师的在线蒸馏。
 
 [阅读原文](https://arxiv.org/abs/2610.26397)
 

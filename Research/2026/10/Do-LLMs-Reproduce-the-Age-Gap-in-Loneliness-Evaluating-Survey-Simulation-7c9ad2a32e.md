@@ -2,15 +2,15 @@
 title: "Do LLMs Reproduce the Age Gap in Loneliness? Evaluating Survey Simulation against European Survey Data"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25158"
-tags: ["孤独感调查", "LLM模拟", "年龄差"]
+tags: ["调查模拟", "孤独感年龄差", "欧洲调查"]
 ---
 
 # Do LLMs Reproduce the Age Gap in Loneliness? Evaluating Survey Simulation against European Survey Data
 
-用2022欧盟孤独感调查检验LLM模拟问卷能力，发现多数模型无法复现年龄组间差异，甚至出现方向反转。
+用2022欧洲孤独感调查检验LLM调查模拟，发现部分模型逆转年龄差距，直接分布估计误差更低。
 
 [阅读原文](https://arxiv.org/abs/2610.25158)
 

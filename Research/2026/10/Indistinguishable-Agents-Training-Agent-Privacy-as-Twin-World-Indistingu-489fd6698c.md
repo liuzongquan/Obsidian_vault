@@ -2,15 +2,15 @@
 title: "Indistinguishable Agents: Training Agent Privacy as Twin-World Indistinguishability"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25161"
-tags: ["智能体隐私", "孪生世界", "GRPO"]
+tags: ["智能体隐私", "双世界训练", "GRPO"]
 ---
 
 # Indistinguishable Agents: Training Agent Privacy as Twin-World Indistinguishability
 
-提出孪生世界不可区分性训练智能体隐私，购物与消息任务中消除披露判定漏掉的泄漏。
+提出双世界不可区分训练目标，用配对GRPO控制观察者对智能体私有事实的推断。
 
 [阅读原文](https://arxiv.org/abs/2610.25161)
 

@@ -2,15 +2,15 @@
 title: "Training with Ciphers to Enhance In-Context Terminology Learning For Translation from Rare Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24593"
-tags: ["RareCipherFT", "术语学习", "低资源翻译"]
+tags: ["RareCipherFT", "稀有术语翻译", "上下文学习"]
 ---
 
 # Training with Ciphers to Enhance In-Context Terminology Learning For Translation from Rare Languages
 
-提出RareCipherFT用字符打乱密文训练上下文术语学习，七组翻译方向中术语召回提升5-15个百分点且COMET不降。
+提出RareCipherFT，用字符乱序密码增强罕见术语的上下文学习，术语召回提升5-15个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.24593)
 

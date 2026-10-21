@@ -2,15 +2,15 @@
 title: "Where Does Rhetorical Distortion Live? A Multi-Platform, Multi-Language Measurement of Influencer Content"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26412"
-tags: ["修辞失真", "多平台测量", "LLM验证"]
+tags: ["修辞失真", "网红内容", "跨平台测量"]
 ---
 
 # Where Does Rhetorical Distortion Live? A Multi-Platform, Multi-Language Measurement of Influencer Content
 
-用规则加LLM三级流水线测量六平台13060条内容，发现平台对账户失真度的影响远大于内容类别。
+测量六平台1.3万帖子，发现平台比内容类别更能解释账号级修辞失真，回复层失真高3.5倍。
 
 [阅读原文](https://arxiv.org/abs/2610.26412)
 

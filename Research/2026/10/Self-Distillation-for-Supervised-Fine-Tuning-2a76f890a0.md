@@ -3,14 +3,14 @@ title: "Self-Distillation for Supervised Fine-Tuning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 82
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25497"
-tags: ["GCD", "自蒸馏", "SFT"]
+tags: ["GCD", "自蒸馏", "监督微调"]
 ---
 
 # Self-Distillation for Supervised Fine-Tuning
 
-提出GCD自蒸馏方法，用金标条件下教师软目标替代one-hot，提升新任务准确率并减少退化。
+提出Gold-Conditioned Distillation，让同一模型以金答案为条件作教师，软化SFT目标并提升新任务准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.25497)
 

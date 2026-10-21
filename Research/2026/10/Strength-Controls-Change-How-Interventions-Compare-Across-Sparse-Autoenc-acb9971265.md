@@ -2,15 +2,15 @@
 title: "Strength Controls Change How Interventions Compare Across Sparse Autoencoder Codes"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26489"
-tags: ["稀疏自编码器", "强度控制", "KL校准"]
+tags: ["稀疏自编码器", "干预强度", "校准"]
 ---
 
 # Strength Controls Change How Interventions Compare Across Sparse Autoencoder Codes
 
-比较SAE干预在范数匹配与全输出KL校准下的效果差异，指出校准可作为残余分歧的诊断手段。
+研究SAE代码干预比较中的强度控制，发现全输出KL校准在整体补丁下更稳定。
 
 [阅读原文](https://arxiv.org/abs/2610.26489)
 

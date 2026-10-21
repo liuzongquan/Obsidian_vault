@@ -2,15 +2,15 @@
 title: "Belief Coevolution in a Social Network of Generalist and Specialist Large Language Models: A Controlled Study"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.27512"
-tags: ["CoevolveSim", "信念演化", "多Agent仿真"]
+tags: ["CoevolveSim", "信念扩散", "多智能体"]
 ---
 
 # Belief Coevolution in a Social Network of Generalist and Specialist Large Language Models: A Controlled Study
 
-提出CoevolveSim框架研究网络化LLM群体中的信念扩散，发现微调专家模型显著改变群体共识。
+提出CoevolveSim框架，发现微调专家模型显著改变网络群体共识并产生持续性影响不对称。
 
 [阅读原文](https://arxiv.org/abs/2607.27512)
 

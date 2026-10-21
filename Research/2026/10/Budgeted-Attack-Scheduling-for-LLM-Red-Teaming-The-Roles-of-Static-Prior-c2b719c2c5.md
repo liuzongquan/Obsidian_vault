@@ -3,14 +3,14 @@ title: "Budgeted Attack Scheduling for LLM Red-Teaming: The Roles of Static Prio
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 78
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25897"
-tags: ["越狱调度", "红队评估", "攻击预算"]
+tags: ["红队测试", "攻击调度", "越狱"]
 ---
 
 # Budgeted Attack Scheduling for LLM Red-Teaming: The Roles of Static Priors, Semantic Guidance, and Online Feedback
 
-将越狱红队形式化为预算约束下的攻击调度问题，比较历史ASR、语义引导与在线反馈三类信号的适用条件。
+研究有限预算下越狱攻击调度，比较历史ASR、语义引导和在线反馈三种信号。
 
 [阅读原文](https://arxiv.org/abs/2610.25897)
 

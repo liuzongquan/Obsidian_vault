@@ -2,15 +2,15 @@
 title: "Not What, But How: A Framework for Auditing LLM Responses across Positioning, Generalization, Anthropomorphism, and Maxims"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02493"
-tags: ["FRANZ", "回答审计", "SQUARE语料"]
+tags: ["FRANZ", "SQUARE", "回复审计"]
 ---
 
 # Not What, But How: A Framework for Auditing LLM Responses across Positioning, Generalization, Anthropomorphism, and Maxims
 
-提出FRANZ从文化定位、泛化用语、拟人化与格莱斯准则四维审计LLM回答，并发布37.6万问题语料。
+提出FRANZ四维回复沟通审计框架，并发布37.6万条主观问题语料SQUARE。
 
 [阅读原文](https://arxiv.org/abs/2606.02493)
 

@@ -2,15 +2,15 @@
 title: "How to Reduce Whisper Hallucination"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32560"
-tags: ["Whisper幻觉", "语音识别", "合成正样本"]
+tags: ["Whisper", "幻觉抑制", "语音合成正例"]
 ---
 
 # How to Reduce Whisper Hallucination
 
-用合成幻觉短语作正样本微调Whisper，静音幻觉率从61.9%降至2.4%，短语召回从69.8%升至82.7%。
+合成幻觉短语作为正例微调Whisper，静音幻觉率从61.9%降至2.4%并提升短语召回。
 
 [阅读原文](https://arxiv.org/abs/2609.32560)
 

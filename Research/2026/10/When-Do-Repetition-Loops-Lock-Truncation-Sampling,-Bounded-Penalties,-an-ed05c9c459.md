@@ -2,15 +2,15 @@
 title: "When Do Repetition Loops Lock? Truncation Sampling, Bounded Penalties, and a Blind Spot in DRY"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24715"
-tags: ["重复循环", "DRY-C", "采样截断"]
+tags: ["重复循环", "DRY采样", "DRY-C"]
 ---
 
 # When Do Repetition Loops Lock? Truncation Sampling, Bounded Penalties, and a Blind Spot in DRY
 
-分析重复循环的逃逸条件，指出DRY采样器在长重复片段上的惩罚盲区，并提出DRY-C抑制循环。
+分析重复循环的逃离条件，指出DRY采样盲区并提出DRY-C，在720次结构化生成中无循环。
 
 [阅读原文](https://arxiv.org/abs/2610.24715)
 

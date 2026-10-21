@@ -2,15 +2,15 @@
 title: "ClinSeekAgent: Automating Multimodal Evidence Seeking for Agentic Clinical Reasoning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.20176"
-tags: ["临床Agent", "多模态证据", "主动搜寻"]
+tags: ["ClinSeekAgent", "临床推理", "多模态证据"]
 ---
 
 # ClinSeekAgent: Automating Multimodal Evidence Seeking for Agentic Clinical Reasoning
 
-提出主动搜寻多模态证据的临床Agent，在原始病历上把多模态任务F1从60.0提升至62.5。
+提出主动检索EHR与影像证据的ClinSeekAgent，多模态任务F1由66.5升至68.8。
 
 [阅读原文](https://arxiv.org/abs/2605.20176)
 

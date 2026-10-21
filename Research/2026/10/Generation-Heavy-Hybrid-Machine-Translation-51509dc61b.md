@@ -2,15 +2,15 @@
 title: "Generation-Heavy Hybrid Machine Translation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 62
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25107"
-tags: ["混合机器翻译", "GHMT", "过生成"]
+tags: ["混合机器翻译", "生成式过度生成", "低资源MT"]
 ---
 
 # Generation-Heavy Hybrid Machine Translation
 
-博士论文提出生成密集型混合机器翻译，利用目标语符号资源过生成结构变体再用统计模型筛选，缓解资源不对称。
+博士论文提出生成密集型混合MT，用目标语资源过度生成并统计选择，降低源目标资源对称性依赖。
 
 [阅读原文](https://arxiv.org/abs/2610.25107)
 

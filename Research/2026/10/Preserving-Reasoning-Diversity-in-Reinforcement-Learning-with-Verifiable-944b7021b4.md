@@ -2,15 +2,15 @@
 title: "Preserving Reasoning Diversity in Reinforcement Learning with Verifiable Rewards via Adaptive Replay"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24236"
-tags: ["RLVR", "TAR", "推理多样性"]
+tags: ["TAR", "RLVR", "推理多样性"]
 ---
 
 # Preserving Reasoning Diversity in Reinforcement Learning with Verifiable Rewards via Adaptive Replay
 
-提出TAR自适应回放框架，在RLVR中重放基座模型的多样正确解法，减少推理多样性损失与遗忘。
+论文分析 RLVR 抑制推理模式多样性的有限样本动力学，提出 TAR 自适应回放机制，在六个数学基准与两个 Qwen2.5 规模上兼顾性能与多样性。
 
 [阅读原文](https://arxiv.org/abs/2610.24236)
 

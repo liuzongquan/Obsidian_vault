@@ -2,15 +2,15 @@
 title: "Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26809"
-tags: ["安全中训练", "ASR降81%", "Qwen3"]
+tags: ["安全中训练", "攻击成功率", "Qwen3"]
 ---
 
 # Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability
 
-提出安全中训练阶段，相对Qwen3基座将攻击成功率降低72-81%并同时提升通用能力。
+提出介于预训练与后训练之间的安全中训练阶段，相比Qwen3基座模型平均攻击成功率下降72%-81%且通用能力提升。
 
 [阅读原文](https://arxiv.org/abs/2610.26809)
 

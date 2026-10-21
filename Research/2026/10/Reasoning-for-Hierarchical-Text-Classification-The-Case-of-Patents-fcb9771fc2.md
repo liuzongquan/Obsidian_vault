@@ -2,15 +2,15 @@
 title: "Reasoning for Hierarchical Text Classification: The Case of Patents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.07167"
-tags: ["层级文本分类", "专利分类", "RHC"]
+tags: ["层级分类", "专利分类", "RHC"]
 ---
 
 # Reasoning for Hierarchical Text Classification: The Case of Patents
 
-提出RHC将层级文本分类改写为逐步推理任务，经冷启动与强化学习训练，准确率提升约3%。
+提出RHC将层级文本分类转为逐步推理，专利分类准确率与宏F1比SFT高约3%。
 
 [阅读原文](https://arxiv.org/abs/2510.07167)
 

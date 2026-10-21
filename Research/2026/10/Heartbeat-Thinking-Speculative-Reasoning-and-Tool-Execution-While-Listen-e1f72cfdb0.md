@@ -3,14 +3,14 @@ title: "Heartbeat Thinking: Speculative Reasoning and Tool Execution While Liste
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26233"
-tags: ["Heartbeat", "推测执行", "语音智能体"]
+tags: ["Heartbeat Thinking", "实时语音", "投机推理"]
 ---
 
 # Heartbeat Thinking: Speculative Reasoning and Tool Execution While Listening in Realtime Voice Agents
 
-提出Heartbeat Thinking，边听边推演并调用工具，FDBench工具覆盖升16点、延迟降36.4%。
+提出Heartbeat Thinking，在用户说话期间投机执行推理与工具调用，FDBench v3上工具覆盖提升16个百分点、时延降36.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.26233)
 

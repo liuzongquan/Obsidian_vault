@@ -2,15 +2,15 @@
 title: "Acharya 2.0: An AI Tutor for Self-Learning Subjects in Hindi"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25192"
-tags: ["Acharya 2.0", "印地语", "RAG"]
+tags: ["Acharya 2.0", "印地语AI导师", "RAG"]
 ---
 
 # Acharya 2.0: An AI Tutor for Self-Learning Subjects in Hindi
 
-提出基于RAG的印地语AI辅导应用Acharya 2.0，帮助学生检索并交互学习课程内容。
+推出RAG驱动的印地语AI导师Acharya 2.0，以客户端-服务器Web应用提供教育内容问答。
 
 [阅读原文](https://arxiv.org/abs/2610.25192)
 

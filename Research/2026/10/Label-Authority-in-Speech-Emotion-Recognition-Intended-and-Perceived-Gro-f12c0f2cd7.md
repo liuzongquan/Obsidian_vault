@@ -2,15 +2,15 @@
 title: "Label Authority in Speech Emotion Recognition: Intended and Perceived Ground Truth in Emozionalmente"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26446"
 tags: ["语音情感识别", "标签权威", "Emozionalmente"]
 ---
 
 # Label Authority in Speech Emotion Recognition: Intended and Perceived Ground Truth in Emozionalmente
 
-在Emozionalmente语料上比较表达标签、听众多数与投票分布三种标签权威，指出评估须说明所预测的对象。
+比较表达标签、听众多数票和投票分布三种权威，指出SER评估应说明所预测标签类型。
 
 [阅读原文](https://arxiv.org/abs/2610.26446)
 

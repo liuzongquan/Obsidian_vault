@@ -2,15 +2,15 @@
 title: "The Super Emotion Dataset"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2505.15348"
-tags: ["SuperEmotion", "情感分类", "ModernBERT"]
+tags: ["情感分类", "SuperEmotion", "Shaver分类"]
 ---
 
 # The Super Emotion Dataset
 
-按Shaver情感分类体系整合多来源文本，发布SuperEmotion第二版并给出ModernBERT基线结果。
+发布按Shaver情感分类体系统一的大规模情感数据集第二版及ModernBERT基线。
 
 [阅读原文](https://arxiv.org/abs/2505.15348)
 

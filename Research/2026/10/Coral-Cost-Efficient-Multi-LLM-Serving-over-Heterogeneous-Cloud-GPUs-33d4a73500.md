@@ -1,16 +1,16 @@
 ---
 title: "Coral: Cost-Efficient Multi-LLM Serving over Heterogeneous Cloud GPUs"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 84
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.04357"
-tags: ["Coral", "多LLM服务", "异构GPU"]
+tags: ["Coral", "多模型服务", "异构GPU"]
 ---
 
 # Coral: Cost-Efficient Multi-LLM Serving over Heterogeneous Cloud GPUs
 
-Coral面向异构云GPU的多LLM服务，联合优化资源分配与副本策略，服务成本最高降2.79倍。
+提出Coral异构GPU多LLM服务系统，联合优化资源分配与副本策略，服务成本最多降2.79倍。
 
 [阅读原文](https://arxiv.org/abs/2605.04357)
 

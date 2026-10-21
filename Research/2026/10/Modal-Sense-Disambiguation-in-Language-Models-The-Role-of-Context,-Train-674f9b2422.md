@@ -2,15 +2,15 @@
 title: "Modal Sense Disambiguation in Language Models: The Role of Context, Training Domain, and Input Frequency"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25816"
-tags: ["情态歧义", "上下文", "语料统计"]
+tags: ["情态语义", "语境消歧", "语言模型"]
 ---
 
 # Modal Sense Disambiguation in Language Models: The Role of Context, Training Domain, and Input Frequency
 
-考察七个语言模型的情态歧义消解，大模型能利用上下文，小模型依赖训练语料分布。
+评测七个语言模型对情态词语义消歧，发现大模型能利用上下文，小模型和儿童语料模型缺乏一致敏感性。
 
 [阅读原文](https://arxiv.org/abs/2610.25816)
 

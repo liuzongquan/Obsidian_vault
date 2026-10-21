@@ -2,15 +2,15 @@
 title: "Expert L2 English Speech Evaluation on a Gaming PC: Accuracy, Fluency, and Prosody with XLS-R, XEUS, and PhoneticXeus"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26406"
-tags: ["oollim", "L2语音评测", "XLS-R"]
+tags: ["XLS-R", "发音评测", "韵律"]
 ---
 
 # Expert L2 English Speech Evaluation on a Gaming PC: Accuracy, Fluency, and Prosody with XLS-R, XEUS, and PhoneticXeus
 
-提出消费级PC可运行的L2英语语音评测系统oollim，三项维度相关性优于Azure API存档分数。
+提出可在消费级PC本地运行的L2英语评测系统oollim，结合XLS-R、XEUS表示与岭回归，在305条录音上超过Azure API。
 
 [阅读原文](https://arxiv.org/abs/2610.26406)
 

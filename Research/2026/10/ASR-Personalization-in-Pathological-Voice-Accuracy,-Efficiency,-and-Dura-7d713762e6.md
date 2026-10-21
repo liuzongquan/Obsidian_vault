@@ -1,16 +1,16 @@
 ---
 title: "ASR Personalization in Pathological Voice: Accuracy, Efficiency, and Duration Effects"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24572"
-tags: ["LoRA", "Whisper", "病理语音"]
+tags: ["Whisper LoRA", "病理语音", "个性化ASR"]
 ---
 
 # ASR Personalization in Pathological Voice: Accuracy, Efficiency, and Duration Effects
 
-组件级分析Whisper的LoRA适配，发现全注意力LoRA准确率最稳，中等长度语句获益最大而短长语句仍困难。
+分析Whisper在病理语音单说话人适配中的LoRA放置策略，发现全注意力LoRA在精度与时间上折中最优。
 
 [阅读原文](https://arxiv.org/abs/2610.24572)
 

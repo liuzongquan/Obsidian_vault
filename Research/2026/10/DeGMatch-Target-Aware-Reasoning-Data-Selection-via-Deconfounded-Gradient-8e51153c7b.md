@@ -2,15 +2,15 @@
 title: "DeGMatch: Target-Aware Reasoning Data Selection via Deconfounded Gradient Matching"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24963"
 tags: ["DeGMatch", "数据选择", "梯度匹配"]
 ---
 
 # DeGMatch: Target-Aware Reasoning Data Selection via Deconfounded Gradient Matching
 
-提出去混淆梯度匹配DeGMatch，通过中心化与去除主成分方向改进长推理轨迹的目标感知数据选择。
+提出去混淆梯度匹配DeGMatch，用于目标感知的推理数据选择，在数学、科学和代码任务优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.24963)
 

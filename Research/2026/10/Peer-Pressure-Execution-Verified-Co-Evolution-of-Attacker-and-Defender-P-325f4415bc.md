@@ -2,15 +2,15 @@
 title: "Peer Pressure: Execution-Verified Co-Evolution of Attacker and Defender Populations for Code Security"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24896"
-tags: ["PRPO", "代码安全", "攻防共进化"]
+tags: ["PRPO", "代码安全", "攻防共演化"]
 ---
 
 # Peer Pressure: Execution-Verified Co-Evolution of Attacker and Defender Populations for Code Security
 
-提出PRPO共演化攻防群体，7B审查模型平衡准确率64.8%，超安全监督微调与前沿模型。
+提出攻防种群共演化与执行验证奖励的PRPO，7B代码审查模型在四种未见应用上平衡准确率达64.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.24896)
 

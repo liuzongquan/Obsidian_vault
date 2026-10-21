@@ -1,16 +1,16 @@
 ---
 title: "Learning When to Abort in Transformer Planning: A Mechanistic Study"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25300"
-tags: ["Transformer规划", "错误检测", "中止token"]
+tags: ["Transformer规划", "中止令牌", "机制分析"]
 ---
 
 # Learning When to Abort in Transformer Planning: A Mechanistic Study
 
-训练模型检测无效转移并生成中止token，重试提升图与迷宫规划可靠性。
+研究Transformer规划中的无效转移检测，证明FFN宽度近最优并提升图、迷宫任务可靠性。
 
 [阅读原文](https://arxiv.org/abs/2610.25300)
 

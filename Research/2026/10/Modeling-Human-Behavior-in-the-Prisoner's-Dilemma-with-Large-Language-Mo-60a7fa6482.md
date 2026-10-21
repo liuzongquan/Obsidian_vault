@@ -2,15 +2,15 @@
 title: "Modeling Human Behavior in the Prisoner's Dilemma with Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23860"
-tags: ["囚徒困境", "合作行为", "Falcon 7B"]
+tags: ["囚徒困境", "行为模拟", "开源LLM"]
 ---
 
 # Modeling Human Behavior in the Prisoner's Dilemma with Large Language Models
 
-用五个开源LLM模拟重复囚徒困境，发现模型普遍过度合作，如洗牌设定下合作率超80%而人类为28.5%。
+论文用五个开源 LLM 在重复囚徒困境中模拟人类合作行为，发现模型普遍过度合作，洗牌对手情形下人类合作率 28.5% 而多个模型超 80%。
 
 [阅读原文](https://arxiv.org/abs/2610.23860)
 

@@ -2,15 +2,15 @@
 title: "How Well Do Vision-Language Models Understand Movies?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2506.06275"
-tags: ["MF2", "电影理解", "VLM评测"]
+tags: ["MF^2", "电影理解", "VLM基准"]
 ---
 
 # How Well Do Vision-Language Models Understand Movies?
 
-发布人工构建的MF2电影事实与虚构claim基准，20个开源与2个闭源模型表现均大幅落后人类。
+发布MF^2电影叙事理解基准，50余部影片850余对真假断言，22个模型显著落后人类。
 
 [阅读原文](https://arxiv.org/abs/2506.06275)
 

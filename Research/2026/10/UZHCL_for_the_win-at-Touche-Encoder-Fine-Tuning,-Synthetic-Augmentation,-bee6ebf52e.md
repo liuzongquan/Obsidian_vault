@@ -2,15 +2,15 @@
 title: "UZHCL_for_the_win at Touche: Encoder Fine-Tuning, Synthetic Augmentation, and an Underpowered Encoder-LLM Comparison"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 70
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17077"
-tags: ["谬误检测", "Touché 2026", "RoBERTa"]
+tags: ["Touche 2026", "RoBERTa", "谬误检测"]
 ---
 
 # UZHCL_for_the_win at Touche: Encoder Fine-Tuning, Synthetic Augmentation, and an Underpowered Encoder-LLM Comparison
 
-在Touché 2026三个子任务提交微调RoBERTa加LLM合成对比样本方案，基础赛道两个分类项第一。
+用RoBERTa-large加合成对比样本参赛，在Touche 2026分类子任务两个单元排名第一。
 
 [阅读原文](https://arxiv.org/abs/2610.17077)
 

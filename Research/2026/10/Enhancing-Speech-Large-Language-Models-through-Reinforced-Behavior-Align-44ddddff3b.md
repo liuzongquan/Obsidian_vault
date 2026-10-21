@@ -2,15 +2,15 @@
 title: "Enhancing Speech Large Language Models through Reinforced Behavior Alignment"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.03526"
-tags: ["VIRBA", "SpeechLM对齐", "CA-GRPO"]
+tags: ["SpeechLM", "行为对齐", "CA-GRPO"]
 ---
 
 # Enhancing Speech Large Language Models through Reinforced Behavior Alignment
 
-提出VIRBA强化学习框架，用跨声学组相对策略优化对齐同一语义在不同语音实现下的行为。
+提出跨声学不变强化学习框架VIRBA，用CA-GRPO提升语音大模型在扰动语音下的推理稳定性。
 
 [阅读原文](https://arxiv.org/abs/2509.03526)
 

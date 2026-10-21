@@ -2,15 +2,15 @@
 title: "LastWords: Boring Problems Revisited"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 60
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24894"
-tags: ["数字读法", "文本规范化", "LastWords"]
+tags: ["数字读法", "文本规范化", "前沿模型"]
 ---
 
 # LastWords: Boring Problems Revisited
 
-回顾2022年提出的“无聊难题”，指出数字名称读法已被前沿模型基本解决，但受限资源问题仍开放。
+回顾2022年提出的数字名称读法难题，指出最新前沿模型已基本解决，但受限域问题仍开放。
 
 [阅读原文](https://arxiv.org/abs/2610.24894)
 

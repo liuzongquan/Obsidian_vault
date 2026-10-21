@@ -2,15 +2,15 @@
 title: "Concept Representations in Vector Space: Toward an Interdisciplinary Study of Meaning Variation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 63
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25184"
-tags: ["概念表征", "句向量", "自由联想"]
+tags: ["概念表示", "句子嵌入", "语义变异"]
 ---
 
 # Concept Representations in Vector Space: Toward an Interdisciplinary Study of Meaning Variation
 
-提出用标准化诱发文本与句嵌入测量个体概念表征差异的框架，并演示共享度比较、相关变量与子群偏离三类分析。
+提出基于Transformer句嵌入的测量框架，将标准化联想反应映射到向量空间以分析概念表征差异。
 
 [阅读原文](https://arxiv.org/abs/2610.25184)
 

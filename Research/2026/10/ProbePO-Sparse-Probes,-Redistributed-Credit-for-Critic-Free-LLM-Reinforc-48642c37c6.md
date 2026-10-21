@@ -2,15 +2,15 @@
 title: "ProbePO: Sparse Probes, Redistributed Credit for Critic-Free LLM Reinforcement Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24515"
-tags: ["ProbePO", "信用分配", "GRPO"]
+tags: ["ProbePO", "信用分配", "无critic RL"]
 ---
 
 # ProbePO: Sparse Probes, Redistributed Credit for Critic-Free LLM Reinforcement Learning
 
-提出ProbePO，用稀疏探测重分配GRPO信用，18项比较中16项最优且训练时间省76%。
+提出ProbePO用有限探针预算估计部分解得预期奖励并重新分配轨迹级优势，18个模型基准对比中16个最优。
 
 [阅读原文](https://arxiv.org/abs/2610.24515)
 

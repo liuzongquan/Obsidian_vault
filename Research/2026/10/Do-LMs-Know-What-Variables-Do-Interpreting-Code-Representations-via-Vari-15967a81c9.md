@@ -2,15 +2,15 @@
 title: "Do LMs Know What Variables Do? Interpreting Code Representations via Variable Roles"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24118"
 tags: ["变量角色", "稀疏自编码器", "代码表示"]
 ---
 
 # Do LMs Know What Variables Do? Interpreting Code Representations via Variable Roles
 
-用Sajaniemi变量角色分类研究LLM代码表示，构建12.7万文件语料，比较探针与稀疏自编码器特征的可恢复性。
+论文用 Sajaniemi 变量角色分类法构建 12.7 万代码文件语料，考察 LLM 与 SAE 对累加、遍历等角色的可恢复性与可控性。
 
 [阅读原文](https://arxiv.org/abs/2610.24118)
 

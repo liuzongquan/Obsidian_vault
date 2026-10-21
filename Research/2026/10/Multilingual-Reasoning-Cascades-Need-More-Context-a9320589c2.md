@@ -2,15 +2,15 @@
 title: "Multilingual Reasoning Cascades Need More Context"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27306"
-tags: ["翻译级联", "多语言推理", "上下文注入"]
+tags: ["翻译级联", "多语言推理", "上下文增强"]
 ---
 
 # Multilingual Reasoning Cascades Need More Context
 
-提出无需训练的上下文感知翻译级联，在285种语言九个基准上对开放式生成显著提升。
+提出免训练上下文感知翻译级联，在九个多语言基准上显著提升开放式生成。
 
 [阅读原文](https://arxiv.org/abs/2606.27306)
 

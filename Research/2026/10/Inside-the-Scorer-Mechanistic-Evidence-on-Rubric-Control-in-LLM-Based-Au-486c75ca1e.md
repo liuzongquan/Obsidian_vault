@@ -2,15 +2,15 @@
 title: "Inside the Scorer: Mechanistic Evidence on Rubric Control in LLM-Based Automated Essay Scoring from 25 Base Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25724"
-tags: ["自动作文评分", "评分标准", "可解释"]
+tags: ["自动作文评分", "评分细则", "可解释性"]
 ---
 
 # Inside the Scorer: Mechanistic Evidence on Rubric Control in LLM-Based Automated Essay Scoring from 25 Base Models
 
-探测25个开源模型发现作文评分标准方向部分可分，但因果干预显示各标准缺乏独立控制。
+探测25个开源LLM发现作文总分可解码，但评分细则方向缺乏选择性，匹配干预仅比错配多约2%效果。
 
 [阅读原文](https://arxiv.org/abs/2610.25724)
 

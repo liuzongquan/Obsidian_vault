@@ -2,15 +2,15 @@
 title: "KEEP-Bench: Evaluating Evidence Preservation in Context Compression"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26827"
 tags: ["KEEP-Bench", "上下文压缩", "证据保留"]
 ---
 
 # KEEP-Bench: Evaluating Evidence Preservation in Context Compression
 
-发布KEEP-Bench诊断基准，测得最佳开源模型仅66.8%案例完整保留所需证据。
+提出KEEP-Bench诊断上下文压缩的证据保真度，最佳开源模型仅在66.8%的案例中保留全部必要证据。
 
 [阅读原文](https://arxiv.org/abs/2610.26827)
 

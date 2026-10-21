@@ -2,15 +2,15 @@
 title: "How Benchmark Graph Construction Shapes Multi-Hop KG Navigation: A Controlled Audit of PathQuestion and PathQuestion-Large"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26399"
-tags: ["PathQuestion", "知识图谱QA", "图构建"]
+tags: ["PathQuestion", "KGQA", "图构造"]
 ---
 
 # How Benchmark Graph Construction Shapes Multi-Hop KG Navigation: A Controlled Audit of PathQuestion and PathQuestion-Large
 
-审计PathQuestion等KGQA基准，发现换回源知识图谱会显著降低导航策略的答案准确率。
+对PathQuestion与PathQuestion-Large做受控审计，发现还原源知识图谱后导航精度显著下降，图构造影响任务难度。
 
 [阅读原文](https://arxiv.org/abs/2610.26399)
 

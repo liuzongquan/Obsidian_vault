@@ -2,15 +2,15 @@
 title: "Training Negatives Still Matter After Calibrating Answerability Readouts"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26461"
-tags: ["可答性", "负样本", "校准"]
+tags: ["可答性校准", "负样本", "SQuAD 2.0"]
 ---
 
 # Training Negatives Still Matter After Calibrating Answerability Readouts
 
-对比保留与删去训练负样本的可答性读出，发现校准无法弥补负样本缺失造成的排序损失。
+受控对比保留与删除训练负样本的可答性读数，发现即使校准后负样本仍影响排序与下游答案保留。
 
 [阅读原文](https://arxiv.org/abs/2610.26461)
 

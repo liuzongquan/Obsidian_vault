@@ -2,15 +2,15 @@
 title: "FisherEdit: Fisher Information Guided Knowledge Editing for Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25914"
-tags: ["FisherEdit", "知识编辑", "Llama-3"]
+tags: ["FisherEdit", "知识编辑", "Fisher信息"]
 ---
 
 # FisherEdit: Fisher Information Guided Knowledge Editing for Large Language Models
 
-提出FisherEdit，揭示投影类知识编辑鲁棒性源自更新正则，在Llama-3等上达SOTA。
+提出FisherEdit用Fisher几何的参数重要性正则替代零空间投影，在Llama-3等模型上实现更稳的序列知识编辑。
 
 [阅读原文](https://arxiv.org/abs/2610.25914)
 

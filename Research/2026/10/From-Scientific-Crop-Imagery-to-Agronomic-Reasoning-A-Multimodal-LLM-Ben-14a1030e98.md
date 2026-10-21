@@ -1,16 +1,16 @@
 ---
 title: "From Scientific Crop Imagery to Agronomic Reasoning: A Multimodal LLM Benchmark for Plant Phenotyping"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.09907"
 tags: ["PlantXpert", "植物表型", "多模态基准"]
 ---
 
 # From Scientific Crop Imagery to Agronomic Reasoning: A Multimodal LLM Benchmark for Plant Phenotyping
 
-发布PlantXpert植物表型多模态推理基准，含4351样本，微调可提升11个VLM表现。
+发布PlantXpert植物表型多模态推理基准，微调后多数模型准确率约70%，量化推理仍弱。
 
 [阅读原文](https://arxiv.org/abs/2604.09907)
 

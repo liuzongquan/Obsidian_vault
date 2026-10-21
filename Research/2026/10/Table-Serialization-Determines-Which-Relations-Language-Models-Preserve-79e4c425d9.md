@@ -2,15 +2,15 @@
 title: "Table Serialization Determines Which Relations Language Models Preserve"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24798"
-tags: ["表格序列化", "关系局部性", "检索任务"]
+tags: ["表格序列化", "关系局部性", "行主序"]
 ---
 
 # Table Serialization Determines Which Relations Language Models Preserve
 
-研究表格序列化对查找任务的影响，行优先利于高表、列优先利于宽表，并提出“关系局部性”解释。
+研究表格序列化对查找的影响，发现行主序适合高表、列主序适合宽表，错误呈关系局部性。
 
 [阅读原文](https://arxiv.org/abs/2610.24798)
 

@@ -2,15 +2,15 @@
 title: "Ask Less, Ask Better: Allocating User Attention in Proactive LLM Agents with Interruption Budgets"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24411"
-tags: ["打断预算", "主动提问", "用户注意力"]
+tags: ["打断预算", "主动Agent", "用户注意力"]
 ---
 
 # Ask Less, Ask Better: Allocating User Attention in Proactive LLM Agents with Interruption Budgets
 
-提出主动Agent提问评估协议，用打断预算与注意力成本区分提问频率与质量，八模型测试中成本降36-73%仍保86-94%奖励。
+论文提出区分提问频率与提问质量的评估协议，将 Agent 提问限制在 1-3 次可在保留 86-94% 任务奖励的同时降低 36-73% 注意力成本。
 
 [阅读原文](https://arxiv.org/abs/2610.24411)
 

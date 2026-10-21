@@ -2,15 +2,15 @@
 title: "Enriching Patent Claim Generation with European Patent Dataset"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2505.12568"
-tags: ["EPD", "欧洲专利", "权利要求生成"]
+tags: ["欧洲专利", "权利要求生成", "EPD"]
 ---
 
 # Enriching Patent Claim Generation with European Patent Dataset
 
-发布欧洲专利数据集EPD，在其上微调的LLM在权利要求质量与跨域泛化上优于此前数据集训练的模型。
+发布欧洲专利数据集EPD，微调LLM在权利要求质量和跨域泛化上超过此前数据集及GPT-4o。
 
 [阅读原文](https://arxiv.org/abs/2505.12568)
 

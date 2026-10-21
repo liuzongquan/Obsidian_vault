@@ -2,15 +2,15 @@
 title: "What RL Brings to Reasoning: A Few Decisions the Base Model Would Not Make"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 85
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24663"
-tags: ["RLVR", "Qwen3-4B", "AIME"]
+tags: ["RLVR", "Qwen3-4B", "推理增益"]
 ---
 
 # What RL Brings to Reasoning: A Few Decisions the Base Model Would Not Make
 
-在Qwen3-4B上用生成时干预分析RL收益来源，仅在约4%位置借用RL模型token即可恢复90.5%的pass@1提升。
+通过生成时干预发现，RLVR主要改变少量关键决策，替换约4%位置可恢复90.5%的pass@1增益。
 
 [阅读原文](https://arxiv.org/abs/2610.24663)
 

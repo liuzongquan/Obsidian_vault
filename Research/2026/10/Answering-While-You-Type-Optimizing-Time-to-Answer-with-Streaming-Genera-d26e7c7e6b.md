@@ -2,15 +2,15 @@
 title: "Answering While You Type: Optimizing Time-to-Answer with Streaming Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26296"
-tags: ["流式生成", "首字延迟", "边输边算"]
+tags: ["流式生成", "首答延迟", "扩散LM"]
 ---
 
 # Answering While You Type: Optimizing Time-to-Answer with Streaming Generation
 
-研究流式生成范式，在用户输入过程中即开始生成并迭代修正，缩短可见等待时间。
+提出流式生成解码范式，在请求尚未完成时即开始生成并随输入修订，以降低用户可见等待时间。
 
 [阅读原文](https://arxiv.org/abs/2610.26296)
 

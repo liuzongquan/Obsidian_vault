@@ -2,15 +2,15 @@
 title: "Hear2Act: Benchmarking When Prosody Should Change What an Assistant Does"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.19515"
-tags: ["Hear2Act", "韵律线索", "语音Agent"]
+tags: ["Hear2Act", "韵律理解", "语音Agent"]
 ---
 
 # Hear2Act: Benchmarking When Prosody Should Change What an Assistant Does
 
-发布480场景Hear2Act基准，发现原始音频几乎不提升任务成功率，而显式文本化信息可提至39.6%。
+发布Hear2Act480场景基准，发现原始音频帮助有限，显式文本化未解决状态才显著提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2608.19515)
 

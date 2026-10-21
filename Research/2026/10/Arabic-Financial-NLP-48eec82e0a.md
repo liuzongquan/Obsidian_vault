@@ -2,15 +2,15 @@
 title: "Arabic Financial NLP"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 70
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25854"
-tags: ["阿拉伯语", "金融NLP", "综述"]
+tags: ["阿拉伯语金融NLP", "数字人文", "文档溯源"]
 ---
 
 # Arabic Financial NLP
 
-综述阿拉伯语金融NLP，从语料构建、文本处理到摘要与检索问答，强调文献溯源。
+综述阿拉伯语金融NLP，从语料处理到摘要与检索问答，强调语言语境、文档溯源与解释判断应保留在证据链中。
 
 [阅读原文](https://arxiv.org/abs/2610.25854)
 

@@ -3,14 +3,14 @@ title: "SoK: PIAtlas: Decomposing the Unbounded Prompt Injection Attack Space"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24999"
-tags: ["PIAtlas", "提示注入", "分类体系"]
+tags: ["提示注入", "PIAtlas", "安全分类"]
 ---
 
 # SoK: PIAtlas: Decomposing the Unbounded Prompt Injection Attack Space
 
-发布提示注入系统化分类PIAtlas与最大公共数据集集合PICorpus，揭示基准覆盖缺口。
+提出PIAtlas提示注入分类体系，发布最大公开注入数据集并映射数千条记录。
 
 [阅读原文](https://arxiv.org/abs/2610.24999)
 

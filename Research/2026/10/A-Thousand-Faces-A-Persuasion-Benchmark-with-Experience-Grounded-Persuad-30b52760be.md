@@ -2,15 +2,15 @@
 title: "A Thousand Faces: A Persuasion Benchmark with Experience-Grounded Persuadees Informed by Psychology and Pragmatics"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25206"
-tags: ["ATF-Persu", "说服基准", "千人设"]
+tags: ["ATF-Persu", "说服基准", "人格化"]
 ---
 
 # A Thousand Faces: A Persuasion Benchmark with Experience-Grounded Persuadees Informed by Psychology and Pragmatics
 
-构建含200话题1000人设的说服基准ATF-Persu，测评显示模型说服成功率低于三个对比基准。
+构建千人千面的说服基准ATF-Persu，将经历与信念理由关联，发现现有模型说服成功率低于对照基准。
 
 [阅读原文](https://arxiv.org/abs/2610.25206)
 

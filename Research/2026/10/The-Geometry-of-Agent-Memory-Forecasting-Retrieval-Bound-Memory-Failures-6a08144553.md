@@ -2,15 +2,15 @@
 title: "The Geometry of Agent Memory: Forecasting Retrieval-Bound Memory Failures, and Characterizing Its Limits"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26433"
-tags: ["智能体记忆", "检索几何", "LongMemEval"]
+tags: ["Agent记忆", "检索失败", "几何特征"]
 ---
 
 # The Geometry of Agent Memory: Forecasting Retrieval-Bound Memory Failures, and Characterizing Its Limits
 
-研究记忆几何特征能否在生成前预测答案正确性，控制难度后未观察到显著增益。
+研究对话轮次、记忆与查询的几何关系能否预测答案正确性，发现控制难度后几何特征无显著增益。
 
 [阅读原文](https://arxiv.org/abs/2610.26433)
 

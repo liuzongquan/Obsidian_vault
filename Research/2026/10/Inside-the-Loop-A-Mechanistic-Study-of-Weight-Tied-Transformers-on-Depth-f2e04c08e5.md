@@ -2,15 +2,15 @@
 title: "Inside the Loop: A Mechanistic Study of Weight-Tied Transformers on Depth-Bound Algorithmic Tasks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24135"
-tags: ["权重共享", "循环模型", "算法任务"]
+tags: ["循环Transformer", "权重共享", "算法任务"]
 ---
 
 # Inside the Loop: A Mechanistic Study of Weight-Tied Transformers on Depth-Bound Algorithmic Tasks
 
-研究权重共享循环Transformer，发现其按迭代逐步推进算法中间节点，同深度非共享模型无法求解。
+机制分析循环Transformer在有向置换遍历任务上逐跳推进，相同有效深度的非共享模型在同等训练下无法求解。
 
 [阅读原文](https://arxiv.org/abs/2610.24135)
 

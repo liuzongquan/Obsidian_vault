@@ -2,15 +2,15 @@
 title: "CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25078"
-tags: ["CoEvo-RSI", "脑体失配", "Qwen3.5"]
+tags: ["CoEvo-RSI", "模型-框架协同", "RSI智能体"]
 ---
 
 # CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?
 
-提出CoEvo-RSI双向历史继承，缓解模型-框架脑体失配，Qwen3.5-9B在多场景超越更大模型。
+提出CoEvo-RSI模型-框架协同进化，在TraceElephant上超DeepSeek-V4-Pro 14.16点。
 
 [阅读原文](https://arxiv.org/abs/2610.25078)
 

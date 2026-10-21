@@ -2,15 +2,15 @@
 title: "Security and Privacy Taxonomy Generation from Mobile App Reviews"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-10-20T12:00:00+08:00"
+score: 70
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.09049"
-tags: ["隐私分类体系", "应用评论", "TaxoScale"]
+tags: ["TaxoScale", "应用评论", "分类体系"]
 ---
 
 # Security and Privacy Taxonomy Generation from Mobile App Reviews
 
-构建60余万条隐私安全相关应用评论语料，提出TaxoScale流水线实现大规模分类体系自动扩展。
+提出TaxoScale流水线，从60万余条过滤后的应用评论自动扩展隐私与安全分类体系。
 
 [阅读原文](https://arxiv.org/abs/2608.09049)
 

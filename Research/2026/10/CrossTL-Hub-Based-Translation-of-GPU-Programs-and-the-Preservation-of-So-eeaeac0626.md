@@ -2,15 +2,15 @@
 title: "CrossTL: Hub-Based Translation of GPU Programs and the Preservation of Source Rules"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 66
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2508.21256"
-tags: ["CrossTL", "GPU程序翻译", "源规则保持"]
+tags: ["CrossTL", "GPU翻译", "语义保真"]
 ---
 
 # CrossTL: Hub-Based Translation of GPU Programs and the Preservation of Source Rules
 
-提出经CrossGL枢纽的GPU程序翻译器CrossTL，规则携带原型消除39处分歧中的34处。
+开源CrossTL经中心语言在十种GPU语言间翻译，规则携带原型消除39处分歧中的34处。
 
 [阅读原文](https://arxiv.org/abs/2508.21256)
 

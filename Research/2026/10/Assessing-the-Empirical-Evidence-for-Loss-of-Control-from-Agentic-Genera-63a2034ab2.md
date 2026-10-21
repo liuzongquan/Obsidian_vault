@@ -1,16 +1,16 @@
 ---
 title: "Assessing the Empirical Evidence for Loss of Control from Agentic General-Purpose AI"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25241"
-tags: ["失控风险", "Agentic AI", "证据评估"]
+tags: ["失控风险", "智能体安全", "证据评估"]
 ---
 
 # Assessing the Empirical Evidence for Loss of Control from Agentic General-Purpose AI
 
-评估19项实证研究，判定智能体通用AI失控风险证据为弱可信。
+系统评估19项研究，认为智能体通用AI失控风险的实证证据仅“弱可信”。
 
 [阅读原文](https://arxiv.org/abs/2610.25241)
 

@@ -2,15 +2,15 @@
 title: "Modeling Discourse Profiles in Climate Misinformation Discourse"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 64
-published: "2026-10-20T12:00:00+08:00"
+score: 68
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24489"
-tags: ["气候错误信息", "话语画像", "TikTok"]
+tags: ["气候虚假信息", "话语画像", "TikTok数据"]
 ---
 
 # Modeling Discourse Profiles in Climate Misinformation Discourse
 
-基于TikTok气候话语数据聚类构造修辞话语画像，并以晚融合方式提升细粒度气候错误信息分类效果。
+论文在 TikTok 气候讨论数据上聚类出反复出现的修辞画像，并以晚期融合方式提升细粒度气候虚假信息分类的宏 F1。
 
 [阅读原文](https://arxiv.org/abs/2610.24489)
 

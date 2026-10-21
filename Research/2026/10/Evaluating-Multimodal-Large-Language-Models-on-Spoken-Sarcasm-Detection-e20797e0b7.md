@@ -2,15 +2,15 @@
 title: "Evaluating Multimodal Large Language Models on Spoken Sarcasm Detection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.15476"
-tags: ["讽刺检测", "多模态LLM", "MUStARD++"]
+tags: ["讽刺检测", "多模态LLM", "语音"]
 ---
 
 # Evaluating Multimodal Large Language Models on Spoken Sarcasm Detection
 
-系统评测LLM与多模态LLM在英文与中文语音讽刺检测上的表现，Qwen2.5-Omni零样本表现最强。
+系统评估LLM与多模态LLM的语音讽刺检测，发现音频单模态最强，Qwen2.5-Omni零样本最佳。
 
 [阅读原文](https://arxiv.org/abs/2509.15476)
 

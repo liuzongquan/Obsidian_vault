@@ -2,15 +2,15 @@
 title: "PlotGround: Grounding Plot Digitization in Real Scientific Figures and Their Source Data"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06825"
 tags: ["PlotGround", "图表数字化", "bioRxiv"]
 ---
 
 # PlotGround: Grounding Plot Digitization in Real Scientific Figures and Their Source Data
 
-提出PlotGround从真实论文图表与作者源数据构建基准，最佳模型在±5%容差下准确率87.5%。
+构建PlotGround-1k真实论文图表基准，容差收紧至±2%时所有模型准确率下降11-24点。
 
 [阅读原文](https://arxiv.org/abs/2610.06825)
 

@@ -2,15 +2,15 @@
 title: "AURAL: Adaptive Latent Reasoning with Joint Chunk for Speech Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.01560"
-tags: ["AURAL", "潜在推理", "语音语言模型"]
+tags: ["AURAL", "语音推理", "隐式推理"]
 ---
 
 # AURAL: Adaptive Latent Reasoning with Joint Chunk for Speech Language Models
 
-提出AURAL在潜在空间建模多条推理并分块预测，Qwen2.5-Omni首token时间从1.22秒降至0.10秒。
+提出AURAL隐式推理与68.3万条语音语料，Qwen2.5-Omni首token时延降低11.8倍。
 
 [阅读原文](https://arxiv.org/abs/2610.01560)
 

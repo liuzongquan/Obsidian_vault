@@ -2,15 +2,15 @@
 title: "Move by Move: Measuring and Steering How LLMs Conduct Psychotherapy"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.21325"
-tags: ["心理治疗", "治疗行为本体", "LLM"]
+tags: ["心理治疗", "治疗动作", "LLM临床"]
 ---
 
 # Move by Move: Measuring and Steering How LLMs Conduct Psychotherapy
 
-构建十类治疗行为本体并大规模分析LLM会话，发现模型过度使用探询且忽视常用CBT技术。
+构建十类治疗动作本体并大规模分析，发现模型过度使用追问、忽视CBT常用技术。
 
 [阅读原文](https://arxiv.org/abs/2608.21325)
 

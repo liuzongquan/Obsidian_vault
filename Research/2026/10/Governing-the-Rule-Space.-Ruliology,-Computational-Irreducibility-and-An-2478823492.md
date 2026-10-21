@@ -2,15 +2,15 @@
 title: "Governing the Rule Space. Ruliology, Computational Irreducibility and Anticipatory Governance of Quantum Technologies"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 62
-published: "2026-10-20T12:00:00+08:00"
+score: 68
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26423"
-tags: ["量子治理", "规则空间", "前瞻监管"]
+tags: ["量子治理", "规则空间", "前瞻治理"]
 ---
 
 # Governing the Rule Space. Ruliology, Computational Irreducibility and Anticipatory Governance of Quantum Technologies
 
-从规则学与计算不可约性出发提出前瞻性监管框架，并以欧洲量子战略为案例，非AI主题。
+提出面向量子技术的前瞻性规制框架，以规则、变换与轨迹概念区分监管路径，并以欧洲量子战略为案例。
 
 [阅读原文](https://arxiv.org/abs/2610.26423)
 

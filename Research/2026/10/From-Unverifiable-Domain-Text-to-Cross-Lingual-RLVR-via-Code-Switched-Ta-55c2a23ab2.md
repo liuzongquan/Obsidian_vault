@@ -3,14 +3,14 @@ title: "From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Ta
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 82
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25399"
-tags: ["RLVR", "语码转换", "跨语言"]
+tags: ["代码切换", "跨语言RLVR", "韩语医疗"]
 ---
 
 # From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Task Synthesis
 
-提出语码转换任务合成，从英文领域文本生成可验证跨语言RLVR任务，韩语医疗等基准优于基线。
+提出代码切换任务合成，从不可验证英语领域文本构建跨语言RLVR任务，在韩语医疗等基准优于单语基线。
 
 [阅读原文](https://arxiv.org/abs/2610.25399)
 

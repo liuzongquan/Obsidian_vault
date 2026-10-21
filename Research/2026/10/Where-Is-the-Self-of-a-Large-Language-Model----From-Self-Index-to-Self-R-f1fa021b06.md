@@ -2,15 +2,15 @@
 title: "Where Is the \"Self\" of a Large Language Model? -- From Self-Index to Self-Reference"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.16717"
-tags: ["自我指涉", "自指标", "Qwen3.8-27B"]
+tags: ["自我指涉", "Qwen3.8", "残差流"]
 ---
 
 # Where Is the "Self" of a Large Language Model? -- From Self-Index to Self-Reference
 
-区分自我指标与自我指涉两级功能，在八个开源模型上发现二者嵌套且不随模型规模变化。
+区分自我索引与自我指涉两级能力，在八个开源模型中用表示分析与干预验证其嵌套关系。
 
 [阅读原文](https://arxiv.org/abs/2610.16717)
 

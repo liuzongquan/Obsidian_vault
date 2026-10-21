@@ -2,15 +2,15 @@
 title: "SWE-Residual: Evaluating Starting-State Robustness of Coding Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25899"
-tags: ["SWE-Residual", "编码Agent", "起始态鲁棒"]
+tags: ["SWE-Residual", "编码智能体", "起始状态"]
 ---
 
 # SWE-Residual: Evaluating Starting-State Robustness of Coding Agents
 
-提出SWE-Residual基准含198个残留状态，五个前沿编码Agent成功率下降20.6至53.5个百分点。
+提出SWE-Residual基准，发现继承未完成工作使前沿编码智能体成功率下降20.6-53.5点。
 
 [阅读原文](https://arxiv.org/abs/2610.25899)
 

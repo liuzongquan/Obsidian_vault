@@ -2,15 +2,15 @@
 title: "Efficiency Measured in English: Tokeniser Coverage Bounds Small Language Models on Indic Scripts"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24818"
-tags: ["分词器", "Indic文字", "TinyLlama"]
+tags: ["分词器覆盖", "印度文字", "TinyLlama"]
 ---
 
 # Efficiency Measured in English: Tokeniser Coverage Bounds Small Language Models on Indic Scripts
 
-分析TinyLlama在11种印度文字上的分词覆盖率，指出效率指标以英文衡量不成立，瓶颈在词表而非参数量。
+分析11种印度文字发现TinyLlama分词器覆盖不足，2048上下文下英语可用1528词而卡纳达语仅91词。
 
 [阅读原文](https://arxiv.org/abs/2610.24818)
 

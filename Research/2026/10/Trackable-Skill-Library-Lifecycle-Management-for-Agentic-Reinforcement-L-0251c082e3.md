@@ -2,15 +2,15 @@
 title: "Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25126"
-tags: ["TrackRL", "技能库", "技能生命周期"]
+tags: ["TrackRL", "技能库", "生命周期管理"]
 ---
 
 # Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning
 
-提出TrackRL，以组内随机对照估计每个技能的因果贡献，实现技能库全生命周期管理。
+提出TrackRL用随机对照追踪技能贡献，实现技能库生成到淘汰的全生命周期管理。
 
 [阅读原文](https://arxiv.org/abs/2610.25126)
 

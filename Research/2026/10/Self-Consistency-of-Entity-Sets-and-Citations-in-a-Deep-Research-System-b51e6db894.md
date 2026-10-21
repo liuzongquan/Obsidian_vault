@@ -2,15 +2,15 @@
 title: "Self-Consistency of Entity Sets and Citations in a Deep Research System under Repeated Prompting"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26421"
-tags: ["深度研究", "自一致性", "引用Jaccard"]
+tags: ["深度研究Agent", "自一致性", "引用稳定性"]
 ---
 
 # Self-Consistency of Entity Sets and Citations in a Deep Research System under Repeated Prompting
 
-重复同一提示运行深度研究系统十次，实体Jaccard中位数0.12、引用Jaccard低于0.02。
+对商用深度研究系统重复同一提示十次，实体Jaccard中位数0.12、引用Jaccard低于0.02，输出稳定性低。
 
 [阅读原文](https://arxiv.org/abs/2610.26421)
 

@@ -1,16 +1,16 @@
 ---
 title: "Chain of Retrieval: Multi-Aspect Iterative Search Expansion and Post-Order Search Aggregation for Full Paper Retrieval"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.10057"
 tags: ["Chain of Retrieval", "全文检索", "SciFullBench"]
 ---
 
 # Chain of Retrieval: Multi-Aspect Iterative Search Expansion and Post-Order Search Aggregation for Full Paper Retrieval
 
-提出CoR迭代全文检索框架，分解查询论文并后序聚合检索树，发布SciFullBench基准。
+提出CoR多视角迭代检索树与后序聚合，并发布SciFullBench全文论文检索基准。
 
 [阅读原文](https://arxiv.org/abs/2507.10057)
 

@@ -2,15 +2,15 @@
 title: "AD4EDU: Benchmarking University Lecture Audio Description across Accessibility Standards, Metrics, and Learner Preferences"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 73
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17042"
-tags: ["音频描述", "无障碍", "AD4Edu"]
+tags: ["AD4Edu", "音频描述", "无障碍"]
 ---
 
 # AD4EDU: Benchmarking University Lecture Audio Description across Accessibility Standards, Metrics, and Learner Preferences
 
-提出AD4Edu-Bench与可诊断指标AD4Edu-Eval，发现符合无障碍标准的描述未必满足盲人用户偏好。
+提出高校讲座音频描述基准与可规则诊断的评测指标，并收集盲人用户偏好数据。
 
 [阅读原文](https://arxiv.org/abs/2610.17042)
 

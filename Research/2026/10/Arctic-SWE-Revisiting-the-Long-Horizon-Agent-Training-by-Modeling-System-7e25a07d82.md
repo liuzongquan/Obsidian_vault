@@ -1,16 +1,16 @@
 ---
 title: "Arctic-SWE: Revisiting the Long Horizon Agent Training by Modeling-System Co-Design"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24914"
 tags: ["Arctic-SWE", "异步RL", "SWE-bench"]
 ---
 
 # Arctic-SWE: Revisiting the Long Horizon Agent Training by Modeling-System Co-Design
 
-提出异步RL框架Arctic-SWE，将Qwen3.5-4B在SWE-bench Verified提至62.0%，9B模型三项基准均显著提升。
+提出全异步RL框架Arctic-SWE，经模型-系统协同设计使Qwen3.5-4B在SWE-bench Verified上达62.0% pass@1。
 
 [阅读原文](https://arxiv.org/abs/2610.24914)
 

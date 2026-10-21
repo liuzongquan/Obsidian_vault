@@ -2,15 +2,15 @@
 title: "Safety Kernel: Mechanistic Alignment for Cross-Lingual Defense in LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24614"
-tags: ["安全核", "跨语言防御", "LoRA"]
+tags: ["Safety Kernel", "跨语言安全", "SK-Masked LoRA"]
 ---
 
 # Safety Kernel: Mechanistic Alignment for Cross-Lingual Defense in LLMs
 
-发现跨语言共享的安全神经元集合“安全核”，并提出SK-Masked LoRA约束适配维度以降低多语言攻击成功率。
+识别跨语言共享安全神经元Safety Kernel，并提出SK-Masked LoRA降低多语言攻击成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.24614)
 

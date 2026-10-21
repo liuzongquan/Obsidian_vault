@@ -2,15 +2,15 @@
 title: "Beyond Input Understanding: Diagnosing Multilingual Mathematical Reasoning with Directed Acyclic Trace Graphs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27715"
 tags: ["DATG", "多语言数学推理", "Qwen3"]
 ---
 
 # Beyond Input Understanding: Diagnosing Multilingual Mathematical Reasoning with Directed Acyclic Trace Graphs
 
-用有向无环轨迹图分析12种语言推理轨迹，发现推理语言本身会降低准确率，并提出两种重试控制。
+提出DATG有向无环轨迹图，发现非英语推理锚点覆盖与依赖保真度下降，并提出两种测试时重试控制。
 
 [阅读原文](https://arxiv.org/abs/2605.27715)
 

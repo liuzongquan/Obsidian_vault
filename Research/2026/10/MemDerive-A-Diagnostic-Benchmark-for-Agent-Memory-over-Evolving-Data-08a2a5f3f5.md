@@ -1,16 +1,16 @@
 ---
 title: "MemDerive: A Diagnostic Benchmark for Agent Memory over Evolving Data"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25373"
-tags: ["MemDerive", "Agent记忆", "演化数据"]
+tags: ["MemDerive", "智能体记忆", "派生状态"]
 ---
 
 # MemDerive: A Diagnostic Benchmark for Agent Memory over Evolving Data
 
-MemDerive用Datalog推导金标，诊断出记忆系统在派生状态上不及BM25。
+提出MemDerive诊断基准，用Datalog生成精确推导图，揭示记忆系统派生状态不及BM25。
 
 [阅读原文](https://arxiv.org/abs/2610.25373)
 

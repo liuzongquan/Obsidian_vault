@@ -2,15 +2,15 @@
 title: "CALM: Consistency-Aware Logit Masking in Decoding Space for Mitigating Overthinking of Large Reasoning Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25908"
 tags: ["CALM", "过度思考", "logit掩码"]
 ---
 
 # CALM: Consistency-Aware Logit Masking in Decoding Space for Mitigating Overthinking of Large Reasoning Models
 
-提出免训练解码干预CALM，抑制过渡词使token消耗降18.6-25.0%且准确率不降。
+提出训练无关的CALM解码干预，在步骤边界对Wait等过渡token做logit掩码，token消耗降18.6%-25.0%。
 
 [阅读原文](https://arxiv.org/abs/2610.25908)
 

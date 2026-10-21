@@ -2,15 +2,15 @@
 title: "QuasiLeak-Bench: Evaluating LLM-Based Privacy Detectors on Policy-Conditioned Quasi-Evidence Group Recovery"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21333"
-tags: ["QuasiLeak-Bench", "隐私检测", "准标识符"]
+tags: ["QuasiLeak-Bench", "准标识符", "隐私检测"]
 ---
 
 # QuasiLeak-Bench: Evaluating LLM-Based Privacy Detectors on Policy-Conditioned Quasi-Evidence Group Recovery
 
-提出策略条件下的准证据组恢复基准QuasiLeak-Bench，4B微调模型在留出文档上超过最强提示模型。
+发布策略条件下的准证据组恢复基准，本地4B模型微调后超过提示式最强模型。
 
 [阅读原文](https://arxiv.org/abs/2610.21333)
 

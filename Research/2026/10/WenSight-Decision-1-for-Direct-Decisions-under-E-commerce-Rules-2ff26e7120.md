@@ -2,15 +2,15 @@
 title: "WenSight-Decision-1 for Direct Decisions under E-commerce Rules"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26444"
-tags: ["WenSight", "电商决策", "Qwen3.5"]
+tags: ["WenSight-Decision-1", "电商决策", "Qwen3.5-9B"]
 ---
 
 # WenSight-Decision-1 for Direct Decisions under E-commerce Rules
 
-提出WenSight-Decision-1，微调Qwen3.5-9B直接按规则给选项打分，准确率从61.6%升至92.92%。
+微调Qwen3.5-9B得到电商规则决策模型，在1440个合成运营案例上准确率由61.60%升至92.92%。
 
 [阅读原文](https://arxiv.org/abs/2610.26444)
 

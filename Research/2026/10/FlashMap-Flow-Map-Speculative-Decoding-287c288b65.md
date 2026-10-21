@@ -2,15 +2,15 @@
 title: "FlashMap: Flow Map Speculative Decoding"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24365"
-tags: ["FlashMap", "投机解码", "Qwen3-8B"]
+tags: ["FlashMap", "投机解码", "流匹配"]
 ---
 
 # FlashMap: Flow Map Speculative Decoding
 
-提出FlashMap流映射投机解码器，以目标模型隐状态为条件一次生成整块草稿，Qwen3-8B上最高6.1倍无损加速。
+论文提出 FlashMap 流映射草稿器，以目标模型隐状态为条件一次前向生成整块 token 并建模块内依赖，在 Qwen3-8B 上最高 6.1 倍无损加速。
 
 [阅读原文](https://arxiv.org/abs/2610.24365)
 

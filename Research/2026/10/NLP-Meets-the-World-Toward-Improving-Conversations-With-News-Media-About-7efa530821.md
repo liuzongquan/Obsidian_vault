@@ -1,16 +1,16 @@
 ---
 title: "NLP Meets the World: Toward Improving Conversations With News Media About Natural Language Processing Research"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 68
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.10559"
-tags: ["NLP传播", "科学传播", "媒体沟通"]
+tags: ["NLP传播", "媒体沟通", "科研传播"]
 ---
 
 # NLP Meets the World: Toward Improving Conversations With News Media About Natural Language Processing Research
 
-面向NLP研究者提出与新闻媒体沟通的建议，聚焦术语、期望管理和伦理失败三类挑战。
+基于美欧科研传播框架，提出与媒体讨论NLP术语、预期与伦理失效的三类沟通建议。
 
 [阅读原文](https://arxiv.org/abs/2507.10559)
 

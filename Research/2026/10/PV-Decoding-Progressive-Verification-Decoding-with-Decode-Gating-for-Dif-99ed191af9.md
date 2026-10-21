@@ -2,15 +2,15 @@
 title: "PV-Decoding: Progressive Verification Decoding with Decode Gating for Diffusion Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24722"
-tags: ["PV-Decoding", "扩散语言模型", "投机解码"]
+tags: ["PV-Decoding", "扩散语言模型", "推测解码"]
 ---
 
 # PV-Decoding: Progressive Verification Decoding with Decode Gating for Diffusion Language Models
 
-提出PV-Decoding渐进验证解码框架，在三个扩散语言模型上减少8%-37%串行前向次数，最大精度下降1.3%。
+提出PV-Decoding渐进验证解码，将扩散模型前向次数减少8%-37%，最大精度下降1.3%。
 
 [阅读原文](https://arxiv.org/abs/2610.24722)
 

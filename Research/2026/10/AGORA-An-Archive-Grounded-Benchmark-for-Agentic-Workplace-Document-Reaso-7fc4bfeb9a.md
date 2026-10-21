@@ -2,15 +2,15 @@
 title: "AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.24526"
-tags: ["AGORA", "文档推理", "Agent基准"]
+tags: ["AGORA", "档案推理", "Agent基准"]
 ---
 
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
-发布AGORA基准，362个问题配9664份文档3.72亿token，最强模型准确率仅59.4%。
+发布Agora基准，362问对应9664份真实文档，最强模型准确率仅59.4%。
 
 [阅读原文](https://arxiv.org/abs/2606.24526)
 

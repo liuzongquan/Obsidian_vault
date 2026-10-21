@@ -2,15 +2,15 @@
 title: "LaMER: Language-Conditioned Multi-Expert Routing for Weakly Supervised Referring Expression Comprehension"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26404"
-tags: ["LaMER", "弱监督REC", "多专家路由"]
+tags: ["LaMER", "指代理解", "弱监督"]
 ---
 
 # LaMER: Language-Conditioned Multi-Expert Routing for Weakly Supervised Referring Expression Comprehension
 
-提出语言条件多专家路由框架LaMER，弱监督下RefCOCO Acc@IoU0.5达77.67%。
+提出语言条件多专家路由框架，弱监督REC在RefCOCO上Acc@0.5达77.67%。
 
 [阅读原文](https://arxiv.org/abs/2610.26404)
 

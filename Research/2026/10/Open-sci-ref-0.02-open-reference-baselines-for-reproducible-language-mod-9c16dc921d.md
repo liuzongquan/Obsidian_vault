@@ -1,16 +1,16 @@
 ---
 title: "Open-sci-ref-0.02: open reference baselines for reproducible language model and dataset comparison"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.09009"
-tags: ["open-sci-ref", "可复现基线", "Nemotron-CC-HQ"]
+tags: ["open-sci-ref", "参考基线", "可复现"]
 ---
 
 # Open-sci-ref-0.02: open reference baselines for reproducible language model and dataset comparison
 
-发布0.13B-1.7B开源参考基线，统一训练流程比较数据集，Nemotron-CC-HQ表现最强。
+发布0.13B至1.7B四尺度开源参考基线，指出Nemotron-CC-HQ在同算力下最强。
 
 [阅读原文](https://arxiv.org/abs/2509.09009)
 

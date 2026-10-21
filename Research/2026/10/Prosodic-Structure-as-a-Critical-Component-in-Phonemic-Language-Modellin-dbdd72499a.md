@@ -2,15 +2,15 @@
 title: "Prosodic Structure as a Critical Component in Phonemic Language Modelling at BabyLM Scale"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 69
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24172"
-tags: ["BabyLM", "韵律结构", "音素语言模型"]
+tags: ["韵律结构", "BabyLM", "音素语言模型"]
 ---
 
 # Prosodic Structure as a Critical Component in Phonemic Language Modelling at BabyLM Scale
 
-在BabyLM规模比较含韵律标注的音素流与正字法文本训练，韵素边界结构提升语义组织任务表现。
+论文在 BabyLM 规模比较正交文本与三档音系丰富度的音素语言模型，发现带韵律标注的音素流在语义组织任务上表现最好。
 
 [阅读原文](https://arxiv.org/abs/2610.24172)
 

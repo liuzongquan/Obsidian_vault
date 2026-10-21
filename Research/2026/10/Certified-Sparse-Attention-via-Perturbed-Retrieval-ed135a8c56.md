@@ -2,15 +2,15 @@
 title: "Certified Sparse Attention via Perturbed Retrieval"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24991"
 tags: ["稀疏注意力", "误差认证", "KV缓存"]
 ---
 
 # Certified Sparse Attention via Perturbed Retrieval
 
-提出扰动检索的稀疏注意力认证方法，读取键数随误差而非上下文长度增长，误差显著更低。
+提出带误差认证的稀疏注意力，在16K-128K上下文下90分位误差比基线低4.6-7.9倍。
 
 [阅读原文](https://arxiv.org/abs/2610.24991)
 

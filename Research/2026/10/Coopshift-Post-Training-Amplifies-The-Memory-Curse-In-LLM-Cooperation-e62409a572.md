@@ -2,15 +2,15 @@
 title: "Coopshift: Post-Training Amplifies The Memory Curse In LLM Cooperation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24086"
 tags: ["合作博弈", "记忆诅咒", "后训练"]
 ---
 
 # Coopshift: Post-Training Amplifies The Memory Curse In LLM Cooperation
 
-发现后训练放大记忆诅咒：可见历史变长时SFT与对齐模型合作率下降幅度超过基座。
+在七个模型谱系的七种社会困境中重复博弈，发现后训练放大了可见历史越长合作越低的记忆诅咒。
 
 [阅读原文](https://arxiv.org/abs/2610.24086)
 

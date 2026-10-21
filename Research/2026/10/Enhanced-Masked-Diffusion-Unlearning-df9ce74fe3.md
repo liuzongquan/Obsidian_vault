@@ -1,16 +1,16 @@
 ---
 title: "Enhanced Masked Diffusion Unlearning"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25447"
-tags: ["EMDU", "掩码扩散", "机器遗忘"]
+tags: ["EMDU", "扩散模型", "机器遗忘"]
 ---
 
 # Enhanced Masked Diffusion Unlearning
 
-EMDU改用锚点优先KL并全掩码答案，遗忘效果匹配或超过MDU。
+分析掩码扩散遗忘的两种失败模式，提出EMDU用anchor-first KL提升遗忘并保留效用。
 
 [阅读原文](https://arxiv.org/abs/2610.25447)
 

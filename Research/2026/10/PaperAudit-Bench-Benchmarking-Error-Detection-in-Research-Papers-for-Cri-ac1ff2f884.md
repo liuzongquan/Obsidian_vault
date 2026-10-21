@@ -2,15 +2,15 @@
 title: "PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.19916"
-tags: ["论文错误检测", "自动评审", "Qwen3-14B"]
+tags: ["PaperAudit", "论文错误检测", "自动评审"]
 ---
 
 # PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review
 
-发布含220篇论文2200余处注入错误的PaperAudit-Bench，Qwen3-14B在Detection@1达55.8% F1。
+发布220篇论文含2200+合成错误的基准，Qwen3-14B在Detection@1达55.8% F1。
 
 [阅读原文](https://arxiv.org/abs/2601.19916)
 

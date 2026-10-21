@@ -2,15 +2,15 @@
 title: "ASTOR: Benchmarking and Improving Autoformulation for Soft-Constraint Optimization with a Formal Grammar"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26819"
 tags: ["ASTOR", "软约束", "自动建模"]
 ---
 
 # ASTOR: Benchmarking and Improving Autoformulation for Soft-Constraint Optimization with a Formal Grammar
 
-提出ASTOR语法引导自动建模框架与SoftOR基准，在含软约束问题上取得最佳平均准确率。
+提出ASTOR将自然语言决策问题映射为文法引导的语法树再编译为优化代码，并发布软约束基准SoftOR。
 
 [阅读原文](https://arxiv.org/abs/2610.26819)
 

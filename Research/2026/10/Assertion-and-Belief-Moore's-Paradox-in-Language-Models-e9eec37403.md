@@ -2,15 +2,15 @@
 title: "Assertion and Belief: Moore's Paradox in Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25586"
-tags: ["摩尔悖论", "言语行为", "RSA"]
+tags: ["摩尔悖论", "言语行为", "LLM语用"]
 ---
 
 # Assertion and Belief: Moore's Paradox in Language Models
 
-首次在12个模型上测试摩尔悖论，发现模型能识别其不当但按规则套用而非推理说话人。
+首次系统测试12个LLM的摩尔悖论判断，发现模型多能识别其不当，但依据记忆规则而非说话者推理。
 
 [阅读原文](https://arxiv.org/abs/2610.25586)
 

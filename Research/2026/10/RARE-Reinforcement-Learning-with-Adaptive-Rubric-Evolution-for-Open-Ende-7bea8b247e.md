@@ -3,14 +3,14 @@ title: "RARE: Reinforcement Learning with Adaptive Rubric Evolution for Open-End
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 82
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25434"
-tags: ["RARE", "评分标准", "开放生成"]
+tags: ["RARE", "评分细则演化", "开放生成"]
 ---
 
 # RARE: Reinforcement Learning with Adaptive Rubric Evolution for Open-Ended Generation
 
-提出RARE方法，依据当前策略反馈动态演化评分标准，视频脚本生成平均提升3.82分。
+提出RARE用策略反馈自适应更新评分细则，在视频脚本生成上比静态细则平均提升3.82分。
 
 [阅读原文](https://arxiv.org/abs/2610.25434)
 

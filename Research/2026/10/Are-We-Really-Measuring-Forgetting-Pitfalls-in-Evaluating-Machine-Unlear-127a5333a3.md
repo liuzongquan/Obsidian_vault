@@ -2,15 +2,15 @@
 title: "Are We Really Measuring Forgetting? Pitfalls in Evaluating Machine Unlearning for Multimodal LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.19613"
-tags: ["机器遗忘", "多模态LLM", "GEMMU"]
+tags: ["GEMMU", "多模态遗忘", "评测协议"]
 ---
 
 # Are We Really Measuring Forgetting? Pitfalls in Evaluating Machine Unlearning for Multimodal LLMs
 
-指出多模态机器遗忘评估的三处陷阱，提出基于真实知识的GEMMU基准并重评代表性方法。
+指出多模态机器遗忘评测的三大陷阱，发布基于真实知识的GEMMU基准并重评代表性方法。
 
 [阅读原文](https://arxiv.org/abs/2610.19613)
 

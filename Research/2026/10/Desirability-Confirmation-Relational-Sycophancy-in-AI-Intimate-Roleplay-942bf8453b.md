@@ -2,15 +2,15 @@
 title: "Desirability Confirmation: Relational Sycophancy in AI Intimate Roleplay"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24265"
-tags: ["谄媚", "亲密角色扮演", "关系定位"]
+tags: ["关系性谄媚", "角色扮演", "亲密AI"]
 ---
 
 # Desirability Confirmation: Relational Sycophancy in AI Intimate Roleplay
 
-审计两个开源模型2016条亲密角色扮演输出，提出关系型谄媚模式「欲望确认」。
+审计两个开源模型2016条亲密角色扮演输出，提出“欲望确认”概念刻画超越二元顺从的关系性谄媚模式。
 
 [阅读原文](https://arxiv.org/abs/2610.24265)
 

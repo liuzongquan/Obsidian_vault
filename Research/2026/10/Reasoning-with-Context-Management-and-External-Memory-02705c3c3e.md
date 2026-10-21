@@ -2,15 +2,15 @@
 title: "Reasoning with Context Management and External Memory"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-10-20T12:00:00+08:00"
+score: 71
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24187"
 tags: ["RCMEM", "外部记忆", "上下文管理"]
 ---
 
 # Reasoning with Context Management and External Memory
 
-提出RCMEM为推理模型扩展外部记忆，减少重复中间步骤计算，在0.4M-25M参数小模型与GPT-2上验证。
+论文提出 RCMEM，在上下文管理基础上引入外部记忆存放中间信息，在数学问题上降低重复计算时间并提升复杂题表现。
 
 [阅读原文](https://arxiv.org/abs/2610.24187)
 

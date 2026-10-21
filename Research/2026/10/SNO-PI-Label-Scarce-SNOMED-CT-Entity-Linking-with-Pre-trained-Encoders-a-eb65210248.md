@@ -2,15 +2,15 @@
 title: "SNO-PI: Label-Scarce SNOMED CT Entity Linking with Pre-trained Encoders and Curated Terminology Knowledge"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26425"
 tags: ["SNO-PI", "SNOMED CT", "实体链接"]
 ---
 
 # SNO-PI: Label-Scarce SNOMED CT Entity Linking with Pre-trained Encoders and Curated Terminology Knowledge
 
-提出SNO-PI在SNOMED CT实体链接基准取得宏字符IoU 0.5387，超参考系统18%。
+提出SNO-PI，结合高召回跨度提议与多编码器重排，在SNOMED CT实体链接基准上macro字符IoU达0.5387。
 
 [阅读原文](https://arxiv.org/abs/2610.26425)
 

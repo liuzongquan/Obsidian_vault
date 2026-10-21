@@ -2,15 +2,15 @@
 title: "How far do on-premises open LLMs get on Text-to-SQL? A cross-family size and technique frontier on BIRD"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.29733"
-tags: ["Text-to-SQL", "BIRD", "开源自托管"]
+tags: ["Text-to-SQL", "BIRD", "自纠正"]
 ---
 
 # How far do on-premises open LLMs get on Text-to-SQL? A cross-family size and technique frontier on BIRD
 
-在BIRD开发集评测自托管开源模型，Qwen2.5-Coder-32B达54.9%，仅自我修正带来稳定增益。
+在BIRD上基准自托管开源模型，Qwen2.5-Coder-32B达54.9%，自纠正为唯一稳定增益。
 
 [阅读原文](https://arxiv.org/abs/2606.29733)
 

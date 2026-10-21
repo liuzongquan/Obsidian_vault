@@ -1,16 +1,16 @@
 ---
 title: "CasePlay: Self-Play Reinforcement Learning from Case Reports for Medical Reasoning"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24952"
 tags: ["CasePlay", "自博弈RL", "医学推理"]
 ---
 
 # CasePlay: Self-Play Reinforcement Learning from Case Reports for Medical Reasoning
 
-CasePlay用病例报告自博弈RL训练，LiveClin提升6.3分。
+提出基于病例报告的自博弈强化学习框架CasePlay，七个医学基准上平均较SFT热启动模型提升3.1点，LiveClin提升6.3点。
 
 [阅读原文](https://arxiv.org/abs/2610.24952)
 

@@ -2,15 +2,15 @@
 title: "What Makes a Latent Thought Valid? Defining and Auditing Thought Representations in LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27378"
-tags: ["潜在推理", "思维表示", "有效性审计"]
+tags: ["隐式推理", "思维表示", "可审计性"]
 ---
 
 # What Makes a Latent Thought Valid? Defining and Auditing Thought Representations in LLMs
 
-将潜在思维表示有效性形式化为因果性、最小性、可分性与稳定性四性质，审计六种方法暴露差距。
+形式化有效思维表示空间，提出因果性、最小性、可分离性、稳定性四项度量并审计六种方法。
 
 [阅读原文](https://arxiv.org/abs/2606.27378)
 

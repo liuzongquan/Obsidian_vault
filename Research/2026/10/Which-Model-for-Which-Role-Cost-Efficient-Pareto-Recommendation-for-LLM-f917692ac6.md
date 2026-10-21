@@ -2,15 +2,15 @@
 title: "Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26676"
-tags: ["CC-Gittins", "Agent工作流", "成本优化"]
+tags: ["CC-Gittins", "帕累托推荐", "智能体工作流"]
 ---
 
 # Which Model for Which Role? Cost-Efficient Pareto Recommendation for LLM Agentic Workflows
 
-提出CC-Gittins多目标搜索方法，以约10%穷举成本恢复LLM Agent角色分配的质量-成本Pareto前沿。
+提出CC-Gittins多目标搜索，以约10%穷举成本恢复大部分帕累托前沿。
 
 [阅读原文](https://arxiv.org/abs/2610.26676)
 

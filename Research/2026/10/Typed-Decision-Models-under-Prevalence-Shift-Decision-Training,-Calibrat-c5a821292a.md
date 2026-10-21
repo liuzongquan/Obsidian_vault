@@ -2,15 +2,15 @@
 title: "Typed Decision Models under Prevalence Shift: Decision Training, Calibration, and Implicit Priors"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26325"
-tags: ["决策模型", "校准", "标签漂移"]
+tags: ["类型化决策模型", "校准", "分布偏移"]
 ---
 
 # Typed Decision Models under Prevalence Shift: Decision Training, Calibration, and Implicit Priors
 
-比较三个typed decision model与其骨干在标签漂移下的校准与阈值风险，发现决策训练并非普遍有益。
+研究Jev等决策模型在类别分布偏移下的校准，发现不优于微调分类器且主要弱点在原有误校准。
 
 [阅读原文](https://arxiv.org/abs/2610.26325)
 

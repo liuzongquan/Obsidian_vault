@@ -2,15 +2,15 @@
 title: "Multi-author style detection with stylistic embeddings"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 70
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24184"
-tags: ["作者风格检测", "Mistral-7B", "DeBERTa"]
+tags: ["作者风格检测", "Mistral-7B", "嵌入融合"]
 ---
 
 # Multi-author style detection with stylistic embeddings
 
-提出跨域迁移的作者风格变化检测方法，微调Mistral-7B嵌入并与DeBERTa组合以互补不同文本场景。
+论文微调 Mistral-7B 嵌入用于多作者风格变化检测，并与 DeBERTa 嵌入组合以提升效果。
 
 [阅读原文](https://arxiv.org/abs/2610.24184)
 

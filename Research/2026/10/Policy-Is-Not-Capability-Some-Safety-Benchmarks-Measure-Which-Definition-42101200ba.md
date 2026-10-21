@@ -1,16 +1,16 @@
 ---
 title: "Policy Is Not Capability: Some Safety Benchmarks Measure Which Definition of \"Unsafe\" You Trained On"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25060"
-tags: ["护栏分类器", "标签定义", "安全基准"]
+tags: ["安全基准", "护栏分类器", "标签定义"]
 ---
 
 # Policy Is Not Capability: Some Safety Benchmarks Measure Which Definition of "Unsafe" You Trained On
 
-实证表明安全基准分数很大程度取决于所训练的不安全定义而非能力。
+揭示护栏安全基准分数受标签定义支配，同一架构下不同定义分数跨度达23倍。
 
 [阅读原文](https://arxiv.org/abs/2610.25060)
 

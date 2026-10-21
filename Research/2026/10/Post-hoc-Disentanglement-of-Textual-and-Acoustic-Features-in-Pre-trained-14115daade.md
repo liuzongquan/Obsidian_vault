@@ -2,15 +2,15 @@
 title: "Post-hoc Disentanglement of Textual and Acoustic Features in Pre-trained Speech Encoders"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-20T12:00:00+08:00"
+score: 75
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2410.03037"
 tags: ["语音编码器", "信息瓶颈", "特征解耦"]
 ---
 
 # Post-hoc Disentanglement of Textual and Acoustic Features in Pre-trained Speech Encoders
 
-基于信息瓶颈对预训练语音编码器表示做后验解耦，量化各层文本与声学特征对下游任务的贡献。
+基于信息瓶颈对预训练语音编码器做后验解耦，分离文本内容与声学特征并用于特征归因。
 
 [阅读原文](https://arxiv.org/abs/2410.03037)
 

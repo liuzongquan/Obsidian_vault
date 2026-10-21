@@ -2,15 +2,15 @@
 title: "Iterate Until Retrieved: Factual Nugget Optimization for Discoverable Continual Corrections in Agentic RAG"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25641"
-tags: ["INO", "Agentic RAG", "事实纠正"]
+tags: ["INO", "事实块", "Agentic RAG"]
 ---
 
 # Iterate Until Retrieved: Factual Nugget Optimization for Discoverable Continual Corrections in Agentic RAG
 
-提出Iterative Nugget Optimization，把生产B2B知识Agent的用户反馈转为可检索事实条目并提升满意度。
+提出INO在索引期迭代优化事实修正块至可被检索，在生产B2B知识助手评测中提升满意度。
 
 [阅读原文](https://arxiv.org/abs/2605.25641)
 

@@ -1,16 +1,16 @@
 ---
 title: "Intra-Rubric Reward Divergence: Mitigating Rubric Hacking through Latent Dimension Recovery and Balancing"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26685"
-tags: ["评分标准作弊", "维度失衡", "FRDA"]
+tags: ["评分细则", "奖励发散", "FRDA"]
 ---
 
 # Intra-Rubric Reward Divergence: Mitigating Rubric Hacking through Latent Dimension Recovery and Balancing
 
-揭示评分标准内部各维度奖励背离，提出FRDA与RSDC缓解标准作弊，提升聊天、科学、医疗领域表现。
+揭示评分细则内部奖励发散，提出FRDA与RSDC缓解rubric hacking。
 
 [阅读原文](https://arxiv.org/abs/2610.26685)
 

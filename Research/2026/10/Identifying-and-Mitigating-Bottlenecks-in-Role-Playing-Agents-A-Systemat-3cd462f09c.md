@@ -2,15 +2,15 @@
 title: "Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.04716"
-tags: ["角色扮演Agent", "人物设定", "FACD"]
+tags: ["角色扮演", "人物设定", "FACD"]
 ---
 
 # Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes
 
-拆解角色profile三轴影响，发现道德倾向造成最大且一致的性能下降，并提出免训练FACD缓解。
+系统解耦角色设定三轴，发现道德倾向导致最大性能下降，提出免训练FACD缓解。
 
 [阅读原文](https://arxiv.org/abs/2601.04716)
 

@@ -2,15 +2,15 @@
 title: "Machine Learning for Coding Retail Product Names to Consumer-Price Categories: A Rule-plus-Bag-of-Words Pipeline with Reliability-Weighted Human-in-the-Loop Labeling"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02004"
-tags: ["商品名编码", "字符n-gram", "标注聚合"]
+tags: ["商品名编码", "字符n-gram", "合成基准"]
 ---
 
 # Machine Learning for Coding Retail Product Names to Consumer-Price Categories: A Rule-plus-Bag-of-Words Pipeline with Reliability-Weighted Human-in-the-Loop Labeling
 
-发布含六类字符级噪声的合成基准，发现字符n-gram逻辑回归最准，Dawid-Skene聚合显著优于多数投票。
+发布含噪商品名六类合成基准，字符n-gram逻辑回归在每个类别中最准且配对比较全胜。
 
 [阅读原文](https://arxiv.org/abs/2606.02004)
 

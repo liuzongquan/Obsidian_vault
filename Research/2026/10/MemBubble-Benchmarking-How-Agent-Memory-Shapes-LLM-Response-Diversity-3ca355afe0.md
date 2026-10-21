@@ -2,15 +2,15 @@
 title: "MemBubble: Benchmarking How Agent Memory Shapes LLM Response Diversity"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25127"
-tags: ["MemBubble", "Agent记忆", "多样性"]
+tags: ["MemBubble", "Agent记忆", "回复多样性"]
 ---
 
 # MemBubble: Benchmarking How Agent Memory Shapes LLM Response Diversity
 
-发布MemBubble基准1000个实例，发现Agent记忆使回复熵平均下降34.7%，简单用户干预难以弥合多样性差距。
+构建MemBubble基准，发现Agent记忆使回复熵平均下降34.7%，简单用户侧干预难以弥合多样性差距。
 
 [阅读原文](https://arxiv.org/abs/2610.25127)
 

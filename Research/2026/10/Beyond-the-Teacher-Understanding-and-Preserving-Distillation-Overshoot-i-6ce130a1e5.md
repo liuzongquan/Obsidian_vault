@@ -2,15 +2,15 @@
 title: "Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-20T12:00:00+08:00"
+score: 84
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25034"
-tags: ["SPOD", "蒸馏过冲", "智能体蒸馏"]
+tags: ["蒸馏过冲", "SPOD", "智能体蒸馏"]
 ---
 
 # Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation
 
-揭示智能体在线策略蒸馏中的「蒸馏过冲」，提出SPOD保留成功选择，成功率最高升15.2点。
+发现智能体在线蒸馏中学生先超教师后回退，提出SPOD保留成功决策，最终成功率提升15.2点。
 
 [阅读原文](https://arxiv.org/abs/2610.25034)
 

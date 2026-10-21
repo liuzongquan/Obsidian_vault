@@ -2,15 +2,15 @@
 title: "Ben-Misandry: A Bengali Dataset and Late-Fusion Transformer Framework for Detecting Anti-Male Gender Hate"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 63
-published: "2026-10-20T12:00:00+08:00"
+score: 66
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24474"
-tags: ["Ben-Misandry", "孟加拉语", "厌男检测"]
+tags: ["Ben-Misandry", "孟加拉语", "仇恨言论检测"]
 ---
 
 # Ben-Misandry: A Bengali Dataset and Late-Fusion Transformer Framework for Detecting Anti-Male Gender Hate
 
-发布首个孟加拉语厌男仇恨检测数据集5000条，晚融合BanglaBERT与XLM-R集成达96.6%准确率。
+论文发布首个孟加拉语反男性仇恨言论数据集 5000 条，BanglaBERT 与 XLM-R 后期融合集成达 96.6% 准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.24474)
 

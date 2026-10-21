@@ -2,15 +2,15 @@
 title: "A Fisher-Geometric View of Multi-Teacher On-Policy Distillation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26525"
 tags: ["多教师蒸馏", "Fisher合并", "RGBM"]
 ---
 
 # A Fisher-Geometric View of Multi-Teacher On-Policy Distillation
 
-证明多教师on-policy蒸馏二阶等价于Fisher合并，据此提出两阶段RGBM模型整合流程。
+证明多教师在线蒸馏二阶等价于Fisher合并，提出RGBM在合并基础上按残差谱分支训练。
 
 [阅读原文](https://arxiv.org/abs/2610.26525)
 

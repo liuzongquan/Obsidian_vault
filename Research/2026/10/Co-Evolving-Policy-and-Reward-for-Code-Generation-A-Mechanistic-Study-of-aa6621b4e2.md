@@ -2,15 +2,15 @@
 title: "Co-Evolving Policy and Reward for Code Generation: A Mechanistic Study of Single-Adapter Drift"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-20T12:00:00+08:00"
+score: 77
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26416"
-tags: ["SPARK", "代码生成", "策略漂移"]
+tags: ["SPARK", "策略漂移", "代码RL"]
 ---
 
 # Co-Evolving Policy and Reward for Code Generation: A Mechanistic Study of Single-Adapter Drift
 
-研究策略-奖励共演化用于代码生成，发现训练收益不泛化到留出题，存在单适配器策略漂移。
+研究SPARK策略-奖励共演化在代码生成上的迁移，发现训练奖励提升但泛化未改善，并归因为单适配器策略漂移。
 
 [阅读原文](https://arxiv.org/abs/2610.26416)
 

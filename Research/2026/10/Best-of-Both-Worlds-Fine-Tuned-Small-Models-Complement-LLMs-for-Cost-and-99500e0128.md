@@ -3,14 +3,14 @@ title: "Best of Both Worlds: Fine-Tuned Small Models Complement LLMs for Cost an
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 68
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24260"
-tags: ["RoBERTa", "GPT-3.5", "成本对比"]
+tags: ["RoBERTa", "批提示", "成本对比"]
 ---
 
 # Best of Both Worlds: Fine-Tuned Small Models Complement LLMs for Cost and Performance Benefits
 
-对比微调RoBERTa与GPT-3.5文本分类的成本与效果，二者集成F1达97.5%且仅占GPT-3.5推理成本的4.4%。
+论文比较微调 RoBERTa 与 GPT-3.5 在 16 类问卷文本分类上的性能、成本与时间，发现集成方案 F1 达 97.5% 且推理成本仅为 GPT-3.5 的 4.4%。
 
 [阅读原文](https://arxiv.org/abs/2610.24260)
 

@@ -2,15 +2,15 @@
 title: "Mechanism-Aligned Observability for Training Instability of Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.28116"
-tags: ["训练不稳定", "可观测性", "MoE路由"]
+tags: ["训练不稳定", "MoE路由", "故障监测"]
 ---
 
 # Mechanism-Aligned Observability for Training Instability of Large Language Models
 
-提出机制对齐可观测性原则，为FlashAttention与MoE路由设计监控器，在全局指标恶化前检测故障。
+提出机制对齐的训练可观测性原则，为注意力反向误差与MoE路由构建早于全局指标的监测器。
 
 [阅读原文](https://arxiv.org/abs/2606.28116)
 

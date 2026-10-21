@@ -2,15 +2,15 @@
 title: "Debias It Yourself: Teaching LLMs Cognitive Bias Mitigation Interventions"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.40124"
-tags: ["去偏干预", "认知偏差", "Revise"]
+tags: ["去偏", "认知偏差", "DIY框架"]
 ---
 
 # Debias It Yourself: Teaching LLMs Cognitive Bias Mitigation Interventions
 
-将五种社会心理学去偏干预转为LLM流程，Revise策略在90%推理准确率下把平均偏差降至2%。
+把五种心理学去偏干预转为LLM流程，Train+Revise在偏差与推理权衡上表现最佳。
 
 [阅读原文](https://arxiv.org/abs/2609.40124)
 

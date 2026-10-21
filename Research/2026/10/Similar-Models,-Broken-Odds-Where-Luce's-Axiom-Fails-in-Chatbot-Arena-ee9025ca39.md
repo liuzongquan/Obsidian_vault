@@ -2,15 +2,15 @@
 title: "Similar Models, Broken Odds: Where Luce's Axiom Fails in Chatbot Arena"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.19095"
-tags: ["Chatbot Arena", "Luce公理", "排名偏差"]
+tags: ["Chatbot Arena", "Luce公理", "模型排名"]
 ---
 
 # Similar Models, Broken Odds: Where Luce's Axiom Fails in Chatbot Arena
 
-在180万Arena投票上发现同源模型间投票比Bradley-Terry预测更具决定性，提出四至六参数修正。
+分析180万Arena投票，发现同族模型对局比Bradley-Terry预测更具决定性，提出少量参数的修正。
 
 [阅读原文](https://arxiv.org/abs/2610.19095)
 

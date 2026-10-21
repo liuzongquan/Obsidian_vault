@@ -2,15 +2,15 @@
 title: "AfriGuard: Safety and Robust Refusal For African Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26474"
-tags: ["AfriGuard", "非洲语言", "安全拒答"]
+tags: ["AfriGuard", "非洲语言", "拒答安全"]
 ---
 
 # AfriGuard: Safety and Robust Refusal For African Languages
 
-发布AfriGuard非洲语言安全数据集，训练护栏模型与拒答检测器，检测平均提升43.9%。
+构建覆盖10种非洲语言与英语的文化语境安全数据集AfriGuard，并训练出可与大30倍模型竞争的护栏模型。
 
 [阅读原文](https://arxiv.org/abs/2610.26474)
 

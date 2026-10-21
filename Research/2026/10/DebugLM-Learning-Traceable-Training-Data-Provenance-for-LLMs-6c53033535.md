@@ -2,15 +2,15 @@
 title: "DebugLM: Learning Traceable Training Data Provenance for LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.17884"
-tags: ["DebugLM", "数据溯源", "行为追溯"]
+tags: ["DebugLM", "数据溯源", "测试时修复"]
 ---
 
 # DebugLM: Learning Traceable Training Data Provenance for LLMs
 
-提出DebugLM为LLM内建数据溯源标签，可把行为追溯到具体训练数据并在测试时定向拒答。
+提出为LLM内置数据溯源标签，可追踪行为来源并在测试时定向拒绝而无需重训。
 
 [阅读原文](https://arxiv.org/abs/2603.17884)
 

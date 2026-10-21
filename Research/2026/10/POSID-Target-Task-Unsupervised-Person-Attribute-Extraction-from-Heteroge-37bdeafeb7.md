@@ -2,15 +2,15 @@
 title: "POSID: Target-Task-Unsupervised Person-Attribute Extraction from Heterogeneous Public-Safety Text"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2507.03949"
-tags: ["POSID", "人物属性抽取", "无监督"]
+tags: ["人物属性抽取", "POSID", "公共安全文本"]
 ---
 
 # POSID: Target-Task-Unsupervised Person-Attribute Extraction from Heterogeneous Public-Safety Text
 
-提出无需目标任务监督的人物属性抽取框架POSID，异构多人物语料上AO/AV F1为0.500/0.382。
+提出目标任务无监督人物属性抽取框架，在规则描述上F1达0.972，异质多人场景仍受限。
 
 [阅读原文](https://arxiv.org/abs/2507.03949)
 

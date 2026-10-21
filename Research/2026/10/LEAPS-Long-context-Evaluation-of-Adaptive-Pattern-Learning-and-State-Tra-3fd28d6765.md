@@ -3,14 +3,14 @@ title: "LEAPS: Long-context Evaluation of Adaptive Pattern Learning and State Tr
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 83
-published: "2026-10-20T12:00:00+08:00"
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25919"
-tags: ["LEAPS", "长上下文", "状态追踪"]
+tags: ["LEAPS", "长上下文", "状态跟踪"]
 ---
 
 # LEAPS: Long-context Evaluation of Adaptive Pattern Learning and State Tracking
 
-发布LEAPS长上下文基准，12个数据集覆盖召回、状态追踪与模式学习，评测30个模型。
+发布LEAPS长上下文基准，含12个新数据集，发现模型在召回近完美时状态跟踪与模式学习仍随长度显著退化。
 
 [阅读原文](https://arxiv.org/abs/2610.25919)
 

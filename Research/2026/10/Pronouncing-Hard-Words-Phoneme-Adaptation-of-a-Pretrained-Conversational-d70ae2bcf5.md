@@ -2,15 +2,15 @@
 title: "Pronouncing Hard Words: Phoneme Adaptation of a Pretrained Conversational Text to Speech Model"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24164"
-tags: ["TTS", "音素控制", "药物名发音"]
+tags: ["音素可控TTS", "药物发音", "语音偏置"]
 ---
 
 # Pronouncing Hard Words: Phoneme Adaptation of a Pretrained Conversational Text to Speech Model
 
-在不做预训练的情况下为对话式TTS加入音素控制，临床药名发音严格正确率由54.6%升至90.7%。
+论文在预训练对话式 TTS 上通过 ARPAbet 词表扩展与音素增强微调加入发音控制，临床药名严格正确率从 54.6% 升至 90.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.24164)
 

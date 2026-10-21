@@ -2,15 +2,15 @@
 title: "Morpheus: a fully local, defense-in-depth de-identification engine for Greek clinical text - a benchmark evaluation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 65
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25155"
-tags: ["Morpheus", "去标识化", "希腊语临床"]
+tags: ["希腊语临床文本", "去标识化", "Morpheus"]
 ---
 
 # Morpheus: a fully local, defense-in-depth de-identification engine for Greek clinical text - a benchmark evaluation
 
-发布首个希腊语临床文本本地化去标识流程评测，直接标识符去除率98.49%，过度遮蔽率2.82%。
+评估全本地希腊语临床文本去标识化引擎Morpheus，直接标识符去除率98.49%，过度脱敏率2.82%。
 
 [阅读原文](https://arxiv.org/abs/2610.25155)
 

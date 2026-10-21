@@ -2,15 +2,15 @@
 title: "DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26155"
-tags: ["DeepSEA", "东南亚语种", "多语言基准"]
+tags: ["DeepSEA", "多语言基准", "东南亚语言"]
 ---
 
 # DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia
 
-发布DeepSEA东南亚多语言基准，覆盖12种语言五类任务，揭示模型对英语枢轴的依赖。
+发布覆盖12种东南亚语言、五类任务的DeepSEA基准，发现小模型在低资源语言上性能严重退化。
 
 [阅读原文](https://arxiv.org/abs/2610.26155)
 

@@ -2,15 +2,15 @@
 title: "Beyond Clean Accuracy: The Practical Challenges and Benefits of Pixel-Based Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 72
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24290"
-tags: ["像素语言模型", "排版鲁棒性", "跨语言迁移"]
+tags: ["像素语言模型", "微调鲁棒性", "跨语言迁移"]
 ---
 
 # Beyond Clean Accuracy: The Practical Challenges and Benefits of Pixel-Based Language Models
 
-系统评估像素级语言模型微调行为，发现其训练更慢但抗排版噪声更强、跨语言迁移准确率更高。
+论文系统考察像素级语言模型的微调行为、排版噪声鲁棒性与零样本跨语言迁移，指出其适配成本更高但抗噪与目标语言表现更优。
 
 [阅读原文](https://arxiv.org/abs/2610.24290)
 

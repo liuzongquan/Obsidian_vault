@@ -2,15 +2,15 @@
 title: "Conditional information Retrieval for Longitudinal Survey Harmonisation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26173"
-tags: ["纵向调查", "概念抽取", "DPO"]
+tags: ["条件检索", "问卷对齐", "CLOSER"]
 ---
 
 # Conditional information Retrieval for Longitudinal Survey Harmonisation
 
-提出条件检索框架，先抽取社会学概念再做概念感知检索，MAP与召回提升2-3点。
+提出条件信息检索框架，先抽取社会学概念再做概念感知检索，在CLOSER上MAP与Recall提升2-3点。
 
 [阅读原文](https://arxiv.org/abs/2610.26173)
 

@@ -2,15 +2,15 @@
 title: "A Measurement Perspective on Benchmarking LLM-Generated Text Detectors using Item Response Theory"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24972"
-tags: ["IRT", "生成文本检测", "基准评估"]
+tags: ["IRT", "LLM文本检测", "基准评估"]
 ---
 
 # A Measurement Perspective on Benchmarking LLM-Generated Text Detectors using Item Response Theory
 
-提出基于多维项目反应理论的基准框架，联合刻画文本难度区分度与14个生成文本检测器的能力画像。
+用多维IRT框架评估32K文本和14个检测器，发现聚合指标掩盖检测器的领域依赖差异。
 
 [阅读原文](https://arxiv.org/abs/2610.24972)
 

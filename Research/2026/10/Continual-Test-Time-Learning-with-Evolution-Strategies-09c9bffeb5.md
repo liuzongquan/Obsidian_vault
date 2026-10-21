@@ -2,15 +2,15 @@
 title: "Continual Test-Time Learning with Evolution Strategies"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24137"
-tags: ["ESRL", "测试时学习", "进化策略"]
+tags: ["ESRL", "测试时自适应", "进化策略"]
 ---
 
 # Continual Test-Time Learning with Evolution Strategies
 
-提出ESRL，用策略群体自生成监督做持续测试时学习，平均准确率最高提升31.7%。
+提出ESRL，用策略种群生成无标签监督做持续测试时学习，平均准确率较基线最高提升31.7%并缓解灾难性遗忘。
 
 [阅读原文](https://arxiv.org/abs/2610.24137)
 

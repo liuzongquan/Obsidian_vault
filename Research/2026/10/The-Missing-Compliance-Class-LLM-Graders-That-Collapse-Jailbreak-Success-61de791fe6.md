@@ -2,15 +2,15 @@
 title: "The Missing Compliance Class: LLM Graders That Collapse Jailbreak Success, and a Free Check"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24872"
-tags: ["越狱评估", "评分器坍缩", "合规类"]
+tags: ["越狱评分", "compliance坍缩", "评测口径"]
 ---
 
 # The Missing Compliance Class: LLM Graders That Collapse Jailbreak Success, and a Free Check
 
-发现8-9B评分器把越狱合规回答归入相邻规避类，导致攻击成功率相差22-25倍。
+固定目标模型与响应仅更换评分器，发现合规类标签坍缩使攻击成功率相差22-25倍，建议报告需附类别计数。
 
 [阅读原文](https://arxiv.org/abs/2610.24872)
 

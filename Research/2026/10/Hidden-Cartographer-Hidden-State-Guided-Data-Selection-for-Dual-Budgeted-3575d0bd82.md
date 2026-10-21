@@ -2,15 +2,15 @@
 title: "Hidden Cartographer: Hidden State Guided Data Selection for Dual Budgeted Instruction Tuning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-20T12:00:00+08:00"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25215"
-tags: ["数据选择", "指令微调", "隐藏状态"]
+tags: ["Hidden Cartographer", "指令微调", "数据选择"]
 ---
 
 # Hidden Cartographer: Hidden State Guided Data Selection for Dual Budgeted Instruction Tuning
 
-提出两阶段框架Hidden Cartographer，用隐藏状态指导标注与训练数据筛选，仅需20-30%标注量。
+提出两阶段数据选择框架Hidden Cartographer，仅标注20-30%候选并微调10-15%即在医疗法律金融领先。
 
 [阅读原文](https://arxiv.org/abs/2610.25215)
 

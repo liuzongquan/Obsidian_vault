@@ -1,16 +1,16 @@
 ---
 title: "Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 80
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.17645"
 tags: ["M-Attack-V2", "黑盒攻击", "LVLM"]
 ---
 
 # Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting
 
-提出M-Attack-V2，用多裁剪对齐与补丁动量提升黑盒LVLM迁移攻击成功率。
+提出M-Attack-V2多裁剪对齐与辅助目标对齐，GPT-6.1 Sol上攻击成功率从40%升至61%。
 
 [阅读原文](https://arxiv.org/abs/2602.17645)
 

@@ -2,15 +2,15 @@
 title: "Towards Figurative Language Understanding in Moroccan Darija: An Evaluation of Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-20T12:00:00+08:00"
+score: 79
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25406"
-tags: ["MDFC", "摩洛哥方言", "比喻语言"]
+tags: ["MDFC", "摩洛哥达里贾", "比喻语言"]
 ---
 
 # Towards Figurative Language Understanding in Moroccan Darija: An Evaluation of Large Language Models
 
-发布摩洛哥达里贾比喻语料MDFC，评测19个模型在习语、隐喻和谚语上的翻译表现。
+发布摩洛哥达里贾比喻语言语料MDFC，评测19个模型，发现闭源模型翻译最强但语境收益因模型而异。
 
 [阅读原文](https://arxiv.org/abs/2610.25406)
 

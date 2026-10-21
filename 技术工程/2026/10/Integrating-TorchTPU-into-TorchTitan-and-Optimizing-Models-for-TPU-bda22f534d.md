@@ -2,7 +2,7 @@
 title: "Integrating TorchTPU into TorchTitan and Optimizing Models for TPU"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 83
+score: 75
 published: ""
 link: "https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/"
 tags: ["TorchTPU", "TorchTitan", "Pallas内核"]
@@ -10,7 +10,7 @@ tags: ["TorchTPU", "TorchTitan", "Pallas内核"]
 
 # Integrating TorchTPU into TorchTitan and Optimizing Models for TPU
 
-Google将TorchTPU集成进TorchTitan，提供SimpleFSDP、Graph Trainer及Pallas内核以提升TPU上MFU。
+Google 将 TorchTPU 接入 TorchTitan，提供 SimpleFSDP、Graph Trainer 与 Pallas 自定义内核以提升 TPU 上的 MFU。
 
 [阅读原文](https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/)
 

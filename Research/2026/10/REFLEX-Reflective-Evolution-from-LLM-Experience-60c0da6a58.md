@@ -2,15 +2,15 @@
 title: "REFLEX: Reflective Evolution from LLM Experience"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.16496"
-tags: ["REFLEX", "程序演化", "Skill Memory"]
+tags: ["REFLEX", "技能记忆", "进化搜索"]
 ---
 
 # REFLEX: Reflective Evolution from LLM Experience
 
-提出免训练演化框架REFLEX，用视觉Critic诊断与技能记忆检索代码片段，LLM调用数约为基线一半。
+提出REFLEX无训练进化框架，用视觉评论与技能记忆复用使LLM调用数约为MLES一半。
 
 [阅读原文](https://arxiv.org/abs/2606.16496)
 

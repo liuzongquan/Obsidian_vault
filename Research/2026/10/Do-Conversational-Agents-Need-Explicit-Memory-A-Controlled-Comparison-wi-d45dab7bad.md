@@ -2,15 +2,15 @@
 title: "Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24671"
-tags: ["显式记忆", "RAG", "LongMemEval"]
+tags: ["对话记忆", "Raw-history RAG", "LongMemEval"]
 ---
 
 # Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval
 
-在LongMemEval-S与BEAM-100K上对比六种显式记忆系统与原始历史RAG，未发现一致的准确率优势。
+对比六种显式记忆系统与原始历史RAG，发现显式记忆仅在局部场景有优势，检索仍是瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2610.24671)
 

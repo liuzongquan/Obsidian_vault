@@ -2,15 +2,15 @@
 title: "EvoBrowseComp: Benchmarking Search Agents on Evolving Knowledge"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-20T12:00:00+08:00"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.13120"
-tags: ["搜索Agent", "演化基准", "污染防护"]
+tags: ["EvoBrowseComp", "搜索Agent", "动态基准"]
 ---
 
 # EvoBrowseComp: Benchmarking Search Agents on Evolving Knowledge
 
-提出EvoBrowseComp用三智能体流水线从实时网页合成800道中英文无污染问题，可持续更新防数据污染。
+发布可由三智能体流水线自动更新的EvoBrowseComp，中英文各400题以防污染与参数记忆。
 
 [阅读原文](https://arxiv.org/abs/2606.13120)
 

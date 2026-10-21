@@ -2,15 +2,15 @@
 title: "P2N: Reusing Deep Representations for Greater Effective Depth"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-20T12:00:00+08:00"
+score: 83
+published: "2026-10-21T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25076"
-tags: ["P2N", "计算深度", "GSM8K"]
+tags: ["P2N", "有效深度", "GSM8K"]
 ---
 
 # P2N: Reusing Deep Representations for Greater Effective Depth
 
-提出P2N复用上一token深层表示增加有效计算深度，1.5B模型GSM8K准确率提升超10个百分点且解码延迟基本不变。
+提出P2N复用上一token深层表示，几乎不增解码开销，使1.5B模型GSM8K准确率提升超10个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.25076)
 
