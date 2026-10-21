@@ -1,0 +1,20 @@
+---
+title: "NVIDIA Spectrum-X: Hardware-Accelerated Multiplane Networking for Large-Scale AI Training"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-21T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.21187"
+tags: ["Spectrum-X", "AI网络", "多平面架构"]
+---
+
+# NVIDIA Spectrum-X: Hardware-Accelerated Multiplane Networking for Large-Scale AI Training
+
+介绍NVIDIA Spectrum-X多平面以太网架构与硬件加速负载均衡，面向大规模AI训练网络。
+
+[阅读原文](https://arxiv.org/abs/2605.21187)
+
+## 内容
+
+arXiv:2605.21187v2 Announce Type: replace-cross
+Abstract: As distributed model training scales to span hundreds of thousands of GPUs, scale-out networks face unprecedented performance and efficiency demands. NVIDIA Spectrum-X Ethernet has been designed from the ground up to achieve predictable and stable network performance with high utilization and low latency. This paper presents the Spectrum-X multiplane architecture, which replaces hierarchical depth with topological parallelism, and introduces hardware-accelerated load balancing in NICs and switches as the key architectural approach to provide fast reaction to highly dynamic network conditions at the microsecond timescales that AI training workloads demand. We describe the motivation, design principles, evaluation methodology and performance on state-of-the-art benchmarks, as well as the lessons we learned from deploying and debugging Spectrum-X networks in large-scale systems. Our evaluation highlights production-grade AI infrastructure performance across four core dimensions: 98% of the theoretical line rate with low jitter-free latency; strong cross-tenant isolation for concurrent workloads; robust, capacity-proportional bisection bandwidth and 7% latency increase for 10% fabric link failures; and rapid reaction to host and fabric link flaps during LLM training workloads.

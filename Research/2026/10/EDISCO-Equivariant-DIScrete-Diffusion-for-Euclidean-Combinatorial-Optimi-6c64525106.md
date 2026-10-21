@@ -1,0 +1,20 @@
+---
+title: "EDISCO: Equivariant DIScrete Diffusion for Euclidean Combinatorial Optimization"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-10-21T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.04953"
+tags: ["EDISCO", "E(2)等变扩散", "TSP/CVRP"]
+---
+
+# EDISCO: Equivariant DIScrete Diffusion for Euclidean Combinatorial Optimization
+
+提出首个精确E(2)不变的离散扩散模型EDISCO求解欧氏组合优化，在TSP与CVRP上超越学习型SOTA且仅用33–50%训练数据。
+
+[阅读原文](https://arxiv.org/abs/2610.04953)
+
+## 内容
+
+arXiv:2610.04953v2 Announce Type: replace-cross
+Abstract: Euclidean combinatorial optimization problems (ECOPs), such as the Traveling Salesman Problem (TSP) and Capacitated Vehicle Routing Problem (CVRP), possess inherent symmetries under the two-dimensional Euclidean group E(2), including rotations, reflections, and translations. Existing learning-based methods, including recent diffusion-based methods, rely on data augmentation or regularization to approximate E(2)-equivariance. This paper presents EDISCO, the first discrete diffusion model for ECOPs with exact E(2)-invariant generative distributions over node-index solutions. EDISCO introduces an E(2)-equivariant edge-score network coupled with a categorical continuous-time Markov chain over discrete edge variables, and exact posterior sampling provides efficient multi-step inference. This design gives EDISCO a local geometric inductive bias: edge neighborhoods with the same relative geometry and combinatorial context are represented consistently regardless of absolute position or orientation, making learning more efficient and inference more robust than non-equivariant methods. EDISCO outperforms previous learning-based state-of-the-art solvers on synthetic TSP from 100 to 10000 nodes and CVRP from 50 to 2000 customers, while using only 33-50% of the training instances. Trained only on uniform synthetic data, EDISCO also outperforms competing learning-based baselines under spatial distribution shift and CVRP constraint-tightness shift. Code is available at https://github.com/ValleyC/EDISCO.

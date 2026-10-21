@@ -1,0 +1,20 @@
+---
+title: "Decoupling Action from Egocentric Observation for World Simulation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 82
+published: "2026-10-21T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.27946"
+tags: ["EgoACT", "动作迁移", "视频扩散"]
+---
+
+# Decoupling Action from Egocentric Observation for World Simulation
+
+EgoACT在视频扩散去噪中迁移自我中心动作，保持手物结构与交互合理性。
+
+[阅读原文](https://arxiv.org/abs/2610.27946)
+
+## 内容
+
+arXiv:2610.27946v1 Announce Type: new
+Abstract: Egocentric action transfer aims to decouple the semantic action from egocentric observations and reproduce them in new visual contexts, enabling scalable world simulation, embodied policy learning, and robotic data generation. Existing approaches to transferring actions rely on condition-guided video generation, which converts the observation video into explicit geometric controls (e.g., hand poses or meshes) to drive synthesis. However, these methods introduce geometric estimation errors, making it difficult to preserve physically plausible interactions when transferred to new scenes. Alternatively, motion transfer methods directly extract motion patterns from the observation video, yet motion-level features alone cannot encode rich contact dynamics, frequently leading to severe hand structural collapse and implausible contact layout. To address both limitations, we present EgoACT, a test-time framework for egocentric action transfer that operates directly on the denoising process of video diffusion models without requiring additional geometric estimators. EgoACT uses Velocity-guided Structure Anchoring to stabilize reference-consistent hand-object structure in the early denoising stage, and Sparse Correspondence Calibration to refine reliable local correspondences in the mid-to-late denoising stages. Together, these two components preserve transferable action semantics while improving temporal coherence and interaction realism. We further establish EgoActionBench, a benchmark for evaluating action preservation, visual quality, and hand-object plausibility across diverse egocentric manipulation scenarios. Experiments show that EgoACT generates more coherent and physically plausible interaction videos than strong baselines.

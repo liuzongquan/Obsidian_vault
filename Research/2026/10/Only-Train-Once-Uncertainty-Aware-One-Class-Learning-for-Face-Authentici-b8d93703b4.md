@@ -1,0 +1,20 @@
+---
+title: "Only Train Once: Uncertainty-Aware One-Class Learning for Face Authenticity Detection"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 74
+published: "2026-10-21T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.10040"
+tags: ["FADNet", "单类分类", "人脸伪造检测"]
+---
+
+# Only Train Once: Uncertainty-Aware One-Class Learning for Face Authenticity Detection
+
+提出FADNet将人脸伪造检测重构为单类分类任务，仅用真实人脸训练一次，在DF40与ASFD上平均准确率96.63%。
+
+[阅读原文](https://arxiv.org/abs/2605.10040)
+
+## 内容
+
+arXiv:2605.10040v3 Announce Type: replace
+Abstract: The rapid evolution of generative paradigms has enabled the creation of highly realistic imagery, which escalates the risks of identity fraud and the dissemination of disinformation. Most existing approaches frame face forgery detection as a fully supervised binary classification problem. Consequently, these models typically exhibit significant performance decay when tasked with detecting forgeries from previously unseen generative paradigms. Furthermore, these methods focus exclusively on either DeepFakes or fully synthesized faces, thereby failing to provide a generalized framework for universal face forgery detection. In this paper, we address this challenge by introducing FADNet (Face Authenticity Detector Net), which reformulates face forgery detection as a one-class classification (OCC) task. By training exclusively on authentic facial data to capture their intrinsic representations, FADNet flags any image whose feature embedding deviates significantly from the learned distribution of real faces as a forgery. In this way, FADNet requires only a single training process without retraining for each specific forgery method. The framework incorporates Evidential Deep Learning (EDL) to quantify predictive uncertainty and utilizes a plug-and-play pseudo-forgery image generator (PFIG) to tighten decision boundaries around authentic data. Extensive experimental evaluations on the DF40 and ASFD benchmarks demonstrate that FADNet achieves superior performance and generalization capabilities. Specifically, FADNet substantially outperforms existing state-of-the-art (SOTA) methods, yielding a remarkable average accuracy of 96.63\% and an average precision of 98.83\%. Our code is available at https://github.com/hzx111621/Only-Train-Once.
