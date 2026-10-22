@@ -1,0 +1,20 @@
+---
+title: "CAVE: A Structured Credit Assignment Approach for Fragmented Visual Evidence Reasoning"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-10-22T12:00:00+08:00"
+link: "https://arxiv.org/abs/2605.16416"
+tags: ["CAVE", "视觉证据", "GRPO"]
+---
+
+# CAVE: A Structured Credit Assignment Approach for Fragmented Visual Evidence Reasoning
+
+提出CAVE过程奖励方法，用信念更新等三类信号优化VLM碎片化视觉推理并发布TRACER-Bench。
+
+[阅读原文](https://arxiv.org/abs/2605.16416)
+
+## 内容
+
+arXiv:2605.16416v2 Announce Type: replace-cross
+Abstract: Vision-Language Models (VLMs) have achieved strong performance on general multimodal reasoning, yet remain challenged in integrating nonlocal visual information to support semantically underdetermined visual reasoning. We describe this challenge as Fragmented Visual Reasoning. To this end, we propose Credit Assignment for Visual Evidence (CAVE), a structured process-reward method based on GRPO for interleaved visual reasoning. Specifically, CAVE evaluates the contribution of intermediate steps at the action level via three complementary reasoning process signals: belief update, evidence acquisition, and adaptive focus control, thereby guiding the model to optimize each reasoning action and learn more reliable visual reasoning strategies. Meanwhile, we construct TRACER-Bench, which covers four nonlocal and semantically confusable reasoning dimensions and provides key intermediate evidence to supervise reasoning paths. Experiments demonstrate that CAVE substantially improves performance on tasks requiring fragmented visual evidence integration, covering both public benchmarks and our newly introduced TRACER-Bench, while retaining competitive performance on general multimodal evaluations. Further analyses reveal that CAVE effectively improves the visual reasoning capacity and exhibits stronger robustness under longer-range and deeper cross-region dependencies.

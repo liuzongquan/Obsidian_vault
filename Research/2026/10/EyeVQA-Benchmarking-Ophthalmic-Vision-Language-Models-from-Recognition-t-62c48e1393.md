@@ -1,0 +1,20 @@
+---
+title: "EyeVQA: Benchmarking Ophthalmic Vision-Language Models from Recognition to Spatial Grounding"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-10-22T12:00:00+08:00"
+link: "https://arxiv.org/abs/2609.32352"
+tags: ["EyeVQA", "眼科VQA", "空间定位"]
+---
+
+# EyeVQA: Benchmarking Ophthalmic Vision-Language Models from Recognition to Spatial Grounding
+
+发布整合21个眼科数据集的2万条问答基准，14个VLM中最佳模型总分仅62.8。
+
+[阅读原文](https://arxiv.org/abs/2609.32352)
+
+## 内容
+
+arXiv:2609.32352v3 Announce Type: replace-cross
+Abstract: Vision-language models (VLMs) have shown increasing potential for medical image understanding, yet their capabilities in ophthalmic imaging remain insufficiently characterized. Existing ophthalmic datasets are typically designed for individual diseases or specialized tasks, making it difficult to systematically evaluate whether VLMs can move beyond disease recognition toward comparative reasoning and fine-grained spatial grounding. We introduce EyeVQA, a unified visual question answering benchmark for comprehensive evaluation of ophthalmic VLMs. EyeVQA is constructed from 21 available ophthalmic datasets and contains 20,000 question-answer pairs spanning six disease groups and seven question types: Single-Choice, Multi-Select, Variable-Select, True-False, Ranking, Point Location, and Bounding Box. Gold answers are deterministically derived from source-provided diagnoses, severity grades, clinical findings, segmentation masks, bounding boxes, and anatomical landmarks, enabling reproducible evaluation without relying on model-generated annotations. Notably, 44.5% of the questions require reasoning across multiple images, extending evaluation beyond conventional single-image medical VQA. We benchmark fourteen representative general-purpose, scientific, and medically specialized VLMs under a unified zero-shot protocol. The best-performing model only achieves an overall score of 62.8, while substantial gaps remain in spatial grounding and cross-task generalization. These results highlight the limitations of current VLMs in comprehensive ophthalmic visual understanding and establish EyeVQA as a diagnostic benchmark for developing more reliable and spatially grounded ophthalmic multimodal models. The project page is available at https://github.com/PKUTHM/EyeVQA.

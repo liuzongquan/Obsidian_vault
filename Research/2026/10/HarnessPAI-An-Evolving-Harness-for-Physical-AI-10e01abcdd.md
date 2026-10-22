@@ -1,0 +1,20 @@
+---
+title: "HarnessPAI: An Evolving Harness for Physical AI"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-10-22T12:00:00+08:00"
+link: "https://arxiv.org/abs/2609.29166"
+tags: ["HarnessPAI", "Physical AI", "代码即策略"]
+---
+
+# HarnessPAI: An Evolving Harness for Physical AI
+
+提出模型与本体无关的Harness框架HarnessPAI，以代码为可演进接口统一感知、推理与执行。
+
+[阅读原文](https://arxiv.org/abs/2609.29166)
+
+## 内容
+
+arXiv:2609.29166v2 Announce Type: replace-cross
+Abstract: Physical AI aims to build embodied agents that perceive the world, understand and reason about it, and decide how to act. Yet the field has focused primarily on the last component: the action model that maps observations to low-level controls. The prevailing training recipe can erode the perceptual and reasoning capabilities needed for robust behavior, leaving even strong action models vulnerable to scene perturbations and long-horizon tasks. We introduce HarnessPAI, a model- and embodiment-agnostic Harness framework for Physical AI that treats code as the executable and evolvable interface that organizes the underlying action primitive. The framework separates two timescales: within a rollout, it executes open-loop at the program level, with a fixed program guiding and checking execution; across rollouts, it evolves closed-loop, using execution feedback to revise the program and distill failures into reusable skills. Across desktop robot arms, household robots, a robot vacuum, and a legged walking agent, HarnessPAI demonstrates consistent improvements against baselines. Beyond the harness, the converged program also acts as a low-cost, reliable source of expert data: it generates training data for fine-tuning VLA and WAM models on tasks where it is hard for these models to obtain successful trajectories on their own. Our results suggest that the frontier of Physical AI depends not only on stronger action models, but also on executable harnesses that integrate perception, task understanding and reasoning, and action execution into a unified, verifiable, and feedback-driven system. Website: https://darwin-agent.github.io/HarnessPAI

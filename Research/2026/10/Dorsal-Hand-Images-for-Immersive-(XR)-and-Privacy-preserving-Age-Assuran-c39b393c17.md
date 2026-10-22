@@ -1,0 +1,20 @@
+---
+title: "Dorsal Hand Images for Immersive (XR) and Privacy-preserving Age Assurance and Child Safety"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 72
+published: "2026-10-22T12:00:00+08:00"
+link: "https://arxiv.org/abs/2608.21009"
+tags: ["手背生物特征", "XR年龄验证", "隐私保护"]
+---
+
+# Dorsal Hand Images for Immersive (XR) and Privacy-preserving Age Assurance and Child Safety
+
+用XR头显自视角相机拍摄手背，构建覆盖未成年与成年的436人数据集，在18岁阈值实现零未成年误放行。
+
+[阅读原文](https://arxiv.org/abs/2608.21009)
+
+## 内容
+
+arXiv:2608.21009v2 Announce Type: replace
+Abstract: Ensuring that Extended Reality (XR) environments are age-appropriate is an important regulatory and safety challenge. However, current age assurance operates only at registration and cannot verify the age of the active user during a session. Face-based approaches, the dominant solution in social media and adult platforms, are impractical in XR, because they require removing the headset and taking a self-captured image, often on a mobile app. This both breaks immersion and introduces the privacy risk of sharing face pictures with third parties, which leaves XR platforms without a viable path to continuous, in-session and privacy-preserving age assurance. We propose the dorsal part of the hand as an alternative to the face, by exploiting the egocentric cameras that XR headsets inherently and naturally use to capture gesture interactions. To evaluate this, we collect an age- and sex-stratified, ethnodiverse dataset of 436 participants spanning the minor--adult boundary, captured under unconstrained lighting and orientation conditions. To characterise what is achievable with off-the-shelf methods at the minor--adult boundary, we evaluate standard neural network architectures for age assurance at the legally critical 18-year threshold. Analysis confirms performance is robust to skin-tone variation. On this dataset, the challenge-31 operating point achieves zero minor admission, making the system a viable first-stage filter for age assurance. These findings position dorsal hand morphometrics as an effective and more privacy-preserving biometric modality for in-session age assurance in XR.

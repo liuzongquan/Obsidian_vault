@@ -2,19 +2,19 @@
 title: "XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 66
-published: "2026-10-20T12:00:00+08:00"
+score: 76
+published: "2026-10-22T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.26255"
 tags: ["XGLASS", "CT切片排序", "眼动先验"]
 ---
 
 # XGLASS: X-Ray, Gaze and Language Assisted Slice Sequencing for CT Volumes
 
-论文提出XGLASS利用X光眼动先验排序CT切片，仅看前10张切片即可在超75%病例中命中有诊断价值的切片。
+把X光上的放射科医生眼动先验迁移到CT切片排序，仅看前10层即可在75.9%病例命中诊断相关切片。
 
 [阅读原文](https://arxiv.org/abs/2610.26255)
 
 ## 内容
 
-arXiv:2610.26255v1 Announce Type: new
+arXiv:2610.26255v2 Announce Type: replace
 Abstract: Vision-language models (VLMs) achieve remarkable performance on 2D medical images, such as X-rays or pathology images, while 3D VLMs that directly process CT/MRI volumes lag behind due to limited 3D training data and the predominance of 2D foundation architectures. To leverage powerful 2D VLMs for analyzing medical volumes, which contain hundreds of slices, it is therefore necessary to focus only on those few slices, which are diagnostically relevant. To enable such a prioritization, we propose XGLASS, a method that transfers medical expertise from 2D X-rays to 3D CT for task-aware slice prioritization. XGLASS uses disease-conditioned importance maps derived from language-aligned radiologist gaze on X-rays and spatially aligns them with coronal CT projections, bringing gaze priors and CT content into a shared 2D representation. The fused gaze-prior/CT projection is then used to predict a disease-specific ordering of axial slices, prioritizing diagnostically relevant slices. XGLASS significantly improves budgeted retrieval over 2D and 3D-native baselines, achieving a top-10 hit rate up to 75.9% for the best-performing disease. In practice, this means that after inspecting only the top 10 slices (4.17% of a 240-slice scan), XGLASS identifies a diagnostically relevant slice in more than 75% of cases. For downstream slice-wise finding classification, an XGLASS-selected 30-slice candidate set reduces model calls by 87.5% while improving F1 by 11.3 percentage points over all-slice inference, 4.2 points over the strongest 2D selector, and remains competitive with 3D-native selectors while requiring up to 130.8 times less time and 10.9 times less GPU memory per finding, supporting its use as a lightweight preselector for volumetric CT analysis. The code and pretrained checkpoint are available on https://github.com/michaelgloeckler/XGLASS.

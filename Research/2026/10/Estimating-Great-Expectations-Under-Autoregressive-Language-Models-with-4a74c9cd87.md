@@ -2,19 +2,19 @@
 title: "Estimating Great Expectations Under Autoregressive Language Models with Potentials"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-12T12:00:00+08:00"
+score: 77
+published: "2026-10-22T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.11399"
-tags: ["自回归LM", "势函数", "方差缩减"]
+tags: ["势函数", "方差缩减", "水印检测"]
 ---
 
 # Estimating Great Expectations Under Autoregressive Language Models with Potentials
 
-论文利用采样的下一Token条件概率构造势函数估计器，在同等算力下大幅降低期望估计方差。
+利用采样副产品得到下一词条件概率构造势函数估计器，在熵估计与水印检测上显著降方差。
 
 [阅读原文](https://arxiv.org/abs/2610.11399)
 
 ## 内容
 
-arXiv:2610.11399v2 Announce Type: replace
-Abstract: Many applications of language models hinge not on individual samples but on the expectation of a test functional under the model. Estimating such expectations reliably can be computationally expensive. In this paper, we show how to make estimation more efficient by exploiting the next-token conditional probabilities which are available as a by-product of sampling. We do so through potentials: real-valued functions on prefixes that decompose the test functional additively. We construct an estimator whose variance depends on the chosen potential, and derive conditions under which a potential reduces this variance. We then develop practical potentials for several estimands and applications, and demonstrate substantial variance reductions across several estimands at comparable computational cost.
+arXiv:2610.11399v3 Announce Type: replace
+Abstract: Many applications of language models require estimating the expectation of a test functional under the model. Obtaining precise estimates can be computationally expensive. We show how to improve estimation precision by exploiting next-token conditional probabilities available as a by-product of sampling. Our approach uses potentials: real-valued functions of prefixes that induce an additive decomposition of the test functional. We construct a family of estimators parameterized by these potentials and derive conditions for variance reduction. Across applications including entropy estimation, watermark detection, and rare-event probability estimation, our estimators achieve substantial variance reductions relative to Monte Carlo and importance sampling baselines at comparable computational cost.

@@ -1,0 +1,20 @@
+---
+title: "Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 71
+published: "2026-10-22T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.29442"
+tags: ["HSP", "人脸伪造检测", "原型正则"]
+---
+
+# Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection
+
+提出分层空间原型正则HSP缓解取证表征崩塌，跨数据集与跨操纵帧级AUC平均提升5.6%和5.3%。
+
+[阅读原文](https://arxiv.org/abs/2610.29442)
+
+## 内容
+
+arXiv:2610.29442v1 Announce Type: new
+Abstract: Recent advances in generative models have enabled highly realistic face forgeries, yet generalizing deepfake detectors to unseen manipulation pipelines remains a major challenge. One critical yet underexplored issue is that the learned forensic representation itself may fail to remain stable across different manipulation sources. In this paper, we provide new evidence that naively fine-tuned vision models suffer from severe \textit{forensic representation collapse}: their extracted cues are often entangled with unstable, dataset-specific artifacts, resulting in structurally fragile representations and poor cross-domain generalization. Leveraging this insight, we propose \textbf{H}ierarchical \textbf{S}patial \textbf{P}rototype (\textbf{HSP}) regularization, which explicitly models the forgery manifold by learning a structured prototype subspace over spatial features. We further introduce prototype orthogonality and second-order assignment balance, which jointly preserve the geometric independence of latent forgery factors and promote high-effective-rank utilization of the forensic representation, thereby reducing reliance on dataset-specific shortcuts. Empirical results demonstrate that our method substantially improves generalizability, yielding average frame-level AUC gains of 5.6\% and 5.3\% in the cross-dataset and cross-manipulation settings, respectively. Moreover, when used as a plug-in module, HSP boosts the average video-level AUC of existing state-of-the-art detectors to 95.3\% (+1.8\%). These results demonstrate the practical value of HSP as an easy-to-adopt regularization module for enhancing deepfake detectors.
