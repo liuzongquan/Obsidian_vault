@@ -2,15 +2,15 @@
 title: "Gemini 4 Argon for Robotics"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 85
+score: 83
 published: ""
 link: "https://developers.googleblog.com/gemini-4-argon-for-robotics/"
-tags: ["Gemini 4 Argon", "物理推理", "机器人控制"]
+tags: ["Argon", "机器人", "物理推理"]
 ---
 
 # Gemini 4 Argon for Robotics
 
-Google 发布面向机器人的通用物理推理模型 Gemini 4 Argon，支持物理理解、代码生成与视觉语义推理，可接入 MuJoCo 等仿真闭环。
+Google 发布面向机器人的 Gemini 4 Argon 物理推理模型，已在 AI Studio 与 Gemini API 提供。
 
 [阅读原文](https://developers.googleblog.com/gemini-4-argon-for-robotics/)
 

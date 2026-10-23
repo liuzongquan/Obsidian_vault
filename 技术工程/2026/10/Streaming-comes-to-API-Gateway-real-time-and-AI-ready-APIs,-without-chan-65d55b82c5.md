@@ -2,15 +2,15 @@
 title: "Streaming comes to API Gateway: real-time and AI-ready APIs, without changing your spec"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 75
+score: 72
 published: ""
 link: "https://developers.googleblog.com/streaming-comes-to-api-gateway-real-time-and-ai-ready-apis-without-changing-your-spec/"
-tags: ["API Gateway", "流式传输", "SSE/WebSocket"]
+tags: ["API Gateway", "SSE/WebSocket", "流式API"]
 ---
 
 # Streaming comes to API Gateway: real-time and AI-ready APIs, without changing your spec
 
-Google API Gateway公测支持SSE、WebSocket、gRPC等实时流式传输，无需修改现有API规范。
+Google API Gateway 公测支持 SSE、WebSocket、gRPC 等流式传输，可直接承载长连接与 AI 工作负载。
 
 [阅读原文](https://developers.googleblog.com/streaming-comes-to-api-gateway-real-time-and-ai-ready-apis-without-changing-your-spec/)
 
