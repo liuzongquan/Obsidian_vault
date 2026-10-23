@@ -1,0 +1,20 @@
+---
+title: "Scaling Laws for Safety Probes"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.30678"
+tags: ["安全探针", "缩放律", "AUROC"]
+---
+
+# Scaling Laws for Safety Probes
+
+在20个模型上训练安全探针，发现探针误差随模型规模与标注量遵循两条缩放律。
+
+[阅读原文](https://arxiv.org/abs/2610.30678)
+
+## 内容
+
+arXiv:2610.30678v1 Announce Type: new
+Abstract: Safety probes trained on a model's activations are a standard tool for monitoring language models in real time. Each time a new model is released or a new harm area needs to be monitored, the probe must be retrained, which requires new labels and a choice of probe architecture. Yet neither the model nor the labels tell us in advance how well the resulting probe will perform. Finding out requires training and comparing many probe configurations. In this paper, we ask whether probe performance can instead be predicted in advance from model size and the number of labels. Existing safety datasets are insufficient for this, as they are either limited in scale or already saturated. We therefore construct six new safety datasets of sufficient size and difficulty. On these datasets, we train two probe architectures on 20 base models from five model families, with 32 to $10^{6}$ labels for each model. We measure performance using probe error, defined as 1 - AUROC, where lower values are better. We find that probe error follows two simple scaling laws. First, the lowest probe error a model can reach falls as a power law in its size. Second, probe error decreases towards its floor as the number of examples increases; the slope increases as the target model size increases. Both laws hold across tasks, model families and probe architectures, and only their fitted constants differ. When fitted on the smallest models of a family, the laws predict the error of the next larger model to within 0.02 in 72% of cases. They also identify whether more labels or a larger model is the cheaper way to reach a target error in 73% of cases. Finally, they choose the probe architecture with an extra error of only 0.006 on average when they pick the worse one. These laws allow safety researchers to determine how to create the best probe for any given model and label budget.

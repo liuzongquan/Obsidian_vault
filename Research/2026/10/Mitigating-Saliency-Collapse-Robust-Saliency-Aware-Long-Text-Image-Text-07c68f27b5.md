@@ -1,0 +1,20 @@
+---
+title: "Mitigating Saliency Collapse: Robust Saliency-Aware Long-Text Image-Text Alignment"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.31005"
+tags: ["RoSA", "显著度", "图文对齐"]
+---
+
+# Mitigating Saliency Collapse: Robust Saliency-Aware Long-Text Image-Text Alignment
+
+提出RoSA微调框架，分解显著与上下文视图以缓解长文本图文对齐中的显著度坍缩。
+
+[阅读原文](https://arxiv.org/abs/2610.31005)
+
+## 内容
+
+arXiv:2610.31005v1 Announce Type: new
+Abstract: Long-text image-text alignment is essential for fine-grained scene understanding, yet existing methods mainly focus on extending context length or improving local alignment. We identify an overlooked failure mode, saliency collapse, where models over-rely on text that features visual prominence while underutilizing non-salient context. Consequently, retrieval performance degrades sharply when salient content is reduced, despite that the non-salient context remains informative. To address this, we propose RoSA, a saliency-aware finetuning framework that decomposes image-text pairs into complementary salient and contextual views, enabling joint learning of prominent and contextual semantics. We propose a modality-independent decomposition strategy to combine object-level visual saliency estimation with LLM-based text decomposition to bridge vision and language. We employ auxiliary objectives to explicitly align these views, ensuring robust representation with both salient and contextual features. RoSA greatly improves long-text retrieval and demonstrates strong robustness to saliency collapse across benchmarks. Moreover, our auxiliary objectives are plug-and-play, bringing consistent gains to existing tuning methods. Code and checkpoints are available at: https://github.com/intelligolabs/RoSA

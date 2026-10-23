@@ -1,0 +1,20 @@
+---
+title: "Pathways of Visual Information Flow in Vision-Language Models"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 81
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2607.03358"
+tags: ["VLM", "因果patch", "信息流"]
+---
+
+# Pathways of Visual Information Flow in Vision-Language Models
+
+用因果patch揭示VLM视觉信息经直接通路与文本中介通路两条路径流动。
+
+[阅读原文](https://arxiv.org/abs/2607.03358)
+
+## 内容
+
+arXiv:2607.03358v2 Announce Type: replace-cross
+Abstract: We study how visual information is routed in vision-language models (VLMs). Using causal patching on controlled synthetic and natural datasets, we find that models rely on two distinct pathways to solve visual tasks: A direct pathway, where visual information is retained in image token representations and read out by the final token at later layers, and a text-mediated pathway, where visual information is first transferred to the query tokens and then read out by the final token. Across three visual tasks, we show that pathway selection is task-dependent, and that data distribution and prompt design can also modulate which pathway is used to solve the image-based query. Moreover, using attention knockouts and corrupted-input patching, we find that these pathways are flexible, under certain interventions, models can rely on the text-mediated pathway as a fallback when the usual pathway is ablated. This behavior unifies findings in prior work and shows that ablation-based interventions can reveal what models could do rather than what they normally do. Together, our results provide a mechanistic characterization of visual information flow in VLMs and highlight the flexibility of their internal mechanisms under intervention.

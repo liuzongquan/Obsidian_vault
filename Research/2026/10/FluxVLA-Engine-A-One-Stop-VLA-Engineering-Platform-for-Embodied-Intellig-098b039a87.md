@@ -1,0 +1,20 @@
+---
+title: "FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 83
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2609.17210"
+tags: ["FluxVLA", "VLA平台", "双臂仿真"]
+---
+
+# FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence
+
+开源配置驱动的VLA工程平台，统一数据、训练、仿真评测与真机推理接口，并集成实时分块与自动数据生成。
+
+[阅读原文](https://arxiv.org/abs/2609.17210)
+
+## 内容
+
+arXiv:2609.17210v2 Announce Type: replace-cross
+Abstract: Vision-language-action (VLA) models, world-action models (WAMs), and offline reinforcement learning methods are rapidly expanding the design space of embodied policies, yet turning these algorithms into reliable robot systems remains constrained by fragmented data formats, training stacks, evaluation protocols, inference runtimes, and embodiment-specific interfaces. We present $\mathrm{FluxVLA}$ Engine, an open, configuration-driven platform that turns heterogeneous embodied-policy components into a reproducible data-to-deployment workflow. Rather than introducing another policy model, $\mathrm{FluxVLA}$ standardizes interfaces for datasets, visual-language and world models, action heads, reward- or advantage-weighted learning, distributed training, simulation evaluation, optimized inference, and robot operators. The engine further integrates compositional dual-arm simulation, scalable automatic data generation, and model-decoupled human-in-the-loop rollout, takeover, correction collection, and reward annotation. For responsive physical execution, it combines Real-Time Chunking (RTC) with accelerated inference backends, lightweight remote GPU serving, and configurable trajectory post-processing. Together, these capabilities connect offline learning, simulation validation, online correction, and real-robot execution through shared and auditable contracts. $\mathrm{FluxVLA}$ therefore targets the engineering bottlenecks separating promising embodied-learning algorithms from reproducible evaluation and dependable deployment. Code is available at https://github.com/FluxVLA/FluxVLA

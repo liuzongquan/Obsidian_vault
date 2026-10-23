@@ -1,0 +1,20 @@
+---
+title: "AgentVQA: A Unified Benchmark for Agentic Visual Understanding"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 81
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.31494"
+tags: ["AgentVQA", "智能体基准", "视觉理解"]
+---
+
+# AgentVQA: A Unified Benchmark for Agentic Visual Understanding
+
+整合23个数据集构建1000题离线智能体视觉基准，最佳模型仅58.5%。
+
+[阅读原文](https://arxiv.org/abs/2610.31494)
+
+## 内容
+
+arXiv:2610.31494v1 Announce Type: new
+Abstract: Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning.

@@ -2,19 +2,19 @@
 title: "Rethinking LLM-Guided Visual Question Answering: Does Deeper Knowledge Integration Really Help?"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 80
-published: "2026-10-14T12:00:00+08:00"
+score: 76
+published: "2026-10-23T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17079"
-tags: ["知识VQA", "LLM引导", "融合策略"]
+tags: ["OK-VQA", "LLM引导", "融合深度"]
 ---
 
 # Rethinking LLM-Guided Visual Question Answering: Does Deeper Knowledge Integration Really Help?
 
-系统比较LLM引导在VQA中的融合深度，发现浅层晚期融合优于深层注意力注入。
+用Llama 3.3生成视觉概念与外部事实引导VQA，发现决策级晚期融合优于注意力注入，精确匹配提升10点。
 
 [阅读原文](https://arxiv.org/abs/2610.17079)
 
 ## 内容
 
-arXiv:2610.17079v1 Announce Type: new
-Abstract: Knowledge-based Visual Question Answering (VQA) requires reasoning that extends beyond visible image content, demanding external commonsense and factual knowledge. While recent work leverages Large Language Models (LLMs) as knowledge sources, the question of how deeply such guidance should be integrated into a vision language architecture remains underexplored. In this work, we generate structured reasoning guidance, visual focus concepts, distractor elements and external knowledge using Llama~3.3~70B and systematically compare two integration strategies within a unified frozen ViT + FLAN-T5 framework on the OK-VQA benchmark: decision level late fusion and attention-matrix injection. Contrary to the prevailing assumption that deeper integration is superior, we find that shallow late fusion achieves the strongest results (39.4% exact match, +10.0 over the no guidance baseline), outperforming deep attention modification (31.8%) under data scarce fine-tuning. We further contribute an LLM based augmentation pipeline that expands training data more than tenfold via question paraphrasing. Our findings indicate that integration depth must be matched to the data regime.
+arXiv:2610.17079v2 Announce Type: replace
+Abstract: Some questions about an image need commonsense or factual knowledge that its pixels do not contain. Large Language Models (LLMs) can supply this knowledge to Visual Question Answering (VQA) systems, but the depth at which their guidance should enter a vision-language model remains unclear. We prompt the 70-billion-parameter Llama~3.3 model to describe, for each question, the visual concepts to focus on, the distractors to ignore and the external facts needed. We inject this guidance into a frozen Vision Transformer (ViT) paired with an instruction-tuned Text-to-Text Transfer Transformer (T5) in two ways: decision-level late fusion and attention-matrix injection. On the Outside Knowledge VQA (OK-VQA) benchmark, and contrary to the common view that deeper is better, the shallow route wins: late fusion reaches 39.4% exact match, +10.0 points above an unguided baseline, while attention injection reaches only 31.8% under data-scarce fine-tuning. An LLM paraphrasing pipeline also enlarges the training set more than tenfold. The results suggest that integration depth should be matched to the data regime.

@@ -1,0 +1,20 @@
+---
+title: "A Visual Grounding Benchmark for Retinal OCT with Multimodal Large Language Models"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 79
+published: "2026-10-23T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.31205"
+tags: ["OCT定位", "视网膜", "RetinaGround"]
+---
+
+# A Visual Grounding Benchmark for Retinal OCT with Multimodal Large Language Models
+
+发布视网膜OCT生物标志物视觉定位基准，最佳通用MLLM宏观F1仅23.7%。
+
+[阅读原文](https://arxiv.org/abs/2610.31205)
+
+## 内容
+
+arXiv:2610.31205v1 Announce Type: new
+Abstract: Multimodal large language models (MLLMs) can answer clinical questions about medical images, but trustworthy use requires visual grounding: models should localize the pathology they report rather than rely on spurious shortcuts. Whether MLLMs can visually ground clinical findings in retinal optical coherence tomography (OCT), the most widely used imaging modality in ophthalmology, remains largely unexplored. To address this gap, we introduce RetinaGroundBench, the first benchmark for biomarker visual grounding in retinal OCT. It comprises 815 B-scans exhaustively annotated by ophthalmologists with 4,537 bounding boxes covering 13 biomarkers across 8 diseases. Because MLLMs often fragment a single lesion into multiple partial predictions, we propose AggIoU, a metric that evaluates whether the union of overlapping predicted boxes covers the annotated region. Across 27 open-source MLLMs (0.8-38B parameters), we find that visual grounding remains largely unsolved: the best general-purpose model achieves a macro F1 of just 23.7%, with consistently low recall, despite reaching up to 73% balanced accuracy on biomarker presence questions. To narrow this gap, we developed RetGrounder, an MLLM fine-tuned using an OCT-specific strategy integrating grounding and textual information. Despite its relatively small size (8B), RetGrounder improves grounding F1 to 33.9%, a 43% relative improvement. Our benchmark provides a reference point for measuring progress in the field of OCT diagnosis with MLLMs.
