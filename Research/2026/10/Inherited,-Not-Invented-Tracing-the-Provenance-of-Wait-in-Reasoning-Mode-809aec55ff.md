@@ -2,15 +2,15 @@
 title: "Inherited, Not Invented: Tracing the Provenance of Wait in Reasoning Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30882"
-tags: ["wait标记", "推理模型溯源", "强化学习"]
+tags: ["推理模型", "wait标记", "强化学习"]
 ---
 
 # Inherited, Not Invented: Tracing the Provenance of Wait in Reasoning Models
 
-追踪开放模型训练史发现wait标记多来自训练数据而非RL自发现，零RL基座上几乎不产生该词。
+追踪开源模型训练史，发现推理模型中的wait标记主要来自训练数据而非零RL自行发明。
 
 [阅读原文](https://arxiv.org/abs/2610.30882)
 

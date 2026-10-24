@@ -1,20 +1,20 @@
 ---
 title: "SurveyGraph: Generating Academic Surveys via Methods-Entity Knowledge Graphs"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 72
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31317"
-tags: ["SurveyGraph", "知识图谱", "综述生成"]
+tags: ["SurveyGraph", "方法实体图", "综述生成"]
 ---
 
 # SurveyGraph: Generating Academic Surveys via Methods-Entity Knowledge Graphs
 
-提出以方法-实体知识图谱为核心的综述生成框架SurveyGraph，图感知检索召回比扁平词法基线接近翻倍，引用支撑率80.6%。
+论文提出基于方法-实体知识图谱的学术综述生成框架 SurveyGraph。
 
 [阅读原文](https://arxiv.org/abs/2610.31317)
 
 ## 内容
 
-arXiv:2610.31317v1 Announce Type: cross
+arXiv:2610.31317v1 Announce Type: new
 Abstract: Most automated survey generation systems retrieve papers as flat documents, limiting their ability to capture research structure. We present SurveyGraph, a framework built around a Methods-Entity Knowledge Graph (MEKG) encoding method-level follow-on, competition, and shared-resource relations. The graph supports core-paper discovery, retrieval, hybrid outlining, and evidence-gated narrative synthesis. We evaluate retrieval, semantic edges, citation grounding, collection coverage, and generation-stage components. In a controlled seven-method equal-budget benchmark, MEKG-anchored fusion balances recall and structural density, with an independent co-citation check. In a separate archived graph-native diagnostic, graph-aware retrieval nearly doubles recall over flat lexical baselines across eight runs (p = 0.004). A semantic evidence gate achieves AUC = 0.75. Audits of 160 generated sentences find 80.6% anchored-or-partial citation support. Human adjudication of 108 stratified semantic edges finds 68.5% supported-or-partial relations (binary-support Cohen's kappa = 0.64), with improves strongest (80.6%) and extends weakest (52.8%). A SurveyBench-facing collection probe reaches mean reference coverage of 0.521 across four topics with an eight-paper budget. Same-backend Qwen diagnostics on a 30-paper/74-relation graph show reduced organization signals when hybrid outlining is removed. Concurrent-system comparisons provide bounded context rather than matched-backend end-to-end evidence. The results position MEKG as an auditable structural layer for typed diagnostics, relation-specific filtering, and controlled survey generation. Code and artifacts: https://github.com/xzzvsxd/SurveyGraph.

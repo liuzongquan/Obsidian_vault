@@ -3,14 +3,14 @@ title: "Finitely Verifiable Segmentation: Decidability for Every Tokenizer with 
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 76
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30168"
-tags: ["分词器", "有限状态验证", "可判定性"]
+tags: ["分词验证", "有限状态", "可判定性"]
 ---
 
 # Finitely Verifiable Segmentation: Decidability for Every Tokenizer with a Finite-State Verifier
 
-提出有限可验证分词政策类，用有限自动机判定边界认证、掩码可完成性与策略等价等问题并给出可执行检验。
+定义有限可验证分词策略类，证明窗口认证、边界间隙有界、掩码可完成与策略等价等问题可判定。
 
 [阅读原文](https://arxiv.org/abs/2610.30168)
 

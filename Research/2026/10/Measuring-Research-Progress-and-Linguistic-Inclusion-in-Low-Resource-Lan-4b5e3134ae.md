@@ -2,15 +2,15 @@
 title: "Measuring Research Progress and Linguistic Inclusion in Low-Resource Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30296"
-tags: ["低资源语言", "语言包容性", "文献计量"]
+tags: ["低资源语言", "语言包容性", "LIF框架"]
 ---
 
 # Measuring Research Progress and Linguistic Inclusion in Low-Resource Languages
 
-分析2020-2025年1158篇论文并提出四维语言包容性框架，发现发文量增5.4倍但增长集中于已被代表的语言。
+论文分析 2020—2025 年 1158 篇低资源语言论文，提出四维语言包容性框架 LIF。
 
 [阅读原文](https://arxiv.org/abs/2610.30296)
 

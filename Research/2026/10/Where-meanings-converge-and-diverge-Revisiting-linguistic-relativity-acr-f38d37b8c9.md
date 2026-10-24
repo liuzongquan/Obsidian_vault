@@ -2,15 +2,15 @@
 title: "Where meanings converge and diverge: Revisiting linguistic relativity across 81 languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 68
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30778"
-tags: ["语言相对论", "词嵌入", "81种语言"]
+tags: ["语言相对论", "跨语言语义", "词嵌入"]
 ---
 
 # Where meanings converge and diverge: Revisiting linguistic relativity across 81 languages
 
-用多语词嵌入比较81种语言196个概念的关系结构，社会文化域跨语言一致性高于自然与运动域。
+研究比较 81 种语言 196 个基础概念的关系结构，发现社会文化语义跨语言一致性更高。
 
 [阅读原文](https://arxiv.org/abs/2610.30778)
 

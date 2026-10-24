@@ -3,14 +3,14 @@ title: "Investigating Multi-Cultural Value Selection Biases in LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 74
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31199"
-tags: ["文化价值", "身份提示", "多文化评测"]
+tags: ["文化偏见", "身份提示", "价值观调查"]
 ---
 
 # Investigating Multi-Cultural Value Selection Biases in LLMs
 
-用WVS探针与160万条开放生成考察国家与语言双重身份线索，语言线索引起的偏移约为显式线索的三倍。
+论文研究 LLM 在多重身份线索下的文化价值选择偏差，发现语言线索影响更大。
 
 [阅读原文](https://arxiv.org/abs/2610.31199)
 

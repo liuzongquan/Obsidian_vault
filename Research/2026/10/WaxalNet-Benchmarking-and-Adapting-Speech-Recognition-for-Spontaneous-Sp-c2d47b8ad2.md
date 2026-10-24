@@ -2,15 +2,15 @@
 title: "WaxalNet: Benchmarking and Adapting Speech Recognition for Spontaneous Speech in 19 African Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.02375"
-tags: ["WaxalNet", "非洲语言", "语音识别"]
+tags: ["WaxalNet", "非洲语言ASR", "Omnilingual"]
 ---
 
 # WaxalNet: Benchmarking and Adapting Speech Recognition for Spontaneous Speech in 19 African Languages
 
-在19种非洲语言自发语音上基准并微调ASR，宏观WER由52.3降至31.5。
+在19种非洲语言自发口语上评测语音模型，微调后宏WER从52.3降至31.5，并发布百余个微调模型。
 
 [阅读原文](https://arxiv.org/abs/2606.02375)
 

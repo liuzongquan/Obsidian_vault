@@ -2,15 +2,15 @@
 title: "Joint or Per-Option? Compact Encoders for Closed-Set Decisions from 17 Million to 1 Billion Parameters"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30970"
-tags: ["闭集决策", "紧凑编码器", "工具选择"]
+tags: ["闭集决策", "小型编码器", "工具选择"]
 ---
 
 # Joint or Per-Option? Compact Encoders for Closed-Set Decisions from 17 Million to 1 Billion Parameters
 
-比较联合与逐选项打分编码器，68M与150M模型在重叠审计任务上超过435M DeBERTa-v3，最小模型单请求仅14毫秒。
+论文比较小型编码器联合读取与逐选项打分，逐选项评分需更强初始化但延迟更高。
 
 [阅读原文](https://arxiv.org/abs/2610.30970)
 

@@ -2,15 +2,15 @@
 title: "IFC-MCQ: Automatically Generating Multiple-Choice Benchmarks for Evaluating LLM Agents on IFC Data Retrieval"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30533"
-tags: ["IFC-MCQ", "多选题生成", "AEC"]
+tags: ["IFC-MCQ", "BIM数据", "Agent评测"]
 ---
 
 # IFC-MCQ: Automatically Generating Multiple-Choice Benchmarks for Evaluating LLM Agents on IFC Data Retrieval
 
-从IFC文件自动生成多选题以做精确选项集评分，覆盖15类36子类并暴露类别相关失败模式与检索接口差异。
+论文提出 IFC-MCQ，从 IFC 文件自动生成多选题基准，评估 LLM Agent 的建筑数据检索。
 
 [阅读原文](https://arxiv.org/abs/2610.30533)
 

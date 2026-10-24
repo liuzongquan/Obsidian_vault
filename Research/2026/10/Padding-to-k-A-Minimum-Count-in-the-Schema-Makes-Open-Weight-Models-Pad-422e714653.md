@@ -3,14 +3,14 @@ title: "Padding to k: A Minimum Count in the Schema Makes Open-Weight Models Pad
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 77
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30997"
-tags: ["JSON抽取", "schema最小值", "列表填充"]
+tags: ["结构化抽取", "Schema最小值", "列表填充"]
 ---
 
 # Padding to k: A Minimum Count in the Schema Makes Open-Weight Models Pad Their Extraction Lists
 
-预注册实验发现schema中的最小条数被模型当作目标，超出真实条数的列表比例从34.5%升至55.4%且难被检出。
+论文发现 schema 中的最小条目数会让开放权重模型过度填充抽取列表，且难以检测。
 
 [阅读原文](https://arxiv.org/abs/2610.30997)
 

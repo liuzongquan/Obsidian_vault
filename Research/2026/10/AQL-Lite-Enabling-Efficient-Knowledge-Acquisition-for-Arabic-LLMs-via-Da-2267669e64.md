@@ -3,14 +3,14 @@ title: "AQL-Lite: Enabling Efficient Knowledge Acquisition for Arabic LLMs via D
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30344"
-tags: ["AQL-Lite", "阿拉伯语", "持续预训练"]
+tags: ["AQL-Lite", "阿拉伯语LLM", "持续预训练"]
 ---
 
 # AQL-Lite: Enabling Efficient Knowledge Acquisition for Arabic LLMs via Data-Centric Continual Pretraining
 
-质量优先数据治理加部分参数LoRA持续预训练，1B token下较原始网页语料提升3.51分，12B模型OALL v2得75.3。
+论文提出 AQL-Lite，用数据清洗与部分参数持续预训练适配阿拉伯语，12B 模型 OALL v2 得分 75.3。
 
 [阅读原文](https://arxiv.org/abs/2610.30344)
 

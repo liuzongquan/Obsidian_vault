@@ -2,15 +2,15 @@
 title: "UniGuard: Multi-View Guardrail Learning for Cross-Interface Safety Generalization"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30742"
-tags: ["UniGuard", "护栏模型", "接口泛化"]
+tags: ["UniGuard", "护栏模型", "跨接口安全"]
 ---
 
 # UniGuard: Multi-View Guardrail Learning for Cross-Interface Safety Generalization
 
-用多视图对齐训练0.6B护栏模型，未见接口基准平均F1提升45.12点、校准误差降低35.41点，接近更大模型。
+论文提出 UniGuard 多视图护栏训练框架，0.6B 模型在未见接口基准平均提升 45.12 F1。
 
 [阅读原文](https://arxiv.org/abs/2610.30742)
 

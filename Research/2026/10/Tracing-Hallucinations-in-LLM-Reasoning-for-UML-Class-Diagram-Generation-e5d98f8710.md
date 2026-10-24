@@ -2,15 +2,15 @@
 title: "Tracing Hallucinations in LLM Reasoning for UML Class Diagram Generation: An Empirical Taxonomy and Mitigation Study"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30946"
-tags: ["UML类图", "幻觉分类", "提示缓解"]
+tags: ["UML类图", "幻觉分类", "DeepSeek-R1"]
 ---
 
 # Tracing Hallucinations in LLM Reasoning for UML Class Diagram Generation: An Empirical Taxonomy and Mitigation Study
 
-基于DeepSeek推理轨迹建立11类幻觉分类体系，加入提示约束使UML类图生成F1提升4.0个百分点。
+基于DeepSeek-R1与V4-Pro推理轨迹归纳11类UML类图幻觉，加提示约束使平均F1提升4.0点。
 
 [阅读原文](https://arxiv.org/abs/2610.30946)
 

@@ -2,15 +2,15 @@
 title: "SQuAT: Spherical Lattice Vector Quantization-Aware Training"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31412"
-tags: ["SQuAT", "格矢量量化", "量化感知训练"]
+tags: ["SQuAT", "矢量量化", "球面码本"]
 ---
 
 # SQuAT: Spherical Lattice Vector Quantization-Aware Training
 
-提出形状-增益分离STE的格矢量量化感知训练，分布式精确近邻使训练时间降12.8倍并扩展到10B token。
+提出SQuAT形状-增益矢量量化感知训练，用分离直通估计器与球面码本，在多个模型上达量化SOTA。
 
 [阅读原文](https://arxiv.org/abs/2610.31412)
 

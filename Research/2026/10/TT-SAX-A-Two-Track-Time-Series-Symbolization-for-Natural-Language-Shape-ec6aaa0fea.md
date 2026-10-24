@@ -2,15 +2,15 @@
 title: "TT-SAX: A Two-Track Time Series Symbolization for Natural Language Shape Querying"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30593"
-tags: ["TT-SAX", "时间序列", "形状查询"]
+tags: ["TT-SAX", "时序符号化", "形状查询"]
 ---
 
 # TT-SAX: A Two-Track Time Series Symbolization for Natural Language Shape Querying
 
-提出双轨SAX符号化，增加跨段趋势字母以匹配查询形容词，在NLQTSBench形状查询上优于六种经典方法。
+提出TT-SAX双轨时序符号化，为每段增加趋势字母，在NLQTSBench形状查询上优于6种经典方法。
 
 [阅读原文](https://arxiv.org/abs/2610.30593)
 

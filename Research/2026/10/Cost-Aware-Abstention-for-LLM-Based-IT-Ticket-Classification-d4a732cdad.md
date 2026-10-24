@@ -1,16 +1,16 @@
 ---
 title: "Cost-Aware Abstention for LLM-Based IT Ticket Classification"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 73
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31657"
-tags: ["弃权策略", "工单分类", "成本感知"]
+tags: ["弃答策略", "IT工单分类", "成本感知"]
 ---
 
 # Cost-Aware Abstention for LLM-Based IT Ticket Classification
 
-在4.78万条IT工单上评估成本感知弃权，TF-IDF加逻辑回归配0.60阈值使测试成本降38.1%、错路由率由15.3%降至3.5%。
+在47837张IT工单上评估成本感知弃答，TF-IDF加阈值策略将测试成本降低38.1%、错路由降至3.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.31657)
 

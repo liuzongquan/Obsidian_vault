@@ -2,15 +2,15 @@
 title: "Silicon Samples Match the Answers but Not the Respondents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30900"
-tags: ["硅采样", "受访者覆盖", "调查模拟"]
+tags: ["硅采样", "受访者覆盖", "LLM调查"]
 ---
 
 # Silicon Samples Match the Answers but Not the Respondents
 
-提出受访者覆盖缺口指标比较合成受访者与真人，六个LLM生成的回答轮廓均未覆盖真实人类受访者。
+论文提出受访者覆盖差距 RCG，发现六个 LLM 生成的合成受访者无法覆盖真实人类回答组合。
 
 [阅读原文](https://arxiv.org/abs/2610.30900)
 

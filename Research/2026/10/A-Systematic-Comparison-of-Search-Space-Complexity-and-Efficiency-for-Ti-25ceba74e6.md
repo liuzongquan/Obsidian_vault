@@ -2,15 +2,15 @@
 title: "A Systematic Comparison of Search Space Complexity and Efficiency for Time-Synchronous End-to-End ASR Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-23T12:00:00+08:00"
+score: 72
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31259"
-tags: ["CTC", "神经transducer", "搜索剪枝"]
+tags: ["ASR搜索", "CTC", "神经转录器"]
 ---
 
 # A Systematic Comparison of Search Space Complexity and Efficiency for Time-Synchronous End-to-End ASR Models
 
-比较CTC与transducer在不同剪枝与语言模型配置下的搜索空间复杂度，提出按分数剪枝以显著降低实时率。
+论文比较 CTC 与神经转录器在不同剪枝和语言模型配置下的搜索空间复杂度与效率。
 
 [阅读原文](https://arxiv.org/abs/2610.31259)
 

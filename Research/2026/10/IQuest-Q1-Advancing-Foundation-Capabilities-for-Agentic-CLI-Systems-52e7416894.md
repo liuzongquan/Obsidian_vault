@@ -2,15 +2,15 @@
 title: "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 85
-published: "2026-10-23T12:00:00+08:00"
+score: 83
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30949"
 tags: ["IQuest-Q1", "MoE", "Agentic CLI"]
 ---
 
 # IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems
 
-发布320B总参、15B激活的稀疏MoE智能体基础模型，经预训练、中训练与多脚手架后训练强化命令行编码并开源。
+论文发布 320B 总参数、15B 激活的稀疏 MoE 智能体基础模型 IQuest-Q1 并开源。
 
 [阅读原文](https://arxiv.org/abs/2610.30949)
 

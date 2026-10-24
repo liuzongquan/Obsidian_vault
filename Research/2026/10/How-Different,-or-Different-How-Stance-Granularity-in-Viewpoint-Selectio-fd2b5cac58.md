@@ -2,15 +2,15 @@
 title: "How Different, or Different How? Stance Granularity in Viewpoint Selection for Dialog Systems that Engage Users with Alternative Views"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-23T12:00:00+08:00"
+score: 69
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31459"
-tags: ["观点粒度", "视角推荐", "对话系统"]
+tags: ["立场粒度", "对话系统", "观点推荐"]
 ---
 
 # How Different, or Different How? Stance Granularity in Viewpoint Selection for Dialog Systems that Engage Users with Alternative Views
 
-用概念级立场向量替代标量距离选择替代观点，实验显示曝光更多样但未改变用户论证深度与重构准确率。
+将立场编码从标量扩展为概念级立场向量用于推荐替代观点，N=63实验显示观点覆盖更广。
 
 [阅读原文](https://arxiv.org/abs/2610.31459)
 

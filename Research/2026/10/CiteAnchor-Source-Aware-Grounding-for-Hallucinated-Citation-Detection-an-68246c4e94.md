@@ -3,14 +3,14 @@ title: "CiteAnchor: Source-Aware Grounding for Hallucinated Citation Detection a
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30355"
-tags: ["CiteAnchor", "虚假引用", "溯源验证"]
+tags: ["CiteAnchor", "引用幻觉", "CiteResolve"]
 ---
 
 # CiteAnchor: Source-Aware Grounding for Hallucinated Citation Detection and Resolution
 
-按来源类型自适应检索与字段核验以判定引用有效性与可溯源，检测F1达0.841并发布423条幻觉引用基准。
+论文提出 CiteAnchor 源感知校验框架与 CiteResolve 基准，检测并解决幻觉引用。
 
 [阅读原文](https://arxiv.org/abs/2610.30355)
 

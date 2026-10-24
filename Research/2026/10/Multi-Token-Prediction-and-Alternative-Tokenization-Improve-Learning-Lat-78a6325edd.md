@@ -2,15 +2,15 @@
 title: "Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31439"
-tags: ["多词元预测", "分词方案", "多跳图搜索"]
+tags: ["多token预测", "图最短路", "分词改进"]
 ---
 
 # Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale
 
-指出LLM学不会大规模图最短路的两个原因是对齐监督与分词，用多词元预测与替代分词突破扩展墙。
+从监督信号与分词两方面改进，用多token预测与替代分词让语言模型在更大规模图上学习最短路生成。
 
 [阅读原文](https://arxiv.org/abs/2610.31439)
 

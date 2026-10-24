@@ -2,15 +2,15 @@
 title: "IfcLLM: Natural Language Querying of IFC Models through Complementary Relational and Graph Representations"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 73
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.13236"
-tags: ["IfcLLM", "IFC查询", "图表示"]
+tags: ["IfcLLM", "IFC模型", "自然语言查询"]
 ---
 
 # IfcLLM: Natural Language Querying of IFC Models through Complementary Relational and Graph Representations
 
-结合关系与图表示路由自然语言查询，30个IFC场景最高达96%准确率。
+提出IfcLLM，融合关系与图两种表示并按查询类型路由，30个IFC查询场景最高准确率96%。
 
 [阅读原文](https://arxiv.org/abs/2605.13236)
 

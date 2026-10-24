@@ -3,14 +3,14 @@ title: "Chunk Recomputation under Real Document Revisions: Measuring Update Cost
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 76
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31019"
-tags: ["分块策略", "增量更新", "RAG检索"]
+tags: ["分块策略", "RAG更新", "重计算成本"]
 ---
 
 # Chunk Recomputation under Real Document Revisions: Measuring Update Cost and Retrieval Quality of Fixed, Recursive, and Content-Defined Chunking
 
-用120对维基百科相邻修订测量三种分块器的重嵌入开销，固定分块重算57-68%最高，而检索召回差异不足两点。
+论文测量文档修订下三种分块策略的重新嵌入成本与检索质量差异。
 
 [阅读原文](https://arxiv.org/abs/2610.31019)
 

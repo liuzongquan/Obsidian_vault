@@ -2,15 +2,15 @@
 title: "Domain-Specific Constitutional AI: Enhancing Safety in LLM-Powered Mental Health Chatbots"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.16444"
-tags: ["宪法AI", "心理健康", "领域安全"]
+tags: ["CAI训练", "心理健康", "安全对齐"]
 ---
 
 # Domain-Specific Constitutional AI: Enhancing Safety in LLM-Powered Mental Health Chatbots
 
-将领域心理健康原则引入宪法AI训练，针对心理聊天机器人的危机干预准确性、治疗规范遵循与资源受限问题。
+将领域心理健康原则引入Constitutional AI训练，构建面向心理健康聊天机器人的领域安全对齐方法。
 
 [阅读原文](https://arxiv.org/abs/2509.16444)
 

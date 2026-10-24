@@ -2,15 +2,15 @@
 title: "WikiOriginQA: Automated Construction of a QA Dataset with Knowledge Origins for Analyzing Cultural Bias"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-23T12:00:00+08:00"
+score: 75
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30677"
-tags: ["WikiOriginQA", "文化偏差", "维基百科"]
+tags: ["WikiOriginQA", "文化偏见", "知识溯源"]
 ---
 
 # WikiOriginQA: Automated Construction of a QA Dataset with Knowledge Origins for Analyzing Cultural Bias
 
-依据维基百科各语言版本创建日期自动构建带知识来源的问答数据集，发现模型表现偏向英语圈文化。
+论文自动构建带知识来源的问答数据集 WikiOriginQA，用于分析 LLM 文化偏见。
 
 [阅读原文](https://arxiv.org/abs/2610.30677)
 

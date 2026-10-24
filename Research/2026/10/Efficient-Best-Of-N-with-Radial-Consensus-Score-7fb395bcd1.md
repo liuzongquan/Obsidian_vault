@@ -2,15 +2,15 @@
 title: "Efficient Best-Of-N with Radial Consensus Score"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.12196"
-tags: ["RCS", "Best-of-N", "免训练"]
+tags: ["RCS", "best-of-N", "几何共识"]
 ---
 
 # Efficient Best-Of-N with Radial Consensus Score
 
-提出径向共识分RCS，按答案嵌入到语义中心的距离做免训练best-of-N选择。
+提出免训练Radial Consensus Score，用答案嵌入的加权Fréchet均值距离做best-of-N答案选择。
 
 [阅读原文](https://arxiv.org/abs/2604.12196)
 

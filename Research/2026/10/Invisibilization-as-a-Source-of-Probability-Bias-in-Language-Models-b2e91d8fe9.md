@@ -2,15 +2,15 @@
 title: "Invisibilization as a Source of Probability Bias in Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30785"
-tags: ["信任偏差", "贝叶斯决策", "模型审计"]
+tags: ["概率偏差", "种族描述", "信任评估"]
 ---
 
 # Invisibilization as a Source of Probability Bias in Language Models
 
-双瓮实验中模型对黑人描述报告者拒评率达46%、白人仅9%，偏差随推理强度上升且由词面而非类别驱动。
+论文用双瓮博弈测量 LLM 对不可验证信息的信任，发现拒绝评估率随种族描述显著变化。
 
 [阅读原文](https://arxiv.org/abs/2610.30785)
 

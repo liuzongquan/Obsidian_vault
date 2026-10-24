@@ -3,14 +3,14 @@ title: "Hierarchical Fine-Grained Cross-Modal Alignment via Dynamic Granularity 
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 73
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30912"
 tags: ["HFCMA", "图文检索", "最优传输"]
 ---
 
 # Hierarchical Fine-Grained Cross-Modal Alignment via Dynamic Granularity Discovery and Optimal Transport
 
-以动态粒度发现构建视觉区域与文本短语，并用熵正则最优传输做结构化匹配以提升细粒度图文检索区分度。
+提出HFCMA层级细粒度跨模态对齐，用动态粒度发现与最优传输匹配区域-短语，在Flickr30K/MS-COCO验证。
 
 [阅读原文](https://arxiv.org/abs/2610.30912)
 

@@ -2,15 +2,15 @@
 title: "The Imperfective Paradox in Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-23T12:00:00+08:00"
+score: 75
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.09373"
-tags: ["未完成体悖论", "目的论偏置", "体貌推理"]
+tags: ["未完成体悖论", "时体推理", "目的论偏置"]
 ---
 
 # The Imperfective Paradox in Large Language Models
 
-构建体貌推理诊断数据集，发现开放权重LLM对目标导向事件存在完成幻觉。
+构建ImperfectiveNLI诊断集，发现开源模型存在目的论偏置，系统误判目标导向事件已完成。
 
 [阅读原文](https://arxiv.org/abs/2601.09373)
 

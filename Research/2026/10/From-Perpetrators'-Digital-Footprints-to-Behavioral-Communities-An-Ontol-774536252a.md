@@ -2,15 +2,15 @@
 title: "From Perpetrators' Digital Footprints to Behavioral Communities: An Ontology-Driven Framework for Bengali Cyberbullying Analysis--- FULL VERSION"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-23T12:00:00+08:00"
+score: 65
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30885"
-tags: ["孟加拉语", "网络霸凌", "本体建模"]
+tags: ["Bengali霸凌", "行为社区", "本体框架"]
 ---
 
 # From Perpetrators' Digital Footprints to Behavioral Communities: An Ontology-Driven Framework for Bengali Cyberbullying Analysis--- FULL VERSION
 
-提出以施害者为中心的本体驱动框架，从BenCoDiC语料识别1063名施害者并做社区划分与影响力分析。
+论文提出 ODCBNA 本体驱动框架，从孟加拉语网络霸凌数据识别施害者行为社区与影响。
 
 [阅读原文](https://arxiv.org/abs/2610.30885)
 

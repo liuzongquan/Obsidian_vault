@@ -2,15 +2,15 @@
 title: "Through a PRISM, Clearly: Step-Sequence Reasoning for Mistake Recognition in Procedural Videos"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 72
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31117"
-tags: ["PRISM", "流程误差识别", "隐马尔可夫"]
+tags: ["PRISM", "程序性视频", "错误识别"]
 ---
 
 # Through a PRISM, Clearly: Step-Sequence Reasoning for Mistake Recognition in Procedural Videos
 
-用语言接地视频片段并映射到HMM流程状态以识别步骤内容与顺序错误，语义角色标注提升Any-F1。
+提出PRISM，将视频片段语言接地并用隐马尔可夫模型映射为过程状态，识别插入、删除等操作错误。
 
 [阅读原文](https://arxiv.org/abs/2610.31117)
 

@@ -2,15 +2,15 @@
 title: "Is the Judge Its Twin? Post-training makes a model's writing more predictable but barely moves its taste, as a judge, toward predictable writing"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 75
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32196"
-tags: ["OLMo-2", "DPO", "LLM评审"]
+tags: ["模型评审", "后训练", "可预测性"]
 ---
 
 # Is the Judge Its Twin? Post-training makes a model's writing more predictable but barely moves its taste, as a judge, toward predictable writing
 
-追踪OLMo-2与Zephyr各训练阶段，发现写作更可预测但评审偏好几乎不变。
+追踪OLMo-2与Zephyr从基座到DPO，发现写作更可预测但作为评审对可预测文本的偏好几乎不变。
 
 [阅读原文](https://arxiv.org/abs/2609.32196)
 

@@ -2,15 +2,15 @@
 title: "Bring multimodal semantic search to the edge with EmbeddingGemma 2"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 79
+score: 84
 published: ""
 link: "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/"
-tags: ["EmbeddingGemma 2", "端侧检索", "MediaPipe"]
+tags: ["Gemma2嵌入", "端侧检索", "MediaPipe"]
 ---
 
 # Bring multimodal semantic search to the edge with EmbeddingGemma 2
 
-740M 开源多模态模型 EmbeddingGemma 2 可在端侧实现隐私优先的文本、图像、视频、音频语义检索。
+Google 推出 740M 开放权重多模态模型 EmbeddingGemma 2，支持端侧隐私优先语义检索。
 
 [阅读原文](https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2/)
 

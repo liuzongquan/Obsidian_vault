@@ -2,15 +2,15 @@
 title: "baseVultra: Compact Nonlinear Recurrence with Reallocated Capacity"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30154"
-tags: ["baseVultra", "循环网络", "TinyShakespeare"]
+tags: ["baseVultra", "非线性循环", "语言建模"]
 ---
 
 # baseVultra: Compact Nonlinear Recurrence with Reallocated Capacity
 
-提出把循环门矩阵改为对角交互的紧凑循环单元，小型字符语言建模验证损失1.594优于同参数量LSTM与GRU。
+论文提出紧凑非线性循环单元 baseVultra，将循环预算集中于候选生成，在 TinyShakespeare 上验证损失 1.594。
 
 [阅读原文](https://arxiv.org/abs/2610.30154)
 

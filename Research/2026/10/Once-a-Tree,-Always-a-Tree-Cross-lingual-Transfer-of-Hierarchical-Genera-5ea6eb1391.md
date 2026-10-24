@@ -3,14 +3,14 @@ title: "Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Gener
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 74
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30960"
-tags: ["跨语言迁移", "层级泛化", "词汇重叠"]
+tags: ["跨语言迁移", "层级泛化", "CPOS"]
 ---
 
 # Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Generalization in Language Models
 
-用跨语言刺激贫乏设置检验层级规则证据迁移，发现迁移有限且显著依赖语言对与词汇重叠程度。
+论文用跨语言贫困刺激实验发现语言模型只能部分迁移层级句法证据。
 
 [阅读原文](https://arxiv.org/abs/2610.30960)
 

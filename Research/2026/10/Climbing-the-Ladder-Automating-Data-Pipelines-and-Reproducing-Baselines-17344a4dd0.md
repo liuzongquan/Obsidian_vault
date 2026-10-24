@@ -2,15 +2,15 @@
 title: "Climbing the Ladder: Automating Data Pipelines and Reproducing Baselines in Low-Resource Settings"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30374"
 tags: ["西西里语", "NMT", "数据管线"]
 ---
 
 # Climbing the Ladder: Automating Data Pipelines and Reproducing Baselines in Low-Resource Settings
 
-重建西西里语平行语料抽取与分词管线，比较从零训练小Transformer与NLLB低秩适配的分阶段训练效果。
+论文重建西西里语神经机器翻译数据管线，并比较从零训练与 NLLB 低秩微调效果。
 
 [阅读原文](https://arxiv.org/abs/2610.30374)
 

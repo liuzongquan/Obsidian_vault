@@ -1,16 +1,16 @@
 ---
 title: "Rethinking SAE Evaluation: An Atomic Interpretable Unit Framework Reveals Hidden Polysemanticity and Redundancy"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30474"
-tags: ["SAE评估", "DAME", "多义性"]
+tags: ["SAE评估", "单义性", "DAME"]
 ---
 
 # Rethinking SAE Evaluation: An Atomic Interpretable Unit Framework Reveals Hidden Polysemanticity and Redundancy
 
-提出原子可解释单元基的评价范式与DAME指标，发现部分SAE表面单义但主导特征实际更多义冗余。
+提出原子可解释单元范式与DAME指标，发现部分SAE表面单义而主导特征更具多义性与冗余。
 
 [阅读原文](https://arxiv.org/abs/2610.30474)
 

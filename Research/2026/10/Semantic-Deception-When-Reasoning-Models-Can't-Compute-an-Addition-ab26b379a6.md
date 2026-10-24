@@ -2,15 +2,15 @@
 title: "Semantic Deception: When Reasoning Models Can't Compute an Addition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.20812"
-tags: ["语义欺骗", "符号推理", "CoT"]
+tags: ["语义欺骗", "符号推理", "思维链"]
 ---
 
 # Semantic Deception: When Reasoning Models Can't Compute an Addition
 
-用新符号重定义数字与运算符，发现语义线索显著拉低4个LLM的简单推理表现。
+用改写符号与运算符测试4个LLM，发现语义线索显著破坏简单算术推理并加剧对表层统计的依赖。
 
 [阅读原文](https://arxiv.org/abs/2512.20812)
 

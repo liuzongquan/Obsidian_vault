@@ -2,15 +2,15 @@
 title: "CARTE: A Benchmark for Mapping Language Model Knowledge Across France"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 72
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.01995"
-tags: ["CARTE", "法国区域", "知识评测"]
+tags: ["CARTE", "法国区域知识", "基准评测"]
 ---
 
 # CARTE: A Benchmark for Mapping Language Model Knowledge Across France
 
-发布CARTE基准，用3132题考察LLM对法国13个大区细分知识的辨识。
+发布CARTE基准，用3132题评测LLM对法国13个大区细分知识的辨别能力，覆盖12个主题领域。
 
 [阅读原文](https://arxiv.org/abs/2606.01995)
 

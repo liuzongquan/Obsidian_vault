@@ -1,16 +1,16 @@
 ---
 title: "Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 71
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31202"
-tags: ["音乐情感", "上下文学习", "效价预测"]
+tags: ["音乐情绪", "上下文学习", "效价预测"]
 ---
 
 # Predicting Music Valence and Arousal via Textual and Multimodal In-Context Learning in Large Language Models
 
-用文本与多模态上下文学习修正小模型的情感初判，文本版在80示例下将效价R²从0.110提升至0.427。
+用文本与多模态上下文学习改进音乐效价与唤醒度预测，80示例下效价R²从0.110升至0.427。
 
 [阅读原文](https://arxiv.org/abs/2610.31202)
 

@@ -2,15 +2,15 @@
 title: "Learning What to Ask for Tomorrow: Active Preference Acquisition for Long-Term Personalized Web Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31107"
-tags: ["主动偏好获取", "个性化Agent", "长期记忆"]
+tags: ["主动偏好", "Web Agent", "长期个性化"]
 ---
 
 # Learning What to Ask for Tomorrow: Active Preference Acquisition for Long-Term Personalized Web Agents
 
-按未来任务复用价值而非当前收益选择提问，20任务视角下获取80.3%可摊销高价值缺失偏好，信息价值法仅5.1%。
+论文提出面向长期个性化 Web Agent 的主动偏好获取方法，按未来复用价值选择提问。
 
 [阅读原文](https://arxiv.org/abs/2610.31107)
 

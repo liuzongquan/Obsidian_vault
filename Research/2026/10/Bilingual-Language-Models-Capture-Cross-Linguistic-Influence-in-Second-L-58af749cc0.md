@@ -2,15 +2,15 @@
 title: "Bilingual Language Models Capture Cross-Linguistic Influence in Second-Language Reading"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31620"
 tags: ["双语模型", "二语阅读", "眼动数据"]
 ---
 
 # Bilingual Language Models Capture Cross-Linguistic Influence in Second-Language Reading
 
-用12种母语背景读者的眼动数据验证，母语匹配的双语模型对二语阅读时间预测更准，集中于晚期指标。
+用12种母语背景读者眼动数据评测双语模型，匹配读者母语的模型对二语阅读时间预测更准。
 
 [阅读原文](https://arxiv.org/abs/2610.31620)
 

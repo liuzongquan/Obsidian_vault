@@ -2,15 +2,15 @@
 title: "Interpretive Variation and Discourse Structure in Detecting Enthymemes in Controversial Political Discourse"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 70
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30987"
-tags: ["省略论证", "标注分歧", "政治话语"]
+tags: ["省略论证", "政治话语", "标注分歧"]
 ---
 
 # Interpretive Variation and Discourse Structure in Detecting Enthymemes in Controversial Political Discourse
 
-在疫苗与移民推文上检测省略前提的论证，各微调模型F1均约0.67，并提出比对标注分布的评估指标。
+论文研究争议政治推文中省略论证检测，提出匹配标注者投票分布的评估指标。
 
 [阅读原文](https://arxiv.org/abs/2610.30987)
 

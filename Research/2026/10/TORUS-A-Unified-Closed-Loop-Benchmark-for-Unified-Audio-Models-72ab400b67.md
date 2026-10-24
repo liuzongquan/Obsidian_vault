@@ -1,16 +1,16 @@
 ---
 title: "TORUS: A Unified Closed-Loop Benchmark for Unified Audio Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 78
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.28896"
-tags: ["TORUS", "统一音频模型", "理解生成自洽"]
+tags: ["TORUS基准", "统一音频模型", "理解生成自洽"]
 ---
 
 # TORUS: A Unified Closed-Loop Benchmark for Unified Audio Models
 
-TORUS构建1053题闭环音频基准，最佳统一模型仅能回答52.4%关于自身生成内容的问题。
+提出闭环音频基准TORUS，含21个任务1053题，评测显示最优统一音频模型仅能回答自身生成内容相关问题的52.4%，指出理解-生成自洽性不足。
 
 [阅读原文](https://arxiv.org/abs/2607.28896)
 

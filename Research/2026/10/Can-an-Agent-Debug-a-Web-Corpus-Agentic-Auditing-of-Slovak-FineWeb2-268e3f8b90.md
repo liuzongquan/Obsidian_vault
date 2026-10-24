@@ -2,15 +2,15 @@
 title: "Can an Agent Debug a Web Corpus? Agentic Auditing of Slovak FineWeb2"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 81
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31636"
-tags: ["斯洛伐克语", "FineWeb2", "语料审计"]
+tags: ["FineWeb2", "语料审计", "Agent"]
 ---
 
 # Can an Agent Debug a Web Corpus? Agentic Auditing of Slovak FineWeb2
 
-用工具型LLM智能体审计斯洛伐克FineWeb2语料，发现140万篇机器生成内容农场文档并通过可执行测试复现。
+用工具型Agent审计斯洛伐克FineWeb2语料，发现140万篇机器生成内容农场文档占5.32%。
 
 [阅读原文](https://arxiv.org/abs/2610.31636)
 

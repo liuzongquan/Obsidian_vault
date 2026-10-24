@@ -2,15 +2,15 @@
 title: "Verbalizing Activation Differences with Natural Language Autoencoders"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30934"
-tags: ["自然语言自编码器", "激活言语化", "模型diffing"]
+tags: ["自然语言自编码器", "激活差异", "模型差异"]
 ---
 
 # Verbalizing Activation Differences with Natural Language Autoencoders
 
-检验自然语言自编码器对激活的言语化能力，可跨轻量微调复用，并从激活差异中恢复被隐藏的秘密词。
+论文研究自然语言自编码器对激活差异的泛化与模型差异解释能力。
 
 [阅读原文](https://arxiv.org/abs/2610.30934)
 

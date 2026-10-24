@@ -2,15 +2,15 @@
 title: "A Reality Check of Inference-Time Context Augmentation Methods"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30983"
-tags: ["上下文增强", "推理时干预", "评测可靠性"]
+tags: ["上下文增强", "推理时干预", "可靠性"]
 ---
 
 # A Reality Check of Inference-Time Context Augmentation Methods
 
-统一评测五类推理时上下文增强方法，发现部分准确率提升只是决策边界附近的扰动而非真实改进。
+论文系统评估五种推理时上下文增强方法，发现准确率提升常是预测扰动而非真实改进。
 
 [阅读原文](https://arxiv.org/abs/2610.30983)
 

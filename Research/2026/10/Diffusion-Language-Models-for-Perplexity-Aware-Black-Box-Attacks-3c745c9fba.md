@@ -2,15 +2,15 @@
 title: "Diffusion Language Models for Perplexity-Aware Black-Box Attacks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31558"
 tags: ["扩散语言模型", "黑盒攻击", "困惑度"]
 ---
 
 # Diffusion Language Models for Perplexity-Aware Black-Box Attacks
 
-将连续潜空间攻击接到扩散语言模型替代随机映射，字符级困惑度从10^3-10^7降至3-5，风险估计差异达一个量级。
+将连续隐空间攻击耦合到扩散语言模型以生成自然对抗提示，字符级困惑度从千级降至3-5。
 
 [阅读原文](https://arxiv.org/abs/2610.31558)
 

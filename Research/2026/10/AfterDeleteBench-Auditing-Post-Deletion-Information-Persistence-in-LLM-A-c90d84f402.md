@@ -2,15 +2,15 @@
 title: "AfterDeleteBench: Auditing Post-Deletion Information Persistence in LLM Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31366"
-tags: ["AfterDeleteBench", "记忆删除", "信息残留"]
+tags: ["记忆删除审计", "信息残留", "Qwen2.5-7B"]
 ---
 
 # AfterDeleteBench: Auditing Post-Deletion Information Persistence in LLM Agents
 
-审计发现固定权重智能体删除记忆后仍可从残留组件重建秘密，Qwen2.5-7B恢复率约三分之二。
+发布AfterDeleteBench，发现删除原始记忆后Qwen2.5-7B仍在约三分之二情况下恢复被删秘密。
 
 [阅读原文](https://arxiv.org/abs/2610.31366)
 

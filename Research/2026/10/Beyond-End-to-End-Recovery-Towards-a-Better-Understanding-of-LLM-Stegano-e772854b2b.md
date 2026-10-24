@@ -2,15 +2,15 @@
 title: "Beyond End-to-End Recovery: Towards a Better Understanding of LLM Steganography via Rolewise Decomposition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30516"
-tags: ["LLM隐写", "角色分解", "编码解码"]
+tags: ["LLM隐写", "角色分解", "端到端恢复"]
 ---
 
 # Beyond End-to-End Recovery: Towards a Better Understanding of LLM Steganography via Rolewise Decomposition
 
-提出按角色分解分析LLM隐写，在7200条响应中发现168条可验证编码被解码器漏掉及706条隐含模式重建。
+提出角色分解框架分别评估LLM隐写的编码与解码，在7200条响应中发现168个可验证但被漏解的编码。
 
 [阅读原文](https://arxiv.org/abs/2610.30516)
 

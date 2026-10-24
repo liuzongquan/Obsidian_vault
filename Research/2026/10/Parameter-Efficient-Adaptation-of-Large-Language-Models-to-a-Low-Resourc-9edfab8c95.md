@@ -2,15 +2,15 @@
 title: "Parameter-Efficient Adaptation of Large Language Models to a Low-Resource Agglutinative Language: A Corpus, Datasets, and a Reproducible Benchmark for the Bashkir Language"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31397"
-tags: ["巴什基尔语", "QLoRA", "低资源适配"]
+tags: ["Bashkir", "QLoRA", "低资源语言"]
 ---
 
 # Parameter-Efficient Adaptation of Large Language Models to a Low-Resource Agglutinative Language: A Corpus, Datasets, and a Reproducible Benchmark for the Bashkir Language
 
-发布巴什基尔语网页语料与分类数据集，比较八种架构三类适配方法，QLoRA在二分类上优于编码器微调。
+构建巴什基尔语语料（46.9M词）与分类基准，比较8种模型与3类适配方法，QLoRA优于编码器微调。
 
 [阅读原文](https://arxiv.org/abs/2610.31397)
 

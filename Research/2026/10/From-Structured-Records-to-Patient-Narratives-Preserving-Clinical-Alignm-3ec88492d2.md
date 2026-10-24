@@ -2,15 +2,15 @@
 title: "From Structured Records to Patient Narratives: Preserving Clinical Alignment in LLM-Generated Health Summaries"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31467"
-tags: ["临床对齐", "RAG约束生成", "患者摘要"]
+tags: ["RAG", "临床对齐", "健康摘要"]
 ---
 
 # From Structured Records to Patient Narratives: Preserving Clinical Alignment in LLM-Generated Health Summaries
 
-用结构化证据条件与RAG约束生成月经健康摘要，约束提升临床对齐与不确定性保留但增加阅读难度。
+用约束生成与RAG将结构化生理记录转为患者叙事，4500条摘要显示接地约束提升临床对齐但增加阅读难度。
 
 [阅读原文](https://arxiv.org/abs/2610.31467)
 

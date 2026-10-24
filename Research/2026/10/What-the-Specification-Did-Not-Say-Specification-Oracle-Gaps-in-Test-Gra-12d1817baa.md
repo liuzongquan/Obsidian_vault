@@ -2,15 +2,15 @@
 title: "What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30635"
-tags: ["规格-测试缺口", "编码Agent", "SWE-Milestone"]
+tags: ["规格测试差距", "编码Agent", "基准审计"]
 ---
 
 # What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks
 
-提出规格与隐藏测试间的信息缺口并静态审计五种语言，含不可推断命名依赖的构建单元失败率达80.6%。
+论文形式化编码 Agent 基准中的规格-测试差距，并构建五语言静态审计工具。
 
 [阅读原文](https://arxiv.org/abs/2610.30635)
 

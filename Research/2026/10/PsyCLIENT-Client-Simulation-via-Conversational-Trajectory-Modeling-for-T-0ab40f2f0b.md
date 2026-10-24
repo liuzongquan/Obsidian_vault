@@ -2,15 +2,15 @@
 title: "PsyCLIENT: Client Simulation via Conversational Trajectory Modeling for Trainee Practice and Model Evaluation in Mental Health Counseling"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.07312"
-tags: ["PsyCLIENT", "心理咨询", "客户模拟"]
+tags: ["PsyCLIENT", "来访者模拟", "心理咨询"]
 ---
 
 # PsyCLIENT: Client Simulation via Conversational Trajectory Modeling for Trainee Practice and Model Evaluation in Mental Health Counseling
 
-提出PsyCLIENT对话轨迹建模框架，并构建120个中文来访者画像数据集。
+提出PsyCLIENT，用对话轨迹建模模拟心理咨询来访者并发布中文档案集，24位咨询师评分真实性高于基线。
 
 [阅读原文](https://arxiv.org/abs/2601.07312)
 

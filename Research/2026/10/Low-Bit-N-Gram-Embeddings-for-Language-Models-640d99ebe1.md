@@ -1,20 +1,20 @@
 ---
 title: "Low-Bit N-Gram Embeddings for Language Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 85
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31646"
-tags: ["n-gram嵌入", "低比特量化", "DeepSeek-V4"]
+tags: ["n-gram嵌入", "4bit量化", "V4.1-Flash"]
 ---
 
 # Low-Bit N-Gram Embeddings for Language Models
 
-提出以低精度存储n-gram嵌入表，四比特可省约75%表内存并保留99%以上验证损失改善，在DeepSeek-V4.1等大模型上省47-55%。
+提出低比特n-gram嵌入，4bit表省约75%表内存并保留99%以上收益，在V4.1-Flash上省47-55%表内存。
 
 [阅读原文](https://arxiv.org/abs/2610.31646)
 
 ## 内容
 
-arXiv:2610.31646v1 Announce Type: cross
+arXiv:2610.31646v1 Announce Type: new
 Abstract: Many recent open-weight language models use n-gram embedding tables to improve performance. These tables store learned representations of short token sequences, such as pairs or triples of consecutive tokens, which the model retrieves during processing. However, they can require substantial memory: DeepSeek-V4.1-Flash, for example, allocates 196 billion parameters to its Engram n-gram memory. We therefore investigate whether this memory cost can be reduced while preserving the performance improvement that the tables provide. We propose storing n-gram embeddings at low precision and systematically investigate different quantization methods and bit allocations across tables. Across nanochat-, Llama-, and GPT-2-family models trained from scratch, four-bit tables save approximately 75% of table memory while preserving more than 99% of the validation-loss improvement from adding the tables. Using fewer bits leads to a larger drop in performance, although we find that a short fine-tuning phase recovers a significant part of this loss. In addition, reinvesting the saved memory in larger tables can improve performance beyond that of the original full-precision tables while still using less memory. These table memory savings also extend to large existing models: on DeepSeek-V4.1-Flash and Qwen3.8-Flash-Next, low-bit tables save 47-55% of table memory, with perplexity increases of less than 1.2% and largely preserved downstream task performance. These findings establish low-bit precision as a practical way to reduce the memory requirements of n-gram embeddings and use the saved capacity to improve model performance.

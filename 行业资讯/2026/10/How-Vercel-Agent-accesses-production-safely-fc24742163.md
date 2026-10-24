@@ -2,15 +2,15 @@
 title: "How Vercel Agent accesses production safely"
 source: "Vercel News"
 category: "行业资讯"
-score: 78
+score: 80
 published: "2026-10-24T04:29:00+08:00"
 link: "https://vercel.com/blog/how-vercel-agent-accesses-production-safely"
-tags: ["Vercel Agent", "权限计划", "生产环境"]
+tags: ["Vercel Agent", "权限控制", "生产安全"]
 ---
 
 # How Vercel Agent accesses production safely
 
-Vercel详解Vercel Agent生产环境访问机制：先只读调查再提交计划，获批后按scope授予写权限。
+Vercel 介绍其 Agent 通过计划审批与 scope 授权安全访问生产环境的设计。
 
 [阅读原文](https://vercel.com/blog/how-vercel-agent-accesses-production-safely)
 

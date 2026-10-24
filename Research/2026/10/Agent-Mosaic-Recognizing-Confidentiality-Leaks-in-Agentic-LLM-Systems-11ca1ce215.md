@@ -1,16 +1,16 @@
 ---
 title: "Agent Mosaic: Recognizing Confidentiality Leaks in Agentic LLM Systems"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 81
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30418"
-tags: ["Agent Mosaic", "拼接泄密", "保密风险"]
+tags: ["Agent Mosaic", "隐私泄露", "GPT-5.6-Sol"]
 ---
 
 # Agent Mosaic: Recognizing Confidentiality Leaks in Agentic LLM Systems
 
-量化Agent的拼接式泄密风险，最优模型GPT-5.6-Sol在良性查询下仍有7.08%答案泄露禁止拼接结论。
+用30个合成案例测试LLM agent的马赛克式泄密，最佳模型GPT-5.6-Sol仍泄密7.08%。
 
 [阅读原文](https://arxiv.org/abs/2610.30418)
 

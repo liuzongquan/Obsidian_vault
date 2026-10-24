@@ -2,15 +2,15 @@
 title: "Synthetic-to-Real Code-Switched ASR: A Spontaneous Nepali-English Podcast Benchmark"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30860"
-tags: ["尼泊尔语", "语码转换", "ASR基准"]
+tags: ["尼泊尔语英语", "代码转换ASR", "合成数据"]
 ---
 
 # Synthetic-to-Real Code-Switched ASR: A Spontaneous Nepali-English Podcast Benchmark
 
-发布13,044条尼英语码转换播客语音基准，合成数据SFT使混合错误率从23.40%降至21.52%、切换点错误率降7.12点。
+论文构建尼泊尔语-英语播客语码转换 ASR 基准，并验证合成数据到真实语音的两阶段适配。
 
 [阅读原文](https://arxiv.org/abs/2610.30860)
 

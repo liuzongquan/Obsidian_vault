@@ -2,15 +2,15 @@
 title: "In-Context Learning Beyond Copying: A Training-Time Analysis of Abstractive ICL"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.05743"
 tags: ["Hapax", "抽象ICL", "归纳头"]
 ---
 
 # In-Context Learning Beyond Copying: A Training-Time Analysis of Abstractive ICL
 
-提出Hapax训练机制削减可拷贝token损失，发现抽象ICL仍可涌现且归纳头更弱。
+提出Hapax训练机制抑制归纳复制损失，发现抽象式上下文学习仍可涌现，质疑既往相变解释。
 
 [阅读原文](https://arxiv.org/abs/2511.05743)
 

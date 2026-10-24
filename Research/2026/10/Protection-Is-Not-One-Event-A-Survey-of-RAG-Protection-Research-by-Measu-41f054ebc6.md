@@ -2,15 +2,15 @@
 title: "Protection Is Not One Event: A Survey of RAG Protection Research by Measured Endpoint"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 75
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30193"
-tags: ["RAG安全", "防护综述", "端点分类"]
+tags: ["RAG安全", "综述", "隐私泄露"]
 ---
 
 # Protection Is Not One Event: A Survey of RAG Protection Research by Measured Endpoint
 
-按测量端点对118篇RAG防护论文做系统综述，并用受控测试床显示防逐字复制不能阻止隐私事实被恢复。
+系统综述118篇RAG防护论文并按测量端点分类，指出现有研究主端点分布失衡、评估不可比。
 
 [阅读原文](https://arxiv.org/abs/2610.30193)
 

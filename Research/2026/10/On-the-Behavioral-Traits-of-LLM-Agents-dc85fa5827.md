@@ -2,15 +2,15 @@
 title: "On the Behavioral Traits of LLM Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32776"
-tags: ["A-B-D", "行为特质", "轨迹分析"]
+tags: ["A-B-D", "Agent人格", "轨迹分析"]
 ---
 
 # On the Behavioral Traits of LLM Agents
 
-从34.5万条真实轨迹提取行为特征，归纳出6个可归因于模型的特质因子。
+从34.5万条真实Agent轨迹提取行为特征，得到6个稳定因子并量化知识-行动差距。
 
 [阅读原文](https://arxiv.org/abs/2609.32776)
 

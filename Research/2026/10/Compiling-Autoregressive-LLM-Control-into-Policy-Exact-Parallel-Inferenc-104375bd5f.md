@@ -2,15 +2,15 @@
 title: "Compiling Autoregressive LLM Control into Policy-Exact Parallel Inference for Hierarchical RAG"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30664"
-tags: ["层次RAG", "并行推理", "控制编译"]
+tags: ["分层RAG", "并行推理", "控制编译"]
 ---
 
 # Compiling Autoregressive LLM Control into Policy-Exact Parallel Inference for Hierarchical RAG
 
-把LLM在文档树上的控制动作编译为一次预填充加树因果探针的并行推理，控制延迟较串行解码降低35-47%。
+论文将分层 RAG 的自回归控制编译为策略精确的并行推理，控制延迟降低 35%~47%。
 
 [阅读原文](https://arxiv.org/abs/2610.30664)
 

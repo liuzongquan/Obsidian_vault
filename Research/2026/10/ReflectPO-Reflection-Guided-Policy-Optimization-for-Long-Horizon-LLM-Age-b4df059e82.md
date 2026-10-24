@@ -2,15 +2,15 @@
 title: "ReflectPO: Reflection-Guided Policy Optimization for Long-Horizon LLM Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30933"
 tags: ["ReflectPO", "长程Agent", "错误恢复"]
 ---
 
 # ReflectPO: Reflection-Guided Policy Optimization for Long-Horizon LLM Agents
 
-用反思引导采样与树结构信用分配做强化学习，提升长程工具调用任务中的自主纠错与平均表现。
+论文提出 ReflectPO 强化学习框架，用反思引导采样与树状信用分配提升长程 Agent 错误恢复。
 
 [阅读原文](https://arxiv.org/abs/2610.30933)
 

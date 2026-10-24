@@ -2,15 +2,15 @@
 title: "Artificial intelligence is creating a new global linguistic hierarchy"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.12018"
-tags: ["语言AI", "EQUATE", "语言不平等"]
+tags: ["语言AI资源", "EQUATE指数", "语言不平等"]
 ---
 
 # Artificial intelligence is creating a new global linguistic hierarchy
 
-分析6003种语言的AI资源，提出EQUATE准备度指数揭示语言AI差距扩大。
+对6003种语言的AI资源做全球纵向分析，发现少数语言主导且差距指数级扩大，并提出Language AI Readiness Index（EQUATE）评估部署条件。
 
 [阅读原文](https://arxiv.org/abs/2602.12018)
 

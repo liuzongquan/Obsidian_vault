@@ -2,15 +2,15 @@
 title: "Kongzi: A Historical Large Language Model with Fact Enhancement"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2504.09488"
-tags: ["Kongzi", "历史LLM", "事实强化"]
+tags: ["Kongzi", "历史问答", "事实奖励"]
 ---
 
 # Kongzi: A Historical Large Language Model with Fact Enhancement
 
-以历史语料继续预训练加知识图谱事实奖励的强化学习训练历史模型，7B版本在三位评审中历史准确性最高。
+提出历史领域模型Kongzi，结合历史语料继续预训练与知识图谱事实奖励强化学习，提升历史问答评分。
 
 [阅读原文](https://arxiv.org/abs/2504.09488)
 

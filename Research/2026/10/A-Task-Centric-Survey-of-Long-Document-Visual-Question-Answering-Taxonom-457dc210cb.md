@@ -2,15 +2,15 @@
 title: "A Task-Centric Survey of Long-Document Visual Question Answering: Taxonomy, Evolution, and Future Directions"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-10-23T12:00:00+08:00"
+score: 71
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31385"
-tags: ["长文档VQA", "任务综述", "证据管理"]
+tags: ["长文档VQA", "综述", "证据检索"]
 ---
 
 # A Task-Centric Survey of Long-Document Visual Question Answering: Taxonomy, Evolution, and Future Directions
 
-按文档解析、证据组织检索、生成器组织与评测四部分梳理长文档视觉问答的任务瓶颈与技术演进。
+从任务视角综述长文档视觉问答，按解析、证据组织、生成组织与评测四组件梳理技术路线。
 
 [阅读原文](https://arxiv.org/abs/2610.31385)
 

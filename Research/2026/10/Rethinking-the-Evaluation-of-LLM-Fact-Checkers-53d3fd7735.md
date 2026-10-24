@@ -2,15 +2,15 @@
 title: "Rethinking the Evaluation of LLM Fact-Checkers"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30504"
-tags: ["JSFactCheckBench", "事实核查", "日文基准"]
+tags: ["JSFactCheck", "事实核查", "日语评测"]
 ---
 
 # Rethinking the Evaluation of LLM Fact-Checkers
 
-发布含1913条主张的日文事实核查基准，同时明确问题来源、判定条件与证据来源三项设定并暴露模型短板。
+论文提出 JSFactCheckBench，明确问题、判定条件与证据来源，揭示 LLM 事实核查评测盲点。
 
 [阅读原文](https://arxiv.org/abs/2610.30504)
 

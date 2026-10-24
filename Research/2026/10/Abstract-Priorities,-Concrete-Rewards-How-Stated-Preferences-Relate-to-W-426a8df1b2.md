@@ -1,16 +1,16 @@
 ---
 title: "Abstract Priorities, Concrete Rewards: How Stated Preferences Relate to What People Reward in AI Responses"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 73
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30763"
-tags: ["显式偏好", "PRISM", "个性化"]
+tags: ["偏好对齐", "PRISM数据集", "个性化"]
 ---
 
 # Abstract Priorities, Concrete Rewards: How Stated Preferences Relate to What People Reward in AI Responses
 
-对比1396名用户在PRISM中的声明偏好与实际评分，发现长度、格式等未被调查特征与评分关联同样强。
+基于PRISM数据比较用户声明偏好与实际打分，长度、格式等未调查特征对评分影响同样强。
 
 [阅读原文](https://arxiv.org/abs/2610.30763)
 

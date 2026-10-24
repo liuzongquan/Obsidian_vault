@@ -1,16 +1,16 @@
 ---
 title: "Probing and Steering for Safety-Relevant Behaviours in Large Language Models"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 78
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30363"
-tags: ["激活探针", "行为引导", "Llama-3.1-8B"]
+tags: ["激活探针", "Llama-3.1-8B", "行为引导"]
 ---
 
 # Probing and Steering for Safety-Relevant Behaviours in Large Language Models
 
-在Llama-3.1-8B上系统交叉探针估计器与池化方式，发现检测与引导最佳方向存在分离且依赖具体行为。
+在Llama-3.1-8B上比较激活探针的估计器与池化方式，发现欺骗等行为存在检测与引导的读写分离。
 
 [阅读原文](https://arxiv.org/abs/2610.30363)
 

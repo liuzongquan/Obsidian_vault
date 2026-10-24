@@ -2,15 +2,15 @@
 title: "Pathways of Visual Information Flow in Vision-Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 78
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.03358"
-tags: ["VLM", "因果patch", "信息流"]
+tags: ["VLM可解释性", "因果patch", "视觉信息流"]
 ---
 
 # Pathways of Visual Information Flow in Vision-Language Models
 
-用因果patch揭示VLM视觉信息经直接通路与文本中介通路两条路径流动。
+用因果patch分析视觉语言模型的视觉信息路径，识别出直接路径与文本中介路径两种机制，并显示路径选择受任务、数据分布与提示设计影响且可相互替代。
 
 [阅读原文](https://arxiv.org/abs/2607.03358)
 

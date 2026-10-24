@@ -1,16 +1,16 @@
 ---
 title: "Initial Evaluation of Potential Bias in Coverage of Humans in Wikidata"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 72
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.22375"
-tags: ["Wikidata", "性别偏差", "知识图谱审计"]
+tags: ["Wikidata偏差", "知识图谱审计", "人口代表性"]
 ---
 
 # Initial Evaluation of Potential Bias in Coverage of Humans in Wikidata
 
-开源平台审计Wikidata逾600万人物陈述，女性占28.71%，族裔与性取向字段缺失最严重，农村出生地与非欧美公民身份代表性不足。
+构建开源审计平台分析Wikidata逾600万人物条目，发现女性占28.71%、非WENA国籍与农村出生地明显不足，族群与性取向信息大量缺失。
 
 [阅读原文](https://arxiv.org/abs/2609.22375)
 

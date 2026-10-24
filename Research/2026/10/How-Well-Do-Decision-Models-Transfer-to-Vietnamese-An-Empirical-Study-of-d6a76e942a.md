@@ -2,15 +2,15 @@
 title: "How Well Do Decision Models Transfer to Vietnamese? An Empirical Study of Text Classification"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 71
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31422"
 tags: ["越南语", "零样本分类", "标签描述"]
 ---
 
 # How Well Do Decision Models Transfer to Vietnamese? An Empirical Study of Text Classification
 
-评估四种决策模型在13个越南语分类设置下的零样本表现，去声调使宏F1下降9.51-15.47点最为严重。
+在13个越南语分类设置上评测4个决策模型，英文标签下JEV最强，去声调使宏F1降9.5至15.5点。
 
 [阅读原文](https://arxiv.org/abs/2610.31422)
 

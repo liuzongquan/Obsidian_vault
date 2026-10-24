@@ -2,15 +2,15 @@
 title: "One Teacher, Many Views: Reducing Reference Sensitivity in On-Policy Self-Distillation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30880"
 tags: ["MCPD", "自蒸馏", "参考敏感性"]
 ---
 
 # One Teacher, Many Views: Reducing Reference Sensitivity in On-Policy Self-Distillation
 
-提出对多份部分参考视图求边际的教师分布蒸馏，缓解参考诱导的目标不稳定并稳定提升数学与科学推理。
+提出MCPD，将特权上下文建模为多份参考视图的分布并蒸馏边缘教师分布，缓解参考诱导目标不稳定。
 
 [阅读原文](https://arxiv.org/abs/2610.30880)
 

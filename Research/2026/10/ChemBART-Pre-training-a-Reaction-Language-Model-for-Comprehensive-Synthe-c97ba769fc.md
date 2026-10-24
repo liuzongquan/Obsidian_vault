@@ -2,15 +2,15 @@
 title: "ChemBART: Pre-training a Reaction Language Model for Comprehensive Synthesis Planning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.02915"
 tags: ["ChemBART", "逆合成规划", "湿实验验证"]
 ---
 
 # ChemBART: Pre-training a Reaction Language Model for Comprehensive Synthesis Planning
 
-以完整反应表达式做掩码预训练的BART模型，结合MCTS设计合成路线并在湿实验中获得超20%产率提升。
+提出反应式预训练模型ChemBART并接MCTS做多步合成规划，湿实验验证路线收率较文献提升超20%。
 
 [阅读原文](https://arxiv.org/abs/2601.02915)
 

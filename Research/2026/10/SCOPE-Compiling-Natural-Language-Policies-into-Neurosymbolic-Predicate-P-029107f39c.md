@@ -1,20 +1,20 @@
 ---
 title: "SCOPE: Compiling Natural-Language Policies into Neurosymbolic Predicate Programs"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 81
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31062"
 tags: ["SCOPE", "神经符号", "策略执行"]
 ---
 
 # SCOPE: Compiling Natural-Language Policies into Neurosymbolic Predicate Programs
 
-SCOPE将自然语言策略编译为神经谓词程序并对抗式联合优化，可在廉价模型上达前沿级准确率。
+提出SCOPE，将自然语言策略编译为神经谓词程序并用反例对抗优化，准确率最高且预测更稳定可解释。
 
 [阅读原文](https://arxiv.org/abs/2610.31062)
 
 ## 内容
 
-arXiv:2610.31062v1 Announce Type: new
+arXiv:2610.31062v1 Announce Type: cross
 Abstract: Policy enforcement for LLM agents has shifted from single-turn content moderation to compound, application-specific policies evaluated over multi-turn transcripts and tool-call trajectories. Fine-tuned guardrail models are efficient but degrade on compound policies, and while LLM-as-a-judge approaches achieve higher accuracy, they incur high inference cost and tend to produce unstable predictions. Neurosymbolic methods offer a natural alternative, decomposing the policy into narrow neural decisions composed under explicit logic. However, existing symbolic layers lack the required expressiveness and are optimized against fixed data rather than the policy itself. To address this, we introduce SCOPE, which compiles a policy into an executable program of neural predicates executed by small models, deterministic extractors, and code that composes their outputs. The program is optimized jointly with its training data, using adversarial generation of counterexamples that target where the program deviates from the policy. We evaluate SCOPE on a benchmark of real-world policy tasks against prompt optimization, task decomposition, and workflow generation methods, achieving the highest average accuracy across tasks and models. Programs optimized with the weakest executor transfer to other models without further optimization. This allows them to be deployed in production on inexpensive models, where they reach accuracy comparable to frontier reasoning models. Unlike these monolithic models, SCOPE produces substantially more stable predictions, and each verdict is interpretable through the predicate outputs that produced it. Additionally, we validate the key components of our method through an ablation study. SCOPE thus enables reliable, interpretable, and efficient policy enforcement at production scale.

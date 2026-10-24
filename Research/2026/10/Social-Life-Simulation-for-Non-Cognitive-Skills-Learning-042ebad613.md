@@ -2,15 +2,15 @@
 title: "Social Life Simulation for Non-Cognitive Skills Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 70
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2405.00273"
 tags: ["Simulife++", "社会模拟", "非认知技能"]
 ---
 
 # Social Life Simulation for Non-Cognitive Skills Learning
 
-构建LLM驱动的社交情境叙事平台并加入旁观的Sage Agent，用户研究显示反思水平与叙事沉浸显著提升。
+提出LLM驱动的社会情境模拟平台Simulife++，加入Sage Agent后用户反思水平与叙事沉浸显著提升。
 
 [阅读原文](https://arxiv.org/abs/2405.00273)
 

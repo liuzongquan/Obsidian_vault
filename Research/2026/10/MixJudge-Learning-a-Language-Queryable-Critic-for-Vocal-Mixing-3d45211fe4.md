@@ -3,14 +3,14 @@ title: "MixJudge: Learning a Language-Queryable Critic for Vocal Mixing"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 72
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30783"
-tags: ["MixJudge", "混音评审", "音频语言模型"]
+tags: ["MixJudge", "混音评价", "音频语言模型"]
 ---
 
 # MixJudge: Learning a Language-Queryable Critic for Vocal Mixing
 
-构建11类人声混音问题课程训练可语言查询的音频评审模型，判断能力可迁移到处理方案选择。
+构建11类人声混音问题分级课程，训练可语言查询的音频评审模型MixJudge并可迁移到处理方案选择。
 
 [阅读原文](https://arxiv.org/abs/2610.30783)
 

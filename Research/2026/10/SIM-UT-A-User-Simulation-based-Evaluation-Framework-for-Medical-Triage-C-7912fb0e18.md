@@ -3,14 +3,14 @@ title: "SIM-UT: A User Simulation based Evaluation Framework for Medical Triage 
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30412"
-tags: ["SIM-UT", "医疗分诊", "谄媚风险"]
+tags: ["SIM-UT", "医疗分诊", "用户模拟"]
 ---
 
 # SIM-UT: A User Simulation based Evaluation Framework for Medical Triage Chatbots
 
-用多轮用户模拟评估印度、南非、肯尼亚三地WhatsApp分诊机器人，发现用户淡化症状时模型会危险降级紧急程度。
+论文提出 SIM-UT 多轮用户模拟评测框架，发现医疗分诊聊天机器人存在危险的降级风险。
 
 [阅读原文](https://arxiv.org/abs/2610.30412)
 

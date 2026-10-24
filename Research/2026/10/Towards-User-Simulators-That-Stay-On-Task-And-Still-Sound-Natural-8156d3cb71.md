@@ -2,15 +2,15 @@
 title: "Towards User Simulators That Stay On Task And Still Sound Natural"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 82
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31512"
 tags: ["UserLM-2.0", "用户模拟器", "强化学习"]
 ---
 
 # Towards User Simulators That Stay On Task And Still Sound Natural
 
-以任务意图遵循与行为自然度联合奖励训练用户模拟器，有效模拟对话比例46.2%，为最强先前模拟器三倍以上。
+提出RL训练的用户模拟器UserLM-2.0，有效模拟对话占比46.2%，为最强先前基线14.1%的三倍。
 
 [阅读原文](https://arxiv.org/abs/2610.31512)
 

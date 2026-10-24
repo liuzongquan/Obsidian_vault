@@ -2,15 +2,15 @@
 title: "Text-Only LLM Correctors Break Correct Transcripts: A Repair-Damage Analysis of Audio Grounding in ASR Error Correction"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30385"
-tags: ["ASR纠错", "音频接地", "修复-损伤分析"]
+tags: ["ASR纠错", "Gemini2.5", "音频接地"]
 ---
 
 # Text-Only LLM Correctors Break Correct Transcripts: A Repair-Damage Analysis of Audio Grounding in ASR Error Correction
 
-将WER变化精确分解为修复与损伤，发现纯文本纠错会破坏13-32%已正确转写，带音频仅1-3%。
+将WER分解为修复、损坏与插入，发现纯文本纠错会破坏13-32%已正确转写，接入音频后降至1-3%。
 
 [阅读原文](https://arxiv.org/abs/2610.30385)
 

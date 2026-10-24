@@ -2,15 +2,15 @@
 title: "SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31415"
 tags: ["SyRA-CS", "元学习", "语码转换ASR"]
 ---
 
 # SyRA-CS: Synthetic-to-Real Adaptation for Code-Switched ASR with Meta-Learning
 
-用Reptile在合成语码转换数据上元训练再适配真实语音，16组模型-语言对WER全部优于持续微调。
+提出SyRA-CS，用Reptile元学习在合成语码转换语音上预训练，16组模型对比中15项以上指标优于持续微调。
 
 [阅读原文](https://arxiv.org/abs/2610.31415)
 

@@ -2,15 +2,15 @@
 title: "TutorCaseBench: A Case-Grounded Benchmark for Evaluating LLM Tutors in Supporting Students with Challenging Behaviors"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30828"
-tags: ["TutorCaseBench", "AI导师", "特殊教育"]
+tags: ["TutorCaseBench", "AI导师", "学生行为"]
 ---
 
 # TutorCaseBench: A Case-Grounded Benchmark for Evaluating LLM Tutors in Supporting Students with Challenging Behaviors
 
-基于教育学与特殊教育案例构建923段对话的导师评测基准，最强模型在开放式情境中满足评分标准仅55.8%。
+论文提出 TutorCaseBench，用教学案例评估 LLM 导师应对学生挑战性行为的能力。
 
 [阅读原文](https://arxiv.org/abs/2610.30828)
 

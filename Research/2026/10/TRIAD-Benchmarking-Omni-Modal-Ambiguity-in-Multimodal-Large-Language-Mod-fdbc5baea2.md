@@ -2,15 +2,15 @@
 title: "TRIAD: Benchmarking Omni-Modal Ambiguity in Multimodal Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30841"
-tags: ["TRIAD", "歧义消解", "全模态基准"]
+tags: ["TRIAD", "全模态歧义", "多模态基准"]
 ---
 
 # TRIAD: Benchmarking Omni-Modal Ambiguity in Multimodal Large Language Models
 
-构建需文本-图像-音频三者共同确定答案的歧义消解基准，最佳模型群体准确率仍落后人类20点以上。
+论文提出 TRIAD 全模态歧义消解基准，14 个系统组准确率仍落后人类 20 分以上。
 
 [阅读原文](https://arxiv.org/abs/2610.30841)
 

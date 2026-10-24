@@ -2,15 +2,15 @@
 title: "X-pressing Intimacy: Mental Health Disclosure After Twitter Acquisition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-10-23T12:00:00+08:00"
+score: 70
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30413"
-tags: ["Twitter", "心理健康披露", "平台治理"]
+tags: ["Twitter收购", "心理健康披露", "LIWC"]
 ---
 
 # X-pressing Intimacy: Mental Health Disclosure After Twitter Acquisition
 
-分析约82.4万条推文，考察马斯克收购Twitter后心理健康自我披露的语言与亲密程度变化。
+分析收购前后约82万条心理健康推文，情感与社会词减少，亲密披露变化因病症而异。
 
 [阅读原文](https://arxiv.org/abs/2610.30413)
 

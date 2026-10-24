@@ -3,14 +3,14 @@ title: "Delta N-gram: Forward-Only Continual Writing into a Language Model's Nat
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 79
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31125"
-tags: ["Delta N-gram", "持续写入", "前向更新"]
+tags: ["Delta N-gram", "持续学习", "n-gram记忆"]
 ---
 
 # Delta N-gram: Forward-Only Continual Writing into a Language Model's Native N-gram Memory
 
-在冻结预训练N-gram表上以稀疏补丁做仅前向的持续写入，0.6B原型二次写入后仍保留16/16事实且漂移更小。
+论文提出 Delta N-gram 前向写入路径，在不修改预训练 n-gram 表的情况下持续注入新事实。
 
 [阅读原文](https://arxiv.org/abs/2610.31125)
 

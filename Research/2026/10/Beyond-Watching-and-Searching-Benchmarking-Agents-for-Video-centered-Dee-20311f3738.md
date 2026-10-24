@@ -2,15 +2,15 @@
 title: "Beyond Watching and Searching: Benchmarking Agents for Video-centered Deep Research Reports"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31158"
-tags: ["OmniDR-Bench", "视频深研", "评分树"]
+tags: ["OmniDR-Bench", "深度研究", "视频Agent"]
 ---
 
 # Beyond Watching and Searching: Benchmarking Agents for Video-centered Deep Research Reports
 
-提出以源视频为中心生成深度研究报告的任务与50任务基准，18个智能体配置最佳仅63.3分。
+提出以视频为中心的深度研究报告任务与OmniDR-Bench（50任务、6414条标准），18种配置最高63.3分。
 
 [阅读原文](https://arxiv.org/abs/2610.31158)
 

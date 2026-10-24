@@ -2,15 +2,15 @@
 title: "IndoNutriQA: An Indonesian Clinical Nutrition Question Answering Benchmark"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31256"
-tags: ["IndoNutriQA", "临床营养", "印尼语"]
+tags: ["IndoNutriQA", "印尼语", "临床营养QA"]
 ---
 
 # IndoNutriQA: An Indonesian Clinical Nutrition Question Answering Benchmark
 
-发布911组专家审校的印尼语临床营养问答基准，覆盖营养照护流程八类问题并给出微调与LLM评测结果。
+论文发布印尼语临床营养问答基准 IndoNutriQA，含 911 个专家审核问答对。
 
 [阅读原文](https://arxiv.org/abs/2610.31256)
 

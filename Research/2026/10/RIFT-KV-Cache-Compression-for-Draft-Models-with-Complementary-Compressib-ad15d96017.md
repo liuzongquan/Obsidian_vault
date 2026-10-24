@@ -2,15 +2,15 @@
 title: "RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31098"
-tags: ["RIFT", "KV缓存压缩", "推测解码"]
+tags: ["RIFT", "KV缓存压缩", "投机解码"]
 ---
 
 # RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training
 
-提出面向草稿模型的选择式KV缓存压缩与可压缩性训练，8K缓存下Qwen3.5-4B保留超98%接受长度。
+论文提出 RIFT 选择性 KV 缓存压缩策略，使 4B 草稿模型在 32K 输入下保留超 98% 接受长度。
 
 [阅读原文](https://arxiv.org/abs/2610.31098)
 

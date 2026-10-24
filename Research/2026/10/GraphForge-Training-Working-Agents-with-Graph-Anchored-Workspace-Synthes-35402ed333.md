@@ -2,15 +2,15 @@
 title: "GraphForge: Training Working Agents with Graph-Anchored Workspace Synthesis"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-10-23T12:00:00+08:00"
+score: 82
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.38923"
-tags: ["GraphForge", "证据图", "工作智能体"]
+tags: ["GraphForge", "工作Agent", "证据图"]
 ---
 
 # GraphForge: Training Working Agents with Graph-Anchored Workspace Synthesis
 
-用证据图合成真实文件工作区任务，微调Qwen3.6-27B提升多项智能体基准。
+提出GraphForge，用证据图合成真实文件工作区与可验证任务，微调Qwen3.6-27B提升多个Agent基准。
 
 [阅读原文](https://arxiv.org/abs/2609.38923)
 

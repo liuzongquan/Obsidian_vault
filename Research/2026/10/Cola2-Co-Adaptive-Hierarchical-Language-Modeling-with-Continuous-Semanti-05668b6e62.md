@@ -2,15 +2,15 @@
 title: "Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 79
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31305"
-tags: ["Cola2", "语义压缩", "层次生成"]
+tags: ["Cola2", "分层语言建模", "语义压缩"]
 ---
 
 # Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation
 
-提出连续语义压缩与离散生成共适配的层次语言模型，未收敛检查点在八任务平均60.10并超过Llama-3-8B部分基准。
+论文提出 Cola2 分层语言生成框架，联合连续语义压缩与离散生成，在八项任务平均 60.10。
 
 [阅读原文](https://arxiv.org/abs/2610.31305)
 

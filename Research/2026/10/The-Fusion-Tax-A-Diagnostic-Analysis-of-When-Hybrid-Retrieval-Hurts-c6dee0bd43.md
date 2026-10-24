@@ -2,15 +2,15 @@
 title: "The Fusion Tax: A Diagnostic Analysis of When Hybrid Retrieval Hurts"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-10-23T12:00:00+08:00"
+score: 77
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30612"
 tags: ["混合检索", "融合税", "RRF"]
 ---
 
 # The Fusion Tax: A Diagnostic Analysis of When Hybrid Retrieval Hurts
 
-在七个BEIR数据集上量化混合检索的融合税，最优融合方法仍使13-48%查询结果劣于更优单路检索。
+分析混合检索在单查询上的融合税，最优融合方法在13-48%查询上劣于其两个组件中更好的一个。
 
 [阅读原文](https://arxiv.org/abs/2610.30612)
 

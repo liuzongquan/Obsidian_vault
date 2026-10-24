@@ -1,16 +1,16 @@
 ---
 title: "When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-10-23T12:00:00+08:00"
+score: 80
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.22873"
-tags: ["EDRM", "熵动态", "推理路由"]
+tags: ["EDRM", "推理路由", "熵动态"]
 ---
 
 # When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics
 
-EDRM依据早期解码熵轨迹在Direct、Standard与CoT间路由，15个基准上省16-55%token且精度相当。
+提出EDRM，依据早期解码熵轨迹在直接、标准与思维链解码间路由，在15个基准7个模型上于精度相当下节省16%–55%的token。
 
 [阅读原文](https://arxiv.org/abs/2605.22873)
 

@@ -1,16 +1,16 @@
 ---
 title: "Graph Memory Transformer (GMT)"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 75
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.23862"
 tags: ["Graph Memory Transformer", "记忆图", "FFN替代"]
 ---
 
 # Graph Memory Transformer (GMT)
 
-GMT用可学习记忆图与质心转移替代FFN子层，8220万参数可稳定训练且结构可解释，但困惑度高于基线。
+提出GMT，用学习到的质心记忆图与转移矩阵替换Transformer的FFN子层，82.2M参数下训练稳定且结构可解释，但验证困惑度仍落后更大的稠密基线。
 
 [阅读原文](https://arxiv.org/abs/2604.23862)
 

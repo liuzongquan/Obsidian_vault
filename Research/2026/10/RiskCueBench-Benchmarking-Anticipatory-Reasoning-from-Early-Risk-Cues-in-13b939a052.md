@@ -2,15 +2,15 @@
 title: "RiskCueBench: Benchmarking Anticipatory Reasoning from Early Risk Cues in Video-Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-10-23T12:00:00+08:00"
+score: 75
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.03369"
-tags: ["RiskCueBench", "风险预判", "视频理解"]
+tags: ["RiskCueBench", "视频风险预测", "早期线索"]
 ---
 
 # RiskCueBench: Benchmarking Anticipatory Reasoning from Early Risk Cues in Video-Language Models
 
-构建RiskCueBench，仅给最早风险线索片段，评测视频模型预判风险能力。
+发布RiskCueBench，用标注风险信号片段的视频评测视频语言模型从早期视觉线索预判风险的能力。
 
 [阅读原文](https://arxiv.org/abs/2601.03369)
 

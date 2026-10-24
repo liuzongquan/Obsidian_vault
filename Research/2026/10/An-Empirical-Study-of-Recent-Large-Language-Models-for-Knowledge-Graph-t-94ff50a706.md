@@ -2,15 +2,15 @@
 title: "An Empirical Study of Recent Large Language Models for Knowledge Graph to Text Generation on Standard Benchmarks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-10-23T12:00:00+08:00"
+score: 76
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31529"
-tags: ["KG-to-text", "图接地评测", "LLM基准"]
+tags: ["KG-to-text", "基准评测", "图接地"]
 ---
 
 # An Empirical Study of Recent Large Language Models for Knowledge Graph to Text Generation on Standard Benchmarks
 
-在标准基准上对比近期LLM与微调编码器-解码器，提示模型在图接地指标上矛盾与三元组遗漏更少。
+在标准基准上对比近年LLM与微调编码器模型的图到文本生成，LLM在参考指标接近、图接地指标更优。
 
 [阅读原文](https://arxiv.org/abs/2610.31529)
 

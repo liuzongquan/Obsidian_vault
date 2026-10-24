@@ -3,14 +3,14 @@ title: "CrisiLangs: A Multilingual Resource for Crisis Warning Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 72
-published: "2026-10-23T12:00:00+08:00"
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31356"
-tags: ["CrisiLangs", "危机预警", "多语言资源"]
+tags: ["CrisiLangs", "危机预警", "多语言生成"]
 ---
 
 # CrisiLangs: A Multilingual Resource for Crisis Warning Generation
 
-将危机预警生成数据集扩展至意、保、德、希四语共5000条事件-信息对，多语联合微调在三种指标上均超零样本。
+论文发布覆盖五种语言的危机预警生成数据集 CrisiLangs，共 5000 个事件-信息对。
 
 [阅读原文](https://arxiv.org/abs/2610.31356)
 

@@ -2,15 +2,15 @@
 title: "Measuring the Verifier's Floor: How Much Apparent Rare-Word Text-to-Speech Error Is ASR Error?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-10-23T12:00:00+08:00"
+score: 74
+published: "2026-10-24T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31470"
-tags: ["TTS评测", "ASR误差", "稀有词"]
+tags: ["TTS评估", "ASR错误", "罕见词"]
 ---
 
 # Measuring the Verifier's Floor: How Much Apparent Rare-Word Text-to-Speech Error Is ASR Error?
 
-以人类录音测量评测用ASR的固有漏识，极稀有词漏识33-67%，多识别器交叉可将表观TTS错误降低两到三倍。
+用人类录音测量ASR识别器在罕见词上的漏识，指出TTS评估中的词错误率含识别器自身误差。
 
 [阅读原文](https://arxiv.org/abs/2610.31470)
 
