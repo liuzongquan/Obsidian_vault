@@ -2,7 +2,7 @@
 title: "Announcing DPoP Support for Google OAuth: Securing Refresh Tokens"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 68
+score: 62
 published: ""
 link: "https://developers.googleblog.com/announcing-dpop-support-for-google-oauth-securing-refresh-tokens/"
 tags: ["Google OAuth", "DPoP", "令牌安全"]
@@ -10,7 +10,7 @@ tags: ["Google OAuth", "DPoP", "令牌安全"]
 
 # Announcing DPoP Support for Google OAuth: Securing Refresh Tokens
 
-Google OAuth 支持 DPoP 对刷新令牌做发送方约束，防御信息窃取与中间人攻击。
+Google OAuth 支持 DPoP 机制，将刷新令牌与持有者绑定以抵御窃取与中间人攻击。
 
 [阅读原文](https://developers.googleblog.com/announcing-dpop-support-for-google-oauth-securing-refresh-tokens/)
 

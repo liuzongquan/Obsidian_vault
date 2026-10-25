@@ -10,7 +10,7 @@ tags: ["Agents CLI", "LangChain", "ADK"]
 
 # Powering the Agent Development Lifecycle with any framework, from ADK to LangChain and beyond
 
-Google 推出 Agents CLI 扩展系统，支持 LangChain、LangGraph 等框架统一部署与评估 Agent。
+Google 推出 Agents CLI 扩展系统，可用 LangChain 等任意框架统一 Agent 部署与评估流程。
 
 [阅读原文](https://developers.googleblog.com/powering-the-agent-development-lifecycle-with-any-framework-from-adk-to-langchain-and-beyond/)
 
