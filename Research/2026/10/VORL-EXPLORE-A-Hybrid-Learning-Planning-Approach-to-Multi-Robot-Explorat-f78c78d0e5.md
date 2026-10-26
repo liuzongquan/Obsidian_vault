@@ -1,0 +1,20 @@
+---
+title: "VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 72
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2603.07973"
+tags: ["VORL-EXPLORE", "多机器人探索", "执行保真度"]
+---
+
+# VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments
+
+提出学习与规划混合的多机器人探索框架，用执行保真度耦合Voronoi分配降低重叠与重规划。
+
+[阅读原文](https://arxiv.org/abs/2603.07973)
+
+## 内容
+
+arXiv:2603.07973v2 Announce Type: replace-cross
+Abstract: Hierarchical multi-robot exploration decouples frontier allocation from local navigation, making systems brittle in dynamic environments. Without awareness of execution difficulty, allocators may send robots toward frontiers whose routes are congested or unsafe, causing bottlenecks, oscillatory replanning, and redundant coverage. We propose VORL-EXPLORE, a hybrid learning and planning framework that makes exploration execution-aware through execution fidelity, an estimate of local navigability and execution reliability. This fidelity score is used to penalize risky or crowded frontiers in a fidelity-coupled Voronoi allocation objective with inter-robot repulsion, and to arbitrate between global $A^\*$ guidance and a reactive reinforcement learning policy during navigation. As a result, robots follow efficient global plans in reliable regions and rely more on safer local reactions in crowded or changing areas. The fidelity model is recalibrated using self-supervised pseudo-labels derived from recent progress and safety outcomes. Quantitative experiments on randomized dynamic grids and an ablation under severe traffic show higher success rates, shorter exploration lengths, and lower inter-robot coverage overlap. A Gazebo factory scenario is included as a deployment illustration. The source code is available at https://github.com/21ning/VORL-EXPLORE.

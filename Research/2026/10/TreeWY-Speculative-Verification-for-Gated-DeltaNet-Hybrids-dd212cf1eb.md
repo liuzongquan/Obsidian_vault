@@ -1,0 +1,20 @@
+---
+title: "TreeWY: Speculative Verification for Gated DeltaNet Hybrids"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2608.20961"
+tags: ["TreeWY", "投机解码", "Gated DeltaNet"]
+---
+
+# TreeWY: Speculative Verification for Gated DeltaNet Hybrids
+
+用树状WY变换消除GDN层投机解码的逐位置状态快照，Qwen3.5 35B/397B上降低显存并提升吞吐。
+
+[阅读原文](https://arxiv.org/abs/2608.20961)
+
+## 内容
+
+arXiv:2608.20961v2 Announce Type: replace
+Abstract: Modern open models are hybrids: most layers are linear-attention (Gated DeltaNet, GDN) layers carrying a small fixed-size recurrent state instead of a growing key-value (KV) cache. This makes ordinary decoding memory-efficient, but hurts speculative decoding. To verify a batch of draft tokens and then roll back the rejected ones, today's systems snapshot the full recurrent state at every draft position for GDN layers, and those snapshots cannot be shared across branches of a draft tree, so a wide, high-acceptance tree becomes memory-infeasible. We remove the snapshots. Using a tree-structured WY transform of the gated delta rule, we compute every draft node's output with a single triangular solve and reconstruct only the one accepted state on commit, storing a small pseudo-value matrix instead of per-node states; the derivation depends only on the gated delta rule, not on any other architectural detail. In serving benchmarks on two scales of one hybrid model family (Qwen3.5 35B and 397B) this cuts speculative recurrent-state memory and KV-cache pressure at essentially identical acceptance length, turning the freed HBM into higher throughput and much lower time-to-first-token (TTFT) wherever memory binds, and costing a few percent where it does not. For tree width the same memory buys affordability: a wider, higher-acceptance draft becomes possible, though not yet a throughput win.

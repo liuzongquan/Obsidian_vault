@@ -1,0 +1,20 @@
+---
+title: "Async-RBench: Benchmarking Asynchronous Task Execution in LLM Agents"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.32429"
+tags: ["Async-RBench", "异步执行", "LLM智能体"]
+---
+
+# Async-RBench: Benchmarking Asynchronous Task Execution in LLM Agents
+
+Async-RBench用200个可执行任务评测异步任务执行，九个智能体异步成功率均低于批量交付。
+
+[阅读原文](https://arxiv.org/abs/2610.32429)
+
+## 内容
+
+arXiv:2610.32429v1 Announce Type: new
+Abstract: Large language model (LLM) agents increasingly execute tasks asynchronously: a main agent continues working while its subagents run, and the task state may change before their results arrive. The main agent must decide which work to update or preserve and which checks to repeat, while avoiding prohibited changes. Final task success alone does not reveal whether these results were handled correctly, and natural asynchronous arrivals are hard to reproduce. We introduce Async-RBench, a benchmark for asynchronous task execution in LLM agents, with 200 executable tasks covering eight scenarios. A scenario controller regulates result delivery using predefined task-state conditions, while an Event Response Contract (ERC) specifies what each response must change, preserve, avoid, and re-verify. The Dynamic Replanning Score (DRS) weights the response process and outcome equally and is reported separately from task success. We evaluate nine agents and find DRS scores of 19.2 to 45.1, with the lowest scores on duplicate reports and subagent failures. Under our execution protocol, all nine agents obtain lower task success with asynchronous than with batched delivery (26.0% vs. 29.7% on average). For three agents, prompting the main agent to rebuild its plan after every result improves DRS by only 2.6 to 3.5 points. Together, these findings highlight the challenges of reliable asynchronous task execution and the need to evaluate how agents handle incoming results alongside end-to-end task success.

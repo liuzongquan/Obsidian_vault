@@ -2,19 +2,19 @@
 title: "ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 77
-published: "2026-10-23T12:00:00+08:00"
+score: 82
+published: "2026-10-26T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.18795"
-tags: ["ProCLIP", "LLM嵌入器", "课程对齐"]
+tags: ["ProCLIP", "CLIP", "课程学习"]
 ---
 
 # ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder
 
-提出ProCLIP课程式渐进对齐框架，通过蒸馏与对比调优将LLM文本嵌入器与CLIP图像编码器对齐。
+ProCLIP用课程学习与自蒸馏渐进对齐CLIP图像编码器与LLM嵌入器，支持长文本与多语言。
 
 [阅读原文](https://arxiv.org/abs/2510.18795)
 
 ## 内容
 
-arXiv:2510.18795v4 Announce Type: replace
+arXiv:2510.18795v5 Announce Type: replace
 Abstract: The original CLIP text encoder is limited by a maximum input length of 77 tokens, which hampers its ability to effectively process long texts and perform fine-grained semantic understanding. In addition, the CLIP text encoder lacks support for multilingual inputs. All these limitations significantly restrict its applicability across a broader range of tasks. Recent studies have attempted to replace the CLIP text encoder with an LLM-based embedder to enhance its ability in processing long texts, multilingual understanding, and fine-grained semantic comprehension. However, because the representation spaces of LLMs and the vision-language space of CLIP are pretrained independently without alignment priors, direct alignment using contrastive learning can disrupt the intrinsic vision-language alignment in the CLIP image encoder, leading to an underutilization of the knowledge acquired during pre-training. To address this challenge, we propose ProCLIP, a curriculum learning-based progressive vision-language alignment framework to effectively align the CLIP image encoder with an LLM-based embedder. Specifically, ProCLIP first distills knowledge from CLIP's text encoder into the LLM-based embedder to leverage CLIP's rich pretrained knowledge while establishing initial alignment between the LLM embedder and CLIP image encoder. Subsequently, ProCLIP further aligns the CLIP image encoder with the LLM-based embedder through image-text contrastive tuning, employing self-distillation regularization to avoid overfitting. To achieve a more effective alignment, instance semantic alignment loss and embedding structure alignment loss are employed during representation inheritance and contrastive tuning. The Code is available at https://github.com/VisionXLab/ProCLIP.

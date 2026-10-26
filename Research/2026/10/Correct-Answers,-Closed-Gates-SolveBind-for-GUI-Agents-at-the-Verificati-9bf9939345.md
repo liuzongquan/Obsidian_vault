@@ -1,0 +1,20 @@
+---
+title: "Correct Answers, Closed Gates: SolveBind for GUI Agents at the Verification Barrier"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 79
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.32223"
+tags: ["SolveBind", "GUI智能体", "验证码"]
+---
+
+# Correct Answers, Closed Gates: SolveBind for GUI Agents at the Verification Barrier
+
+SolveBind结合分层求解与运行时监督突破受保护GUI验证，在八个骨干模型上成功率领先13.3-34.5个百分点。
+
+[阅读原文](https://arxiv.org/abs/2610.32223)
+
+## 内容
+
+arXiv:2610.32223v1 Announce Type: new
+Abstract: Websites and applications deploy CAPTCHAs and anti-automation mechanisms that use behavioral signals such as interaction trajectories and timing, not outcomes alone, to distinguish humans from automated agents. We call these protected GUI environments, where correctly solving a verification task is insufficient for end-to-end task completion. Agents must turn solver outputs into accepted interactions and adapt execution to runtime feedback under time constraints. We introduce SolveBind, a GUI-agent framework combining hierarchical solving with runtime supervision. A hierarchical solving tree decomposes verification into interdependent Perceive, Ground, Solve, Act, and Verify capabilities. A runtime supervisor grounds action commitments in tool-derived evidence, revises them as evidence arrives, and mediates execution under explicit recovery budgets. Across nine CAPTCHA task families and nine backbone models, SolveBind achieves the highest success rate on eight backbones, outperforming the strongest baseline by 13.3-34.5 percentage points. It achieves the highest success rate on all six AndroidWorld backbones. In a paired GPT-5.5 analysis, MobileAgent produces correct answers but fails dynamic verification on 13 of 90 tasks; SolveBind succeeds on seven of these tasks. With automatic submission, removing binding reduces success from 82.22% to 71.56% and increases latency and token usage. Recovery caps reduce execution cost with a small observed success trade-off: removing them raises success from 82.22% to 83.56%, while increasing latency and token usage to 3.7x and 2.4x their full-supervision values, respectively. These results support evidence-grounded execution control while identifying a success-cost trade-off in recovery and failure boundaries of heuristic submission rules.

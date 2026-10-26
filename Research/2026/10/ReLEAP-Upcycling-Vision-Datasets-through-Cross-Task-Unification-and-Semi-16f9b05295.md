@@ -1,0 +1,20 @@
+---
+title: "ReLEAP: Upcycling Vision Datasets through Cross-Task Unification and Semi-Supervised Annotation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 70
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.32289"
+tags: ["ReLEAP", "数据集统一", "标注复用"]
+---
+
+# ReLEAP: Upcycling Vision Datasets through Cross-Task Unification and Semi-Supervised Annotation
+
+ReLEAP通过数据源抽象与层级标签映射统一15个农业数据集，并研究跨数据集自动标注升级效果。
+
+[阅读原文](https://arxiv.org/abs/2610.32289)
+
+## 内容
+
+arXiv:2610.32289v1 Announce Type: new
+Abstract: Developing robust vision models requires large amounts of annotated data, especially for tasks involving fine-grained class distinctions under variable environmental conditions. Even in domains with numerous existing datasets, differences in annotation formats, label definitions and targeted learning tasks hinder data reuse and integration. To address this challenge, we introduce ReLEAP, a scalable Python framework for unifying heterogeneous image datasets through data-source abstraction, systematic reuse of annotations across learning tasks, and mapping of labels to a shared hierarchical taxonomy. We demonstrate its applicability in precision agriculture by integrating fifteen diverse datasets covering a broad range of plant species and annotation types. Beyond unification, ReLEAP enables systematic recycling of existing data and provides a robust foundation for learning-based annotation upcycling. Leveraging this foundation, we conduct extensive cross-dataset and fine-tuning experiments to investigate how domain-specific models trained on unified data and foundation models can be used to automatically generate higher-level annotations under unsupervised, weakly supervised and semi-supervised settings, and how dataset characteristics influence their effectiveness. Our results show that unified data access and annotation upcycling substantially expand the pool of reusable training data and annotations while improving data transparency, enabling more sustainable and resource-efficient use of existing datasets. We release the framework and trained models for academic use to support accessible and collaborative research, particularly in data-scarce and heterogeneous domains.

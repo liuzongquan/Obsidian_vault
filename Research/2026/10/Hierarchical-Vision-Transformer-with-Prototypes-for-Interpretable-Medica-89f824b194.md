@@ -1,0 +1,20 @@
+---
+title: "Hierarchical Vision Transformer with Prototypes for Interpretable Medical Image Classification"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 73
+published: "2026-10-26T12:00:00+08:00"
+link: "https://arxiv.org/abs/2502.08997"
+tags: ["HierViT", "医学影像", "可解释性"]
+---
+
+# Hierarchical Vision Transformer with Prototypes for Interpretable Medical Image Classification
+
+层次化ViT先预测临床视觉属性再推理诊断，并提供属性原型与注意力图支持解释。
+
+[阅读原文](https://arxiv.org/abs/2502.08997)
+
+## 内容
+
+arXiv:2502.08997v2 Announce Type: replace
+Abstract: Explainability is an important requirement for machine learning models in high-risk domains such as medicine. We introduce HierViT, a hierarchical Vision Transformer that combines competitive predictive performance with multiple mechanisms to support the interpretation of its predictions. The model first predicts clinically relevant visual appearance attributes, which are then used to infer the final target prediction through a hierarchical reasoning process. To facilitate understanding of the intermediate representations, attribute-specific prototypes are visualized as representative image examples, while attribute-specific attention maps highlight image regions associated with each visual feature. Together, these attribute-level components provide complementary views of the model's reasoning by linking representative image examples and spatial attention to semantically defined visual features. We evaluate HierViT on two medical benchmark datasets: LIDC-IDRI for lung nodule assessment and derm7pt for skin lesion classification. Across both datasets, HierViT achieves competitive predictive performance while providing attribute-level prototypes and attention visualizations that support the interpretation of its predictions.

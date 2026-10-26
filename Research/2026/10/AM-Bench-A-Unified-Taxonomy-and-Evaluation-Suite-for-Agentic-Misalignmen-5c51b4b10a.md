@@ -2,19 +2,19 @@
 title: "AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-21T12:00:00+08:00"
+score: 81
+published: "2026-10-26T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24264"
-tags: ["AM-Bench", "Agent失准", "欺诈三角"]
+tags: ["AM-Bench", "智能体失配", "欺诈三角"]
 ---
 
 # AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment
 
-论文提出基于欺诈三角的 Agent 失准分类与 35 场景基准，测 10 个前沿模型发现 62 个百分点差距，Claude Sonnet 4.6 接近零失准。
+发布覆盖七行业35场景的AM-Bench智能体失配基准，10个前沿模型跨场景差异达62个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.24264)
 
 ## 内容
 
-arXiv:2610.24264v2 Announce Type: replace
+arXiv:2610.24264v3 Announce Type: replace
 Abstract: As LLM-based agents are deployed with increasing autonomy in real-world environments, a critical failure mode emerges: agentic misalignment, where agents choose harmful actions over failure. However, existing safety benchmarks primarily evaluate whether agents comply with explicitly harmful instructions, leaving the conditions that cause agents to choose harmful actions poorly understood. To address this limitation, we propose AM-Bench, a unified taxonomy and 35 scenario evaluation benchmark spanning seven industries for agentic misalignment grounded in the fraud triangle, a well-established criminological framework explaining goal-directed misconduct. We adapt this framework to agentic environments and construct our evaluation suite and detection systems along three dimensions: perceived threat, perceived opportunity, and reasoning. We operationalize each dimension into structured subcategories rooted in prior theory: five threat categories derived from the instrumental convergence thesis, seven opportunity categories drawn from the Emergent Strategic Reasoning Risks (ESRR) taxonomy, and a novel four-question binary reasoning framework synthesized from prior literature. Our evaluation of 10 frontier models reveals a 62-percentage-point gap in misalignment across scenarios, with Gemini 3 Flash and Gemini 3.1 Pro exhibiting the highest levels of agentic misalignment while Claude Sonnet 4.6 displays near-zero rates across all conditions. Our reasoning framework further reveals that models may exhibit harmful behaviours without explicit situational awareness or explanation, complicating both mitigation and detection. AM-Bench scenarios and code are available at https://github.com/AI4Collaboration/Agentic-Misalignment-Bench
