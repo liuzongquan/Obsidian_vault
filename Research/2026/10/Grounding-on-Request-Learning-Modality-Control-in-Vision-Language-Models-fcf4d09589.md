@@ -1,0 +1,20 @@
+---
+title: "Grounding on Request: Learning Modality Control in Vision-Language Models"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.33841"
+tags: ["模态控制", "反事实孪生", "Ground-CF"]
+---
+
+# Grounding on Request: Learning Modality Control in Vision-Language Models
+
+提出模态接地控制评测Flip与Stay，学单嵌入模态词即可控制图文证据取舍。
+
+[阅读原文](https://arxiv.org/abs/2610.33841)
+
+## 内容
+
+arXiv:2610.33841v1 Announce Type: cross
+Abstract: When an image and its caption disagree, can a user reliably control which one a vision-language model (VLM) follows? Accuracy alone cannot answer this question, since a model might give the correct answer from parametric knowledge without following the requested evidence. We therefore evaluate modality grounding control through conflict-preserving counterfactual interventions. Specifically, Flip measures whether an initially correct answer follows an edit to the requested modality, while Stay measures whether it remains stable when the competing modality is edited. To learn this control, we build on neologism learning by introducing new words for visual and textual grounding, training only their embeddings while keeping the pretrained model fixed. We also introduce Counterfactual Twin-Margin (CTM) supervision, which uses paired interventions to teach how answer probabilities should change when the requested evidence changes. Across three VLMs on three existing benchmarks and our multi-attribute Ground-CF benchmark, we find that learned modality words improve control over natural-language instructions. Surprisingly, a single learned embedding per modality provides strong lightweight visual control and shows little average degradation on held-out values. LoRA remains strongest overall, although its visual advantage narrows under held-out evaluation. Moreover, counterfactual supervision improves control in several settings where standard supervision is weaker. Finally, we test our method on real-world news video and find that visual control improves when the relevant evidence is made easier to access. Overall, our results show that reliable modality control requires testing not only whether an answer is correct, but whether it continues to follow edits to the modality of choice.

@@ -1,0 +1,20 @@
+---
+title: "Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
+link: "https://arxiv.org/abs/2601.17668"
+tags: ["Fast KVzip", "KV淘汰", "门控模块"]
+---
+
+# Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction
+
+用轻量sink注意力门控模块做KV缓存淘汰，仅需前向训练，最多淘汰70%且性能近无损。
+
+[阅读原文](https://arxiv.org/abs/2601.17668)
+
+## 内容
+
+arXiv:2601.17668v3 Announce Type: replace-cross
+Abstract: Efficient key-value (KV) cache management is crucial for the practical deployment of large language models (LLMs), yet existing compression techniques often incur a trade-off between performance degradation and computational overhead. We propose a novel gating-based KV cache eviction method for frozen-weight LLMs that achieves high compression ratios with negligible computational cost. Our approach introduces lightweight sink-attention gating modules to identify and retain critical KV pairs, and integrates seamlessly into both the prefill and decoding stages. The proposed gate training algorithm relies on forward passes of an LLM, avoiding expensive backpropagation, while achieving strong task generalization through a task-agnostic reconstruction objective. Extensive experiments across the Qwen2.5-1M, Qwen3, and Gemma3 families show that our method maintains near-lossless performance while evicting up to 70% of the KV cache. The results are consistent across a wide range of tasks, including long-context understanding, code comprehension, and mathematical reasoning, demonstrating the generality of our approach.

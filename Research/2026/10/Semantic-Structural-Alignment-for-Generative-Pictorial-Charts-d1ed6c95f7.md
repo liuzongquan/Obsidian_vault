@@ -1,0 +1,20 @@
+---
+title: "Semantic-Structural Alignment for Generative Pictorial Charts"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 67
+published: "2026-10-27T12:00:00+08:00"
+link: "https://arxiv.org/abs/2606.06498"
+tags: ["象形图生成", "结构对齐", "扩散Transformer"]
+---
+
+# Semantic-Structural Alignment for Generative Pictorial Charts
+
+提出双条件生成框架，用结构对齐与语义对齐机制把统计图表转成结构忠实且具表现力的象形图。
+
+[阅读原文](https://arxiv.org/abs/2606.06498)
+
+## 内容
+
+arXiv:2606.06498v2 Announce Type: replace-cross
+Abstract: Traditional statistical graphics are precise but often lack the visual appeal, memorability, and engagement of pictorial charts. We present a generative framework for the automated synthesis of pictorial charts that bridges the gap between semantic expression and structural faithfulness. Rather than treating charts merely as images to be stylized, we frame the problem as a dual-conditioned generation task guided by two parallel external control signals: a text prompt capturing the semantic context of the editing intent, and a context image providing the abstract statistical chart's global structure. To reinforce these controls within a Multi-Modal Diffusion Transformer, we introduce two complementary feature-level mechanisms: structural alignment to anchor spatial layouts to the input chart, and semantic alignment to transfer expressive textures from reference images. Generalizing across major visual channels (i.e., length, area, angle, and position) and diverse semantic domains, our method produces pictorial charts that are both artistically compelling and structurally consistent. Extensive quantitative evaluations and perceptual user studies demonstrate that our framework outperforms traditional controllable generation and image editing baselines, providing a foundation for high-fidelity, data-driven generative modeling in expressive visual storytelling. Project page: https://ssalign.github.io/.

@@ -1,0 +1,20 @@
+---
+title: "Recognition-Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
+link: "https://arxiv.org/abs/2608.29109"
+tags: ["拒绝路由", "不可解问题", "隐藏状态方向"]
+---
+
+# Recognition-Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions
+
+发现模型能表征题目不可解，但该方向与安全拒绝方向近乎正交，失败源于路由而非编码。
+
+[阅读原文](https://arxiv.org/abs/2608.29109)
+
+## 内容
+
+arXiv:2608.29109v2 Announce Type: replace
+Abstract: Large language models often answer structurally unanswerable questions, such as computing cot(-540{\deg}) or evaluating (1).startswith("1"), instead of abstaining. We ask whether this failure reflects missing recognition or failed routing from recognition to abstention. Across instruction-tuned models from 1.7B to 70B parameters, a single linear direction in the hidden state separates answerable from structurally impossible math and code prompts, showing that models represent impossibility before generation. Yet this recognition direction is nearly orthogonal to the canonical safety-refusal direction that mediates trained harmful-content refusal. An in-domain behavior-defined invalidity-aware direction is closer to recognition, but only partially aligned with it, and remains near-orthogonal to safety refusal. Generation-time steering along the recognition direction changes invalidity-aware behavior bidirectionally and dose-responsively on structural math and code cells, while random directions do not. Base/instruct comparisons further show that the low-cosine geometry is already present at the pretraining endpoint. The confident-on-impossible failure is therefore better explained as a routing failure than as an encoding failure: the model has a usable "no admissible answer" signal, but the safety-refusal pathway is not aligned to use it.
