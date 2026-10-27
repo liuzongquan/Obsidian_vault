@@ -1,0 +1,31 @@
+---
+title: "Are Persona Features Coherent?"
+source: "LessWrong（全站，包含非AI内容）"
+category: "英文社区"
+score: 76
+published: "2026-10-27T08:08:32+08:00"
+link: "https://www.lesswrong.com/posts/W2ACsq8XJ3FmDwNL2/are-persona-features-coherent"
+tags: ["Persona Features", "机制可解释性", "PSM"]
+---
+
+# Are Persona Features Coherent?
+
+文章质疑 persona feature 概念是否自洽，并结合 Persona Selection Model 与机制可解释性文献讨论其定义边界。
+
+[阅读原文](https://www.lesswrong.com/posts/W2ACsq8XJ3FmDwNL2/are-persona-features-coherent)
+
+## 内容
+
+Epistemic status: would not be surprised if I'm missing prior discussion that could shed light on this. Let me know if you know of anything!
+
+What is the difference between a "deception feature" and a "deceptive persona feature"? As far as I can tell, the working definitions in the canonical persona-related mech interp work ([1](https://arxiv.org/abs/2507.21509), [2](https://arxiv.org/abs/2506.19823) [3](https://arxiv.org/abs/2601.10387)) don't really clearly distinguish these two things. Is there some useful definition of persona features that can distinguish them from other kinds of features? In other words, are persona features even a coherent concept at all?
+
+In the [Persona Selection Model (PSM)](https://alignment.anthropic.com/2026/psm/), a "persona" is roughly the character that an LLM currently inhabits. Personas are developed during pretraining as a useful tool for next-token-prediction, and then post-training "selects" a persona that represents the "assistant". Under that idea, a persona feature should intuitively represent something like "attribute X of the currently-simulated character". But what actually distinguishes "character that does X" from "doing X", or even "the abstract concept of X"? A lot of current persona-related literature doesn't seem to address this.
+
+Possibly one useful frame would be to think of actions as evidence about personas. Imagine the LLM is currently simulating a character that it believes to be very honest in pretraining text. Later in the document, it finds an instance of this character lying. For a plain "deceiving" feature (the action), I'd expect the activation to spike at or around the lie, then drop soon after. But for a deceptive persona, the lie counts as evidence that maybe this character is more deceptive than they originally seemed. Therefore, I'd expect the activation to rise, then *stay high*, at least until further evidence of honesty comes in (or the LLM moves on to simulating a different character). Similarly, the "abstract concept of deception" feature might additionally fire during *discussions* of deception, but where no deception is actually occurring. However, all of these are complicated by the fact that features are rarely so clean as to fire on and only on the tokens relating to the concept. For instance, we sometimes see examples of features firing on tokens earlier in a passage that are used for ["planning"](https://transformer-circuits.pub/2025/attribution-graphs/biology.html#dives-poems), or on punctuation, seemingly ["summarizing"](https://already-clean.goodfire.com/#:~:text=in%2E-,You,next) or "aggregating" what came before.
+
+Given those complications, I'm not very confident we'd be able to distinguish persona features from others. With all of the recent discussion about whether or not PSM breaks down in the face of RL (and what the implications of that on alignment would be), calling something a persona feature without us having a clear idea of what we're talking about seems potentially confusing and bad.
+
+  
+  
+[Discuss](https://www.lesswrong.com/posts/W2ACsq8XJ3FmDwNL2/are-persona-features-coherent#comments)
