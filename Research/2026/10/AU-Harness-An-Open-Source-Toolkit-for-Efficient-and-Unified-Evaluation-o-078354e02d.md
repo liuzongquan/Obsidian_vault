@@ -2,15 +2,15 @@
 title: "AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.08031"
-tags: ["AU-Harness", "音频LLM", "评测工具"]
+tags: ["AU-Harness", "音频大模型", "评测框架"]
 ---
 
 # AU-Harness: An Open-Source Toolkit for Efficient and Unified Evaluation of AUdio-LLMs
 
-开源AU-Harness音频大模型评测框架，处理耗时较现有工具降低77%，并支持多轮对话评估。
+开源AU-Harness音频大模型评测工具包，支持多轮对话并统一协议，评测处理时间降低77%。
 
 [阅读原文](https://arxiv.org/abs/2509.08031)
 

@@ -2,15 +2,15 @@
 title: "Learning to Predict, Discover, and Reason in High-Cardinality Event Sequences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.16313"
-tags: ["DTC事件序列", "因果发现", "多智能体"]
+tags: ["DTC序列", "Transformer", "故障诊断"]
 ---
 
 # Learning to Predict, Discover, and Reason in High-Cardinality Event Sequences
 
-将车载DTC诊断序列视为语言，统一事件序列建模、因果发现与多智能体系统自动合成故障规则。
+将车载DTC事件序列视为语言，用Transformer做预测、可扩展因果发现，并由多智能体自动合成布尔故障规则。
 
 [阅读原文](https://arxiv.org/abs/2603.16313)
 

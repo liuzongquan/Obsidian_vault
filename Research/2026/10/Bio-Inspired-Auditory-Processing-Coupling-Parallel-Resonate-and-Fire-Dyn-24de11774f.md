@@ -2,15 +2,15 @@
 title: "Bio-Inspired Auditory Processing: Coupling Parallel Resonate-and-Fire Dynamics with Ternary Recurrent Networks for Speech Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.29720"
-tags: ["stGRU", "脉冲神经网络", "LibriSpeech"]
+tags: ["stGRU", "脉冲神经网络", "语音识别"]
 ---
 
 # Bio-Inspired Auditory Processing: Coupling Parallel Resonate-and-Fire Dynamics with Ternary Recurrent Networks for Speech Recognition
 
-提出脉冲三元GRU与共振发放神经元耦合架构，LibriSpeech test-clean WER达6.44%且无浮点矩阵乘。
+提出Spiking Ternary GRU与共振放电神经元耦合架构，无外部语言模型在LibriSpeech test-clean达6.44% WER。
 
 [阅读原文](https://arxiv.org/abs/2610.29720)
 

@@ -2,15 +2,15 @@
 title: "Same Answer, Different Confidence: Protocol Sensitivity in LLM Confidence Calibration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27752"
-tags: ["置信度校准", "测量协议", "ECE"]
+tags: ["置信度校准", "协议敏感性", "ECE"]
 ---
 
 # Same Answer, Different Confidence: Protocol Sensitivity in LLM Confidence Calibration
 
-发现LLM口头置信度与token置信度的比较结果随测量协议变化，20种设置中19种位移区间排除零。
+固定答案与正确性只变测量协议，发现LLM置信度校准比较结论会翻转，并给出报告清单。
 
 [阅读原文](https://arxiv.org/abs/2605.27752)
 

@@ -3,14 +3,14 @@ title: "AI Alignment for Digital Democracy: Fairer Voters Representation against
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32780"
-tags: ["LLM选民模拟", "人口偏见", "AI对齐"]
+tags: ["选民模拟", "LLM偏见", "对齐策略"]
 ---
 
 # AI Alignment for Digital Democracy: Fairer Voters Representation against LLM Biases
 
-研究LLM模拟选民的人口统计偏差，发现移除性别或教育信息可降低群体误差，常见对齐策略无效。
+研究LLM模拟选民的群体偏差，发现移除性别或学历可降低最大群体误差，常见对齐策略无效。
 
 [阅读原文](https://arxiv.org/abs/2610.32780)
 

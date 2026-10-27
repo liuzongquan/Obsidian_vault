@@ -2,15 +2,15 @@
 title: "EASformer: Environment-Action-State Alignment for Industrial Generative Ranking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.27691"
-tags: ["EASformer", "生成式推荐", "工业排序"]
+tags: ["EASformer", "生成式排序", "环境动作状态"]
 ---
 
 # EASformer: Environment-Action-State Alignment for Industrial Generative Ranking
 
-提出环境-动作-状态解耦架构EASformer，离线AUC 0.89411，线上eCPM提升1.26%至3.94%。
+提出EASformer解耦环境-动作-状态，用于工业生成式排序，离线AUC 0.89411，在线eCPM最高提升3.94%。
 
 [阅读原文](https://arxiv.org/abs/2610.27691)
 

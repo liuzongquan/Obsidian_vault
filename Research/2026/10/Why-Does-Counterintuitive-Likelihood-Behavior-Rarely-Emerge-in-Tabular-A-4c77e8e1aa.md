@@ -2,15 +2,15 @@
 title: "Why Does Counterintuitive Likelihood Behavior Rarely Emerge in Tabular Anomaly Detection?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.09593"
-tags: ["表格异常检测", "归一化流", "似然"]
+tags: ["表格异常检测", "归一化流", "似然评分"]
 ---
 
 # Why Does Counterintuitive Likelihood Behavior Rarely Emerge in Tabular Anomaly Detection?
 
-在47个表格数据集上验证似然反常现象在表格域罕见，归一化流似然检测具竞争力。
+系统研究表格异常检测中反直觉似然行为，在47个数据集上发现该现象稀少，归一化流似然具竞争力。
 
 [阅读原文](https://arxiv.org/abs/2602.09593)
 

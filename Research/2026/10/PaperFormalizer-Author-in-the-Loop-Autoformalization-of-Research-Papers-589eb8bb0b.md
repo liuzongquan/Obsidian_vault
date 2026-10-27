@@ -2,15 +2,15 @@
 title: "PaperFormalizer: Author-in-the-Loop Autoformalization of Research Papers in Lean"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31810"
-tags: ["PaperFormalizer", "Lean 4", "自动形式化"]
+tags: ["Lean 形式化", "论文验证", "Claude Code"]
 ---
 
 # PaperFormalizer: Author-in-the-Loop Autoformalization of Research Papers in Lean
 
-PaperFormalizer将论文转为Lean依赖图并形式化证明，关键歧义交由作者确认。
+论文提出 PaperFormalizer，在编码 Agent 中把论文 LaTeX 转为语句依赖图并逐条在 Lean 中形式化，遇歧义时交作者决策。
 
 [阅读原文](https://arxiv.org/abs/2610.31810)
 

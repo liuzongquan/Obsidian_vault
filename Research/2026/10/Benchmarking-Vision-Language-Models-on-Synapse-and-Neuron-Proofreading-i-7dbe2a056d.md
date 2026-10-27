@@ -2,15 +2,15 @@
 title: "Benchmarking Vision-Language Models on Synapse and Neuron Proofreading in Connectomics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36492"
-tags: ["连接组学", "突触校对", "VLM基准"]
+tags: ["连接组学", "VLM校对", "突触识别"]
 ---
 
 # Benchmarking Vision-Language Models on Synapse and Neuron Proofreading in Connectomics
 
-在电子显微镜连接组学校对任务上评测VLM，LoRA微调后开源模型可追平专用模型。
+在连接组学突触与神经元校对任务上基准测试VLM，发现零样本近随机，少量示例与LoRA可接近专家模型。
 
 [阅读原文](https://arxiv.org/abs/2609.36492)
 

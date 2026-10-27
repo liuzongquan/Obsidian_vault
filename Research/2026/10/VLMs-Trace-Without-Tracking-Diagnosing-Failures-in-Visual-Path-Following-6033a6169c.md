@@ -2,15 +2,15 @@
 title: "VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.15672"
-tags: ["VLM路径跟踪", "视觉编码", "失败诊断"]
+tags: ["视觉路径跟随", "VLM追踪", "路径保持"]
 ---
 
 # VLMs Trace Without Tracking: Diagnosing Failures in Visual Path Following
 
-发现主流VLM在简单连续路径跟随上已很脆弱，退化始于视觉编码阶段，扩展与思维链难以解决。
+系统测试VLM连续视觉路径跟随能力，发现前沿模型在邻近路径干扰下追踪脆弱，且缩放与推理难修复。
 
 [阅读原文](https://arxiv.org/abs/2605.15672)
 

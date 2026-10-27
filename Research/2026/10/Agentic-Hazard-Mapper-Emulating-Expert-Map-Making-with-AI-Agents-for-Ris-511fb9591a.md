@@ -2,15 +2,15 @@
 title: "Agentic Hazard Mapper: Emulating Expert Map-Making with AI Agents for Risk Communication"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32738"
-tags: ["灾害地图", "多智能体", "风险沟通"]
+tags: ["Agentic Hazard Mapper", "多智能体", "风险沟通"]
 ---
 
 # Agentic Hazard Mapper: Emulating Expert Map-Making with AI Agents for Risk Communication
 
-Agentic Hazard Mapper用多智能体模拟制图流程，生成灾害地图并改善理解与疏散规划表现。
+构建多智能体系统自动生成灾害地图，用户研究显示其提升空间理解与疏散规划并降低工作负荷。
 
 [阅读原文](https://arxiv.org/abs/2610.32738)
 

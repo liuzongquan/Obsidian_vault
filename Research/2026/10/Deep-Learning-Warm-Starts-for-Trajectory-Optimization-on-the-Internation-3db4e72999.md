@@ -2,15 +2,15 @@
 title: "Deep Learning Warm Starts for Trajectory Optimization on the International Space Station"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2505.05588"
-tags: ["轨迹优化", "国际空间站", "Astrobee"]
+tags: ["Astrobee", "轨迹优化", "在轨验证"]
 ---
 
 # Deep Learning Warm Starts for Trajectory Optimization on the International Space Station
 
-在国际空间站Astrobee上首次在轨验证学习式热启动轨迹优化，求解迭代次数最多减少60%。
+在ISS Astrobee上首次演示学习式热启动加速轨迹优化，旋转动力学场景求解迭代减少60%。
 
 [阅读原文](https://arxiv.org/abs/2505.05588)
 

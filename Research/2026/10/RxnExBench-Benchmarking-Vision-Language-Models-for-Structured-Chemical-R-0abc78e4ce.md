@@ -2,15 +2,15 @@
 title: "RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32221"
-tags: ["RxnExBench", "化学抽取", "视觉语言模型"]
+tags: ["RxnExBench", "化学反应抽取", "视觉语言模型"]
 ---
 
 # RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature
 
-RxnExBench含3565个专家标注反应，评测9个VLM从化学文献图表抽取结构化反应数据。
+论文发布 RxnExBench 基准，含 3565 个专家标注反应，评测 9 个视觉语言模型发现模式越复杂性能下降越明显。
 
 [阅读原文](https://arxiv.org/abs/2610.32221)
 

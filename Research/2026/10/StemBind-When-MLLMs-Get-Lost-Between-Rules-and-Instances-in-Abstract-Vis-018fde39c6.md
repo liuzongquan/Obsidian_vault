@@ -2,15 +2,15 @@
 title: "StemBind: When MLLMs Get Lost Between Rules and Instances in Abstract Visual Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00148"
-tags: ["StemBind", "抽象视觉推理", "规则—实例绑定"]
+tags: ["StemBind", "抽象视觉推理", "规则绑定"]
 ---
 
 # StemBind: When MLLMs Get Lost Between Rules and Instances in Abstract Visual Reasoning
 
-提出共享题干诊断基准StemBind，发现MLLM多在识别规则后仍于规则到实例映射环节失败。
+提出StemBind共享题干诊断基准，拆分感知、规则与完整作答，发现24个前沿MLLM中22个规则准确率高于最终答案。
 
 [阅读原文](https://arxiv.org/abs/2606.00148)
 

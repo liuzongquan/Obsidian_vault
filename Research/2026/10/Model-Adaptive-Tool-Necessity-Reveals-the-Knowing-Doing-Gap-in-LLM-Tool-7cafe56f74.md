@@ -2,15 +2,15 @@
 title: "Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.14038"
-tags: ["工具调用", "知道-做到差距", "模型自适应"]
+tags: ["工具调用", "知行差距", "探针分析"]
 ---
 
 # Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use
 
-提出模型自适应的工具必要性定义，发现四个模型工具调用与必要性失配26.5-54.0%，失配集中在认知到行动转化。
+提出模型自适应工具必要性定义，发现26.5%-54%的误判集中在认知到行动的转换环节。
 
 [阅读原文](https://arxiv.org/abs/2605.14038)
 

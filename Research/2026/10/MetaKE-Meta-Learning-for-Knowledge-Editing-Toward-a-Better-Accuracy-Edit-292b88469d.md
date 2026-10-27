@@ -2,15 +2,15 @@
 title: "MetaKE: Meta-Learning for Knowledge Editing Toward a Better Accuracy-Editability Trade-off"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.12677"
 tags: ["MetaKE", "知识编辑", "双层优化"]
 ---
 
 # MetaKE: Meta-Learning for Knowledge Editing Toward a Better Accuracy-Editability Trade-off
 
-提出MetaKE用双层优化统一知识编辑上下游阶段，改善准确率—可编辑性权衡。
+提出MetaKE将知识编辑上下游统一为双层优化，用结构梯度代理反馈约束，改善准确率-可编辑性权衡。
 
 [阅读原文](https://arxiv.org/abs/2603.12677)
 

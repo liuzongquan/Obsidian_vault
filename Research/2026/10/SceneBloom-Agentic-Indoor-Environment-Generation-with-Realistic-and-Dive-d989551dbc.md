@@ -2,15 +2,15 @@
 title: "SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32978"
 tags: ["SceneBloom", "室内场景生成", "具身学习"]
 ---
 
 # SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning
 
-提出智能体框架SceneBloom，用扩散先验采样布局并经契约引导3D编译，生成无碰撞且贴近真实分布的室内场景。
+提出SceneBloom智能体框架，用扩散先验采样布局并经几何编译生成可仿真室内场景，无碰撞与越界。
 
 [阅读原文](https://arxiv.org/abs/2610.32978)
 

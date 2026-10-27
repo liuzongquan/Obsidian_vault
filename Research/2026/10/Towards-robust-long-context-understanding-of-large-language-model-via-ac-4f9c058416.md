@@ -2,15 +2,15 @@
 title: "Towards robust long-context understanding of large language model via active recap learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.13734"
-tags: ["ARL", "长上下文", "回顾摘要"]
+tags: ["主动回顾学习", "长上下文", "RULER"]
 ---
 
 # Towards robust long-context understanding of large language model via active recap learning
 
-提出主动回顾学习ARL，通过回顾式摘要记忆增强长上下文理解，RULER最高提升129.7%。
+提出主动回顾学习ARL，通过续训时序列构造与推理时回顾摘要增强长上下文理解，RULER最高提升129.7%。
 
 [阅读原文](https://arxiv.org/abs/2601.13734)
 

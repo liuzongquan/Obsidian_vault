@@ -3,14 +3,14 @@ title: "TreeWY: Speculative Verification for Gated DeltaNet Hybrids"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.20961"
 tags: ["TreeWY", "投机解码", "Gated DeltaNet"]
 ---
 
 # TreeWY: Speculative Verification for Gated DeltaNet Hybrids
 
-用树状WY变换消除GDN层投机解码的逐位置状态快照，Qwen3.5 35B/397B上降低显存并提升吞吐。
+提出TreeWY树结构WY变换，免去GDN层逐草稿状态快照，在Qwen3.5 35B/397B上降低显存压力与首字时延。
 
 [阅读原文](https://arxiv.org/abs/2608.20961)
 

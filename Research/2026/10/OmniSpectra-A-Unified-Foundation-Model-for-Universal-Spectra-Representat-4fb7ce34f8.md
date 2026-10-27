@@ -2,15 +2,15 @@
 title: "OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.15351"
-tags: ["OmniSpectra", "光谱基础模型", "坐标编码"]
+tags: ["OmniSpectra", "光谱基础模型", "连续坐标"]
 ---
 
 # OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning
 
-提出波长原生光谱基础模型OmniSpectra，仅12.2M参数在八个巡天上达SOTA。
+提出波长原生光谱基础模型OmniSpectra，用连续坐标掩码自编码器统一跨仪器光谱表示，仅12.2M参数达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2601.15351)
 

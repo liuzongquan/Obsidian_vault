@@ -2,15 +2,15 @@
 title: "GenXR-Bench: Benchmarking Coding Agents for Interactive XR Development"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.29014"
-tags: ["GenXR-Bench", "XR开发", "编码智能体"]
+tags: ["GenXR-Bench", "编码智能体", "XR开发"]
 ---
 
 # GenXR-Bench: Benchmarking Coding Agents for Interactive XR Development
 
-发布首个XR应用开发编码智能体基准GenXR-Bench，含112个专家任务，最强配置Pass@1仅50.9%。
+发布GenXR-Bench，首个评估编码智能体开发交互式XR应用的基准，含112个专家任务，最强配置Pass@1仅50.9%。
 
 [阅读原文](https://arxiv.org/abs/2610.29014)
 

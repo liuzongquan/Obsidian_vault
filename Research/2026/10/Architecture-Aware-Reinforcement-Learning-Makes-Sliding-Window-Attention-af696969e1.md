@@ -3,14 +3,14 @@ title: "Architecture-Aware Reinforcement Learning Makes Sliding-Window Attention
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.11634"
 tags: ["SWARR", "滑动窗口注意力", "数学推理"]
 ---
 
 # Architecture-Aware Reinforcement Learning Makes Sliding-Window Attention Competitive in Math Reasoning
 
-提出SWARR两阶段方案，先SFT转换再RL适配滑动窗口注意力，缩小与全注意力在数学推理上的差距。
+提出SWARR两阶段方案，先SFT转滑动窗口注意力再用RL策略适配，显著缩小其与全注意力在数学推理上的差距。
 
 [阅读原文](https://arxiv.org/abs/2606.11634)
 

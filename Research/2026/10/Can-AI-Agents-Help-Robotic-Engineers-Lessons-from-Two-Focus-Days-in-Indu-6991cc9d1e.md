@@ -2,15 +2,15 @@
 title: "Can AI Agents Help Robotic Engineers? Lessons from Two Focus Days in Industry"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32636"
-tags: ["AI Agent", "机器人编程", "工业案例"]
+tags: ["工业机器人", "AI智能体", "案例研究"]
 ---
 
 # Can AI Agents Help Robotic Engineers? Lessons from Two Focus Days in Industry
 
-某中小企业用AI Agent编写工业机器人程序的案例研究：除重复代码任务外未提升效率，学习曲线明显。
+对一家编程工业机器人的中小企业做案例研究，发现AI智能体仅在高度重复代码任务上有帮助，学习曲线显著。
 
 [阅读原文](https://arxiv.org/abs/2610.32636)
 

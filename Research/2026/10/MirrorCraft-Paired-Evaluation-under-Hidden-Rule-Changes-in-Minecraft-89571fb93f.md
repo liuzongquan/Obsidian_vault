@@ -2,15 +2,15 @@
 title: "MirrorCraft: Paired Evaluation under Hidden Rule Changes in Minecraft"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.29218"
 tags: ["MirrorCraft", "Minecraft", "规则变更"]
 ---
 
 # MirrorCraft: Paired Evaluation under Hidden Rule Changes in Minecraft
 
-提出MirrorCraft配对基准，在隐藏规则变更下评估Minecraft智能体，8640回合显示不同规则套件影响差异显著。
+提出MirrorCraft配对基准，在同一Minecraft世界中静默改动服务器规则，测量智能体规则适应能力。
 
 [阅读原文](https://arxiv.org/abs/2607.29218)
 

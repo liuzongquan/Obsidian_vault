@@ -2,15 +2,15 @@
 title: "Behaviour analysis for large language model-driven agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 68
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32087"
-tags: ["智能体行为分析", "提示引导", "轨迹建模"]
+tags: ["Agent行为", "轨迹分析", "提示引导"]
 ---
 
 # Behaviour analysis for large language model-driven agents
 
-论文提出语言智能体行为分析框架，连接行为发现、依赖学习与提示干预实验。
+论文提出连接数据驱动行为发现、统计检验与提示引导实验的 LLM Agent 行为分析框架。
 
 [阅读原文](https://arxiv.org/abs/2610.32087)
 

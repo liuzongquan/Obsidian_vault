@@ -2,15 +2,15 @@
 title: "Beyond Post-Hoc Rewards: Privileged Reasoning Exploration for Multimodal Embeddings"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32474"
-tags: ["PILOT", "多模态嵌入", "推理探索"]
+tags: ["PILOT", "多模态嵌入", "MMEB-V2"]
 ---
 
 # Beyond Post-Hoc Rewards: Privileged Reasoning Exploration for Multimodal Embeddings
 
-PILOT把推理视为潜变量并做先验后验协同演化，MMEB-V2整体分数提升3.2和3.3分。
+论文提出 PILOT，把推理建模为潜变量并用后验关系证据引导探索，MMEB-V2 上 12 个任务组全部超基线，2B/7B 分别提升 3.2/3.3 分。
 
 [阅读原文](https://arxiv.org/abs/2610.32474)
 

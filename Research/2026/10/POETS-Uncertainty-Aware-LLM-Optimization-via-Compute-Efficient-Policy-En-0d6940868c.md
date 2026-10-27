@@ -2,15 +2,15 @@
 title: "POETS: Uncertainty-Aware LLM Optimization via Compute-Efficient Policy Ensembles"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.07775"
 tags: ["POETS", "策略集成", "Thompson采样"]
 ---
 
 # POETS: Uncertainty-Aware LLM Optimization via Compute-Efficient Policy Ensembles
 
-提出共享骨干加LoRA分支的策略集成POETS，近似KL正则Thompson采样并提升样本效率。
+提出POETS用共享骨干加独立LoRA的策略集成近似KL正则Thompson采样，提升科学发现与推理任务样本效率。
 
 [阅读原文](https://arxiv.org/abs/2605.07775)
 

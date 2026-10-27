@@ -2,15 +2,15 @@
 title: "PPO vs. SAC: A Comparative Study for Cooperative Motion Control of Dual-Arm Space Robots"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 68
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32034"
-tags: ["PPO", "SAC", "双臂空间机器人"]
+tags: ["PPO", "SAC", "双臂机器人"]
 ---
 
 # PPO vs. SAC: A Comparative Study for Cooperative Motion Control of Dual-Arm Space Robots
 
-论文比较PPO与SAC用于双臂空间机器人协同运动控制，SAC在仿真中成功率明显更高。
+论文比较 PPO 与 SAC 在双臂空间机械臂协作控制中的表现，SAC 五个随机种子均达 80% 成功率阈值，PPO 在 400 万步内未达标。
 
 [阅读原文](https://arxiv.org/abs/2610.32034)
 

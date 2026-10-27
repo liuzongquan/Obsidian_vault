@@ -2,15 +2,15 @@
 title: "DELA: Learning Controllable Edits for Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32096"
-tags: ["DELA", "扩散语言模型", "可控编辑"]
+tags: ["DELA", "扩散语言模型", "草稿编辑"]
 ---
 
 # DELA: Learning Controllable Edits for Diffusion Language Models
 
-DELA为冻结扩散语言模型增加插入、删除、重掩码和停止四类草稿编辑动作，最高提升5.5个百分点。
+论文提出 DELA 插件框架，用插入、删除、重遮蔽、停止四种编辑动作控制冻结扩散语言模型的草稿精修，数学与代码任务最高提升 5.5 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.32096)
 

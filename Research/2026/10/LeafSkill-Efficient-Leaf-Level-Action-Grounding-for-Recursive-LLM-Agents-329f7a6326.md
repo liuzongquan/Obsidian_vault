@@ -2,15 +2,15 @@
 title: "LeafSkill: Efficient Leaf-Level Action Grounding for Recursive LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32412"
-tags: ["LeafSkill", "动作落地", "递归智能体"]
+tags: ["LeafSkill", "动作接地", "Robotouille"]
 ---
 
 # LeafSkill: Efficient Leaf-Level Action Grounding for Recursive LLM Agents
 
-LeafSkill复用叶级动作落地经验，Robotouille上完成137个任务对ReCAP的121个，并减少token。
+论文提出 LeafSkill 外部复用层，用 1.7B 选择器复用叶子级动作接地经验，Robotouille 上完成 137 项对 121 项，并减少约 14% token 与调用。
 
 [阅读原文](https://arxiv.org/abs/2610.32412)
 

@@ -2,15 +2,15 @@
 title: "Knowing Whom to Trust is not Enough: The Trust--Agreement Gap in Repeated Multi-Party LLM Negotiation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31971"
-tags: ["LLM谈判", "信任估计", "多方博弈"]
+tags: ["多方谈判", "信任估计", "LLM 协商"]
 ---
 
 # Knowing Whom to Trust is not Enough: The Trust--Agreement Gap in Repeated Multi-Party LLM Negotiation
 
-论文研究重复多方LLM谈判中的信任估计，发现信任与达成协议之间存在鸿沟。
+论文构建重复多方多议题 LLM 谈判框架，发现信任感知 Agent 能识别对手，但唯有显式引导使用信任才提升协议达成率。
 
 [阅读原文](https://arxiv.org/abs/2610.31971)
 

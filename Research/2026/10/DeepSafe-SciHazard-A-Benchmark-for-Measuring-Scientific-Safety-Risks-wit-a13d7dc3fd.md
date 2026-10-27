@@ -3,14 +3,14 @@ title: "DeepSafe-SciHazard: A Benchmark for Measuring Scientific Safety Risks wi
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.18665"
 tags: ["SciHazard", "科学安全", "DeHarm-Score"]
 ---
 
 # DeepSafe-SciHazard: A Benchmark for Measuring Scientific Safety Risks with Decomposed Harm Scoring
 
-发布2400题科学风险基准SciHazard与DeHarm-Score评估，发现深度研究智能体危害得分比普通LLM高32.3%。
+发布SciHazard基准与DeHarm-Score分解评分，评测31个模型，深度研究智能体风险分高出32.3%。
 
 [阅读原文](https://arxiv.org/abs/2607.18665)
 

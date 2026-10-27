@@ -2,15 +2,15 @@
 title: "Deep Reasoning in General Purpose Agents via Structured Meta-Cognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-26T12:00:00+08:00"
+score: 85
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.11388"
-tags: ["DOLORES", "元认知", "推理脚手架"]
+tags: ["DOLORES", "结构化元推理", "深度推理"]
 ---
 
 # Deep Reasoning in General Purpose Agents via Structured Meta-Cognition
 
-提出结构化元推理的Deep Reasoning与DOLORES智能体，较最强脚手架基线平均提升24.8%。
+提出Deep Reasoning推理时方法构建任务特定脚手架，DOLORES在四类难基准上平均超最强基线24.8%。
 
 [阅读原文](https://arxiv.org/abs/2605.11388)
 

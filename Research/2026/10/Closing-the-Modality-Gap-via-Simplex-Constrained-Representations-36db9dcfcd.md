@@ -2,15 +2,15 @@
 title: "Closing the Modality Gap via Simplex-Constrained Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32890"
-tags: ["模态鸿沟", "单纯形约束", "CLIP"]
+tags: ["模态鸿沟", "概率单纯形", "多模态检索"]
 ---
 
 # Closing the Modality Gap via Simplex-Constrained Representations
 
-论文把多模态嵌入从单位球映射到概率单纯形，五个检索基准上质心L2鸿沟降低97-99%。
+将多模态嵌入域从单位球改为概率单纯形，在五个检索基准上把质心距离差缩小97-99%。
 
 [阅读原文](https://arxiv.org/abs/2610.32890)
 

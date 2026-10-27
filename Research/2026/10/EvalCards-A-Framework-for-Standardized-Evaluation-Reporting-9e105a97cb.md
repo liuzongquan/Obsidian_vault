@@ -2,15 +2,15 @@
 title: "EvalCards: A Framework for Standardized Evaluation Reporting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.21695"
-tags: ["EvalCards", "评测报告", "标准化"]
+tags: ["EvalCards", "评测报告", "可复现性"]
 ---
 
 # EvalCards: A Framework for Standardized Evaluation Reporting
 
-提出EvalCards评测报告框架，针对可复现性、可及性与问责性给出标准化评估摘要格式。
+提出EvalCards标准化评测报告框架，围绕可复现性、可访问性与问责性设计简洁评测摘要格式。
 
 [阅读原文](https://arxiv.org/abs/2511.21695)
 

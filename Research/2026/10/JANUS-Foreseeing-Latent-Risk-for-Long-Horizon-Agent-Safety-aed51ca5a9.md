@@ -2,15 +2,15 @@
 title: "JANUS: Foreseeing Latent Risk for Long-Horizon Agent Safety"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19913"
-tags: ["JANUS", "智能体安全", "长程风险"]
+tags: ["Janus", "Vanguard", "智能体安全"]
 ---
 
 # JANUS: Foreseeing Latent Risk for Long-Horizon Agent Safety
 
-提出Janus长程智能体安全框架，训练护栏预测未来风险并联合决策，平均防护提升15.9个百分点。
+提出Janus前瞻式智能体安全框架，联合预测风险与裁决，守卫模型Vanguard使保护提升15.9个百分点。
 
 [阅读原文](https://arxiv.org/abs/2607.19913)
 

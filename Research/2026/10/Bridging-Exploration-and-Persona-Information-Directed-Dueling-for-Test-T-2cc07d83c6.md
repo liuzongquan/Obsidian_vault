@@ -2,15 +2,15 @@
 title: "Bridging Exploration and Persona: Information-Directed Dueling for Test-Time Agent Personalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24385"
-tags: ["persona选择", "测试时个性化", "dueling bandit"]
+tags: ["ID-TAP", "人格选择", "决斗赌博机"]
 ---
 
 # Bridging Exploration and Persona: Information-Directed Dueling for Test-Time Agent Personalization
 
-提出ID-TAP神经对决bandit框架，用二元比较信号在大型persona空间做测试时个性化选择。
+提出ID-TAP神经决斗赌博机框架，用二元比较在测试时进行人格选择，7个基准上取得最佳综合表现。
 
 [阅读原文](https://arxiv.org/abs/2610.24385)
 

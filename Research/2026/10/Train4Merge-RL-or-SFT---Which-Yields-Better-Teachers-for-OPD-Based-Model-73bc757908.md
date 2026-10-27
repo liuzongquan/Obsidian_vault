@@ -2,15 +2,15 @@
 title: "Train4Merge: RL or SFT---Which Yields Better Teachers for OPD-Based Model Merging?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32303"
-tags: ["模型合并", "在线蒸馏", "RL教师"]
+tags: ["Train4Merge", "OPD", "蒸馏教师"]
 ---
 
 # Train4Merge: RL or SFT---Which Yields Better Teachers for OPD-Based Model Merging?
 
-对比SFT与RL训练的教师用于在线策略蒸馏合并，Qwen3.5-9B上RL教师给出更强学生与更高性能恢复。
+对比SFT与RL教师用于on-policy蒸馏模型合并，发现RL教师培养学生更强、参数偏移更小、Top-K重叠更高。
 
 [阅读原文](https://arxiv.org/abs/2609.32303)
 

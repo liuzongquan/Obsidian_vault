@@ -2,15 +2,15 @@
 title: "DMAIC-Bench: From Self-Reflection to Self-Restraint for Agents in Multi-Stage Analytical Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32305"
-tags: ["DMAIC-Bench", "自我约束", "多阶段任务"]
+tags: ["DMAIC-Bench", "自我克制", "六西格玛"]
 ---
 
 # DMAIC-Bench: From Self-Reflection to Self-Restraint for Agents in Multi-Stage Analytical Tasks
 
-DMAIC-Bench用97个工业分析任务评测智能体在GO/NO-GO节点是否依据证据停止或继续。
+论文提出 DMAIC-Bench 评估 Agent 在多阶段分析中能否按证据停止，13 个模型在 GO 决策上路由准确率约 92%，NO-GO 上仅 19%。
 
 [阅读原文](https://arxiv.org/abs/2610.32305)
 

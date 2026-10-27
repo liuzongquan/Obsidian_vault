@@ -2,15 +2,15 @@
 title: "SANE: Automated Scorer-Specific Metamorphic Testing for LLM Judges"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.28886"
-tags: ["SANE", "LLM评审测试", "蜕变测试"]
+tags: ["SANE", "LLM评委", "蜕变测试"]
 ---
 
 # SANE: Automated Scorer-Specific Metamorphic Testing for LLM Judges
 
-提出智能体化的评审器专用蜕变测试框架SANE，生成测试族数量为JRH的3.7倍且与人类排序一致性更高。
+提出SANE智能体框架自动生成评分器特定蜕变测试，在五个领域产出3.7倍验证测试族并检测评委缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.28886)
 

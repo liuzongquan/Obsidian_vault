@@ -2,15 +2,15 @@
 title: "Reproducible Evaluation as the Substrate for Safe Prompt Compression in Production Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31972"
-tags: ["Prompt压缩", "可复现评估", "GEPA"]
+tags: ["提示压缩", "可复现评估", "GEPA"]
 ---
 
 # Reproducible Evaluation as the Substrate for Safe Prompt Compression in Production Agents
 
-论文用可复现离线评测驱动Prompt压缩，生产智能体提示面缩减3.5-7.6%且不降正确率。
+论文提出面向生产对话 Agent 的可复现离线评估 harness 并作为提示优化适应度，在正确性闸门下压缩 3.5-7.6% 提示量。
 
 [阅读原文](https://arxiv.org/abs/2610.31972)
 

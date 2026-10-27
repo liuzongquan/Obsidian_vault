@@ -2,15 +2,15 @@
 title: "ActionRAG: Evidence-Refining Graph Diffusion for Long-Term Memory in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32752"
 tags: ["ActionRAG", "图记忆", "长时记忆"]
 ---
 
 # ActionRAG: Evidence-Refining Graph Diffusion for Long-Term Memory in LLM Agents
 
-ActionRAG用图扩散细化长时记忆检索，MemoryAgentBench八项平均准确率55.1，领先基线5.4分。
+提出图扩散式证据精炼的长期记忆架构ActionRAG，MemoryAgentBench平均准确率55.1%，比最强基线高5.4点。
 
 [阅读原文](https://arxiv.org/abs/2610.32752)
 

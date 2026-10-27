@@ -2,15 +2,15 @@
 title: "Muse Glimmer 30B: An On-Device Agentic Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 85
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24628"
-tags: ["Muse Glimmer 30B", "端侧Agent", "Apache 2.0"]
+tags: ["Muse Glimmer", "30B模型", "端侧智能体"]
 ---
 
 # Muse Glimmer 30B: An On-Device Agentic Model
 
-发布开源30B端侧Agent模型Muse Glimmer，4bit量化单卡推理，工具使用与规划超越同尺寸基线。
+发布开源30B端侧智能体模型Muse Glimmer，支持图文输入与工具使用，4-bit量化单GPU运行，Apache 2.0许可。
 
 [阅读原文](https://arxiv.org/abs/2610.24628)
 

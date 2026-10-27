@@ -2,15 +2,15 @@
 title: "Efficient Exploration for Iterative Nash Preference Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.01382"
 tags: ["ENPO", "Nash偏好优化", "探索"]
 ---
 
 # Efficient Exploration for Iterative Nash Preference Optimization
 
-提出探索式Nash偏好优化ENPO及DENPO实用变体，消除指数依赖，Llama-3-8B实验稳定优于基线。
+提出探索式Nash偏好优化ENPO，消除标准迭代NLHF对逆KL参数的指数依赖，并在Llama-3-8B上验证。
 
 [阅读原文](https://arxiv.org/abs/2606.01382)
 

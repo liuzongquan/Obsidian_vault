@@ -2,15 +2,15 @@
 title: "Internal Discrepancy for Contrastive Learning: Generalization Bounds and Downstream Behaviors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32729"
-tags: ["内部差异度量", "泛化界", "对比学习"]
+tags: ["对比学习", "泛化界", "理论分析"]
 ---
 
 # Internal Discrepancy for Contrastive Learning: Generalization Bounds and Downstream Behaviors
 
-提出内部差异度量并证明对比学习的泛化界，据此引入松弛k-means损失，分析类别不平衡下的下游表现。
+提出内部差异度量并证明对比学习下游泛化界，据此引入松弛k-means损失并解释不平衡学习优势。
 
 [阅读原文](https://arxiv.org/abs/2610.32729)
 

@@ -2,15 +2,15 @@
 title: "CrimeNER: Curated Dataset and Methods for Research and Investigation in Language Intelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.02150"
-tags: ["CrimeNER", "命名实体识别", "数据集"]
+tags: ["CrimeNER", "犯罪NER", "标注数据集"]
 ---
 
 # CrimeNER: Curated Dataset and Methods for Research and Investigation in Language Intelligence
 
-发布犯罪领域NER数据集CrimeNER-db，含1.5K+标注文档、4大类21细类实体，并给出LLM实验。
+发布CrimeNER犯罪领域命名实体识别数据集，含1.5K+文档、4类粗粒度与21类细粒度实体，并给出基线实验。
 
 [阅读原文](https://arxiv.org/abs/2603.02150)
 

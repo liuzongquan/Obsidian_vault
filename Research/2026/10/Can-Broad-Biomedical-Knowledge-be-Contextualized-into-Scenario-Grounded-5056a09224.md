@@ -2,15 +2,15 @@
 title: "Can Broad Biomedical Knowledge be Contextualized into Scenario-Grounded Propositions?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27082"
-tags: ["SCENE", "知识情境化", "生物医学"]
+tags: ["SCENE", "知识情境化", "多智能体"]
 ---
 
 # Can Broad Biomedical Knowledge be Contextualized into Scenario-Grounded Propositions?
 
-提出SCENE双层多智能体框架，将广泛生物医学知识转化为场景化可验证命题，在临床试验与L1000数据上验证。
+提出SCENE双层多智能体框架，将宽泛生物医学知识情境化为可检验、可追溯的场景命题。
 
 [阅读原文](https://arxiv.org/abs/2605.27082)
 

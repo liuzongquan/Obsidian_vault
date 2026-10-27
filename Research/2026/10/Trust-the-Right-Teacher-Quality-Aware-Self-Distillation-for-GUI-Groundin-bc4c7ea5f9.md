@@ -2,15 +2,15 @@
 title: "Trust the Right Teacher: Quality-Aware Self-Distillation for GUI Grounding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18101"
-tags: ["GUI grounding", "自蒸馏", "质量感知"]
+tags: ["GUI定位", "自蒸馏", "质量感知"]
 ---
 
 # Trust the Right Teacher: Quality-Aware Self-Distillation for GUI Grounding
 
-提出质量感知自蒸馏，用空间正确性软门控与教师概率缩放校准坐标token监督，六个GUI基准均有提升。
+提出质量感知自蒸馏，用空间正确性软门控与教师概率缩放改进GUI定位，六个基准稳定提升。
 
 [阅读原文](https://arxiv.org/abs/2606.18101)
 

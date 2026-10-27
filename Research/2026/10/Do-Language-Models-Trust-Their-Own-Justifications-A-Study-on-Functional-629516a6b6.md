@@ -2,15 +2,15 @@
 title: "Do Language Models Trust Their Own Justifications? A Study on Functional Consistency"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32665"
-tags: ["自解释一致性", "功能一致性", "LLM信任"]
+tags: ["自解释一致性", "功能一致性", "GPT-4o-mini"]
 ---
 
 # Do Language Models Trust Their Own Justifications? A Study on Functional Consistency
 
-论文用充分性、全面性与反事实指标检验LLM自解释是否与其预测行为一致，不同模型差异明显。
+提出充分性、全面性与反事实指标评估LLM自解释与其预测的行为一致性，发现各模型家族表现差异明显。
 
 [阅读原文](https://arxiv.org/abs/2610.32665)
 

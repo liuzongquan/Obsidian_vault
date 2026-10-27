@@ -2,15 +2,15 @@
 title: "MLIPS: Multi-Layer Indexer Pool Sharing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.27438"
-tags: ["MLIPS", "稀疏注意力", "vLLM"]
+tags: ["MLIPS", "稀疏注意力", "索引池共享"]
 ---
 
 # MLIPS: Multi-Layer Indexer Pool Sharing
 
-提出免训练的多层索引池共享MLIPS，在DeepSeek-V4-Flash上取得1.14-1.40倍加速并降低GPU能耗。
+提出免训练多层索引器池共享MLIPS，让后续层从共享候选池自选top-K，在DeepSeek-V4-Flash上加速1.14-1.40倍。
 
 [阅读原文](https://arxiv.org/abs/2610.27438)
 

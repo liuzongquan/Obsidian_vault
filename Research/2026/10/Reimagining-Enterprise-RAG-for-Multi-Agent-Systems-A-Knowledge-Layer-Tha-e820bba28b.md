@@ -2,15 +2,15 @@
 title: "Reimagining Enterprise RAG for Multi-Agent Systems: A Knowledge Layer That Organizes Before It Retrieves"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32851"
-tags: ["企业RAG", "知识层", "多智能体"]
+tags: ["知识层", "多智能体RAG", "企业检索"]
 ---
 
 # Reimagining Enterprise RAG for Multi-Agent Systems: A Knowledge Layer That Organizes Before It Retrieves
 
-论文提出先组织后检索的企业知识层，用品类目录和导航超图约束向量检索以消歧。
+提出先组织后检索的企业知识层，以工件级元数据与导航超图约束向量检索，避免跨服务规则混淆。
 
 [阅读原文](https://arxiv.org/abs/2610.32851)
 

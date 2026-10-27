@@ -2,15 +2,15 @@
 title: "AI-guided deep visual proteomics reveals recurrence-associated morpho-molecular signatures within triple-negative breast cancers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03145"
-tags: ["数字病理", "空间蛋白组", "三阴性乳腺癌"]
+tags: ["深度视觉蛋白组", "三阴性乳腺癌", "C-index"]
 ---
 
 # AI-guided deep visual proteomics reveals recurrence-associated morpho-molecular signatures within triple-negative breast cancers
 
-提出AI引导深度视觉蛋白组框架，用复发风险热图指导组织取样，13蛋白组合将C-index由0.679提升至0.739。
+用复发风险热图引导组织采样与空间蛋白组，13蛋白组合使预后C-index从0.679升至0.739。
 
 [阅读原文](https://arxiv.org/abs/2608.03145)
 

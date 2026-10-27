@@ -2,15 +2,15 @@
 title: "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.00555"
-tags: ["PROBE", "分子优化", "结构基础药物设计"]
+tags: ["PROBE", "分子优化", "位点图谱"]
 ---
 
 # Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design
 
-提出PROBE框架，用编辑-响应探针构建位点图与编辑手册指导多智能体优化，CrossDocked2020达SOTA。
+提出PROBE，用位点图谱与受控探针编辑指导多智能体分子优化，CrossDocked2020上达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2606.00555)
 

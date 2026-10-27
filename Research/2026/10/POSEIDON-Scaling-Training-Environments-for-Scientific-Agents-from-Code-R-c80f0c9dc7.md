@@ -2,15 +2,15 @@
 title: "POSEIDON: Scaling Training Environments for Scientific Agents from Code Repositories"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32448"
-tags: ["POSEIDON", "科学智能体", "训练环境"]
+tags: ["POSEIDON", "训练环境", "科学 Agent"]
 ---
 
 # POSEIDON: Scaling Training Environments for Scientific Agents from Code Repositories
 
-POSEIDON从科研代码库自动生成训练环境，构建含97659个环境的Pearl数据集。
+论文提出 POSEIDON 流水线，从科学代码库自动生成可验证训练环境，构建含 97659 个环境的 Pearl 集合，Qwen3.5 训练后在六个科学 Agent 基准稳定提升。
 
 [阅读原文](https://arxiv.org/abs/2610.32448)
 

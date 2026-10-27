@@ -2,15 +2,15 @@
 title: "OpenAttention: One Percent Is Enough with Tail Proxies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 86
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30951"
-tags: ["OpenAttention", "稀疏注意力", "1%读取"]
+tags: ["OpenAttn", "稀疏注意力", "尾部代理"]
 ---
 
 # OpenAttention: One Percent Is Enough with Tail Proxies
 
-提出用尾部代理逼近未读KV的稀疏注意力OpenAttention，1%读取保留99%稠密精度，解码快10倍。
+提出OpenAttention用计数感知均值代理处理未读尾部，1%读取保留99%稠密准确率，解码注意力快10倍。
 
 [阅读原文](https://arxiv.org/abs/2610.30951)
 

@@ -2,15 +2,15 @@
 title: "Semantic Anchoring for Robotic Action Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.13597"
-tags: ["语义锚定", "VLA", "动作表示"]
+tags: ["语义锚定", "VLA模型", "动作表示"]
 ---
 
 # Semantic Anchoring for Robotic Action Representations
 
-发现VLA微调会侵蚀预训练语义结构，提出即插即用的语义流形锚定方法，分布外泛化提升21.5%。
+提出即插即用语义锚定方法，将VLA动作表示分解为共享语义与私有通道，在仿真与真实任务提升分布外泛化21.5%。
 
 [阅读原文](https://arxiv.org/abs/2607.13597)
 

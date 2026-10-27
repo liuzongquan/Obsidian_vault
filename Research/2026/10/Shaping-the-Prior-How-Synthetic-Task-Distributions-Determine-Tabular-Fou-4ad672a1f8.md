@@ -2,15 +2,15 @@
 title: "Shaping the Prior: How Synthetic Task Distributions Determine Tabular Foundation Model Quality"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.18971"
 tags: ["O'Prior", "表格基础模型", "合成先验"]
 ---
 
 # Shaping the Prior: How Synthetic Task Distributions Determine Tabular Foundation Model Quality
 
-提出组合式真实感合成先验O'Prior，证明合成任务分布是表格基础模型质量的一阶决定因素。
+提出O'Prior组合真实感合成先验，在固定架构与算力下仅改变任务分布，持续提升表格基础模型准确率与鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2605.18971)
 

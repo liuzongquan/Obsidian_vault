@@ -2,15 +2,15 @@
 title: "Algorithm Modelization: Transforming Optimization Algorithms into Evolvable Intelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23161"
-tags: ["算法模型化", "优化算法", "自回归"]
+tags: ["算法模型化", "迭代优化", "模仿超越"]
 ---
 
 # Algorithm Modelization: Transforming Optimization Algorithms into Evolvable Intelligence
 
-提出算法模型化范式，将迭代算法执行轨迹视为计算经验，用群体-时序架构学习并超越经典优化器。
+提出算法模型化范式，将迭代优化轨迹视为计算经验，用种群-时间架构学习并可超越教师算法。
 
 [阅读原文](https://arxiv.org/abs/2610.23161)
 

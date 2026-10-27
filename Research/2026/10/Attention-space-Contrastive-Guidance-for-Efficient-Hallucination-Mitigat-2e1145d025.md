@@ -2,15 +2,15 @@
 title: "Attention-space Contrastive Guidance for Efficient Hallucination Mitigation in LVLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.13707"
-tags: ["ACG", "LVLM幻觉", "免训练"]
+tags: ["ACG", "幻觉缓解", "注意力空间"]
 ---
 
 # Attention-space Contrastive Guidance for Efficient Hallucination Mitigation in LVLMs
 
-提出免训练单次前向的注意力空间对比引导ACG，缓解LVLM幻觉，延迟最多降低2倍。
+提出免训练单次注意力空间对比引导ACG，在CHAIR和POPE上提升视觉忠实度并将延迟最多降低2倍。
 
 [阅读原文](https://arxiv.org/abs/2601.13707)
 

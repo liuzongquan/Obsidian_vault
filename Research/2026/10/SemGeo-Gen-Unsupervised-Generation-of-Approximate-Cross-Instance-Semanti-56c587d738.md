@@ -2,15 +2,15 @@
 title: "SemGeo-Gen: Unsupervised Generation of Approximate Cross-Instance Semantic-Geometric Correspondences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32663"
-tags: ["SemGeo-Gen", "语义对应", "3D监督"]
+tags: ["SemGeo-Gen", "语义对应", "无监督"]
 ---
 
 # SemGeo-Gen: Unsupervised Generation of Approximate Cross-Instance Semantic-Geometric Correspondences
 
-提出无监督方法从弱对齐3D物体集合生成近似语义-几何对应，PCK@0.1达93%并提升SPair-71k效果。
+提出无监督SemGeo-Gen，从弱对齐3D集合生成近似语义几何对应，用于预训练提升SPair-71k最多5点PCK。
 
 [阅读原文](https://arxiv.org/abs/2610.32663)
 

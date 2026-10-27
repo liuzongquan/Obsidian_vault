@@ -2,15 +2,15 @@
 title: "Interaction-as-a-Judge"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17895"
-tags: ["Interaction-as-a-Judge", "计算机使用Agent", "应用评测"]
+tags: ["交互即评委", "计算机使用智能体", "应用评测"]
 ---
 
 # Interaction-as-a-Judge
 
-提出由计算机使用Agent直接交互应用来评测，偏好预测由65.6%升至69.1%，并可修复75.5%需求缺陷。
+提出Interaction-as-a-Judge，让计算机使用智能体直接交互评估应用，人类偏好预测提升至69.1%，并可修复75.5%缺陷。
 
 [阅读原文](https://arxiv.org/abs/2610.17895)
 

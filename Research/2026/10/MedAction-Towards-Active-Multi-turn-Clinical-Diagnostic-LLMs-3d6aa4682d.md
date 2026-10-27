@@ -2,15 +2,15 @@
 title: "MedAction: Towards Active Multi-turn Clinical Diagnostic LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 84
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.07305"
-tags: ["MedAction", "多轮诊断", "知识图谱过滤"]
+tags: ["MedAction", "主动诊断", "多轮临床"]
 ---
 
 # MedAction: Towards Active Multi-turn Clinical Diagnostic LLMs
 
-提出MedAction多轮主动诊断蒸馏流程与32K轨迹数据集，8B模型在开源模型中达SOTA。
+提出MedAction树状蒸馏流程构建多轮主动诊断轨迹，8B模型在MedR-Bench与MedAction-300-Hard上达开源SOTA。
 
 [阅读原文](https://arxiv.org/abs/2605.07305)
 

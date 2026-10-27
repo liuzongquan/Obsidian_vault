@@ -2,15 +2,15 @@
 title: "Continuous Audio Thinking for Large Audio Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18273"
-tags: ["CoAT", "连续音频思考", "Qwen2-Audio"]
+tags: ["CoAT", "连续音频思考", "音频大模型"]
 ---
 
 # Continuous Audio Thinking for Large Audio Language Models
 
-提出连续音频思考CoAT，用专家蒸馏的潜空间保留声学信息，在三个LALM上多项任务提升。
+提出连续音频思考CoAT，为音频语言模型加入连续潜空间组织声学信息，在音频推理与情感等任务上提升。
 
 [阅读原文](https://arxiv.org/abs/2606.18273)
 

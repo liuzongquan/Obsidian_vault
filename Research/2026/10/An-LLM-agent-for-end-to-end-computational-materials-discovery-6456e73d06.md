@@ -2,15 +2,15 @@
 title: "An LLM agent for end-to-end computational materials discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.20434"
 tags: ["DREAMS", "MOF筛选", "材料发现"]
 ---
 
 # An LLM agent for end-to-end computational materials discovery
 
-提出LLM智能体系统DREAMS，打通文献挖掘到高通量模拟，端到端完成MOF筛选全流程。
+提出LLM智能体DREAMS执行MOF端到端计算材料发现，从文献挖掘到高通量模拟筛出湿烟气分离候选。
 
 [阅读原文](https://arxiv.org/abs/2608.20434)
 

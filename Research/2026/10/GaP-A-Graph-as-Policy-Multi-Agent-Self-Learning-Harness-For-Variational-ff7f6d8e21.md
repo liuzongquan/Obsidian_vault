@@ -2,15 +2,15 @@
 title: "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.05369"
-tags: ["GaP", "图策略", "机器人自动化"]
+tags: ["GaP", "图即策略", "机器人自动化"]
 ---
 
 # GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks
 
-提出Graph-as-Policy多智能体编码框架，生成计算图式机器人策略，在8个变异性自动化任务上超越基线。
+提出Graph-as-Policy多智能体编码框架，从技能库生成计算图并仿真排练，在8个变异性自动化任务上提升成功率。
 
 [阅读原文](https://arxiv.org/abs/2607.05369)
 

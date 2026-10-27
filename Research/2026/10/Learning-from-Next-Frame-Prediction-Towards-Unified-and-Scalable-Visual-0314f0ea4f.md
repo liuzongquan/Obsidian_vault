@@ -2,15 +2,15 @@
 title: "Learning from Next-Frame Prediction: Towards Unified and Scalable Visual World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 85
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30724"
-tags: ["VANE", "下一帧预测", "V-JEPA"]
+tags: ["VANE", "下一帧预测", "视觉世界模型"]
 ---
 
 # Learning from Next-Frame Prediction: Towards Unified and Scalable Visual World Modeling
 
-提出在嵌入空间做下一帧预测的自监督预训练框架VANE，EPIC-KITCHENS-100动作预判超V-JEPA 2.1达7.1点。
+提出VANE在嵌入空间做下一帧预测的自监督视觉预训练，统一图像视频建模，EPIC-KITCHENS-100动作预期超V-JEPA 7.1分。
 
 [阅读原文](https://arxiv.org/abs/2610.30724)
 

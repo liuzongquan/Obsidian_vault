@@ -2,15 +2,15 @@
 title: "MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.27819"
-tags: ["MCPHunt", "MCP多服务器", "凭证传播"]
+tags: ["MCPHunt", "数据越界", "MCP智能体"]
 ---
 
 # MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents
 
-提出MCPHunt基准，用金丝雀污点追踪测量多服务器MCP智能体跨信任边界的凭证传播，违规率11.5-41.3%。
+发布MCPHunt基准，量化多服务器MCP智能体越界凭据传播，违规率11.5%-41.3%，提示缓解可降至0.3%。
 
 [阅读原文](https://arxiv.org/abs/2604.27819)
 

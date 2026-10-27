@@ -2,15 +2,15 @@
 title: "Semantic Representation for Agentic Self-Play in Automated Laboratories"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32755"
-tags: ["VERID", "实验室自动化", "语义数字孪生"]
+tags: ["VERID", "数字孪生", "自主实验室"]
 ---
 
 # Semantic Representation for Agentic Self-Play in Automated Laboratories
 
-提出VERID实验室工作单元语义数字孪生，为AI智能体提供仿真验证、可追溯记录与安全执行。
+提出VERID实验室语义数字孪生，为AI智能体提供可查询仿真、追溯记录与安全执行三类服务。
 
 [阅读原文](https://arxiv.org/abs/2610.32755)
 

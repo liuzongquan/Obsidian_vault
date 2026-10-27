@@ -2,15 +2,15 @@
 title: "Correct Answers, Closed Gates: SolveBind for GUI Agents at the Verification Barrier"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32223"
-tags: ["SolveBind", "GUI智能体", "验证码"]
+tags: ["SolveBind", "GUI Agent", "验证码"]
 ---
 
 # Correct Answers, Closed Gates: SolveBind for GUI Agents at the Verification Barrier
 
-SolveBind结合分层求解与运行时监督突破受保护GUI验证，在八个骨干模型上成功率领先13.3-34.5个百分点。
+论文提出 SolveBind 框架，用分层求解树与运行时监督帮 GUI Agent 越过验证屏障，在八个骨干模型上成功率领先基线 13.3-34.5 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.32223)
 

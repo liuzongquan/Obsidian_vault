@@ -2,15 +2,15 @@
 title: "Training-Free Task Vectors for LLM Behavioral Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.09054"
-tags: ["TFTV", "免训练", "任务向量"]
+tags: ["TFTV", "任务向量", "行为控制"]
 ---
 
 # Training-Free Task Vectors for LLM Behavioral Control
 
-提出免训练任务向量TFTV，仅用前向统计把激活引导向量映射为秩一权重编辑，可叠加与抵消行为。
+提出免训练任务向量TFTV，仅用前向统计将激活引导向量映射为秩一权重编辑，实现LLM行为的增强、抑制与组合。
 
 [阅读原文](https://arxiv.org/abs/2609.09054)
 

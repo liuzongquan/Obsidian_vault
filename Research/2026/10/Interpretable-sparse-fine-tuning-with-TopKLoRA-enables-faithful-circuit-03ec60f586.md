@@ -2,15 +2,15 @@
 title: "Interpretable sparse fine-tuning with TopKLoRA enables faithful circuit discovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32866"
-tags: ["TopKLoRA", "可解释微调", "后门电路"]
+tags: ["TopKLoRA", "稀疏微调", "后门电路"]
 ---
 
 # Interpretable sparse fine-tuning with TopKLoRA enables faithful circuit discovery
 
-提出TopKLoRA稀疏可解释适配器，在gemma-2与Qwen模型上定位并消融后门电路且保留指令能力。
+提出TopKLoRA稀疏微调，在投毒模型中定位并消融必要且充分的后门电路，电路规模比稠密LoRA小一个量级。
 
 [阅读原文](https://arxiv.org/abs/2610.32866)
 

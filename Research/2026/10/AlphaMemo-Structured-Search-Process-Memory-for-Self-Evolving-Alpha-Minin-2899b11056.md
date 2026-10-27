@@ -2,15 +2,15 @@
 title: "AlphaMemo: Structured Search-Process Memory for Self-Evolving Alpha Mining Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.20625"
-tags: ["AlphaMemo", "Alpha挖掘", "过程记忆"]
+tags: ["AlphaMemo", "因子挖掘", "过程记忆"]
 ---
 
 # AlphaMemo: Structured Search-Process Memory for Self-Evolving Alpha Mining Agents
 
-提出AlphaMemo，用AST差异提取编辑motif并以置信门控残差记忆积累搜索经验，CSI 500与标普500样本外提升。
+提出AlphaMemo，用结构化搜索过程记忆记录AST编辑模式，在CSI 500与S&P 500提升样本外表现。
 
 [阅读原文](https://arxiv.org/abs/2606.20625)
 

@@ -2,15 +2,15 @@
 title: "Dementia-R1: Reinforced Pretraining and Reasoning from Unstructured Clinical Notes for Real-World Dementia Prognosis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 84
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.03018"
-tags: ["Dementia-R1", "冷启动RL", "痴呆预后"]
+tags: ["Dementia-R1", "纵向预测", "强化学习"]
 ---
 
 # Dementia-R1: Reinforced Pretraining and Reasoning from Unstructured Clinical Notes for Real-World Dementia Prognosis
 
-提出Dementia-R1强化学习框架，从临床笔记做纵向痴呆预后，AMC队列AUROC达84.02%。
+提出Dementia-R1冷启动强化学习框架，从非结构化临床笔记做痴呆纵向预后，AMC队列AUROC达84.02%。
 
 [阅读原文](https://arxiv.org/abs/2601.03018)
 

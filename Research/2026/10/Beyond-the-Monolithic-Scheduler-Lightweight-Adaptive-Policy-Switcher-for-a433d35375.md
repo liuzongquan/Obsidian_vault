@@ -2,15 +2,15 @@
 title: "Beyond the Monolithic Scheduler: Lightweight Adaptive Policy Switcher for Process Scheduling Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2511.11628"
 tags: ["LAPS", "进程调度", "策略切换"]
 ---
 
 # Beyond the Monolithic Scheduler: Lightweight Adaptive Policy Switcher for Process Scheduling Optimization
 
-提出LAPS轻量自适应调度框架，离线构建策略映射表、运行时仅做负载分类，较EEVDF平均提升8.91%。
+提出轻量自适应策略切换器LAPS，用离线策略映射表动态选择调度策略，在Linux上平均性能提升8.91%。
 
 [阅读原文](https://arxiv.org/abs/2511.11628)
 

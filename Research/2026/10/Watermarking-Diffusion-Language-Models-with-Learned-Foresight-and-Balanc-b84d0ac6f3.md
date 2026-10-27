@@ -2,15 +2,15 @@
 title: "Watermarking Diffusion Language Models with Learned Foresight and Balanced Bands"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32205"
-tags: ["扩散语言模型", "水印", "LLaDA"]
+tags: ["水印", "扩散语言模型", "LLaDA"]
 ---
 
 # Watermarking Diffusion Language Models with Learned Foresight and Balanced Bands
 
-论文为扩散语言模型学习词汇带与前瞻预测水印，在1%假阳性下检测至少96%回复。
+论文为扩散语言模型设计学习式词汇带与预判预测器水印，在 1% 误报率下检出至少 96% 的回复且不显著损失准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.32205)
 

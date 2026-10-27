@@ -2,15 +2,15 @@
 title: "Learning Nonlinear Waveform Fusion Across Scales for Integrated Sensing and Communication"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 65
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32099"
-tags: ["ISAC", "波形融合", "感知通信"]
+tags: ["通感一体", "波形融合", "定位"]
 ---
 
 # Learning Nonlinear Waveform Fusion Across Scales for Integrated Sensing and Communication
 
-论文提出跨尺度非线性波形融合用于通信与多目标定位，定位误差降低约29%。
+论文提出跨尺度非线性波形融合用于通感一体，在 512 张测试图像上定位误差降低约 29% 并提升图像 PSNR。
 
 [阅读原文](https://arxiv.org/abs/2610.32099)
 

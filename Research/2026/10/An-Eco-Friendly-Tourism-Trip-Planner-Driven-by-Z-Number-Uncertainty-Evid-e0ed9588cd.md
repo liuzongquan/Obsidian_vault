@@ -2,15 +2,15 @@
 title: "An Eco-Friendly Tourism Trip Planner Driven by Z-Number Uncertainty: Evidence from Baku, Dubai, Abu Dhabi, Tashkent, and Istanbul"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 64
-published: "2026-10-26T12:00:00+08:00"
+score: 73
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.29120"
-tags: ["Z-number", "旅游规划", "低碳路线"]
+tags: ["Z-number", "生态旅游", "行程规划"]
 ---
 
 # An Eco-Friendly Tourism Trip Planner Driven by Z-Number Uncertainty: Evidence from Baku, Dubai, Abu Dhabi, Tashkent, and Istanbul
 
-用Z-number建模行程时间与评分可靠性，结合自适应大邻域搜索生成低碳旅游行程，五个城市实验碳排降19.3%。
+提出基于Z-number不确定性的生态旅游行程规划器，在五城市150次配对运行中降低碳排放19.3%和旅行时间11.5%。
 
 [阅读原文](https://arxiv.org/abs/2610.29120)
 

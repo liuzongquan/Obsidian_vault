@@ -2,15 +2,15 @@
 title: "Expressivity Results for Structured Argumentation Frameworks with Uncertain Rules and Premises"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.18631"
-tags: ["形式论辩", "表达力", "ASPIC+"]
+tags: ["形式论辩", "ASPIC+", "表达能力"]
 ---
 
 # Expressivity Results for Structured Argumentation Frameworks with Uncertain Rules and Premises
 
-研究不确定规则与前提下的结构化论辩框架表达力，比较抽象与结构化形式化在ASPIC+、ABA下的表达上限。
+比较抽象与结构化论辩框架在不确定规则与前提下的表达能力，给出正反两组可表达性结论。
 
 [阅读原文](https://arxiv.org/abs/2510.18631)
 

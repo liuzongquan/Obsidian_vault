@@ -2,15 +2,15 @@
 title: "$\\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32177"
-tags: ["Ψ-0.6", "视觉语言世界模型", "流式思维"]
+tags: ["Ψ-0.6", "视觉语言世界模型", "空间推理"]
 ---
 
 # $\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model
 
-Ψ-0.6统一视觉语言世界模型，以图像文本几何运动交错的流式思维进行自适应物理推理。
+论文提出统一视觉语言世界模型 Ψ-0.6，用交错的图像、文本与几何运动表示组成自适应思维流，多视角空间推理零样本超越开源模型。
 
 [阅读原文](https://arxiv.org/abs/2610.32177)
 

@@ -2,15 +2,15 @@
 title: "Adaptive Control of Scientific Instruments with Nonstationary Responses through Multimodal Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 70
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32370"
-tags: ["科学仪器", "多模态智能体", "中性束注入"]
+tags: ["多模态 Agent", "核聚变", "仪器控制"]
 ---
 
 # Adaptive Control of Scientific Instruments with Nonstationary Responses through Multimodal Agents
 
-论文用多模态智能体调节非平稳响应的科学仪器，在五台离子源上束流引出率达86.80%。
+论文提出物理约束的多模态 Agent 用于聚变装置离子源逐发调参，在 5 个离子源 409 发执行中取得 86.80% 引出束流成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.32370)
 

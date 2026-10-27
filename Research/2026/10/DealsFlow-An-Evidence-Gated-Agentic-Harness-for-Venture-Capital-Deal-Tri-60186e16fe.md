@@ -2,15 +2,15 @@
 title: "DealsFlow: An Evidence-Gated Agentic Harness for Venture Capital Deal Triage"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 68
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32380"
-tags: ["DealsFlow", "VC尽调", "证据门控"]
+tags: ["DealsFlow", "风险投资", "证据门槛"]
 ---
 
 # DealsFlow: An Evidence-Gated Agentic Harness for Venture Capital Deal Triage
 
-DealsFlow在VC初筛中用证据约束和唱衰调用压低评分，分析师单案耗时从44.7降至18.9分钟。
+论文介绍部署于英国早期基金的 DealsFlow 人机协同 Agent，用证据上限与只降不升的怀疑者评分抑制虚高，与退出倍数的 Spearman 相关为 0.45。
 
 [阅读原文](https://arxiv.org/abs/2610.32380)
 

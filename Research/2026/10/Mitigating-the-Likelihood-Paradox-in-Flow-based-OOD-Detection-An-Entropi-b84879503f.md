@@ -2,15 +2,15 @@
 title: "Mitigating the Likelihood Paradox in Flow-based OOD Detection: An Entropic Perspective"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.09581"
-tags: ["SPEM", "OOD检测", "归一化流"]
+tags: ["SPEM", "流模型OOD", "熵操纵"]
 ---
 
 # Mitigating the Likelihood Paradox in Flow-based OOD Detection: An Entropic Perspective
 
-提出免训练的语义比例熵操作SPEM，修正流模型对OOD输入似然异常偏高的问题。
+提出免训练SPEM方法，通过语义比例熵操纵缓解流模型OOD检测中的似然悖论，并给出理论下界。
 
 [阅读原文](https://arxiv.org/abs/2602.09581)
 

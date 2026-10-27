@@ -2,15 +2,15 @@
 title: "PlayerEmbed: Learning Behavioral Fingerprint Representations from Raw Input Sequences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32727"
 tags: ["PlayerEmbed", "行为指纹", "度量学习"]
 ---
 
 # PlayerEmbed: Learning Behavioral Fingerprint Representations from Raw Input Sequences
 
-提出PlayerEmbed，用CNN-LSTM深度度量学习从原始输入序列学习玩家行为嵌入，未见玩家识别准确率0.879。
+提出PlayerEmbed，用CNN-LSTM度量学习从原始输入序列学习玩家行为指纹，未见玩家平衡准确率0.879。
 
 [阅读原文](https://arxiv.org/abs/2610.32727)
 

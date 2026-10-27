@@ -3,14 +3,14 @@ title: "Beyond Discrete Tokens: Preserving Numerical Continuity in Medical Visio
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32948"
-tags: ["HAD-VLM", "医学视觉语言", "扩散预测"]
+tags: ["HAD-VLM", "扩散解码", "超声测量"]
 ---
 
 # Beyond Discrete Tokens: Preserving Numerical Continuity in Medical Vision-Language Models
 
-提出自回归-扩散混合框架HAD-VLM，用扩散过程预测测量端点与长度，超声测量误差较基线降21.4-37.6%。
+提出HAD-VLM自回归-扩散混合框架，超声四项测量MAE较自回归基线降低21.4%-37.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.32948)
 

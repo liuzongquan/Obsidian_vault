@@ -2,15 +2,15 @@
 title: "Noise-Robust Financial Numerical Entity Attribute Tagging"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.24910"
-tags: ["金融数值实体", "标签噪声", "属性标注"]
+tags: ["NORA", "财务数值实体", "标签噪声"]
 ---
 
 # Noise-Robust Financial Numerical Entity Attribute Tagging
 
-提出NORA方法，用任务感知样本加权抑制噪声标签，并构建1140万金融数值实体多属性标注基准。
+提出NORA用任务感知实例加权抑制噪声标签，构建1140万条财务数值实体多属性标注基准。
 
 [阅读原文](https://arxiv.org/abs/2605.24910)
 

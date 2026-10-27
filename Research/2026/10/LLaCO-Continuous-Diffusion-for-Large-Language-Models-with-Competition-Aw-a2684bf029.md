@@ -2,15 +2,15 @@
 title: "LLaCO: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32604"
-tags: ["LLaCO", "连续扩散", "语义调度"]
+tags: ["LLaCO", "连续扩散", "8B模型"]
 ---
 
 # LLaCO: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling
 
-LLaCO提出竞争阈值理论与语义保留调度，8B模型在连续扩散文本生成上媲美离散扩散模型。
+提出竞争阈值理论与语义保留调度，构建8B连续扩散语言模型LLaCO，性能超过连续扩散基线并对标离散扩散。
 
 [阅读原文](https://arxiv.org/abs/2610.32604)
 

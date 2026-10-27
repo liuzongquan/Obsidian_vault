@@ -2,15 +2,15 @@
 title: "Clean-label Poisoning Attack and Defense Game for Federated Learning in Vehicular Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32765"
-tags: ["联邦学习", "干净标签投毒", "车联网"]
+tags: ["投毒攻击", "联邦学习", "车联网"]
 ---
 
 # Clean-label Poisoning Attack and Defense Game for Federated Learning in Vehicular Networks
 
-研究车联网联邦学习中的特征空间干净标签投毒攻击，提出特征一致性重标注防御与博弈分析。
+研究车联网联邦学习中的特征空间干净标签投毒与重标注防御，并用博弈框架刻画均衡。
 
 [阅读原文](https://arxiv.org/abs/2610.32765)
 

@@ -2,15 +2,15 @@
 title: "TGR-EvoDAG: A DAG-based Multi-Agent Code Evolution Framework for Generative Recommendation on Tencent"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32326"
 tags: ["TGR-EvoDAG", "生成式推荐", "腾讯"]
 ---
 
 # TGR-EvoDAG: A DAG-based Multi-Agent Code Evolution Framework for Generative Recommendation on Tencent
 
-TGR-EvoDAG用DAG多智能体代码进化生成式推荐流水线，腾讯线上CTR相对提升0.40%。
+论文提出基于 DAG 的多 Agent 代码进化框架 TGR-EvoDAG，腾讯媒体平台上线后离线 Hit@1 相对提升 12.16%、在线 CTR 提升 0.40%。
 
 [阅读原文](https://arxiv.org/abs/2610.32326)
 

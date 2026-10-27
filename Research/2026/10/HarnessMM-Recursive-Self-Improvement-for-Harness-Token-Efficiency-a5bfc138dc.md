@@ -2,15 +2,15 @@
 title: "HarnessMM: Recursive Self-Improvement for Harness Token Efficiency"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32813"
-tags: ["HarnessMM", "Token效率", "决策复用"]
+tags: ["HarnessMM", "决策复用", "Token节省"]
 ---
 
 # HarnessMM: Recursive Self-Improvement for Harness Token Efficiency
 
-HarnessMM复用已解析决策替代重复推理，Codex任务token降29.54%，DeepSeek成功率达85.71%。
+通过受保护决策复用与递归自我改进降低harness重复推理，DeepSeek Harness任务token降87.93%且成功率提升。
 
 [阅读原文](https://arxiv.org/abs/2610.32813)
 

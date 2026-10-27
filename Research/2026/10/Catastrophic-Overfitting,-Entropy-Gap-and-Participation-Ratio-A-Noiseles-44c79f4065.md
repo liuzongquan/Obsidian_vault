@@ -2,15 +2,15 @@
 title: "Catastrophic Overfitting, Entropy Gap and Participation Ratio: A Noiseless $l^p$ Norm Solution for Fast Adversarial Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2505.02360"
-tags: ["灾难性过拟合", "对抗训练", "l^p范数"]
+tags: ["灾难性过拟合", "FGSM", "l^p范数"]
 ---
 
 # Catastrophic Overfitting, Entropy Gap and Participation Ratio: A Noiseless $l^p$ Norm Solution for Fast Adversarial Training
 
-提出通过自适应调整l^p训练范数缓解快速对抗训练中的灾难性过拟合，无需额外正则或噪声注入。
+从梯度集中与参与率出发分析快速对抗训练的灾难性过拟合，提出自适应l^p-FGSM训练范数方法。
 
 [阅读原文](https://arxiv.org/abs/2505.02360)
 

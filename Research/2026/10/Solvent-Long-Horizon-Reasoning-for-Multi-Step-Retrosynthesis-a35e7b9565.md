@@ -2,15 +2,15 @@
 title: "Solvent: Long-Horizon Reasoning for Multi-Step Retrosynthesis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32308"
 tags: ["Solvent", "逆合成", "长程推理"]
 ---
 
 # Solvent: Long-Horizon Reasoning for Multi-Step Retrosynthesis
 
-8B模型Solvent通过两轮后训练把长程推理用于多步逆合成，四基准平均61.86%。
+论文发布 8B 模型 Solvent，通过两轮后训练学会迭代合成规划与外部可得性验证，四个逆合成基准平均得分 61.86%。
 
 [阅读原文](https://arxiv.org/abs/2610.32308)
 

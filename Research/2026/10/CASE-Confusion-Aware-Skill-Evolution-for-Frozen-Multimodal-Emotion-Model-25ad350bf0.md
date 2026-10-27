@@ -2,15 +2,15 @@
 title: "CASE: Confusion-Aware Skill Evolution for Frozen Multimodal Emotion Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32481"
-tags: ["CASE", "情感识别", "技能演化"]
+tags: ["CASE", "EmotionSkill", "多模态情绪识别"]
 ---
 
 # CASE: Confusion-Aware Skill Evolution for Frozen Multimodal Emotion Models
 
-CASE为冻结多模态情感模型维护配对情感技能库，Qwen3-VL-8B在CA-MER上从46.80%升至59.13%。
+提出CASE代理技能框架，用可演化的成对情绪技能库替代参数微调，使Qwen3-VL-8B在CA-MER从46.80%提升至59.13%。
 
 [阅读原文](https://arxiv.org/abs/2610.32481)
 

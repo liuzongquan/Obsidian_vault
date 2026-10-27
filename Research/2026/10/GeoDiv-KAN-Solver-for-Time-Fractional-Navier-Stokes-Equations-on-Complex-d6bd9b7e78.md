@@ -2,15 +2,15 @@
 title: "GeoDiv KAN Solver for Time Fractional Navier Stokes Equations on Complex Domains to Realistic CFD Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30179"
-tags: ["GeoDiv KAN", "分数阶N-S", "CFD"]
+tags: ["GeoDiv KAN", "分数阶Navier-Stokes", "CFD"]
 ---
 
 # GeoDiv KAN Solver for Time Fractional Navier Stokes Equations on Complex Domains to Realistic CFD Reconstruction
 
-提出几何门控无散度RBF-KAN求解时间分数阶Navier-Stokes方程，精度优于PINN等基线。
+提出几何门控无散度高斯RBF KAN求解复杂域时间分数阶Navier-Stokes，并在圆柱绕流与U型弯CFD重建验证。
 
 [阅读原文](https://arxiv.org/abs/2610.30179)
 

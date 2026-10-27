@@ -2,15 +2,15 @@
 title: "How Should Transformers Encode Numeric Values in Electronic Health Records?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.01391"
-tags: ["数值编码", "EHR", "分箱"]
+tags: ["EHR数值编码", "Transformer", "分箱"]
 ---
 
 # How Should Transformers Encode Numeric Values in Electronic Health Records?
 
-系统比较EHR中离散、连续与混合数值编码策略，建议带分箱的混合token方案作为实用默认。
+系统比较EHR中离散、连续与混合数值编码，发现混合分箱token方法更稳健，最优分箱数随数据量呈幂律。
 
 [阅读原文](https://arxiv.org/abs/2607.01391)
 

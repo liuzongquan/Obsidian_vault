@@ -2,15 +2,15 @@
 title: "Async-RBench: Benchmarking Asynchronous Task Execution in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32429"
-tags: ["Async-RBench", "异步执行", "LLM智能体"]
+tags: ["Async-RBench", "异步执行", "Agent 基准"]
 ---
 
 # Async-RBench: Benchmarking Asynchronous Task Execution in LLM Agents
 
-Async-RBench用200个可执行任务评测异步任务执行，九个智能体异步成功率均低于批量交付。
+论文提出 Async-RBench 评测 Agent 异步任务执行，九个 Agent 的 DRS 仅 19.2-45.1，异步送达下任务成功率低于批量送达。
 
 [阅读原文](https://arxiv.org/abs/2610.32429)
 

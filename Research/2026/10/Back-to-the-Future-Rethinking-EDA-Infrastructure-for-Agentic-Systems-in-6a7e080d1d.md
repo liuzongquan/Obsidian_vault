@@ -2,15 +2,15 @@
 title: "Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06790"
-tags: ["芯片验证", "EDA", "多智能体"]
+tags: ["BTTF", "EDA验证", "多智能体"]
 ---
 
 # Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification
 
-提出BTTF框架，将仿真数据规范化为SQLite并配合多智能体编排，150条查询基准执行准确率95.33%。
+提出BTTF智能体框架，将仿真转储归一化为SQL库并支持自然语言查询，150条基准执行准确率95.33%。
 
 [阅读原文](https://arxiv.org/abs/2610.06790)
 

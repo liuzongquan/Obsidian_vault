@@ -2,15 +2,15 @@
 title: "Monetizing Intelligence: Advertising and Subscription Design on LLM Platforms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32945"
-tags: ["LLM广告", "订阅定价", "平台经济学"]
+tags: ["LLM广告", "订阅定价", "平台模型"]
 ---
 
 # Monetizing Intelligence: Advertising and Subscription Design on LLM Platforms
 
-构建垄断LLM平台模型，分析广告强度、响应质量与订阅定价的联合最优及广告上限对消费者剩余的影响。
+用垄断平台模型分析LLM平台的响应质量、广告强度与订阅定价联合设计，讨论广告上限与算力成本变化。
 
 [阅读原文](https://arxiv.org/abs/2610.32945)
 

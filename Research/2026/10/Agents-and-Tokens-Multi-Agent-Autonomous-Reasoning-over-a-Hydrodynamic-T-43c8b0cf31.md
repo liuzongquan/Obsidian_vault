@@ -2,15 +2,15 @@
 title: "Agents and Tokens: Multi-Agent Autonomous Reasoning over a Hydrodynamic Token Store"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.01102"
-tags: ["海洋数据", "VQ-VAE", "Token化"]
+tags: ["VQ-VAE", "海岸水文", "令牌化"]
 ---
 
 # Agents and Tokens: Multi-Agent Autonomous Reasoning over a Hydrodynamic Token Store
 
-用VQ-VAE将潮位、非潮汐余水位与风速压缩为16x16 token网格，使智能体可快速检索与假设检验。
+用VQ-VAE将海岸水位与风速压缩为令牌网格，使智能体能快速遍历半年数据并回答欠定查询。
 
 [阅读原文](https://arxiv.org/abs/2605.01102)
 

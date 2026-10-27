@@ -2,15 +2,15 @@
 title: "FinVerse: Toward More Realistic Evaluation for Financial Time-Series Forecasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03259"
-tags: ["FinVerse", "金融时序", "基准"]
+tags: ["FinVerse", "金融时序", "TSFM评测"]
 ---
 
 # FinVerse: Toward More Realistic Evaluation for Financial Time-Series Forecasting
 
-发布金融时序基准FinVerse，含11.7万序列，发现通用基准排名与金融决策需求仅中度相关。
+发布FinVerse金融时序基准，含11.6万序列，按方向准确率、横截面排序与组合回测评估43个TSFM。
 
 [阅读原文](https://arxiv.org/abs/2608.03259)
 

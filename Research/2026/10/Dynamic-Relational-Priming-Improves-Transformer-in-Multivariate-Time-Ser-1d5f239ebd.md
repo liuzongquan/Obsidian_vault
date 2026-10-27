@@ -2,15 +2,15 @@
 title: "Dynamic Relational Priming Improves Transformer in Multivariate Time Series"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2509.12196"
-tags: ["prime attention", "多元时序", "关系建模"]
+tags: ["PrimeAttn", "动态关系", "多变量时序"]
 ---
 
 # Dynamic Relational Priming Improves Transformer in Multivariate Time Series
 
-提出动态关系预激活注意力prime attention，为每个token对定制表示，预测精度最高提升6.5%。
+提出动态关系预激活注意力，为每个token对定制表示，在多变量时序预测上最高提升6.5%。
 
 [阅读原文](https://arxiv.org/abs/2509.12196)
 

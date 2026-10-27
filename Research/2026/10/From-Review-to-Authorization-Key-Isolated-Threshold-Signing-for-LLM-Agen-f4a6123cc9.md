@@ -2,15 +2,15 @@
 title: "From Review to Authorization: Key-Isolated Threshold Signing for LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05901"
-tags: ["KITA", "阈值签名", "Agent授权"]
+tags: ["KITA", "阈值签名", "智能体授权"]
 ---
 
 # From Review to Authorization: Key-Isolated Threshold Signing for LLM Agents
 
-提出KITA授权架构，将用户密钥与门限签名份额隔离于所有LLM进程之外，约束Agent执行。
+提出KITA授权架构，将用户签名密钥与阈值签名份额隔离于LLM进程，确保审阅通过后才释放执行授权。
 
 [阅读原文](https://arxiv.org/abs/2609.05901)
 

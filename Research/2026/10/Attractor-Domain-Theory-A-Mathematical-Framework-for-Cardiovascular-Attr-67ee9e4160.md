@@ -2,15 +2,15 @@
 title: "Attractor Domain Theory: A Mathematical Framework for Cardiovascular Attractor Analysis with Wearable Photoplethysmography (PPG) Validation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.22039"
-tags: ["吸引子域理论", "心血管", "PPG"]
+tags: ["吸引子域理论", "PPG", "心血管"]
 ---
 
 # Attractor Domain Theory: A Mathematical Framework for Cardiovascular Attractor Analysis with Wearable Photoplethysmography (PPG) Validation
 
-提出吸引子域理论三表示算子架构，并在17.6万段PPG与5000条心电图记录上验证AUC 0.757与0.719。
+提出吸引子域理论的三表示算子架构，在17.6万段PPG与5000条PTB-XL心电上验证，AUC 0.757与0.719。
 
 [阅读原文](https://arxiv.org/abs/2606.22039)
 

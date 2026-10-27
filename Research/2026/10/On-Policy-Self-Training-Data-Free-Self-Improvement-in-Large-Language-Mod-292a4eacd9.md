@@ -2,15 +2,15 @@
 title: "On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32770"
-tags: ["On-Policy自训练", "自生成QA", "无监督自我提升"]
+tags: ["On-Policy自训练", "无数据自提升", "LLM"]
 ---
 
 # On-Policy Self-Training: Data-Free Self-Improvement in Large Language Models
 
-将on-policy自蒸馏重构为自训练框架，仅凭粗粒度主题描述自生成问答与推理示范，实现无外部监督自我提升。
+将on-policy自蒸馏改为自训练，仅凭粗粒度主题自生成问答与特权推理轨迹，实现跨文本与多模态自提升。
 
 [阅读原文](https://arxiv.org/abs/2610.32770)
 

@@ -2,15 +2,15 @@
 title: "Enhancing Table Recognition with Vision LLMs: A Benchmark and Neighbor-Guided Toolchain Reasoner"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2412.20662"
-tags: ["表格识别", "视觉LLM", "工具链推理"]
+tags: ["NGTR", "表格识别", "视觉大模型"]
 ---
 
 # Enhancing Table Recognition with Vision LLMs: A Benchmark and Neighbor-Guided Toolchain Reasoner
 
-构建视觉LLM表格识别基准并提出邻居引导工具链推理框架NGTR，用轻量视觉工具缓解低质图像问题。
+构建视觉大模型表格识别基准，提出邻居引导工具链推理器NGTR，用轻量工具缓解低质量图像瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2412.20662)
 

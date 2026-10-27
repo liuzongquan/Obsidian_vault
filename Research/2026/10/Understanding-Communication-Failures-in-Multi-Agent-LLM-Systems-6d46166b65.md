@@ -2,15 +2,15 @@
 title: "Understanding Communication Failures in Multi-Agent LLM Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32060"
-tags: ["多智能体", "通信失败", "轨迹分析"]
+tags: ["多Agent通信", "失败分类", "共识失效"]
 ---
 
 # Understanding Communication Failures in Multi-Agent LLM Systems
 
-论文基于3211条失败轨迹构建多智能体LLM通信失败分类，指出纠错与共识问题占主导。
+论文基于 3211 条失败的多轮 Agent 轨迹构建通信失败分类体系，发现失败主要来自纠错恢复与共识决策而非首轮错误。
 
 [阅读原文](https://arxiv.org/abs/2610.32060)
 

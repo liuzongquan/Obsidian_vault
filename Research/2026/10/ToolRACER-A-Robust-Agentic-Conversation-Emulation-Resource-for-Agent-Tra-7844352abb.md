@@ -3,14 +3,14 @@ title: "ToolRACER: A Robust Agentic Conversation Emulation Resource for Agent Tr
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09163"
-tags: ["ToolRACER", "多轮对话", "对抗行为"]
+tags: ["ToolRACER", "多轮对话", "对抗轨迹"]
 ---
 
 # ToolRACER: A Robust Agentic Conversation Emulation Resource for Agent Training and Evaluation
 
-提出ToolRACER合成数据流水线与5.6K多轮对话基准，注入对抗行为提升Agent鲁棒性。
+提出ToolRACER合成数据流程生成含不合作行为的多轮工具调用轨迹，构建5.6K基准并提升智能体准确率与鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2610.09163)
 

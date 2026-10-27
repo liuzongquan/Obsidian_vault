@@ -2,15 +2,15 @@
 title: "RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32971"
 tags: ["RobustRLlib", "鲁棒强化学习", "基准库"]
 ---
 
 # RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms
 
-开源RobustRLlib，统一17种鲁棒在线/离线/安全RL算法，并在273种扰动配置上给出能力地图。
+发布RobustRLlib，统一17种鲁棒在线、离线与安全RL算法，并在273种扰动配置上给出能力分布图。
 
 [阅读原文](https://arxiv.org/abs/2610.32971)
 

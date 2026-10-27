@@ -2,15 +2,15 @@
 title: "Minimum Description Length Unsupervisedly Separates Law-Grade from Statistical-Grade Knowledge in a Self-Improving Science Agent - and Reveals 86% of Its Own Discoveries Are Statistical"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32245"
-tags: ["MDL", "科学智能体", "知识审计"]
+tags: ["最小描述长度", "科学 Agent", "知识分级"]
 ---
 
 # Minimum Description Length Unsupervisedly Separates Law-Grade from Statistical-Grade Knowledge in a Self-Improving Science Agent - and Reveals 86% of Its Own Discoveries Are Statistical
 
-论文用最小描述长度压缩比审计科学智能体知识账本，发现86%发现仅属统计规律。
+论文用最小描述长度压缩比作为无监督知识分级器，审查自进化科学 Agent 的 252 条发现，发现 86% 压缩率接近 1。
 
 [阅读原文](https://arxiv.org/abs/2610.32245)
 

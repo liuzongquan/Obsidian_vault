@@ -2,15 +2,15 @@
 title: "$M^3$: A Multi-LLM System for Multi-Turn Jailbreaking as a Markov Decision Process"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31937"
-tags: ["M³", "多轮越狱", "MDP"]
+tags: ["多轮越狱", "MDP", "红队"]
 ---
 
 # $M^3$: A Multi-LLM System for Multi-Turn Jailbreaking as a Markov Decision Process
 
-M³将多轮越狱建模为有限时域MDP，ASR@5最高提升53%。
+论文将多轮越狱形式化为有限时域马尔可夫决策过程，M^3 在两个基准六个模型上 ASR@5 最高提升 53%。
 
 [阅读原文](https://arxiv.org/abs/2610.31937)
 

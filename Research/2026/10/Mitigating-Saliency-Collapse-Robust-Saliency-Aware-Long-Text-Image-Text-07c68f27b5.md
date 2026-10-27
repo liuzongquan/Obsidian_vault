@@ -2,15 +2,15 @@
 title: "Mitigating Saliency Collapse: Robust Saliency-Aware Long-Text Image-Text Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31005"
-tags: ["显著性崩塌", "图文对齐", "长文本检索"]
+tags: ["RoSA", "显著性崩塌", "图文对齐"]
 ---
 
 # Mitigating Saliency Collapse: Robust Saliency-Aware Long-Text Image-Text Alignment
 
-识别长文本图文对齐中的显著性崩塌问题，提出RoSA分解显著与上下文视角的微调框架提升检索鲁棒性。
+提出RoSA显著性感知微调框架，分解显著与上下文视图，缓解长文本图文对齐中的显著性崩塌。
 
 [阅读原文](https://arxiv.org/abs/2610.31005)
 

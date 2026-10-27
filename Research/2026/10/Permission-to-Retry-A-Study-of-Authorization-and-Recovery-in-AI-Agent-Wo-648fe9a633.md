@@ -2,15 +2,15 @@
 title: "Permission to Retry: A Study of Authorization and Recovery in AI Agent Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31916"
-tags: ["智能体恢复", "权限校验", "LangGraph"]
+tags: ["工具调用重试", "权限", "LangGraph"]
 ---
 
 # Permission to Retry: A Study of Authorization and Recovery in AI Agent Workflows
 
-论文在LangGraph与Temporal上研究工具型智能体重试时的授权、外部效果与对账义务。
+论文把可恢复 Agent 的重试拆成检查点状态、派发权限、外部效应证据与对账权限四项义务，在 LangGraph 与 Temporal 上完成 336 条历史的一致性研究。
 
 [阅读原文](https://arxiv.org/abs/2610.31916)
 

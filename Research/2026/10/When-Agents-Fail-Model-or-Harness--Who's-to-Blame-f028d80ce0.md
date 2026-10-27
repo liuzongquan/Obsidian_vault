@@ -2,15 +2,15 @@
 title: "When Agents Fail: Model or Harness--Who's to Blame?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32483"
-tags: ["Model-Harness", "智能体评测", "OpenCode"]
+tags: ["Agent Harness", "VCR指标", "OpenCode"]
 ---
 
 # When Agents Fail: Model or Harness--Who's to Blame?
 
-论文用五项指标评测模型与harness交互，111种设置共52168条轨迹显示排名随模型和任务变化。
+提出以模型与执行外壳交互为核心的评估框架，用5项指标在11.1万条轨迹上评测4种harness与4种模型。
 
 [阅读原文](https://arxiv.org/abs/2610.32483)
 

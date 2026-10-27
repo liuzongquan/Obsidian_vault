@@ -2,15 +2,15 @@
 title: "Characterize Then Distill: Mechanistic Reasoning in Large Output Spaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.06840"
-tags: ["MISTILL", "注意力头", "临床编码"]
+tags: ["MISTILL", "机制蒸馏", "临床编码"]
 ---
 
 # Characterize Then Distill: Mechanistic Reasoning in Large Output Spaces
 
-机械分析大输出空间下的标签选择机制，定位关键注意力头并提出MISTILL蒸馏方法。
+在MIMIC-IV临床编码中定位决策相关注意力头，提出MISTILL同时监督学生池化注意力，提升跨家族因果恢复。
 
 [阅读原文](https://arxiv.org/abs/2606.06840)
 

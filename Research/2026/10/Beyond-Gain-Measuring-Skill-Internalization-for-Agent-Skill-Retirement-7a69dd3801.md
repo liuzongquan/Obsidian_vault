@@ -2,15 +2,15 @@
 title: "Beyond Gain: Measuring Skill Internalization for Agent Skill Retirement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32322"
 tags: ["技能内化", "技能退役", "SkillsBench"]
 ---
 
 # Beyond Gain: Measuring Skill Internalization for Agent Skill Retirement
 
-论文提出用无辅助得分衡量智能体技能内化以决定退役，指出仅看增益会误删大量未覆盖技能。
+论文指出仅凭增益判断技能是否已内化会导致误退役，提出用无辅助得分并结合跨模型受益的探测方法，并发布 1251 个技能任务。
 
 [阅读原文](https://arxiv.org/abs/2610.32322)
 

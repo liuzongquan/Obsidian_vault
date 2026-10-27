@@ -2,15 +2,15 @@
 title: "TACS-RF: Tool-driven Agentic Circuit Synthesis of RF and mmWave Modules"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31882"
-tags: ["TACS-RF", "EDA工具", "射频芯片"]
+tags: ["TACS-RF", "射频电路", "EDA 工具"]
 ---
 
 # TACS-RF: Tool-driven Agentic Circuit Synthesis of RF and mmWave Modules
 
-TACS-RF让LLM编码智能体驱动EDA工具，半自主设计240-251GHz sub-THz发射机。
+论文让 LLM 编码 Agent 直接驱动 Cadence、HFSS 等 EDA 工具，半自主设计出 240-251 GHz 亚太赫兹发射机链路。
 
 [阅读原文](https://arxiv.org/abs/2610.31882)
 

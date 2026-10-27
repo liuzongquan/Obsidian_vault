@@ -3,14 +3,14 @@ title: "Patronizing and Condescending Language Detection in English and Mandarin
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31808"
-tags: ["PCL检测", "BERT", "中英文"]
+tags: ["PCL 检测", "BERT", "中英文"]
 ---
 
 # Patronizing and Condescending Language Detection in English and Mandarin
 
-论文构建英汉居高临下语言检测系统，微调BERT方案在开发集取得0.528 F1。
+论文构建英汉俯视性语言自动检测系统，微调 BERT 方案在开发集取得 0.528 的 F1。
 
 [阅读原文](https://arxiv.org/abs/2610.31808)
 

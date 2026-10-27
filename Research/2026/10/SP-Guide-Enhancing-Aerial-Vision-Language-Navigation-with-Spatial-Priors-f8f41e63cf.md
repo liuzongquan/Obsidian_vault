@@ -3,14 +3,14 @@ title: "SP-Guide: Enhancing Aerial Vision-Language Navigation with Spatial Prior
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32697"
-tags: ["SP-Guide", "空中视觉语言导航", "空间先验"]
+tags: ["SP-Guide", "空中导航", "空间先验"]
 ---
 
 # SP-Guide: Enhancing Aerial Vision-Language Navigation with Spatial Priors
 
-提出SP-Guide框架，用空间先验跨模态编码器与目标收敛过滤提升无人机视觉语言导航成功率。
+提出SP-Guide空间先验跨模态编码框架，在CityNav基准上提升成功率，未见环境增益最大。
 
 [阅读原文](https://arxiv.org/abs/2610.32697)
 

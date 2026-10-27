@@ -2,15 +2,15 @@
 title: "FOCUS: A Lightweight Mamba-2 Model for EEG-Based Cognitive Workload Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 65
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32361"
-tags: ["FOCUS", "EEG", "Mamba-2"]
+tags: ["FOCUS", "Mamba-2", "EEG 负荷"]
 ---
 
 # FOCUS: A Lightweight Mamba-2 Model for EEG-Based Cognitive Workload Classification
 
-FOCUS用0.04百万参数Mamba-2模型做EEG认知负荷二分类，试点准确率74.75%。
+论文提出约 4 万参数的 Mamba-2 模型 FOCUS，用固定 FFT 分解处理多通道 EEG，在 11 人试点上取得 74.75% 二分类准确率。
 
 [阅读原文](https://arxiv.org/abs/2610.32361)
 

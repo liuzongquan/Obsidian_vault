@@ -2,15 +2,15 @@
 title: "Shapes from Examples: Foundations of Shape Learning in Recursive SHACL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 66
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.27934"
-tags: ["SHACL", "形状学习", "描述逻辑"]
+tags: ["SHACL", "形状学习", "可表达性"]
 ---
 
 # Shapes from Examples: Foundations of Shape Learning in Recursive SHACL
 
-研究递归SHACL形状学习的存在性与最具体拟合计算，给出指数时间上界与若干多项式特例。
+研究递归SHACL从正负样例学习形状的存在性与最具体解，给出指数时间上界与若干多项式特例。
 
 [阅读原文](https://arxiv.org/abs/2607.27934)
 

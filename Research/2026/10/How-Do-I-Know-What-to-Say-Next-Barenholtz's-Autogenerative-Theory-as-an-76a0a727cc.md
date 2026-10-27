@@ -2,15 +2,15 @@
 title: "How Do I Know What to Say Next? Barenholtz's Autogenerative Theory as an Enrichment of Harrisean Integrationism"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 62
-published: "2026-10-26T12:00:00+08:00"
+score: 68
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.07891"
-tags: ["整合语言学", "自生成理论", "LLM语义"]
+tags: ["Autogenerative理论", "整合主义", "语言哲学"]
 ---
 
 # How Do I Know What to Say Next? Barenholtz's Autogenerative Theory as an Enrichment of Harrisean Integrationism
 
-语言学理论文章，主张Barenholtz自生成理论可补足Harris整合主义，并解释LLM所利用的统计结构。
+论文论证Barenholtz自生成语言理论可补充Harrisean整合主义，解释LLM利用的统计结构及其局限。
 
 [阅读原文](https://arxiv.org/abs/2607.07891)
 

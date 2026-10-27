@@ -2,15 +2,15 @@
 title: "S$^2$-MAS: A Society-Scale Multi-Agent Simulation Framework with 500 Million Household Persona Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 84
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.27746"
-tags: ["S²-MAS", "多智能体仿真", "5亿家庭人格"]
+tags: ["S²-MAS", "社会规模仿真", "家庭智能体"]
 ---
 
 # S$^2$-MAS: A Society-Scale Multi-Agent Simulation Framework with 500 Million Household Persona Agents
 
-提出社会尺度多智能体仿真框架，基于5亿合成家庭人格与自训练模型模拟消费、信贷与还款路径。
+提出S²-MAS社会规模多智能体仿真框架，基于5亿合成家庭人格，模拟1200万家庭并分析消费与信贷响应。
 
 [阅读原文](https://arxiv.org/abs/2610.27746)
 

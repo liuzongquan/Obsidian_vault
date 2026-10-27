@@ -2,15 +2,15 @@
 title: "NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16757"
 tags: ["NeuroMAS", "多智能体", "联合强化学习"]
 ---
 
 # NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning
 
-提出NeuroMAS，将多智能体语言系统视为可训练神经网络结构，用强化学习决定节点通信与分工，显著优于基线。
+提出NeuroMAS，将多智能体语言系统视作可训练网络结构，用联合强化学习决定通信、专化与协调。
 
 [阅读原文](https://arxiv.org/abs/2605.16757)
 

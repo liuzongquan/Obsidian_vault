@@ -2,15 +2,15 @@
 title: "BARC-Bench: Benign Asks, Risky Consequences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32024"
-tags: ["BARC-Bench", "智能体安全", "边界测试"]
+tags: ["BARC-Bench", "Agent安全", "隐式边界"]
 ---
 
 # BARC-Bench: Benign Asks, Risky Consequences
 
-BARC-Bench用110个良性但欠约束任务测试智能体，最强配置仍在27.3%任务上违规。
+论文提出含 110 个良性请求的 BARC-Bench，四款前沿模型配置五次全部安全完成的任务占比仅 9.1%-72.7%。
 
 [阅读原文](https://arxiv.org/abs/2610.32024)
 

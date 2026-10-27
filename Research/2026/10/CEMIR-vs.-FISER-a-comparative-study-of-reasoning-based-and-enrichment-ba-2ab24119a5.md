@@ -2,15 +2,15 @@
 title: "CEMIR vs. FISER: a comparative study of reasoning-based and enrichment-based approaches to pragmatic intent recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 70
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32022"
-tags: ["CEMIR", "FISER", "意图识别"]
+tags: ["CEMIR", "FISER", "语用意图"]
 ---
 
 # CEMIR vs. FISER: a comparative study of reasoning-based and enrichment-based approaches to pragmatic intent recognition
 
-论文在HandMeThat v2上比较结构化推理与多模态增强的语用意图识别，未发现显著差异。
+论文在 HandMeThat v2 上比较结构化推理 FISER 与多模态增强 CEMIR，四个 LLM 下十六项对比均无显著差异。
 
 [阅读原文](https://arxiv.org/abs/2610.32022)
 

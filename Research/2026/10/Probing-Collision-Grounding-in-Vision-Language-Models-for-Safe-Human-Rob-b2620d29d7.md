@@ -2,15 +2,15 @@
 title: "Probing Collision Grounding in Vision-Language Models for Safe Human-Robot Collaboration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.31196"
-tags: ["TouchSafeBench", "碰撞接地", "VLM机器人"]
+tags: ["TouchSafe", "碰撞接地", "人机协作"]
 ---
 
 # Probing Collision Grounding in Vision-Language Models for Safe Human-Robot Collaboration
 
-提出物理接地基准TouchSafeBench评估VLM碰撞接地，最佳平均Macro-F1仍低于50%。
+提出TouchSafeBench物理接地基准评估VLM碰撞接地，含2940个室内共处片段，最佳平均Macro-F1仍低于50%。
 
 [阅读原文](https://arxiv.org/abs/2605.31196)
 

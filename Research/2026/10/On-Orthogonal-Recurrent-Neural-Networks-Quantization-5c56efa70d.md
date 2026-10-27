@@ -2,15 +2,15 @@
 title: "On Orthogonal Recurrent Neural Networks Quantization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2402.04012"
-tags: ["正交RNN", "量化感知训练", "Copy任务"]
+tags: ["QORNN", "正交RNN", "量化训练"]
 ---
 
 # On Orthogonal Recurrent Neural Networks Quantization
 
-研究正交RNN权重与激活量化，结合量化感知训练与正交投影，全量化模型在1000步Copy任务上可用。
+研究正交循环神经网络权重量化，提出QORNN及量化感知训练策略，在长程依赖任务上验证全量化模型。
 
 [阅读原文](https://arxiv.org/abs/2402.04012)
 

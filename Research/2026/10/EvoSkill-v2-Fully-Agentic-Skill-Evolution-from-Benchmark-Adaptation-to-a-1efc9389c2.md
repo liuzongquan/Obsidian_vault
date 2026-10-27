@@ -2,15 +2,15 @@
 title: "EvoSkill v2: Fully Agentic Skill Evolution from Benchmark Adaptation to a Stateful Evolver"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.25931"
-tags: ["EvoSkill v2", "技能进化", "benchmark适配"]
+tags: ["EvoSkill v2", "技能进化", "SpreadsheetBench"]
 ---
 
 # EvoSkill v2: Fully Agentic Skill Evolution from Benchmark Adaptation to a Stateful Evolver
 
-提出三智能体系统EvoSkill v2，用有状态编码智能体改写技能，SpreadsheetBench v2通过率超基线7.7点。
+提出三智能体EvoSkill v2，通过有状态进化器重写技能，在SpreadsheetBench v2和τ³-bench上提升通过率。
 
 [阅读原文](https://arxiv.org/abs/2610.25931)
 

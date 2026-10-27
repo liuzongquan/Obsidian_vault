@@ -2,15 +2,15 @@
 title: "Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31918"
-tags: ["智能体蒸馏", "On-Policy", "分层框架"]
+tags: ["Agent蒸馏", "on-policy", "分层训练"]
 ---
 
 # Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?
 
-论文提出分层智能体蒸馏框架，分别控制交互历史与动作前缀的on-policy程度。
+论文提出分层 Agent 蒸馏框架，区分交互历史策略与动作前缀策略，实验显示学生诱导历史配教师动作前缀效果最佳。
 
 [阅读原文](https://arxiv.org/abs/2610.31918)
 

@@ -2,15 +2,15 @@
 title: "DeFAb: A Dataset for Grounded Scientific Discovery through Defeasible Abduction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.18557"
-tags: ["DeFAb", "可废止溯因", "基因本体"]
+tags: ["DeFAb", "溯因推理", "基因本体"]
 ---
 
 # DeFAb: A Dataset for Grounded Scientific Discovery through Defeasible Abduction
 
-发布基于基因本体的DeFAb数据集与符号验证框架，用于研究科学理论的可废止修正与例外范围。
+发布DeFAb数据集与符号验证框架，用基因本体知识检验可废止溯因与理论修正的作用范围。
 
 [阅读原文](https://arxiv.org/abs/2606.18557)
 

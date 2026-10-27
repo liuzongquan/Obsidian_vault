@@ -2,15 +2,15 @@
 title: "Accelerating Wildfire Hazard Mapping Across Canada with an AI Surrogate Modelling Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.30170"
-tags: ["野火风险制图", "代理模型", "加速806倍"]
+tags: ["野火制图", "代理模型", "BurnP3+"]
 ---
 
 # Accelerating Wildfire Hazard Mapping Across Canada with an AI Surrogate Modelling Framework
 
-提出AI代理模型替代BurnP3+蒙特卡洛野火模拟，代表性区域端到端CPU加速806倍、内存仅13%。
+构建AI代理模型替代BurnP3+野火模拟，在多任务上近似燃烧概率与强度，单区域CPU加速806倍。
 
 [阅读原文](https://arxiv.org/abs/2610.30170)
 

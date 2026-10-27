@@ -2,15 +2,15 @@
 title: "WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.06988"
-tags: ["WAM-TTT", "测试时训练", "世界动作模型"]
+tags: ["WAM-TTT", "测试时训练", "人类视频"]
 ---
 
 # WAM-TTT: Steering World-Action Models by Watching Human Play at Test Time
 
-提出WAM-TTT，仅用无标注人类视频在测试时以自监督更新记忆来引导冻结的世界动作模型。
+提出WAM-TTT测试时训练框架，用人类视频通过自监督预测写入冻结世界-动作模型的自适应记忆，实现机器人策略引导。
 
 [阅读原文](https://arxiv.org/abs/2607.06988)
 

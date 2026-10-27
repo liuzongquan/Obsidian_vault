@@ -2,15 +2,15 @@
 title: "When Clinical Judgment Becomes a Predictive Shortcut: Two Questions Clinical AI Must Answer Before Deployment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.25852"
-tags: ["临床AI", "信息泄漏", "评估规范"]
+tags: ["临床AI", "评估框架", "预测捷径"]
 ---
 
 # When Clinical Judgment Becomes a Predictive Shortcut: Two Questions Clinical AI Must Answer Before Deployment
 
-提出按预期用途匹配的证据要求与时间参照检验，避免临床AI利用既有临床判断作为预测捷径。
+论证临床AI若依赖既有临床判断产生的信息，需补充状态参照与替代时序检验才能声称在需要时有效。
 
 [阅读原文](https://arxiv.org/abs/2609.25852)
 

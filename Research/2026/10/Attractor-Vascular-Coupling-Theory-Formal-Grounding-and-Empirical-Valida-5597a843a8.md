@@ -2,15 +2,15 @@
 title: "Attractor-Vascular Coupling Theory: Formal Grounding and Empirical Validation for AAMI-Standard Cuffless Blood Pressure Estimation from Smartphone Photoplethysmography"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.10871"
-tags: ["AVCT", "PPG血压", "LightGBM"]
+tags: ["AVCT", "无袖带血压", "PPG"]
 ---
 
 # Attractor-Vascular Coupling Theory: Formal Grounding and Empirical Validation for AAMI-Standard Cuffless Blood Pressure Estimation from Smartphone Photoplethysmography
 
-提出吸引子—血管耦合理论AVCT，用PPG吸引子特征估血压，报告MAE约2.0/1.0 mmHg。
+提出吸引子-血管耦合理论AVCT，从PPG吸引子几何提取可解释血压特征，两队列MAE低于2.05/1.67 mmHg。
 
 [阅读原文](https://arxiv.org/abs/2605.10871)
 

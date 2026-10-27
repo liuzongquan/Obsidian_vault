@@ -2,15 +2,15 @@
 title: "SpatialMem: Metric-Aligned Long-Horizon Video Memory for Language Grounding and QA"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.14895"
-tags: ["SpatialMem", "3D记忆", "VSI-Bench"]
+tags: ["SpatialMem", "3D记忆", "视频问答"]
 ---
 
 # SpatialMem: Metric-Aligned Long-Horizon Video Memory for Language Grounding and QA
 
-提出融合几何与语义的可查询3D记忆系统SpatialMem，仅用RGB视频支持空间推理与问答。
+提出SpatialMem度量对齐长时视频记忆系统，融合3D几何语义与语言，在VSI-Bench和OpenEQA上评估空间检索。
 
 [阅读原文](https://arxiv.org/abs/2601.14895)
 

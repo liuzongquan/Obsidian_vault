@@ -2,15 +2,15 @@
 title: "TensorCommitments: A Lightweight Verifiable Inference for Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.12630"
-tags: ["TensorCommitments", "可验证推理", "LLaMA2"]
+tags: ["张量承诺", "可验证推理", "LLaMA2"]
 ---
 
 # TensorCommitments: A Lightweight Verifiable Inference for Large Language Models
 
-提出张量原生推理证明方案TC，在LLaMA2上仅增加0.97%证明方开销实现可验证推理。
+提出张量原生可验证LLM推理方案TensorCommitments，在LLaMA2上仅增0.97%证明开销并提升抗攻击鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2602.12630)
 

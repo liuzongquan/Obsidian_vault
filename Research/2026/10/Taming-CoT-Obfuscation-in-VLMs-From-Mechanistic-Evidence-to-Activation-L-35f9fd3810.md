@@ -3,14 +3,14 @@ title: "Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation-
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.24243"
-tags: ["CoT遮蔽", "VLM可解释性", "稀疏自编码器"]
+tags: ["TAME", "CoT可监控性", "SAE"]
 ---
 
 # Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation-Level Enforcement
 
-发现RL导致VLM思维链遮蔽伴随表征偏移，提出TAME用SAE激活干预提升可监控性最高30.9分。
+提出TAME，用SAE对VLM激活做非对称约束，缓解RL引发的CoT遮蔽，可监控性最多提升30.9点。
 
 [阅读原文](https://arxiv.org/abs/2609.24243)
 

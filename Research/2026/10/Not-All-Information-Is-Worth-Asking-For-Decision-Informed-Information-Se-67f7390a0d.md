@@ -2,15 +2,15 @@
 title: "Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32181"
 tags: ["DIVA", "信息获取", "决策价值"]
 ---
 
 # Not All Information Is Worth Asking For: Decision-Informed Information Seeking with LLMs
 
-DIVA按证据对决策的价值决定是否查询并何时停止，在四领域20个LLM上降低决策遗憾。
+论文提出 DIVA，按决策价值判断每次信息核查是否值得成本并在证据足够时停止，在四个领域 20 个 LLM 上降低决策遗憾。
 
 [阅读原文](https://arxiv.org/abs/2610.32181)
 

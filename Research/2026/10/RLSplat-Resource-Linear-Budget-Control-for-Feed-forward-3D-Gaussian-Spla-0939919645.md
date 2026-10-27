@@ -2,15 +2,15 @@
 title: "RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.27712"
-tags: ["RLSplat", "3DGS", "预算控制"]
+tags: ["RLSplat", "3D高斯", "预算控制"]
 ---
 
 # RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting
 
-提出资源线性可预算控制的前馈3DGS框架RLSplat，低预算下更快4.1倍、峰值显存降9.6倍。
+提出RLSplat资源线性预算可控前馈3D高斯泼溅，生成高斯数与延迟内存随预算线性下降，低预算下快4.1倍。
 
 [阅读原文](https://arxiv.org/abs/2610.27712)
 

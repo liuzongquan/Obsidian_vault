@@ -2,15 +2,15 @@
 title: "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20959"
-tags: ["上下文工程", "多Agent编排", "记忆压缩"]
+tags: ["语义层", "多智能体编排", "内存压缩"]
 ---
 
 # Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents
 
-在1514个长程任务上分析语义层、编排与压缩三类上下文技术，发现收益高度依赖Agent行为类型。
+在1514个长时任务上分析语义层、多智能体编排与内存压缩三类上下文工程技术，发现效果依赖智能体行为类型。
 
 [阅读原文](https://arxiv.org/abs/2610.20959)
 

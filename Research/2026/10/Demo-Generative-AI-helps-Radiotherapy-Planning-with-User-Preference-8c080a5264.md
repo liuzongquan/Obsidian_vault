@@ -2,15 +2,15 @@
 title: "Demo: Generative AI helps Radiotherapy Planning with User Preference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.08996"
-tags: ["放疗计划", "剂量预测", "用户偏好"]
+tags: ["放疗计划", "剂量预测", "偏好生成"]
 ---
 
 # Demo: Generative AI helps Radiotherapy Planning with User Preference
 
-提出按用户偏好生成3D放疗剂量分布的生成模型，部分场景下在适应性与计划质量上超过Varian RapidPlan。
+提出按用户偏好生成3D放疗剂量分布的生成模型，支持OAR与PTV权衡，部分场景优于Varian RapidPlan。
 
 [阅读原文](https://arxiv.org/abs/2512.08996)
 

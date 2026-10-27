@@ -2,15 +2,15 @@
 title: "RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32026"
-tags: ["RSI-Opt", "优化器智能体", "递归自改进"]
+tags: ["RSI-Opt", "优化器Agent", "自我改进"]
 ---
 
 # RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training
 
-RSI-Opt让元智能体改写训练优化策略，在Burgers PDE上相对固定提示基线显著降低误差。
+论文提出 RSI-Opt，让元 Agent 依据历史运行证据改写优化器调参策略，在 Burgers PDE 上把平均相对 L2 误差降低约 2.7 至 8.8 倍。
 
 [阅读原文](https://arxiv.org/abs/2610.32026)
 

@@ -2,15 +2,15 @@
 title: "MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32258"
-tags: ["MedCaseAgent", "罕见病", "临床报告"]
+tags: ["MedCaseAgent", "罕见病报告", "临床证据"]
 ---
 
 # MedCaseAgent: From Multimodal Clinical Evidence to Rare Disease Case Reports
 
-MedCaseAgent从多模态临床记录生成罕见病病例报告，并发布MedCase-150K与评测集。
+论文提出 MedCaseAgent 端到端 Agent 范式，从非结构化临床记录生成罕见病病例报告，并开源 MedCase-150K 语料与 MedCase-Bench。
 
 [阅读原文](https://arxiv.org/abs/2610.32258)
 

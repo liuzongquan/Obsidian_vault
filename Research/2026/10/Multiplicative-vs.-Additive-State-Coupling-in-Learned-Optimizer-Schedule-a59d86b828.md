@@ -2,15 +2,15 @@
 title: "Multiplicative vs. Additive State Coupling in Learned Optimizer Schedules"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32801"
-tags: ["学习优化器", "状态耦合", "MAX-CUT"]
+tags: ["学习优化器", "MAX-CUT", "分布外泛化"]
 ---
 
 # Multiplicative vs. Additive State Coupling in Learned Optimizer Schedules
 
-通过展开经典求解器学习MAX-CUT惩罚调度，发现双线性状态耦合比加性版本更具分布外泛化性。
+比较学习式优化器调度中的乘性与加性状态耦合，发现双线性耦合的分布外迁移显著优于加性消融。
 
 [阅读原文](https://arxiv.org/abs/2610.32801)
 

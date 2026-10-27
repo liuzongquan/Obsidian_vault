@@ -2,15 +2,15 @@
 title: "Every Edge Needs a Quote: Building a Quote-Grounded Knowledge Graph of Healthcare Software Adoption with Language-Model Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32781"
-tags: ["知识图谱", "引文溯源", "ReAct智能体"]
+tags: ["引证知识图谱", "LLM智能体", "医疗软件"]
 ---
 
 # Every Edge Needs a Quote: Building a Quote-Grounded Knowledge Graph of Healthcare Software Adoption with Language-Model Agents
 
-提出每条关系须有原文引文支撑的医疗软件采购知识图谱流水线，61家厂商上精度0.94、召回0.71。
+构建每条边须有原文引用的知识图谱流水线，抽取医疗软件客户与集成关系，精确率0.94、召回0.71。
 
 [阅读原文](https://arxiv.org/abs/2610.32781)
 

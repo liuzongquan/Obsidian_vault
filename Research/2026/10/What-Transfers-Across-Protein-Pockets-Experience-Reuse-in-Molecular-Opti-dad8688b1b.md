@@ -2,15 +2,15 @@
 title: "What Transfers Across Protein Pockets? Experience Reuse in Molecular Optimization for Agentic Structure-Based Drug Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32620"
-tags: ["蛋白口袋", "经验复用", "药物设计"]
+tags: ["蛋白口袋", "经验复用", "药物设计Agent"]
 ---
 
 # What Transfers Across Protein Pockets? Experience Reuse in Molecular Optimization for Agentic Structure-Based Drug Design
 
-论文分析蛋白口袋分子优化中的经验复用，发现可迁移信号主要描述编辑与分子而非靶点。
+分析LLM代理在蛋白口袋分子优化中的经验复用键，发现可迁移信号主要描述编辑与分子而非靶点。
 
 [阅读原文](https://arxiv.org/abs/2610.32620)
 

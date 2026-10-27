@@ -2,15 +2,15 @@
 title: "Tradeoff-Aware Territory Design: A Multi-Objective Decision System for Enterprise Customer-to-Seller Allocation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31701"
-tags: ["区域分配", "多目标优化", "B2B GTM"]
+tags: ["客户分配", "多目标优化", "GTM"]
 ---
 
 # Tradeoff-Aware Territory Design: A Multi-Objective Decision System for Enterprise Customer-to-Seller Allocation
 
-论文提出企业客户到销售分配的生产决策系统，结合价值预测、连续性估值与多目标优化。
+论文提出企业 GTM 客户到销售分配决策系统，结合账户价值打分、反事实连续性估值与多目标优化，回测显示分配合规性明显提升。
 
 [阅读原文](https://arxiv.org/abs/2610.31701)
 

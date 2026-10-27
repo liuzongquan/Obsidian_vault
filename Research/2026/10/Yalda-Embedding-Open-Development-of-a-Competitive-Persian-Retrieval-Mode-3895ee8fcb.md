@@ -2,15 +2,15 @@
 title: "Yalda-Embedding: Open Development of a Competitive Persian Retrieval Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32933"
-tags: ["Yalda-Embedding", "波斯语检索", "Qwen3-Embedding"]
+tags: ["Yalda-Embedding", "波斯语检索", "Qwen3"]
 ---
 
 # Yalda-Embedding: Open Development of a Competitive Persian Retrieval Model
 
-发布595.8M参数波斯语检索模型Yalda Embedding，FaMTEB八项任务宏平均0.5488超越同规模基线。
+基于Qwen3-Embedding-0.6B训练波斯语检索模型，FaMTEB八项任务宏平均0.5488，居0.6B模型首位。
 
 [阅读原文](https://arxiv.org/abs/2610.32933)
 

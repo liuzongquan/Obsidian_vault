@@ -2,15 +2,15 @@
 title: "InferSlice: A Reference Architecture for SLO-driven LLM Inference over a Telco Wide-Area Network"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32638"
-tags: ["InferSlice", "LLM推理", "电信广域网"]
+tags: ["InferSlice", "LLM推理", "网络切片"]
 ---
 
 # InferSlice: A Reference Architecture for SLO-driven LLM Inference over a Telco Wide-Area Network
 
-BT与布里斯托大学、NVIDIA提出InferSlice，在电信广域网上实现SLO驱动的分布式LLM推理参考架构。
+提出InferSlice参考架构，在电信广域网上做SLO驱动LLM推理，并给出各并行策略跨站点部署的边界。
 
 [阅读原文](https://arxiv.org/abs/2610.32638)
 

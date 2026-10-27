@@ -2,15 +2,15 @@
 title: "LGMT: A Tool for Testing the Logical Reasoning Reliability of LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32627"
-tags: ["LGMT", "逻辑推理", "变形关系"]
+tags: ["LGMT", "蜕变关系", "逻辑一致性"]
 ---
 
 # LGMT: A Tool for Testing the Logical Reasoning Reliability of LLMs
 
-LGMT用一阶逻辑变形关系检测LLM逻辑推理不一致，六个模型不一致率20.84%-29.44%。
+开源工具LGMT用一阶逻辑蜕变关系检测LLM推理不一致，在3091组基准上发现20.84%-29.44%不一致率。
 
 [阅读原文](https://arxiv.org/abs/2610.32627)
 

@@ -2,15 +2,15 @@
 title: "World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Video"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 84
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.01202"
-tags: ["World from Motion", "4D重建", "3DGS"]
+tags: ["运动重建世界", "4D重建", "动态高斯"]
 ---
 
 # World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Video
 
-提出从单目视频生成可自由渲染动态3D高斯的方法，在4D重建上达新SOTA。
+提出World from Motion从单目视频生成可自由渲染动态3D高斯，利用视频模型补全新视角与运动，刷新4D重建SOTA。
 
 [阅读原文](https://arxiv.org/abs/2607.01202)
 

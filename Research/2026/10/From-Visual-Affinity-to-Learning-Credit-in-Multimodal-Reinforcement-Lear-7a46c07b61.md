@@ -2,15 +2,15 @@
 title: "From Visual Affinity to Learning Credit in Multimodal Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32324"
-tags: ["OVC", "多模态强化学习", "信用分配"]
+tags: ["OVC", "多模态强化学习", "视觉信用"]
 ---
 
 # From Visual Affinity to Learning Credit in Multimodal Reinforcement Learning
 
-OVC按结果校准视觉证据并分配token级信用，在六个多模态基准上较GSPO提升1.86-2.39个百分点。
+论文提出 Outcome-Conditioned Visual Credit 插件框架，按结果校准视觉证据的 token 级信用分配，在 GSPO 基础上六基准平均提升 1.86-2.39 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.32324)
 

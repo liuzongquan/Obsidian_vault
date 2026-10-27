@@ -2,15 +2,15 @@
 title: "DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32969"
 tags: ["DexPort", "灵巧手", "数据采集"]
 ---
 
 # DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection
 
-提出手持式灵巧手数据采集接口DexPort，用技能选择替代逐关节遥操作，真实任务成功率提升至78%。
+提出DexPort手持灵巧手数据采集接口，用技能选择替代逐关节遥操作，采集2500余条演示并训练视觉运动策略。
 
 [阅读原文](https://arxiv.org/abs/2610.32969)
 

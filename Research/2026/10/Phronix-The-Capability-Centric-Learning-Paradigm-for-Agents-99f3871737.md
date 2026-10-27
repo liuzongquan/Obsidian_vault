@@ -2,15 +2,15 @@
 title: "Phronix: The Capability-Centric Learning Paradigm for Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31789"
-tags: ["Phronix", "能力学习", "Token节省"]
+tags: ["Phronix", "能力学习", "技能复用"]
 ---
 
 # Phronix: The Capability-Centric Learning Paradigm for Agents
 
-Phronix让智能体从执行中提取可复用能力，首次尝试解决重复任务成功率达93-95%。
+论文提出能力中心学习范式 Phronix，通过预测-验证-修正循环让 Agent 从自身执行中沉淀可复用能力，重复任务首次成功率 93-95%。
 
 [阅读原文](https://arxiv.org/abs/2610.31789)
 

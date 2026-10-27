@@ -2,15 +2,15 @@
 title: "MoE-SpAc: Efficient MoE Inference Based on Speculative Activation Utility in Heterogeneous Edge Scenarios"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.09983"
-tags: ["MoE-SpAc", "投机解码", "边缘推理"]
+tags: ["MoE-SpAc", "投机激活", "边缘推理"]
 ---
 
 # MoE-SpAc: Efficient MoE Inference Based on Speculative Activation Utility in Heterogeneous Edge Scenarios
 
-把投机解码用作专家预取的MoE边缘推理框架，TPS提升42%，较标准基线平均4.04倍加速。
+提出MoE-SpAc利用投机解码预测专家激活，在异构边缘场景实现MoE推理，TPS较SOTA基线提升42%。
 
 [阅读原文](https://arxiv.org/abs/2603.09983)
 

@@ -2,15 +2,15 @@
 title: "PAIR-SAFE: A Paired-Agent Approach for Runtime Auditing and Refining AI-Mediated Mental Health Support"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.12754"
-tags: ["PAIR-SAFE", "Judge审核", "MITI-4"]
+tags: ["PAIR-SAFE", "心理健康", "MITI-4"]
 ---
 
 # PAIR-SAFE: A Paired-Agent Approach for Runtime Auditing and Refining AI-Mediated Mental Health Support
 
-提出应答Agent+评审Agent的PAIR-SAFE框架，依据MITI-4在运行中审计并实时修正心理健康支持回复。
+提出PAIR-SAFE双智能体框架，用MITI-4 Judge实时审核心理健康支持回复，专家评估显示关系质量提升。
 
 [阅读原文](https://arxiv.org/abs/2601.12754)
 

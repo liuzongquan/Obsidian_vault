@@ -2,15 +2,15 @@
 title: "MPQ: A Message-Passing View of Post-Training Quantization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32127"
 tags: ["MPQ", "后训练量化", "消息传递"]
 ---
 
 # MPQ: A Message-Passing View of Post-Training Quantization
 
-MPQ将逐行PTQ视为离散码本后验推断，保留软后验信息，在Llama、Qwen、Mistral上改善困惑度。
+论文把逐行后训练量化视为离散码本后验推断并提出 MPQ 保留软后验信息，在 Llama、Qwen、Mistral 的 2-4 bit 量化上改善困惑度与零样本精度。
 
 [阅读原文](https://arxiv.org/abs/2610.32127)
 

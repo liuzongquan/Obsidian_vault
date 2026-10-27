@@ -2,15 +2,15 @@
 title: "DeepOpen: Decision-Oriented Intent Classification on BANKING77 and CLINC150"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31104"
 tags: ["DeepOpen", "意图分类", "BANKING77"]
 ---
 
 # DeepOpen: Decision-Oriented Intent Classification on BANKING77 and CLINC150
 
-提出DeepOpen意图分类框架，BANKING77测试准确率94.12%，但作者指出相对历史检查点提升不显著。
+提出面向决策的意图分类框架DeepOpen，在BANKING77达94.12%准确率，但分析显示未建立可靠增益。
 
 [阅读原文](https://arxiv.org/abs/2610.31104)
 

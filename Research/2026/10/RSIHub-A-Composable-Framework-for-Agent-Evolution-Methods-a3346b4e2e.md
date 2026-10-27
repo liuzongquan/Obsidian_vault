@@ -2,15 +2,15 @@
 title: "RSIHub: A Composable Framework for Agent-Evolution Methods"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32253"
-tags: ["RSIHub", "智能体进化", "开源框架"]
+tags: ["RSIHub", "Agent进化", "开源框架"]
 ---
 
 # RSIHub: A Composable Framework for Agent-Evolution Methods
 
-RSIHub提供可组合的开源智能体进化框架，统一执行评估并复现AHE、GEPA等方法。
+论文开源 RSIHub 框架，用可组合算子与 recipe 统一 Agent 进化方法的构建、对比与扩展，最大 pass@1 提升 13.5 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.32253)
 

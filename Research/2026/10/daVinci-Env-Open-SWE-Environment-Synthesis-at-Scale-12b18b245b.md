@@ -2,15 +2,15 @@
 title: "daVinci-Env: Open SWE Environment Synthesis at Scale"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 86
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.13023"
-tags: ["OpenSWE", "SWE-bench", "环境合成"]
+tags: ["OpenSWE", "SWE智能体", "Docker环境"]
 ---
 
 # daVinci-Env: Open SWE Environment Synthesis at Scale
 
-开源45320个可执行Docker环境的SWE智能体训练框架，32B/72B在SWE-bench Verified达66.0%。
+发布OpenSWE大规模透明SWE智能体训练框架，含45,320个Docker环境，OpenSWE-72B在SWE-bench Verified达66.0%。
 
 [阅读原文](https://arxiv.org/abs/2603.13023)
 

@@ -2,15 +2,15 @@
 title: "When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32431"
-tags: ["MART-GRPO", "VLA", "强化学习"]
+tags: ["MART-GRPO", "VLA 强化学习", "OpenVLA-OFT"]
 ---
 
 # When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning
 
-Martingale GRPO用VLM定位错误与恢复边界并截断失败反馈，在RoboTwin 2.0上提升成功率。
+论文提出 Martingale GRPO，用 VLM 定位最后一次未恢复错误并截断失败反馈，在 RoboTwin 2.0 上提升 OpenVLA-OFT 成功率。
 
 [阅读原文](https://arxiv.org/abs/2610.32431)
 

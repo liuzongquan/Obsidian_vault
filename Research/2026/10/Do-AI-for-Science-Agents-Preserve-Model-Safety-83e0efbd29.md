@@ -2,15 +2,15 @@
 title: "Do AI-for-Science Agents Preserve Model Safety?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32045"
-tags: ["AI4Science", "安全对齐", "Agent Harness"]
+tags: ["科学 Agent", "安全对齐", "自适应攻击"]
 ---
 
 # Do AI-for-Science Agents Preserve Model Safety?
 
-论文测试五个AI-for-Science智能体框架，发现引入harness后有害请求合规率和攻击成功率上升。
+论文评测五种科学 Agent harness 在 50 个有害化学请求下的表现，发现 harness 会提升有害服从率，原本失效的自适应攻击变得高度有效。
 
 [阅读原文](https://arxiv.org/abs/2610.32045)
 

@@ -2,15 +2,15 @@
 title: "SWE-Shift: Evaluating Coding Agents in Evolving Workspaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32196"
-tags: ["SWE-Shift", "编码智能体", "动态工作区"]
+tags: ["SWE-Shift", "编码 Agent", "GPT-6 Astra"]
 ---
 
 # SWE-Shift: Evaluating Coding Agents in Evolving Workspaces
 
-SWE-Shift评测编码智能体执行中遭遇变更的能力，GPT-6 Astra成功率从67.35%降至24.79%。
+论文提出 SWE-Shift 基准，在任务执行中途引入工作区变更评估编码 Agent，17 个系统中 GPT-6 Astra 成功率从 67.35% 降至 24.79%。
 
 [阅读原文](https://arxiv.org/abs/2610.32196)
 

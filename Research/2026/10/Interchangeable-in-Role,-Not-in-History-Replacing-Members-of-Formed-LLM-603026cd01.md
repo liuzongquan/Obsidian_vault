@@ -2,15 +2,15 @@
 title: "Interchangeable in Role, Not in History: Replacing Members of Formed LLM Teams"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.05279"
-tags: ["多智能体团队", "成员替换", "协作笔记"]
+tags: ["多智能体", "成员替换", "团队记忆"]
 ---
 
 # Interchangeable in Role, Not in History: Replacing Members of Formed LLM Teams
 
-实验表明替换LLM团队成员后，即使新成员同角色且带笔记，仍不及原团队表现且沟通成本更高。
+通过单席位替换实验发现，LLM团队成员不能仅凭角色互换，团队历史与座位决定替换效果。
 
 [阅读原文](https://arxiv.org/abs/2609.05279)
 

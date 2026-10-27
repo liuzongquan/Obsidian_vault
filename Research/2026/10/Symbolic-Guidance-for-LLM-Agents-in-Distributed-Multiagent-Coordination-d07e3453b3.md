@@ -2,15 +2,15 @@
 title: "Symbolic Guidance for LLM Agents in Distributed Multiagent Coordination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.31963"
-tags: ["符号引导", "多智能体协调", "自主性"]
+tags: ["符号引导", "多智能体协调", "AgentsNet"]
 ---
 
 # Symbolic Guidance for LLM Agents in Distributed Multiagent Coordination
 
-提出符号引导分类法SGT，发现中等自主性（部分伪代码引导）优于完全自主与完全规定式执行。
+提出符号引导分类法，在AgentsNet上发现中等自主度（部分伪代码引导）优于完全自主与完全规定。
 
 [阅读原文](https://arxiv.org/abs/2609.31963)
 

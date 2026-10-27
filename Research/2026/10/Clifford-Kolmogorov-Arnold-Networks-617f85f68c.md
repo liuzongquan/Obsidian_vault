@@ -2,15 +2,15 @@
 title: "Clifford Kolmogorov-Arnold Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.05977"
 tags: ["ClKAN", "Clifford代数", "KAN"]
 ---
 
 # Clifford Kolmogorov-Arnold Networks
 
-提出ClKAN，在Clifford代数空间做函数逼近，用随机拟蒙特卡洛网格缓解维度爆炸。
+提出Clifford Kolmogorov-Arnold网络ClKAN，用随机拟蒙特卡洛网格应对高维代数扩展，并在物理任务上验证。
 
 [阅读原文](https://arxiv.org/abs/2602.05977)
 

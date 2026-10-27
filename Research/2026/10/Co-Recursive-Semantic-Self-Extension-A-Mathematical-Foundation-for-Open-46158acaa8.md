@@ -3,14 +3,14 @@ title: "Co-Recursive Semantic Self-Extension: A Mathematical Foundation for Open
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31097"
 tags: ["语义自扩展", "开放式智能", "Kolmogorov复杂度"]
 ---
 
 # Co-Recursive Semantic Self-Extension: A Mathematical Foundation for Open-Ended Intelligence
 
-从Kant与Gödel出发论证固定架构无法产生不可约算法信息，提出以外部持久记忆实现语义自扩展。
+从Kant与Gödel出发论证固定架构的表示极限，提出语义自扩展作为开放式智能设计原则。
 
 [阅读原文](https://arxiv.org/abs/2610.31097)
 

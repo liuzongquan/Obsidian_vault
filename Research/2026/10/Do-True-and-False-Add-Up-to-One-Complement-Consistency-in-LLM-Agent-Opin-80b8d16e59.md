@@ -2,15 +2,15 @@
 title: "Do \"True\" and \"False\" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32874"
-tags: ["互补一致性", "观点模拟", "概率校准"]
+tags: ["互补一致性", "意见模拟", "Qwen3-4B"]
 ---
 
 # Do "True" and "False" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations
 
-论文测试LLM智能体观点模拟中互补表述概率和是否为一，三个小模型均出现不一致。
+检验LLM代理观点模拟中命题与其否定形式的概率互补性，三个小模型均出现报告和大于1的系统偏差。
 
 [阅读原文](https://arxiv.org/abs/2610.32874)
 

@@ -2,15 +2,15 @@
 title: "SemantEq: Faithful Bidirectional Equivalence of Formal Statements"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32919"
 tags: ["SemantEq", "形式化等价", "Lean 4"]
 ---
 
 # SemantEq: Faithful Bidirectional Equivalence of Formal Statements
 
-SemantEq用允许步骤链定义形式陈述等价并审计证明，非等价对误接受为0，等价对召回提至81.1%。
+提出基于证明项与允许变换链的形式语句等价关系，SemantEq-Eval在ProofNetVerif上达100%精度、65.6%召回。
 
 [阅读原文](https://arxiv.org/abs/2610.32919)
 

@@ -2,15 +2,15 @@
 title: "VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.07973"
-tags: ["VORL-EXPLORE", "多机器人探索", "执行保真度"]
+tags: ["VORL", "多机器人探索", "执行保真度"]
 ---
 
 # VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments
 
-提出学习与规划混合的多机器人探索框架，用执行保真度耦合Voronoi分配降低重叠与重规划。
+提出VORL-EXPLORE混合学习规划框架，用执行保真度耦合Voronoi分配与局部RL，提升动态环境多机器人探索。
 
 [阅读原文](https://arxiv.org/abs/2603.07973)
 

@@ -2,15 +2,15 @@
 title: "Latent space configuration for neural network finetuning, fast ranking, and embedding dimensionality reduction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.29295"
-tags: ["潜在空间配置", "近似检索", "ArcFace"]
+tags: ["潜在空间配置", "快速检索", "FaceNet"]
 ---
 
 # Latent space configuration for neural network finetuning, fast ranking, and embedding dimensionality reduction
 
-用潜空间配置方法微调嵌入空间以加速top-K检索，GPU最高3倍、CPU 40%加速。
+提出潜在空间配置方法微调IResNet50并设计结构化检索算法，在GPU上最多加速3倍且降维仍提升rank-N指标。
 
 [阅读原文](https://arxiv.org/abs/2610.29295)
 

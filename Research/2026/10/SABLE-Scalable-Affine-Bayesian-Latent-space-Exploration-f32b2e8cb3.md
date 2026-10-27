@@ -2,15 +2,15 @@
 title: "SABLE: Scalable Affine Bayesian Latent-space Exploration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31495"
 tags: ["SABLE", "贝叶斯优化", "潜空间"]
 ---
 
 # SABLE: Scalable Affine Bayesian Latent-space Exploration
 
-提出面向超高维潜空间的贝叶斯优化方法SABLE，用仿射代理与有限时程范数调度提升样本效率。
+提出SABLE高维潜空间贝叶斯优化方法，通过仿射代理分解与重压缩将决策时间降至数十毫秒。
 
 [阅读原文](https://arxiv.org/abs/2610.31495)
 

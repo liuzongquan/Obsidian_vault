@@ -2,15 +2,15 @@
 title: "Retiming Robot Demonstrations with a Learned Speed Prior"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32676"
 tags: ["速度先验", "机器人示教", "VLA策略"]
 ---
 
 # Retiming Robot Demonstrations with a Learned Speed Prior
 
-论文学习演示速度先验并重定时机器人示教，真实机器人叠杯耗时3.50秒，比默认策略快1.72倍。
+从大规模示教数据学习速度先验为演示重定时，RoboLab 120任务成功率提升且抖动减半，真机叠杯快1.72倍。
 
 [阅读原文](https://arxiv.org/abs/2610.32676)
 

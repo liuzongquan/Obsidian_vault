@@ -2,15 +2,15 @@
 title: "Lifelong Context Adaptation through Bidirectional Memory-Skill Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32295"
-tags: ["MemCryst", "记忆技能", "终身学习"]
+tags: ["MemCryst", "记忆技能", "ALFWorld"]
 ---
 
 # Lifelong Context Adaptation through Bidirectional Memory-Skill Learning
 
-MemCryst让冻结语言模型双向学习记忆与技能，ALFWorld联合服务成功率达63.17%。
+论文提出 MemCryst，在冻结语言模型下让记忆与技能双向互促，ALFWorld 上联合服务成功率 63.17%，高于仅记忆的 59.83%。
 
 [阅读原文](https://arxiv.org/abs/2610.32295)
 

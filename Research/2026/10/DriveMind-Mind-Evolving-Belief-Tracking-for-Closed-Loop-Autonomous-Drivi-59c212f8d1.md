@@ -2,15 +2,15 @@
 title: "DriveMind: Mind-Evolving Belief Tracking for Closed-Loop Autonomous Driving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32069"
 tags: ["DriveMind", "信念跟踪", "自动驾驶"]
 ---
 
 # DriveMind: Mind-Evolving Belief Tracking for Closed-Loop Autonomous Driving
 
-DriveMind在MLLM驾驶框架中维护多假设信念，Bench2Drive驾驶分从68.50提升至81.37。
+论文提出 DriveMind，用类粒子滤波的信念跟踪并行保留多个场景假设，Bench2Drive 驾驶得分从 68.50 提升至 81.37。
 
 [阅读原文](https://arxiv.org/abs/2610.32069)
 

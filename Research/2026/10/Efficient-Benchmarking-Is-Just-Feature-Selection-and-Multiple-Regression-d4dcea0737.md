@@ -2,15 +2,15 @@
 title: "Efficient Benchmarking Is Just Feature Selection and Multiple Regression"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 77
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25773"
-tags: ["mRMR", "基准预测", "核岭回归"]
+tags: ["mRMR", "核岭回归", "基准预测"]
 ---
 
 # Efficient Benchmarking Is Just Feature Selection and Multiple Regression
 
-将高效基准评测重述为特征选择加多元回归，用核岭回归与mRMR选题目显著降低预测误差。
+将高效基准评测重构为特征选择与多元回归，用核岭回归和mRMR选子集，降低预测误差并提升排序相关性。
 
 [阅读原文](https://arxiv.org/abs/2605.25773)
 

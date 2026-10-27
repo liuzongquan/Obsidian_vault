@@ -2,15 +2,15 @@
 title: "Don't Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31846"
-tags: ["Self-Direction", "低秩适配器", "智能体纠错"]
+tags: ["低秩适配器", "经验复用", "GAIA"]
 ---
 
 # Don't Forget What You Just Learned: Self-Directed Repair Turns Agent Mistakes Into Lasting Lessons
 
-Self-Direction把智能体失败反思蒸馏为低秩适配器，整体成功率提升8.9至17个百分点。
+论文提出 Self-Direction，把 Agent 失败反思蒸馏为约 0.02% 参数的低秩适配器并持久复用，在 GAIA 等基准提升成功率 8.9-17.0 个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.31846)
 

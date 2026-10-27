@@ -2,15 +2,15 @@
 title: "Beyond Channel Data: Configuration-Enriched Radio Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32542"
-tags: ["射频基础模型", "信道配置", "嵌入先验"]
+tags: ["Radio Foundation Model", "信道配置", "嵌入先验"]
 ---
 
 # Beyond Channel Data: Configuration-Enriched Radio Foundation Models
 
-论文将信道配置信息注入射频基础模型预训练，在标签稀缺下游任务中提供有效归纳先验。
+将信道配置信息注入射频基础模型预训练，在LoS/NLoS分类、定时提前与波束选择任务上优于基线。
 
 [阅读原文](https://arxiv.org/abs/2610.32542)
 

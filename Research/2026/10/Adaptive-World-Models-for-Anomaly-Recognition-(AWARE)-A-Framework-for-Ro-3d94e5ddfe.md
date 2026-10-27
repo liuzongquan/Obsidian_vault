@@ -3,14 +3,14 @@ title: "Adaptive World-Models for Anomaly Recognition (AWARE): A Framework for R
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32742"
-tags: ["AWARE", "世界模型", "机器人异常检测"]
+tags: ["AWARE", "世界模型", "异常检测"]
 ---
 
 # Adaptive World-Models for Anomaly Recognition (AWARE): A Framework for Robot Dynamics Prediction and Introspection
 
-提出AWARE世界模型，仅用外部摄像头估计机器人动力学，异常分类较最强基线提升26%，故障定位准确率88%。
+提出AWARE世界模型，仅凭外部摄像头估计机器人动力学并检测异常，分类提升26%，可定位故障电机。
 
 [阅读原文](https://arxiv.org/abs/2610.32742)
 

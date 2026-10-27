@@ -2,15 +2,15 @@
 title: "Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32285"
-tags: ["TraceTrial-Bench", "Agent Harness", "故障归因"]
+tags: ["harness", "失败归因", "评测基准"]
 ---
 
 # Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution
 
-TraceTrial-Bench从七组件评测智能体框架可靠性，3420次运行中31.1%任务成功但违反至少一项框架标准。
+论文提出 TraceTrial-Bench，从七个维度评估 Agent harness 可靠性，3420 次运行中 harness 得分 59.8%-72.0%，31.1% 的运行任务成功但违反至少一项 harness 标准。
 
 [阅读原文](https://arxiv.org/abs/2610.32285)
 

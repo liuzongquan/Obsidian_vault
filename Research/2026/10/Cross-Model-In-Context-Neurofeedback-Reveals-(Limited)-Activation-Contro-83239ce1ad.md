@@ -2,15 +2,15 @@
 title: "Cross-Model In-Context Neurofeedback Reveals (Limited) Activation Control in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20179"
-tags: ["神经反馈", "激活控制", "可解释性"]
+tags: ["神经反馈", "激活控制", "激活监控"]
 ---
 
 # Cross-Model In-Context Neurofeedback Reveals (Limited) Activation Control in LLMs
 
-用上下文神经反馈实验检验LLM对自身激活的控制能力，十个模型中三个持续表现出小幅控制效应。
+用上下文神经反馈测试10个开源模型对自身激活的控制，3个模型显示小幅一致控制效应，但尚难欺骗激活监控。
 
 [阅读原文](https://arxiv.org/abs/2610.20179)
 

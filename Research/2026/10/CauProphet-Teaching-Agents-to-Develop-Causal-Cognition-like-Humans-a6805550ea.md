@@ -2,15 +2,15 @@
 title: "CauProphet: Teaching Agents to Develop Causal Cognition like Humans"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32477"
-tags: ["CauProphet", "因果认知", "长期任务"]
+tags: ["CauProphet", "因果认知", "Agent 记忆"]
 ---
 
 # CauProphet: Teaching Agents to Develop Causal Cognition like Humans
 
-CauProphet让智能体构建并更新因果信念，金融研究中预测准确率从21.3%升至28.6%。
+论文提出 CauProphet，让 Agent 构建并持续更新因果信念与因果认知，金融研究中与次日收益的平均秩相关比基线提升 25.4%，动态场景预测准确率从 21.3% 升至 28.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.32477)
 

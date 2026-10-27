@@ -2,15 +2,15 @@
 title: "Prediction-Powered Data Fusion for Treatment Effect Estimation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.12332"
-tags: ["AIPW-Fusion", "数据融合", "因果效应"]
+tags: ["AIPW-Fusion", "数据融合", "治疗效应"]
 ---
 
 # Prediction-Powered Data Fusion for Treatment Effect Estimation
 
-提出保留RCT无偏性同时借用观测数据精度的融合框架，含ATE估计量与两个CATE学习器。
+提出融合RCT与观察数据的治疗效应估计框架，构建AIPW-Fusion与两个CATE学习器，在保留无偏性同时借力大样本。
 
 [阅读原文](https://arxiv.org/abs/2610.12332)
 

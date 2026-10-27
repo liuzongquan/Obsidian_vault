@@ -3,14 +3,14 @@ title: "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2510.17753"
-tags: ["人机交互", "认知负荷", "心理学综述"]
+tags: ["人机交互", "心理三要素", "认知卸载"]
 ---
 
 # Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts
 
-综述人机交互对认知、行为与情绪的影响，提出TRIAD递归框架刻画能力增强与技能退化等权衡。
+综述人机交互对认知、行为与情绪的影响，提出TRIAD递归框架，讨论依赖、技能侵蚀与伦理风险。
 
 [阅读原文](https://arxiv.org/abs/2510.17753)
 

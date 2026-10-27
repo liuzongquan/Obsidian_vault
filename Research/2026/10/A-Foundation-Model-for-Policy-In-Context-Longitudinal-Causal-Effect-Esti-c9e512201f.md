@@ -2,15 +2,15 @@
 title: "A Foundation Model for Policy In-Context Longitudinal Causal Effect Estimation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32863"
-tags: ["PICLE-PFN", "纵向因果", "基础模型"]
+tags: ["PICLE-PFN", "因果效应估计", "基础模型"]
 ---
 
 # A Foundation Model for Policy In-Context Longitudinal Causal Effect Estimation
 
-PICLE-PFN以先验拟合网络做纵向因果效应估计，一次前向预测CAPO且校准更优。
+首个支持动态处理策略的纵向因果效应基础模型，单次前向预测潜在结果并改善不确定性校准。
 
 [阅读原文](https://arxiv.org/abs/2610.32863)
 

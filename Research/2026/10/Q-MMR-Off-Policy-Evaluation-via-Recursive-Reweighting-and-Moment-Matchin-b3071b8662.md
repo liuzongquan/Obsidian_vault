@@ -2,15 +2,15 @@
 title: "Q-MMR: Off-Policy Evaluation via Recursive Reweighting and Moment Matching"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.06474"
-tags: ["Q-MMR", "离线策略评估", "矩匹配"]
+tags: ["Q-MMR", "离策略评估", "矩匹配"]
 ---
 
 # Q-MMR: Off-Policy Evaluation via Recursive Reweighting and Moment Matching
 
-提出Q-MMR离线策略评估框架，用递归重加权与矩匹配在仅可实现Q^π下给出有限样本保证。
+提出Q-MMR离策略评估框架，通过递归重加权与矩匹配学习数据点权重，并给出维度无关的有限样本保证。
 
 [阅读原文](https://arxiv.org/abs/2605.06474)
 

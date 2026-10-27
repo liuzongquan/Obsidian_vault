@@ -2,15 +2,15 @@
 title: "ArtifactArena: Evaluating Models by What They Build in the Physical World"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06511"
-tags: ["ArtifactArena", "机器人竞技", "Elo评测"]
+tags: ["ArtifactArena", "物理世界评测", "机器人竞赛"]
 ---
 
 # ArtifactArena: Evaluating Models by What They Build in the Physical World
 
-提出ArtifactArena，让模型在物理接地的机器人竞技场中构建工件，并用Elo排名评测前沿模型。
+提出ArtifactArena开放式平台，让模型在仿真竞技场设计机器人，并用Elo排名评估物理世界工程能力。
 
 [阅读原文](https://arxiv.org/abs/2610.06511)
 

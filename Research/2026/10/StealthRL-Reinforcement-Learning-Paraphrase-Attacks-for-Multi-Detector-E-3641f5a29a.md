@@ -2,15 +2,15 @@
 title: "StealthRL: Reinforcement Learning Paraphrase Attacks for Multi-Detector Evasion of AI-Text Detectors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2602.08934"
-tags: ["StealthRL", "AI文本检测", "改写攻击"]
+tags: ["StealthRL", "改写攻击", "AI文本检测"]
 ---
 
 # StealthRL: Reinforcement Learning Paraphrase Attacks for Multi-Detector Evasion of AI-Text Detectors
 
-提出StealthRL强化学习改写攻击，使多个AI文本检测器TPR@1%FPR降至0.024并可迁移。
+提出StealthRL强化学习改写攻击，在保持语义下将多检测器平均TPR@1%FPR压至0.024，并可迁移。
 
 [阅读原文](https://arxiv.org/abs/2602.08934)
 

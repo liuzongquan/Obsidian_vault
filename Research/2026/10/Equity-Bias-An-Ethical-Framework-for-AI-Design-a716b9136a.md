@@ -2,15 +2,15 @@
 title: "Equity Bias: An Ethical Framework for AI Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-26T12:00:00+08:00"
+score: 70
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.21907"
-tags: ["Equity Bias", "AI伦理", "解释学"]
+tags: ["Equity Bias", "AI伦理", "诠释学"]
 ---
 
 # Equity Bias: An Ethical Framework for AI Design
 
-提出Equity Bias伦理框架，主张让偏差透明可争议，并给出三阶段AI生命周期方法。
+提出Equity Bias伦理框架，将AI视为解释性主体，通过三阶段生命周期使偏见透明且可争议。
 
 [阅读原文](https://arxiv.org/abs/2604.21907)
 

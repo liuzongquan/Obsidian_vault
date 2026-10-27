@@ -2,15 +2,15 @@
 title: "Evidence-Grounded SLM Behavioral Prediction Architecture for Future Assistance Use"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 68
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32193"
 tags: ["ELBP", "小语言模型", "行为预测"]
 ---
 
 # Evidence-Grounded SLM Behavioral Prediction Architecture for Future Assistance Use
 
-ELBP用确定性处理、双视图表示与小模型预测做本地行为预测，Qwen2.5-3B取得0.80 F1。
+论文提出四层 ELBP 架构，用 3B 以下小模型做端侧交互行为预测，最佳配置 Qwen2.5-3B 取得 0.80 的 F1。
 
 [阅读原文](https://arxiv.org/abs/2610.32193)
 

@@ -2,15 +2,15 @@
 title: "AgentGUI: An Interface for Observing and Steering Long-Running AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.26300"
-tags: ["AgentGUI", "Agent可视化", "漂移防护"]
+tags: ["AgentGUI", "智能体监控", "轨迹可视化"]
 ---
 
 # AgentGUI: An Interface for Observing and Steering Long-Running AI Agents
 
-开源本地GUI工具AgentGUI，用于观察与干预长时运行Agent，识别关键要素提速38%。
+发布AgentGUI本地界面用于观察与引导长时AI智能体，用户研究识别关键要素时间缩短38%，并演示漂移预防。
 
 [阅读原文](https://arxiv.org/abs/2607.26300)
 

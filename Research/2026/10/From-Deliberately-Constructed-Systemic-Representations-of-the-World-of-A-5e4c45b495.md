@@ -2,15 +2,15 @@
 title: "From Deliberately Constructed Systemic Representations of the World of Activity to Dialogue: A Five-Level Communication Architecture for Strong Language-Based ASI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-10-26T12:00:00+08:00"
+score: 70
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32869"
-tags: ["五层通信", "ASI", "系统表征"]
+tags: ["五层通信架构", "系统活动论", "ASI"]
 ---
 
 # From Deliberately Constructed Systemic Representations of the World of Activity to Dialogue: A Five-Level Communication Architecture for Strong Language-Based ASI
 
-论文提出面向强语言ASI的五层通信架构，强调上下文无法呈现话语形成的系统表征基础。
+提出面向强语言ASI的五层消息构建与理解架构，主张上下文无法承载话语形成的基础表征。
 
 [阅读原文](https://arxiv.org/abs/2610.32869)
 

@@ -2,15 +2,15 @@
 title: "Financial Context-Rich Strategy for Actor-Critic based Agents: A Deep Reinforcement Learning Approach for Stock Trading"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 62
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32237"
-tags: ["股票交易", "深度强化学习", "情绪分析"]
+tags: ["深度强化学习", "股票交易", "情绪分析"]
 ---
 
 # Financial Context-Rich Strategy for Actor-Critic based Agents: A Deep Reinforcement Learning Approach for Stock Trading
 
-论文比较A2C、PPO、DDPG、TD3、SAC等DRL交易智能体在融入情绪分析后的收益与风险表现。
+论文比较 A2C、PPO 与 DDPG、TD3、SAC 在融合情绪分析的股票交易策略中的表现，策略优化结合 Q 学习的 Agent 在收益与风险控制上更优。
 
 [阅读原文](https://arxiv.org/abs/2610.32237)
 

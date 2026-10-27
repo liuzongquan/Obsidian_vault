@@ -3,14 +3,14 @@ title: "MedInsightBench: Evaluating Medical Analytics Agents Through Multi-Step 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.13297"
-tags: ["MedInsightBench", "医学智能体", "多模态分析"]
+tags: ["MedInsightBench", "医学智能体", "多模态"]
 ---
 
 # MedInsightBench: Evaluating Medical Analytics Agents Through Multi-Step Insight Discovery in Multimodal Medical Data
 
-发布含332个医学案例的MedInsightBench基准，并提出MedInsightAgent智能体框架提升多模态医学洞察发现。
+发布MedInsightBench含332个医学案例，评测多模态模型多步洞察发现能力并提出MedInsightAgent。
 
 [阅读原文](https://arxiv.org/abs/2512.13297)
 

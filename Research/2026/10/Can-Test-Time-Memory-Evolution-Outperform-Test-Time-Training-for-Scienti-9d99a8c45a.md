@@ -2,15 +2,15 @@
 title: "Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32046"
-tags: ["TTME", "测试时适应", "科学发现"]
+tags: ["TTME", "测试时记忆", "科学发现"]
 ---
 
 # Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?
 
-TTME以测试时外部记忆演化替代权重更新，在五个数学任务上超过TTT并大幅降低算力。
+论文提出 Test-Time Memory Evolution 替代测试时训练，五个数学任务上均优于 TTT，同时减少 82.8%-84.6% 的 FLOPs。
 
 [阅读原文](https://arxiv.org/abs/2610.32046)
 

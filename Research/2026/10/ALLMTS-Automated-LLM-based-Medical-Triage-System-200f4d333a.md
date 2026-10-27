@@ -2,15 +2,15 @@
 title: "ALLMTS: Automated LLM-based Medical Triage System"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32469"
-tags: ["ALLMTS", "医疗分诊", "临床指南"]
+tags: ["ALLMTS", "电话分诊", "临床指南"]
 ---
 
 # ALLMTS: Automated LLM-based Medical Triage System
 
-ALLMTS让LLM执行护士分诊指南，566个场景准确率0.95，并将过度分诊率压至0.02。
+论文提出 ALLMTS，让 LLM 执行护士使用的分诊指南而非直接判断，566 个场景准确率 0.95，过度分诊率降至 2% 以下。
 
 [阅读原文](https://arxiv.org/abs/2610.32469)
 

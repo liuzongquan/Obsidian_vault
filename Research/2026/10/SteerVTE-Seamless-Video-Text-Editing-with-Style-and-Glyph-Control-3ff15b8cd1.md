@@ -2,15 +2,15 @@
 title: "SteerVTE: Seamless Video Text Editing with Style and Glyph Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-10-26T12:00:00+08:00"
+score: 80
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.23254"
 tags: ["SteerVTE", "视频文字编辑", "字形控制"]
 ---
 
 # SteerVTE: Seamless Video Text Editing with Style and Glyph Control
 
-提出SteerVTE，通过风格与字形控制驱动冻结视频扩散模型做精确视频文字编辑，并构建百万级数据集。
+提出SteerVTE统一框架，用风格与字形控制冻结视频扩散模型进行视频文字编辑，并构建百万级数据集。
 
 [阅读原文](https://arxiv.org/abs/2606.23254)
 

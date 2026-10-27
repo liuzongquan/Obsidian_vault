@@ -3,14 +3,14 @@ title: "Testing Transformer Learnability on the Arithmetic Sequence of Rooted Tr
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2512.01870"
-tags: ["Transformer可学习性", "算术序列", "GPT-2"]
+tags: ["GPT-2", "算术序列", "可学习性"]
 ---
 
 # Testing Transformer Learnability on the Arithmetic Sequence of Rooted Trees
 
-用GPT-2架构在10^11个整数树序列上训练，词准确率约0.4，并能在远超训练区间的测试块上保持性能。
+用GPT-2从头训练素数分解树序列，词准确率约0.4并显著高于HMM基线，且在远超训练区间仍稳定。
 
 [阅读原文](https://arxiv.org/abs/2512.01870)
 

@@ -2,15 +2,15 @@
 title: "SkillPyramid: A Hierarchical Skill Consolidation Framework for Self-Evolving Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 82
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2606.03692"
 tags: ["SkillPyramid", "技能巩固", "自进化智能体"]
 ---
 
 # SkillPyramid: A Hierarchical Skill Consolidation Framework for Self-Evolving Agents
 
-提出分层技能巩固框架SkillPyramid，在ALFWorld等任务上平均奖励提升38.0%、执行步数减少27.7%。
+提出SkillPyramid层级技能巩固框架，在ALFWorld等三环境平均奖励提升38.0%、执行步数减少27.7%。
 
 [阅读原文](https://arxiv.org/abs/2606.03692)
 

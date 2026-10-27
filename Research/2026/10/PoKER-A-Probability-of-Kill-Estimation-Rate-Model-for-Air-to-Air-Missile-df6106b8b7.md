@@ -3,14 +3,14 @@ title: "PoKER: A Probability of Kill Estimation Rate Model for Air-to-Air Missil
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32864"
-tags: ["PoKER", "空空导弹", "杀伤概率"]
+tags: ["PoKER", "杀伤概率", "超视距空战"]
 ---
 
 # PoKER: A Probability of Kill Estimation Rate Model for Air-to-Air Missiles Using Machine Learning on Stochastic Targets
 
-提出PoKER模型，用机器学习结合目标随机行为预测超视距空空导弹杀伤概率。
+提出PoKER机器学习模型，结合目标随机行为与脱靶量预测空空导弹杀伤概率，用于超视距作战决策。
 
 [阅读原文](https://arxiv.org/abs/2610.32864)
 

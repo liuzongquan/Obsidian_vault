@@ -3,14 +3,14 @@ title: "Better Reward Models Are Not Always Less Biased: Social Alignment Beyond
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.05003"
 tags: ["奖励模型", "社会对齐", "偏见评估"]
 ---
 
 # Better Reward Models Are Not Always Less Biased: Social Alignment Beyond Standard Reward Benchmarks
 
-将奖励模型评估扩展到偏见、安全、道德等四领域，发现基准分数难以反映社会偏好表现。
+将奖励模型评估扩展至偏见、安全、道德与伦理推理，发现基准高分未必代表更好的社会对齐。
 
 [阅读原文](https://arxiv.org/abs/2605.05003)
 

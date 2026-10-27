@@ -2,15 +2,15 @@
 title: "IGG: A Benchmark for Interactive GUI Grounding under Visibility Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 83
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32536"
-tags: ["IGG", "GUI定位", "可见性约束"]
+tags: ["IGG基准", "GUI Grounding", "可见性约束"]
 ---
 
 # IGG: A Benchmark for Interactive GUI Grounding under Visibility Constraints
 
-IGG要求智能体先交互使目标可见再点击，人类准确率94.6%，GPT-5.5为79.4%，开源VLM仅31.6%。
+发布交互式GUI定位基准IGG，含601个任务；人类达94.6%，GPT-5.5为79.4%，开源VLM仅31.6%。
 
 [阅读原文](https://arxiv.org/abs/2610.32536)
 

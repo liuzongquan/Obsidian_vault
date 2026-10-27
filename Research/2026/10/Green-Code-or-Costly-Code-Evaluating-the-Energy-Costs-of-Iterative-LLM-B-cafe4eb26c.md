@@ -2,15 +2,15 @@
 title: "Green Code or Costly Code? Evaluating the Energy Costs of Iterative LLM-Based Code Optimizations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32891"
-tags: ["LLM代码优化", "能耗评估", "EffiBench"]
+tags: ["推理能耗", "代码优化", "EffiBench"]
 ---
 
 # Green Code or Costly Code? Evaluating the Energy Costs of Iterative LLM-Based Code Optimizations
 
-在EffiBench上实测11个开源模型：LLM自优化代码44种配置中42种能耗高于人类参考解，最高+886%。
+测量11个开源模型在EffiBench上的能耗，发现LLM自优化代码普遍比人类参考更耗能，MoE推理能耗更低。
 
 [阅读原文](https://arxiv.org/abs/2610.32891)
 

@@ -3,14 +3,14 @@ title: "Metro-WM: Long-Horizon Latent Planning with Realisable Sub-Goals"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.31868"
-tags: ["Metro-WM", "层次规划", "JEPA"]
+tags: ["Metro-WM", "长时序规划", "JEPA"]
 ---
 
 # Metro-WM: Long-Horizon Latent Planning with Realisable Sub-Goals
 
-提出Metro-WM，用经验帧图检索可实现子目标替代隐空间生成，长程成功率最高提升37.33个百分点。
+提出Metro-WM，从经验中检索真实子目标构建图做长时序规划，成功率最多高37.33点且快10.9倍。
 
 [阅读原文](https://arxiv.org/abs/2609.31868)
 

@@ -3,14 +3,14 @@ title: "PlaceReasoner-Beta: Reasoning-Driven Macro Placement and Benchmarking"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2609.21263"
-tags: ["PlaceReasoner", "宏单元布局", "VLM规划"]
+tags: ["PlaceReasoner", "宏单元布局", "VLM"]
 ---
 
 # PlaceReasoner-Beta: Reasoning-Driven Macro Placement and Benchmarking
 
-提出验证器引导多智能体宏单元布局框架与开放基准PlaceReasoner-Bench，布线后TNS降低61.2%。
+提出PlaceReasoner-Beta多智能体验证闭环做宏单元布局，后布线TNS较经典基线降低61.2%与53.0%。
 
 [阅读原文](https://arxiv.org/abs/2609.21263)
 

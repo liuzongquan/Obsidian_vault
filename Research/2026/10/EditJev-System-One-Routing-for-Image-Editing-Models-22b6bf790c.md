@@ -2,15 +2,15 @@
 title: "EditJev: System One Routing for Image Editing Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32635"
-tags: ["EditJev", "图像编辑路由", "延迟降60.8%"]
+tags: ["EditJev", "模型路由", "图像编辑"]
 ---
 
 # EditJev: System One Routing for Image Editing Models
 
-提出EditJev路由模型，单次前向预测图像编辑模型偏好得分，质量提升同时端到端延迟降60.8%。
+提出EditJev单次前向预测样本级偏好的路由模型，在ImgEdit与GEdit-En提升质量并降低时延31.7%-60.8%。
 
 [阅读原文](https://arxiv.org/abs/2610.32635)
 

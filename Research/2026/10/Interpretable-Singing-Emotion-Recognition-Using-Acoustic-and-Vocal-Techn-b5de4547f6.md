@@ -2,15 +2,15 @@
 title: "Interpretable Singing Emotion Recognition Using Acoustic and Vocal Technique Features"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32629"
-tags: ["歌唱情感识别", "SHAP", "颤音"]
+tags: ["歌唱情感识别", "SHAP", "声乐技巧"]
 ---
 
 # Interpretable Singing Emotion Recognition Using Acoustic and Vocal Technique Features
 
-提出基于声学与声乐技巧特征的可解释歌唱情感识别框架，用SHAP与GRAD-CAM定位颤音等情感线索。
+用歌唱专属声学与声乐技巧特征做可解释情感识别，SHAP显示颤音与咽音是关键线索。
 
 [阅读原文](https://arxiv.org/abs/2610.32629)
 

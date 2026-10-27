@@ -3,14 +3,14 @@ title: "Ontology-Guided Knowledge Graph Construction from Structured Metadata an
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-26T12:00:00+08:00"
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32725"
-tags: ["知识图谱", "气候科学", "Gemini-2.5-flash"]
+tags: ["气候知识图谱", "本体引导", "Gemini-2.5"]
 ---
 
 # Ontology-Guided Knowledge Graph Construction from Structured Metadata and Climate Science Publications
 
-用多智能体本体引导框架从2000篇气候论文构建知识图谱，Gemini-2.5-flash与人工标注一致性0.64-0.70。
+用本体引导的多智能体验证流水线抽取三元组，构建13.4万节点、75.5万关系的气候科学知识图谱。
 
 [阅读原文](https://arxiv.org/abs/2610.32725)
 

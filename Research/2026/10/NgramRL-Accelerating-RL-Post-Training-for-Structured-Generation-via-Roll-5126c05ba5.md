@@ -2,15 +2,15 @@
 title: "NgramRL: Accelerating RL Post-Training for Structured Generation via Rollout-Aware N-gram Speculative Decoding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 81
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32881"
-tags: ["NgramRL", "推测解码", "RL后训练"]
+tags: ["NgramRL", "投机解码", "RL后训练"]
 ---
 
 # NgramRL: Accelerating RL Post-Training for Structured Generation via Rollout-Aware N-gram Speculative Decoding
 
-NgramRL用近期rollout构建每提示n-gram草稿器加速RL后训练，每次前向提交3.60-7.77个token。
+用历史rollout构建每提示n-gram草稿器加速RL后训练，单次前向提交3.60-7.77个token，吞吐提升1.38倍。
 
 [阅读原文](https://arxiv.org/abs/2610.32881)
 

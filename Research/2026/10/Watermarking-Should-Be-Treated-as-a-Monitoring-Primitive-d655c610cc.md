@@ -2,15 +2,15 @@
 title: "Watermarking Should Be Treated as a Monitoring Primitive"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2605.13095"
-tags: ["水印", "溯源监控", "归因"]
+tags: ["水印监测", "归因识别", "密钥绑定"]
 ---
 
 # Watermarking Should Be Treated as a Monitoring Primitive
 
-论证水印应作为监控原语评估，展示有无密钥的内部与外部观察者均可将输出归因到生成方。
+论证水印应作为监测原语评估，展示内部与外部观察者可归因生成内容，并呼吁报告归因准确率。
 
 [阅读原文](https://arxiv.org/abs/2605.13095)
 

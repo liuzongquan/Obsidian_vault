@@ -2,15 +2,15 @@
 title: "Uncertainty-Guided Latent Diagnostic Trajectory Learning for Sequential Clinical Diagnosis"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.05116"
-tags: ["LDTL", "序贯诊断", "规划智能体"]
+tags: ["LDTL", "序贯诊断", "MIMIC-CDM"]
 ---
 
 # Uncertainty-Guided Latent Diagnostic Trajectory Learning for Sequential Clinical Diagnosis
 
-提出潜在诊断轨迹学习框架，用规划与诊断双LLM智能体序贯采集证据，MIMIC-CDM上准确率更高且检查更少。
+提出LDTL潜诊断轨迹学习，规划与诊断智能体协同，在MIMIC-CDM上准确率更高且检查更少。
 
 [阅读原文](https://arxiv.org/abs/2604.05116)
 

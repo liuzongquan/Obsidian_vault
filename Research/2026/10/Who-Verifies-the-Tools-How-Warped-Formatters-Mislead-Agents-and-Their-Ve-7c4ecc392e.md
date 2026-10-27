@@ -2,15 +2,15 @@
 title: "Who Verifies the Tools? How Warped Formatters Mislead Agents and Their Verifiers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32110"
-tags: ["工具格式化", "验证器", "RAG系统"]
+tags: ["工具输出格式", "Agent校验", "格式化器"]
 ---
 
 # Who Verifies the Tools? How Warped Formatters Mislead Agents and Their Verifiers
 
-论文发现工具输出格式器遗漏限制信息会误导智能体与验证器，修复措辞后不支持声明大幅减少。
+论文发现工具输出格式化信息缺失会误导 Agent 与验证器，修正措辞后多数失败类型的无依据结论显著减少。
 
 [阅读原文](https://arxiv.org/abs/2610.32110)
 

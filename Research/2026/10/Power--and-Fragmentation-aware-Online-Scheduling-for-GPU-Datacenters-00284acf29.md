@@ -2,15 +2,15 @@
 title: "Power- and Fragmentation-aware Online Scheduling for GPU Datacenters"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 78
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2412.17484"
-tags: ["GPU调度", "碎片化", "功耗"]
+tags: ["GPU调度", "碎片化", "功耗优化"]
 ---
 
 # Power- and Fragmentation-aware Online Scheduling for GPU Datacenters
 
-提出PWR调度策略，通过选择高能效GPU/CPU组合并与FGD结合，在仿真集群平衡功耗与GPU碎片。
+提出PWR在线GPU调度策略，结合FGD碎片化指标，在模拟集群中平衡降低功耗与减少GPU碎片。
 
 [阅读原文](https://arxiv.org/abs/2412.17484)
 

@@ -2,15 +2,15 @@
 title: "PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-10-26T12:00:00+08:00"
+score: 72
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32216"
-tags: ["PEAR", "多模态推理", "优势重塑"]
+tags: ["PEAR", "多模态强化学习", "Qwen2.5-VL"]
 ---
 
 # PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models
 
-PEAR对高熵且低视觉依赖的token追加探索增益，重塑多模态推理优势，在Qwen2.5-VL上领先。
+论文提出 PEAR 自适应优势重塑方法，在高熵位置叠加基于视觉依赖的探索增益，在 Qwen2.5-VL 多模态推理基准上取得最高平均表现。
 
 [阅读原文](https://arxiv.org/abs/2610.32216)
 

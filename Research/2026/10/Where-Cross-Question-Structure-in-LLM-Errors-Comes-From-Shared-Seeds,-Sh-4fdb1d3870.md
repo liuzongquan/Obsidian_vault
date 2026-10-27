@@ -2,15 +2,15 @@
 title: "Where Cross-Question Structure in LLM Errors Comes From: Shared Seeds, Shared Prompts, and Answer-Letter Preference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2607.20464"
-tags: ["LLM错误结构", "答案字母偏好", "相关矩阵"]
+tags: ["误差结构", "答案字母偏好", "Llama-3.2-1B"]
 ---
 
 # Where Cross-Question Structure in LLM Errors Comes From: Shared Seeds, Shared Prompts, and Answer-Letter Preference
 
-用问题相关矩阵特征值分析跨题错误结构，发现主要结构来自答案字母偏好且集中于Llama-3.2-1B。
+用相关问题矩阵特征值分析LLM错误结构，发现结构主要来自答案字母偏好与共享随机种子或提示。
 
 [阅读原文](https://arxiv.org/abs/2607.20464)
 

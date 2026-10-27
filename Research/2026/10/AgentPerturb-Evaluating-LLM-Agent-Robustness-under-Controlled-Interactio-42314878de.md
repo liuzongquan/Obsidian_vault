@@ -2,15 +2,15 @@
 title: "AgentPerturb: Evaluating LLM Agent Robustness under Controlled Interaction Perturbations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 79
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21624"
-tags: ["AgentPerturb", "鲁棒性基准", "交互扰动"]
+tags: ["AgentPerturb", "交互扰动", "智能体鲁棒性"]
 ---
 
 # AgentPerturb: Evaluating LLM Agent Robustness under Controlled Interaction Perturbations
 
-提出AgentPerturb框架，在APEX-Agents与Toolathlon上系统评估LLM智能体对交互扰动的鲁棒性。
+构建AgentPerturb扰动评测框架，在APEX-Agents与Toolathlon上发现智能体常识别不出被篡改输入。
 
 [阅读原文](https://arxiv.org/abs/2610.21624)
 

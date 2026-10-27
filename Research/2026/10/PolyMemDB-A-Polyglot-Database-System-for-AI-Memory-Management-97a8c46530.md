@@ -2,15 +2,15 @@
 title: "PolyMemDB: A Polyglot Database System for AI Memory Management"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2608.25577"
-tags: ["PolyMemDB", "Agent记忆", "多模存储"]
+tags: ["PolyMemDB", "多模数据库", "AI记忆"]
 ---
 
 # PolyMemDB: A Polyglot Database System for AI Memory Management
 
-提出面向Agent记忆的多模数据库PolyMemDB，结合图/向量/时空存储与概率推理解决事实冲突。
+演示PolyMemDB多模数据库系统管理智能体长期记忆，整合图、向量、概率与时空数据并提供溯源推理。
 
 [阅读原文](https://arxiv.org/abs/2608.25577)
 

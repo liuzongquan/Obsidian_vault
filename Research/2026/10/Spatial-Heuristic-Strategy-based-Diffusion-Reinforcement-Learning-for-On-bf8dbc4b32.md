@@ -2,15 +2,15 @@
 title: "Spatial Heuristic Strategy based Diffusion Reinforcement Learning for Online 3D Bin Packing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-10-26T12:00:00+08:00"
+score: 62
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32241"
-tags: ["3D装箱", "扩散强化学习", "图神经网络"]
+tags: ["扩散强化学习", "3D 装箱", "空间启发式"]
 ---
 
 # Spatial Heuristic Strategy based Diffusion Reinforcement Learning for Online 3D Bin Packing
 
-论文用空间启发式策略结合扩散强化学习做在线3D装箱，以图网络建模空间结构并抑制碎片化。
+论文提出融合空间启发式策略的扩散强化学习 3D 装箱方法，用图神经网络建模空间结构并加入平整度复合奖励。
 
 [阅读原文](https://arxiv.org/abs/2610.32241)
 

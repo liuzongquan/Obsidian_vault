@@ -2,15 +2,15 @@
 title: "The Role of Quantum in Hybrid Quantum-Classical Neural Networks: An Empirical Assessment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-10-26T12:00:00+08:00"
+score: 75
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2601.04732"
-tags: ["HQNN", "量子组件", "统计评估"]
+tags: ["混合量子网络", "量子组件", "消融评估"]
 ---
 
 # The Role of Quantum in Hybrid Quantum-Classical Neural Networks: An Empirical Assessment
 
-在理想无噪声仿真下系统评估混合量子经典网络的量子组件贡献，多数情况下替换经典层反而变差。
+在无噪声模拟下系统评估混合量子-经典神经网络，发现多数情况下量子组件替换经典层后性能下降。
 
 [阅读原文](https://arxiv.org/abs/2601.04732)
 

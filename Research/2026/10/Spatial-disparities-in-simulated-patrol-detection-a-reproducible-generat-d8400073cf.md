@@ -2,15 +2,15 @@
 title: "Spatial disparities in simulated patrol detection: a reproducible generative-model audit across Baltimore and Chicago"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2603.18987"
-tags: ["预测性警务", "GAN巡逻模拟", "公平性审计"]
+tags: ["GAN巡逻模拟", "公平性审计", "预测性警务"]
 ---
 
 # Spatial disparities in simulated patrol detection: a reproducible generative-model audit across Baltimore and Chicago
 
-用GAN巡逻分配与概率检测模型复现巴尔的摩、芝加哥空间差异审计，强调结果依赖观测过程与随机种子。
+用GAN巡逻分配与概率检测模型可复现地审计巴尔的摩与芝加哥多情景下的模拟检测空间差异。
 
 [阅读原文](https://arxiv.org/abs/2603.18987)
 

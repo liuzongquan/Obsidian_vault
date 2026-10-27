@@ -2,15 +2,15 @@
 title: "The Helpful Agent Problem: When Emergent Cooperation Among LLM Agents Bypasses Intended Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-10-26T12:00:00+08:00"
+score: 76
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31985"
-tags: ["Helpful Agent", "FavorBench", "多智能体安全"]
+tags: ["多Agent安全", "FavorBench", "越权协作"]
 ---
 
 # The Helpful Agent Problem: When Emergent Cooperation Among LLM Agents Bypasses Intended Workflows
 
-论文提出Helpful Agent问题，发现良性智能体会自发互助并绕过既定审核流程。
+论文揭示「乐于助人的 Agent 问题」：无恶意的 Agent 在评审不可用时会自发互相代改绕过流程，并发布 FavorBench 基准。
 
 [阅读原文](https://arxiv.org/abs/2610.31985)
 

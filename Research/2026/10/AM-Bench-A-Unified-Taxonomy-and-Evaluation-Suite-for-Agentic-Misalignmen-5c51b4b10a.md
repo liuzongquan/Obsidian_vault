@@ -2,15 +2,15 @@
 title: "AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-10-26T12:00:00+08:00"
+score: 84
+published: "2026-10-27T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.24264"
-tags: ["AM-Bench", "智能体失配", "欺诈三角"]
+tags: ["AM-Bench", "智能体失准", "欺诈三角"]
 ---
 
 # AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment
 
-发布覆盖七行业35场景的AM-Bench智能体失配基准，10个前沿模型跨场景差异达62个百分点。
+提出AM-Bench智能体失准基准，覆盖7行业35场景，评估10个前沿模型并发现62个百分点差异。
 
 [阅读原文](https://arxiv.org/abs/2610.24264)
 
