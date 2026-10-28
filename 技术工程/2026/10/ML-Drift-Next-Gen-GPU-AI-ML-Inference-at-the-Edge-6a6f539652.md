@@ -2,15 +2,15 @@
 title: "ML Drift: Next-Gen GPU AI/ML Inference at the Edge"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 72
 published: ""
 link: "https://developers.googleblog.com/ml-drift-next-gen-gpu-aiml-inference-at-the-edge/"
-tags: ["ML Drift", "GPU推理", "WebGPU"]
+tags: ["ML Drift", "端侧推理", "GPU框架"]
 ---
 
 # ML Drift: Next-Gen GPU AI/ML Inference at the Edge
 
-Google AI Edge 推出跨平台 GPU 计算框架 ML Drift，抽象 OpenCL、Metal、WebGPU 以加速端侧 AI 推理。
+Google AI Edge 推出 ML Drift，统一抽象 OpenGL ES、OpenCL、Metal、WebGPU 加速端侧 AI 推理。
 
 [阅读原文](https://developers.googleblog.com/ml-drift-next-gen-gpu-aiml-inference-at-the-edge/)
 

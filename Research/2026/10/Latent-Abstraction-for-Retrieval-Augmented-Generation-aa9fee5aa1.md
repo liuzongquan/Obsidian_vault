@@ -1,20 +1,20 @@
 ---
 title: "Latent Abstraction for Retrieval-Augmented Generation"
-source: "arXiv Papers(cs.CL)"
+source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-10-21T12:00:00+08:00"
+score: 82
+published: "2026-10-28T12:00:00+08:00"
 link: "https://arxiv.org/abs/2604.17866"
-tags: ["LAnR", "潜空间检索", "RAG"]
+tags: ["LAnR", "RAG", "隐空间检索"]
 ---
 
 # Latent Abstraction for Retrieval-Augmented Generation
 
-提出LAnR，由单一模型在隐空间完成编码、检索与生成，六个QA基准优于现有RAG且减少检索调用。
+提出LAnR，让单一LLM在隐空间完成编码、检索与生成，六个QA基准优于现有RAG。
 
 [阅读原文](https://arxiv.org/abs/2604.17866)
 
 ## 内容
 
-arXiv:2604.17866v3 Announce Type: replace
+arXiv:2604.17866v4 Announce Type: replace-cross
 Abstract: Retrieval-Augmented Generation (RAG) has become a standard approach for enhancing large language models (LLMs) with external knowledge, mitigating hallucinations, and improving factuality. However, existing systems rely on generating natural language queries at each hop and maintaining a strict architectural separation between retriever and generator, preventing them from leveraging the full representational capacity of the LLM. We propose \textbf{LAnR} (Latent Abstraction for RAG), a unified framework in which a single LLM jointly performs encoding, retrieval, and generation entirely within its own latent space. Rather than generating textual queries, LAnR produces dense retrieval vectors from the hidden states of a designated \texttt{[PRED]} token and uses them to match against encoded document representations from the same model. Furthermore, LAnR adaptively decides when sufficient evidence has been retrieved using a lightweight MLP control head over those same hidden states, eliminating both the separate retriever and explicit token-level stopping reasoning. This design is motivated by our empirical observation that answer token entropy reliably signals retrieval sufficiency. Extensive experiments on six QA benchmarks spanning single-hop and multi-hop settings demonstrate that LAnR outperforms existing RAG methods, while achieving improved inference efficiency through reduced number of retrieval calls and tighter model integration.

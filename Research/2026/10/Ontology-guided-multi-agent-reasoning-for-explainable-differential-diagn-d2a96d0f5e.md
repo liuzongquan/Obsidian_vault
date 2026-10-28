@@ -1,0 +1,20 @@
+---
+title: "Ontology-guided multi-agent reasoning for explainable differential diagnosis"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-10-28T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.36325"
+tags: ["本体推理", "多智能体", "鉴别诊断"]
+---
+
+# Ontology-guided multi-agent reasoning for explainable differential diagnosis
+
+提出本体引导的多智能体鉴别诊断框架，将推理约束在证据可支撑的关联上并生成追问以降低不确定性。
+
+[阅读原文](https://arxiv.org/abs/2610.36325)
+
+## 内容
+
+arXiv:2610.36325v1 Announce Type: new
+Abstract: Effective differential diagnosis depends on well structured and unambiguous patient case descriptions, since incomplete or ambiguous clinical information readily leads to diagnostic errors and inconsistent reasoning. Large Language Models (LLMs) have recently shown promising capabilities in medical question answering and clinical reasoning; however, even when achieving competitive performance on medical benchmarks, they often rely on pattern recognition learned from training data rather than grounded clinical evidence, and can generate plausible yet unsupported diagnostic conclusions. Their reasoning remains largely opaque, making it difficult for clinicians to assess the evidence and rationale behind a given recommendation. To address this gap, we propose an ontology-guided, multiagent differential diagnosis framework that replicates the iterative reasoning process of physicians. The framework grounds diagnostic inference in a structured, expert-curated medical knowledge base, enabling interpretation of symptoms, clinical findings, or disease relationships, while decomposing diagnosis into explicit, auditable reasoning steps. This ontology-based grounding constrains inference to evidence-backed associations, reducing hallucination and improving diagnostic transparency, traceability, and consistency. The system then identifies the most discriminative missing symptoms and generates targeted follow-up questions to reduce uncertainty through a process that mirrors to clinical inquiry. Together, these components improve the reliability, explainability, and diagnostic accuracy of AI-assisted differential diagnosis. The source code is publicly available.

@@ -2,15 +2,15 @@
 title: "Preview, edit, and collaborate on markdown (.md) files natively in Google Docs and Drive"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 70
+score: 64
 published: ""
 link: "https://developers.googleblog.com/preview-edit-and-collaborate-on-markdown-md-files-natively-in-google-docs-and-drive/"
-tags: ["Google Docs", "Markdown", "原生支持"]
+tags: ["Google Docs", "Markdown", "协作"]
 ---
 
 # Preview, edit, and collaborate on markdown (.md) files natively in Google Docs and Drive
 
-Google Workspace 原生支持 Markdown 文件的预览、行级评论与版本历史，便于开发者与 AI 代理协作。
+Google Docs 与 Drive 原生支持 Markdown 文件预览编辑，便于开发者与 AI Agent 协作。
 
 [阅读原文](https://developers.googleblog.com/preview-edit-and-collaborate-on-markdown-md-files-natively-in-google-docs-and-drive/)
 

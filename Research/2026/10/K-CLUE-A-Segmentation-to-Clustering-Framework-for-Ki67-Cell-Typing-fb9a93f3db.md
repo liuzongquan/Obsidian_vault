@@ -2,19 +2,19 @@
 title: "K-CLUE: A Segmentation-to-Clustering Framework for Ki67 Cell Typing"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 72
-published: "2026-10-26T12:00:00+08:00"
+score: 74
+published: "2026-10-28T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.32493"
-tags: ["K-CLUE", "Ki67", "免标注聚类"]
+tags: ["K-CLUE", "Ki67分型", "无标注聚类"]
 ---
 
 # K-CLUE: A Segmentation-to-Clustering Framework for Ki67 Cell Typing
 
-K-CLUE用冻结编码器加PCA与k-means实现免标注Ki67细胞分型，并指出白化可消除编码器间44点差距。
+提出免标注Ki67细胞分型框架K-CLUE，结合预训练编码器与k-means，在MIST上阳性F1达85.00%。
 
 [阅读原文](https://arxiv.org/abs/2610.32493)
 
 ## 内容
 
-arXiv:2610.32493v1 Announce Type: new
+arXiv:2610.32493v2 Announce Type: replace
 Abstract: Ki67 is a key marker of tumor proliferation in breast cancer, but its quantification from immunohistochemistry images normally depends on supervised classifiers trained per dataset. We examine the role of frozen pretrained visual representations in annotation-free Ki67 cell typing. To this end, we use K-CLUE, a framework that segments individual nuclei, represents each nucleus with a pretrained encoder, reduces the resulting embeddings with principal component analysis, and separates Ki67-positive from Ki67-negative nuclei using k-means clustering, without task-specific training or manual annotations. Clustering the raw components is highly sensitive to the choice of encoder: across seven encoders, the Ki67-positive F1-score on matched MIST nuclei varies by 44 points, although Ki67 status remains linearly decodable from every representation, with supervised probe AUCs above 0.98. Analysis of the embedding spaces shows that clustering succeeds when DAB-related variation occupies the leading directions of variance. Whitening the retained principal components removes this dependence, reducing the spread across encoders to 1.00 F1-score point. Handcrafted color representations are also competitive, confirming that Ki67 status is strongly reflected in chromatic information, but they require an explicit choice of color space. In end-to-end evaluation, K-CLUE reaches F1-scores of 85.00% and 81.91% for Ki67-positive and Ki67-negative nuclei on MIST, and 79.59% and 81.16% on BCData, outperforming DeepLIIF and IHCScoreGAN on both datasets. These results show that pretrained representations can support annotation-free Ki67 typing when their variance structure is accounted for.
