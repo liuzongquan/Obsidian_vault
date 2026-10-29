@@ -10,7 +10,7 @@ tags: ["AutoResearch", "CyclicGraph", "自进化系统"]
 
 # 从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路
 
-美团团队将自动研究系统从单线程 LOOP 演进为图探索架构，两个业务项目单任务耗时较人工基线分别降约 85% 与 83%。
+美团技术团队将 Karpathy AutoResearch 升级为图探索架构，两个项目中任务耗时较人工降低约 85% 与 83%。
 
 [阅读原文](https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html)
 
@@ -34,6 +34,8 @@ tags: ["AutoResearch", "CyclicGraph", "自进化系统"]
 
 ![Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环](https://p0.meituan.net/meituantechblog/f96887d93b880574e0fb9ebad114faba529816.png)
 
+Karpathy AutoResearch 的 LOOP 机制：keep/reset 单线程串行循环
+
 本文要讲的，是我们如何在三个月内经历三次架构重构，最终跳出 LOOP 架构，从“跑起来”走到“能自动化、自进化”：V1 回答“能不能跑”，V2 回答“能不能稳定地跑”，V3 回答“能不能跑得又快又准”。
 
 ## 2 设计理念：我们想造一个什么样的系统？
@@ -52,6 +54,8 @@ tags: ["AutoResearch", "CyclicGraph", "自进化系统"]
 
 ![AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）](https://p0.meituan.net/meituantechblog/969976c0e3a541c7e2e54ee328ed5cfe2187005.png)
 
+AutoResearch 架构演进：V1 LOOP → V2 状态机 → V3 图探索（Spawn-Converge）
+
 ### 3.1 V1 把 LOOP 搬上企业云端
 
 定时任务 + Shell 脚本周期性触发，单个 Agent 串行完成检查、提取、分析、改代码的全链路，报告归档到云端协作文档。V1 实现了企业云端的 AutoResearch，但上下文爆炸、状态同步不及时等问题造成了低效。
@@ -69,6 +73,8 @@ V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Conv
 * **Converge**：训练完成后，主 Agent 汇总对比几份独立结果、提炼洞察，并决策下一轮方向组合。
 
 ![AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索](https://p0.meituan.net/meituantechblog/b6b35b2776b3eeddc82e1c211ee3bd792215253.png)
+
+AutoResearch V3 全景架构：论文雷达 + CyclicGraph Engine 图探索
 
 需要强调的是，这与“多开几个实验同时跑”有本质区别。并行只是手段，配套的是三步闭环：主 Agent 先拆互斥假设，子 Agent 各自独立验证，主 Agent 最后收拢对比做决策。如果只并行、不收拢，就退化成了多开实验。
 
@@ -125,6 +131,8 @@ V3 打破了 V1、V2 沿用的单线程 LOOP 限制，核心机制是 Spawn-Conv
 
 ![主 Agent 与系统记忆交互架构](https://p0.meituan.net/meituantechblog/9a7bc37921bcf1ac733d8a21d6484d062463066.png)
 
+主 Agent 与系统记忆交互架构
+
 ### 5.4 归因：自进化系统的“慢变量”
 
 Agent 的归因（“为什么这个方向有效”）仍是开放难题。我们的答案不是某个单点技术，而是三方面积累：知识库的积累让归因有业务依据，调研的积累让归因有论文依据，真实实验数据的积累让归因有证据依据。归因能力是慢变量——Harness 建设得好，它会随使用时长持续变好；这本身就是自进化系统设计的一部分。
@@ -134,6 +142,8 @@ Agent 的归因（“为什么这个方向有效”）仍是开放难题。我�
 我们把套在通用 Agent 外、让它在生产流程中稳定行动的一组运行规则（状态文件、工具返回校验、失败恢复、经验库、硬约束、提示词）称为 Harness。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0 的 89 个跨领域任务上得分从 52.8% 提升至 66.5%。同一个模型，换一套工作机制，差异达到 14 个百分点。我们的三次重构，本质上就是在与底层通用 Agent 解耦的前提下，打磨这套领域特定的 Harness，它决定系统是加速发现真理，还是加速传播错误。基座模型的能力红利人人可得，而 Harness 是差异化竞争力的所在。
 
 ![Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究](https://p0.meituan.net/meituantechblog/2701849f25043ad5f5074cb5ed8b2468251202.jpg)
+
+Agent Harness 与能力层级：L2 状态记忆 → L3 自主调度 → L4 自主研究
 
 ## 6 与 Agent 基座解耦，享受 Agent 红利
 

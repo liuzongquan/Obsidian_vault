@@ -10,7 +10,7 @@ tags: ["VS Code", "1.144", "Insiders"]
 
 # Visual Studio Code 1.144 (Insiders)
 
-Visual Studio Code 1.144 Insiders 版本更新发布，正文仅链接完整发布说明。
+微软发布 Visual Studio Code 1.144 Insiders 版本更新说明。
 
 [阅读原文](https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.144-(insiders))
 

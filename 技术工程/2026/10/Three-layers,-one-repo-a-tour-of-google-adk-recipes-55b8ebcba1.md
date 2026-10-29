@@ -5,12 +5,12 @@ category: "技术工程"
 score: 70
 published: ""
 link: "https://developers.googleblog.com/three-layers-one-repo-a-tour-of-googleadk-recipes/"
-tags: ["adk-recipes", "ADK", "Agent模板"]
+tags: ["adk-recipes", "Agent开发", "仓库结构"]
 ---
 
 # Three layers, one repo: a tour of google/adk-recipes
 
-Google 开源 google/adk-recipes 仓库，用 core/plugins/contrib 三层结构统一 ADK Agent 构建资源。
+Google 介绍 google/adk-recipes 仓库，将 ADK 资源整合为 core、plugins、contrib 三层。
 
 [阅读原文](https://developers.googleblog.com/three-layers-one-repo-a-tour-of-googleadk-recipes/)
 

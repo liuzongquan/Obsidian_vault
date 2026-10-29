@@ -5,12 +5,12 @@ category: "技术工程"
 score: 82
 published: ""
 link: "https://developers.googleblog.com/announcing-new-vllm-and-sglang-inference-engines-on-tpu/"
-tags: ["vLLM", "SGLang", "TPU"]
+tags: ["vLLM", "SGLang", "TPU推理"]
 ---
 
 # Announcing New vLLM and SGLang Inference Engines on TPU
 
-Google 为 vLLM 和 SGLang 提供原生 PyTorch 后端，在 Ironwood TPU 的长上下文与 Agent 负载上展示领先性能与成本效率。
+Google 宣布 vLLM 与 SGLang 原生 PyTorch 后端支持 TPU，含 KV 缓存与 PD 分离，公布 Ironwood 基准。
 
 [阅读原文](https://developers.googleblog.com/announcing-new-vllm-and-sglang-inference-engines-on-tpu/)
 

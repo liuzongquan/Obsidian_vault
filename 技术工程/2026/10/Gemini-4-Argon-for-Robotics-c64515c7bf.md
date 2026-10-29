@@ -2,15 +2,15 @@
 title: "Gemini 4 Argon for Robotics"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 82
+score: 86
 published: ""
 link: "https://developers.googleblog.com/gemini-4-argon-for-robotics/"
-tags: ["Gemini Argon", "机器人", "物理推理"]
+tags: ["Gemini 4 Argon", "机器人", "物理推理"]
 ---
 
 # Gemini 4 Argon for Robotics
 
-Google 推出面向机器人场景的通用物理推理模型 Gemini 4 Argon，可在 AI Studio、Gemini API 与 Antigravity 接入。
+Google 推出面向机器人栈的通用物理推理模型 Gemini 4 Argon，可在 AI Studio、Gemini API 与 Antigravity 使用。
 
 [阅读原文](https://developers.googleblog.com/gemini-4-argon-for-robotics/)
 
