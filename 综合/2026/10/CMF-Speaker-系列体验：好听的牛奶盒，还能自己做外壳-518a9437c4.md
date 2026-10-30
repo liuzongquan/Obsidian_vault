@@ -1,0 +1,90 @@
+---
+title: "CMF Speaker 系列体验：好听的牛奶盒，还能自己做外壳"
+source: "爱范儿"
+category: "综合"
+score: 62
+published: "2026-10-30T11:00:59+08:00"
+link: "https://www.ifanr.com/1686140?utm_source=rss&utm_medium=rss&utm_campaign="
+tags: ["CMF Speaker", "蓝牙音箱", "可换前盖"]
+---
+
+# CMF Speaker 系列体验：好听的牛奶盒，还能自己做外壳
+
+CMF推出Speaker M/S蓝牙音箱，采用可拆换牛奶盒前盖，支持3D打印外壳与IP68防水。
+
+[阅读原文](https://www.ifanr.com/1686140?utm_source=rss&utm_medium=rss&utm_campaign=)
+
+## 内容
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/007M305423-scaled.jpg)
+
+最近，Nothing 刚刚推完新一代旗舰头戴式无线耳机 Headphone (1)，旗下的 CMF 也推出了两组新产品，分别是真无线耳机 CMF Buds NEO，以及最近很火的「牛奶盒」 CMF Speaker 系列。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/007M305423-scaled.jpg)
+
+CMF Speaker 系列是 CMF 首次推出的音箱系列，当中搭载双扬声器的是 Speaker M，侧边有被动振膜的单扬声器的是 Speaker S。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/017M3104249331.jpg)
+
+整个系列采用屋顶盒样式的可拆式前盖牛奶盒设计，音箱由不同颜色的前盖和本体组成。本体有黑白两色两种，代表机身配色的前盖有白色、深灰色、橙色和青绿色。四款配色都有自己专门的旋钮，除了白色会搭配白色机身外，其余三款配色用的是深灰色机身：
+
+* 深灰色：深灰色前盖-深灰色机身-橙色一字旋钮
+* 白色：白色前盖-白色色机身-青绿色一字旋钮
+* 橙色：橙色前盖-深灰色机身-深灰色十字旋钮
+* 青绿色：青绿色前盖-深灰色机身-白色圆圈旋钮
+
+前面板采用卡扣式的可拆结构，只要打开后侧的锁定开关、拔下旋钮之后就能替换。Nothing 官方提供了前盖 3D 打印的尺寸和方案，用户在各种配色中搭配组合之外，也可以选择自己打印想要的配色。
+
+不只是更换配色，像是将两个 Speaker S 组合起来的双机前盖，这些特别的方案能让 CMF Speaker 有更多变化。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/027M305427-scaled.jpg)
+
+回到机身设计的部分，仿牛奶盒前盖顶部延伸出挂扣的设计，配合登山扣等类似的固定结构就能够将 CMF Speaker 挂在背包上。Speaker S 334g 的重量和其他同类型蓝牙音箱差不多，简单的户外活动也不会太影响。
+
+Speaker M 重量为 602g，两款都支持 IP68 防水，随身挂着播放都没有问题。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/037M305458-scaled.jpg)
+
+机身的按键设计不复杂，正面有兼备按键功能的音量旋钮，按压控制播放和开关 Ultra Bass 重低音模式，旋钮控制音量。旁边带指示灯的是电源键，灯用来显示状态。
+
+机身后侧有兼容 USB 音频和供电的 USB-C 接口，呼出配对模式、复位出厂的蓝牙按键，有线连接的状态下单按就能切换切换有线和蓝牙模式。此外，还有一个开关派对模式的 Auracast 按键。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/047M305443-scaled.jpg)
+
+还有，CMF 很贴心地在两款 Speaker 身上加装了 NFC 模块。用户想配对和快速连接，用手机的 NFC 对接一下即可。
+
+功能配置上，CMF 系列搭载了支持蓝牙 6.0 的无线方案，支持基础 SBC 和 AAC 蓝牙编码，有双设备连接、Auracast 音频共享功能，也有两个 Speaker 组成立体声模式，现代蓝牙音箱的功能在这里都齐全了。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/057M305467-scaled.jpg)
+
+续航方面，CMF Speaker S 和 M 分别搭载了 2600mAh 和 4900mAh 电池，两款在开启 Ultra Bass 模式、50% 音量下最高能够实现 18 小时播放，80% 音量的话单扬声器的 Speaker S 支持 5 小时播放，双扬声器的 Speaker M 支持 4 小时播放。
+
+两款音箱都支持 USB 音频，如果是连带着电脑一起使用，续航基本不会不够用。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/067M305465-scaled.jpg)
+
+声音方面，单扬声器的 Speaker S 内部搭载了一个 45mm 全频单元，输出功率为 10W RMS。机身侧面有一对被动振膜来增强低频表现。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/077M305471-scaled.jpg)
+
+双扬声器的 Speaker M 选择了 70mm 低音单元搭配 16mm 高音单元的双扬声器组合，输出功率为 35W RMS。官方表示这款对双扬声器进行特定调校，让低频更突出、人声更加清晰，声音分离度更高。这个密封箱体设计更受控，输出声音能够更结实干净。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/097M305485-scaled.jpg)
+
+从实际表现来看，Speaker M 输出的声音很稳定均衡。它抛开了传统入门蓝牙音箱给人那种单独突出一端或前后两端来吸引用户注意的调声模式，也告别了入门音响那种「低音很多，但听来很薄」的感觉。Speaker M 的声音不早不干涩，中间段饱满丰富，整体给人的感觉很平稳扎实的感觉。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/087M305489-scaled.jpg)
+
+双单元结构听着的细节会清晰一点，没有融成一块的感觉。调声痕迹不算多，听着比较自然，不会有过分突出某些频段而过度锐化的感觉，也不会为了突出细节刻画而有明显的数码高清感。
+
+除了常规播放模式，CMF Speaker 系列内置了夜间模式、宽广声场和 Ultra Bass 低频增强模式。夜间模式是将最大音量控制在 60%，比较适合用于睡前和专注工作时播放白噪声等内容。
+
+它不是单纯地降低音量，声音输出时低频能量也会减少，不容易打扰到人。
+
+整个 CMF Speaker 系列都支持 Nothing X 控制，用户可以在里面通过自定义 EQ 调整声音输出，机内有均衡、增强低频、增强高频和人声四款直接使用。
+
+![](https://s3.ifanr.com/wp-content/uploads/2026/10/107M305456-scaled.jpg)
+
+最后看看定价，单扬声器的 CMF Speaker S 定价 449 元，双扬声器 CMF Speaker M 定价 849 元。
+
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。
