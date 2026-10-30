@@ -2,15 +2,15 @@
 title: "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 80
+score: 84
 published: ""
 link: "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html"
-tags: ["MTFM", "推荐基座模型", "KDD 2026"]
+tags: ["MTFM", "统一精排", "KDD 2026"]
 ---
 
 # MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践
 
-美团提出统一推荐基座大模型 MTFM，异构 Tokenizer 免对齐实现外卖多业务统一精排，订单提升 2.06%~6.68%。
+美团发布统一推荐基座大模型MTFM，外卖多业务订单提升2.06%~6.68%，推理成本降24%。
 
 [阅读原文](https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html)
 
@@ -48,6 +48,8 @@ MTFM 的模型架构如图 1 所示，支持多场景统一建模，面向基座
 
 ![图1 MTFM 模型架构图](https://p0.meituan.net/meituantechblog/5dcc2af83b5b9da04717c9fcff76b69a1943722.png)
 
+图1 MTFM 模型架构图
+
 * **规模可扩展性**：整体采用 Transformer 类 Block 堆叠作为骨干网络，并针对性进行 Target Token Scale-Up 设计，以支持用户序列与 Target 信息的 Scalability。
 * **场景可延展性**：将多域输入抽象为统一的异构 Token 序列，让模型无需人工对齐特征模板、无损地提取各场景的异构信号，并通过动态 Mask 机制对跨场景信息与时间因果关系进行可见性控制，避免信息泄漏。
 * **架构高效性**：受 LLM 混合架构启发，MTFM 引入混合注意力机制（Hybrid Target Attention），避免了 Self-Attention 平方复杂度的性能瓶颈，在少数关键层使用 Self-Attention 以维持全局依赖捕捉，主要堆叠 Target Attention 将算力分配给更加重要的 Target-Aware 计算。
@@ -68,6 +70,8 @@ MTFM 将多业务输入统一组织为三类 Token：H-Token、R-Token 与 T-Tok
 
 ![图2 多场景 Token 动态 Mask 示意图](https://p0.meituan.net/meituantechblog/350cda9fa75200bfba4489d29acfe0e9269575.png)
 
+图2 多场景 Token 动态 Mask 示意图
+
 ### 3.3 高效注意力架构
 
 #### 3.3.1 注意力架构 V1：混合注意力架构
@@ -80,7 +84,11 @@ MTGR 采用多层 Full Attention 进行全序列建模，其计算复杂度随�
 
 ![图3 MTFM V1 混合注意力架构示意图](https://p1.meituan.net/meituantechblog/7213f9e758a9da433f5fac161359f927241435.png)
 
+图3 MTFM V1 混合注意力架构示意图
+
 ![图表1 混合架构比例消融（GAUC 为某业务场景离线指标）](https://p1.meituan.net/meituantechblog/e2b404e68769cad042d85b19d6ac694e189234.png)
+
+图表1 混合架构比例消融（GAUC 为某业务场景离线指标）
 
 #### 3.3.2 注意力架构 V2：Target Scale-Up
 
@@ -106,6 +114,8 @@ MTGR 采用多层 Full Attention 进行全序列建模，其计算复杂度随�
 
 ![图表2 多业务联合训练 vs 各业务独立训练离线效果对比](https://p1.meituan.net/meituantechblog/d4297064755e2e7bdbbb028f4931f6f7154150.png)
 
+图表2 多业务联合训练 vs 各业务独立训练离线效果对比
+
 ## 4. 统一样本与行为序列
 
 传统 DLRM 模型以曝光（PV）为粒度构建样本，多场景样本通过固定模板强制对齐，存在序列重复存储、计算的问题，资源利用率低。MTGR 将样本组织成单用户（UV）粒度，MTFM 进一步升级为外卖全业务的统一用户粒度样本，同一用户的外卖多业务曝光聚合成 1 条样本，共享模型中最耗费算力的长序列 Attention 部分计算。
@@ -120,11 +130,15 @@ MTFM 训练时按 User-Level 聚合样本、推理时按各业务 Request-Level 
 
 ![图表3 统一序列对比仅使用场景独立序列的消融实验](https://p1.meituan.net/meituantechblog/b6ad3f8e330af485a0bcdf079ea92d8a91064.png)
 
+图表3 统一序列对比仅使用场景独立序列的消融实验
+
 ## 5. 训练策略
 
 多业务联合训练叠加网络层数加深，使模型优化难度显著提升。项目初期发现多组随机重复实验的离线指标波动超过 0.4pp，严重影响迭代基准的置信度。通过监控中间层激活值、参数值、梯度值等指标，完善训练动态追踪，发现离线效果与部分层的梯度大小具有强相关性（图4，Run A、B、C为模型随机重复实验），基于此判断存在局部梯度衰减、参数退化的问题。为此从初始化、优化器两个方向系统性解决。另外针对多业务联合训练范式下样本稀疏引发的梯度噪声增大、无效梯度等问题，我们改进损失函数，完善优化器逻辑、并引入梯度累积。
 
 ![图4 模型随机重复实验中训练效果与关键层梯度强度的一致性对比](https://p0.meituan.net/meituantechblog/9f4c80a7522871d9befa400d3fabb44f249068.png)
+
+图4 模型随机重复实验中训练效果与关键层梯度强度的一致性对比
 
 ### 5.1 深层网络训练稳定性提升
 
@@ -188,15 +202,23 @@ MTFM 在网络层数、Token Dim、序列长度三个维度上表现出了稳健
 
 ![图5 MTFM 网络层数 Scaling 曲线](https://p1.meituan.net/meituantechblog/f8a8f4305500f58e7589110852dee058290854.png)
 
+图5 MTFM 网络层数 Scaling 曲线
+
 ![图6 MTFM Token Dim Scaling 曲线](https://p1.meituan.net/meituantechblog/4d1acda945187eff14734d3404169320294779.png)
 
+图6 MTFM Token Dim Scaling 曲线
+
 ![图7 MTFM 序列长度 Scaling 曲线](https://p0.meituan.net/meituantechblog/8cc049d8c3ebdf201c4eccbc564d8378302919.png)
+
+图7 MTFM 序列长度 Scaling 曲线
 
 ### 7.2 各业务离线效果
 
 MTFM 统一模型离线 GAUC 全面超越各场景基线，并且在 Target Token Scale-Up 上展现了更好的扩展效果。
 
 ![图表4 统一模型 vs 各业务基线模型（离线 GAUC 相对基准的提升）](https://p0.meituan.net/meituantechblog/ed0c8d75745431ea9057373dce831016165307.png)
+
+图表4 统一模型 vs 各业务基线模型（离线 GAUC 相对基准的提升）
 
 ### 7.3 各业务线上效果
 
