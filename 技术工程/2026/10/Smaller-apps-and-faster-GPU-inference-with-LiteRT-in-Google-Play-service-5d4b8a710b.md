@@ -2,15 +2,15 @@
 title: "Smaller apps and faster GPU inference with LiteRT in Google Play services"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 80
+score: 73
 published: ""
 link: "https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/"
-tags: ["LiteRT", "GPU推理", "ML Drift"]
+tags: ["LiteRT", "ML Drift", "GPU推理"]
 ---
 
 # Smaller apps and faster GPU inference with LiteRT in Google Play services
 
-Google Play services 的 LiteRT 新增 ML Drift 驱动的 GPU 推理，约快 1.4 倍，并推出 CompiledModel API，改用动态下发可减小约 8MB 体积。
+Google Play services的LiteRT支持ML Drift GPU推理，性能提升约1.4倍、应用体积减少约8MB。
 
 [阅读原文](https://developers.googleblog.com/smaller-apps-and-faster-gpu-inference-with-litert-in-google-play-services/)
 

@@ -2,15 +2,15 @@
 title: "Hill-Climbing Agent Quality with Agents CLI Evaluation"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 75
+score: 70
 published: ""
 link: "https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/"
-tags: ["Agents CLI", "Agent评测", "提示词回归"]
+tags: ["Agents CLI", "评测闭环", "回归检测"]
 ---
 
 # Hill-Climbing Agent Quality with Agents CLI Evaluation
 
-Google开发者博客介绍用Agents CLI评测循环持续提升Agent质量，支持trace对比与夜间定时评测告警。
+Google介绍Agents CLI评测闭环，用持续测试与打分发现提示回归并对比模型后端。
 
 [阅读原文](https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/)
 

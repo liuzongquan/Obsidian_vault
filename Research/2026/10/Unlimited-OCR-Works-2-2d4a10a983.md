@@ -1,0 +1,20 @@
+---
+title: "Unlimited OCR Works 2"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 84
+published: "2026-10-30T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.39308"
+tags: ["Unlimited OCR 2", "长文档解析", "SR-SWA"]
+---
+
+# Unlimited OCR Works 2
+
+提出Unlimited OCR 2用稀疏参考滑动窗口注意实现百页级恒算力解析，单步最高加速7倍。
+
+[阅读原文](https://arxiv.org/abs/2610.39308)
+
+## 内容
+
+arXiv:2610.39308v1 Announce Type: new
+Abstract: Unlimited OCR ushers the era of long-horizon parsing, substantially mitigating the growth of working memory as document lengthens. However, as document length scales to hundreds of pages, the visual context grows substantially, sharply increasing the computational cost of each decoding step and limiting the scalability of ultra-long document parsing. Inspired by human book transcription via localized focus without re-scanning preceding pages, we introduce Unlimited OCR 2, a document parsing model that looks only at what it transcribes. Building on Unlimited OCR, we upgrade all the decoder attention modules to Sparse Reference Sliding Window Attention (SR-SWA), bounding active reference tokens to a fixed capacity and thus sustaining constant computational costs across arbitrarily long documents. By combining SR-SWA with Unlimited-Horizon Decoding Paradigm, Unlimited OCR 2 enables document parsing over virtually unlimited lengths without prohibitive memory overhead. At the hundred-page scale, Unlimited OCR 2 achieves 7.0$\times$ and 5.6$\times$ per-step speedups over Full Attention and R-SWA, respectively. Furthermore, it delivers state-of-the-art end-to-end performance on both MPDocBench and MarathonDocBench, our newly proposed benchmark targeting hundred-page document parsing. Ultimately, the capacity for uninterrupted, one-shot document parsing signifies a fundamental paradigm shift into the OCR 3.0 era.

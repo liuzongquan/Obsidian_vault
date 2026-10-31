@@ -2,15 +2,15 @@
 title: "What’s new with Google Cloud"
 source: "Google Cloud Blog"
 category: "综合"
-score: 72
-published: "2026-10-17T00:00:00+08:00"
+score: 65
+published: "2026-10-31T00:00:00+08:00"
 link: "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
-tags: ["Claude Sonnet 5.5", "Model Garden", "Google Cloud周报"]
+tags: ["AlloyDB Omni", "Apigee", "更新汇总"]
 ---
 
 # What’s new with Google Cloud
 
-Google Cloud周报显示Claude Sonnet 5.5已上线Model Garden，并预告AI token预算治理技术分享。
+Google Cloud发布本周更新汇总，涉及AlloyDB Omni Web UI与Apigee语义模型路由等。
 
 [阅读原文](https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/)
 
@@ -27,6 +27,25 @@ Want to know the latest from Google Cloud? Find it here in one handy location. C
 aside\_block
 :   <ListValue: []>
 
+### Oct 26 - Oct 30
+
+* **Simplify PostgreSQL Monitoring with the New AlloyDB Omni Web UI**The newly released **AlloyDB Omni Web UI** delivers a centralized, graphical dashboard that simplifies the management of self-managed PostgreSQL workloads across hybrid, multi-cloud, and air-gapped environments. This browser-based console provides database administrators with deep, real-time insights into cluster health, hardware utilization, and active database connections. It also features built-in query diagnostics and performance tracking for AlloyDB’s columnar engine, enabling quick troubleshooting of bottlenecks without manual terminal commands. To learn more about setting up this monitoring interface, read the full [AlloyDB Omni Web UI Blog Post](https://cloud.google.com/blog/products/databases/alloydb-omni-delivers-a-web-ui-for-cluster-observability?e=48754805).
+* **Leveraging "Antigravity" to architect high performance semantic model routers in Apigee**Semantic model routing replaces rigid static paths with a lightweight helper model to dynamically classify and dispatch intent-driven LLM traffic. Join Saravanakumar Rajagopal on Thursday, November 12, 2026, at 5:00 PM CET for a Community TechTalk exploring how to leverage Antigravity and skills to architect these intelligent multi-provider routing patterns natively inside Apigee. Discover how to optimize your AI infrastructure and enhance flexibility at scale.  
+    
+  [**Register for the November 12 Community TechTalk**](https://goo.gle/acttsessions)
+
+### Oct 19 - Oct 23
+
+* **From prompt to production: End-to-end AI workflows in Apigee**Deploying an enterprise AI gateway does not require deep API or machine learning expertise. Using declarative workflows in Apigee, teams can spin up a fully governed LLM gateway in minutes using a few environment variables. Join Luis Cuellar on Thursday, October 29, 2026 for a Community TechTalk exploring end-to-end AI workflows. Discover how to layer essential defenses—including Model Armor for prompt protection, Cloud Data Loss Prevention (Cloud DLP) for sensitive data redaction, rate limiting, and response caching—before routing autonomous agent interactions through your gateway filters.  
+    
+  [**Register for the October 29 Community TechTalk**](https://goo.gle/acttsessions)
+* **Zero Standing Privileges with PAM: On-Demand Temporary Access for Humans and AI Agents**AI agents now hand work off to other agents, risking stacked privileges and overpermissioning. Because agents plan their actions on the fly, permanent admin access means one hallucination can cascade into production. Join us on Wednesday, November 18, 2026, at 8:30 AM PST to see how Google Cloud [Privileged Access Manager](https://docs.cloud.google.com/iam/docs/pam-overview) (PAM) brings Zero Standing Privileges to AI delegation, putting humans in command with cloud-native control that doesn't slow developers down.  
+    
+  **[Register for the November 18 webinar](https://www.brighttalk.com/webcast/18282/677724?utm_source=Social)**
+* **Streaming comes to API Gateway: real-time and AI-ready APIs**Native streaming support is now in Public Preview for API Gateway, enabling you to run real-time and AI workloads behind your existing gateway. You can now route Server-Sent Events (SSE), WebSockets, gRPC, and chunked transfer encoding without modifying your API spec or managing a split estate. This update also strengthens integration with the Gemini platform, allowing you to stream responses from Gemini, Claude, and OpenAI gpt-oss models seamlessly while maintaining consistent authentication, rate limiting, and observability.  
+    
+  **[Read the blog to get started](https://goo.gle/4kaeg90)**
+
 ### Oct 12 - Oct 16
 
 * **AI tokenomics in action: Enforcing tiered token budgets with Apigee**Scaling artificial intelligence across an enterprise requires clear token governance to keep LLM spend predictable across departments. Join Tarun Abraham on Thursday, November 5, 2026 for a Community TechTalk on AI tokenomics. Discover how to use Apigee to enforce isolated, tiered token budgets and model access for each team—such as assigning Engineering a dedicated budget for Gemini Pro while covering mixed usage for Marketing—without changing application code. Attendees will also gain access to a sample codebase featuring a reusable Shared Flow.  
@@ -37,16 +56,16 @@ aside\_block
 
 * **Claude Sonnet 5.5 is now available on Google Cloud.** Built for focused coding and knowledge work, it delivers stronger performance for feature development, and creating presentation-ready documents, while offering more intelligence with  a lower cost per task for most work at faster speed.
 
-  Deploy Sonnet 5.5 directly from Model Garden with Google Cloud’s enterprise security, scale, and governance built in. [Try it now](https://cloud.google.com/products/model-garden/claude).
+  Deploy Sonnet 5.5 directly from Model Garden with Google Cloud’s enterprise security, scale, and governance built in. **[Try it now](https://cloud.google.com/products/model-garden/claude)**.
 * **Mastering Storage Management with Storage Intelligence**In our new blog, explore practical strategies to modernize storage operations using Storage Intelligence Advisor and enhanced Batch Operations. See how customers like Shipt and Palo Alto Networks are using these features to manage their estates at scale. Today, Storage Intelligence is used by 25 of the top 50 GCS customers. 2 in 3 customers have Storage Intelligence enabled for over 90% of their storage footprint.  
     
-  [Explore best practices on our blog](https://cloud.google.com/blog/products/storage-data-transfer/storage-intelligence-advisor-and-batch-operations-updates)
+  **[Explore best practices on our blog](https://cloud.google.com/blog/products/storage-data-transfer/storage-intelligence-advisor-and-batch-operations-updates)**
 * **Cut Gen AI costs by 70% with Apigee X dynamic routing**Generative AI deployments face a harsh cost-performance trade-off: static model selection either wastes budget or compromises quality. Discover how to build an Intelligent AI Gateway using Apigee X to dynamically evaluate prompt complexity in real-time. This new blueprint automatically routes simple queries to lightweight models (like Gemini 3.5 Flash Lite) and complex reasoning tasks to advanced models (like Gemini 3.7 Flash), achieving over 70% cost savings without sacrificing output quality.   
     
-  [Read the guide to optimize your Gen AI architecture](https://goo.gle/4ycN5Pf)
+  [**Read the guide to optimize your Gen AI architecture**](https://goo.gle/4ycN5Pf)
 * **AI Agent Clinic launches new hands-on session on production agent evaluations**A new episode of the AI Agent Clinic is now available showing organizations how to move past manual "vibe checks" to build robust, production-grade agent evaluations. In this hands-on session, Google Cloud engineer Dani Zamora and Matthew Feroz (Merge) take DocsHound, an open-source LangGraph agent, and build an end-to-end eval pipeline in under an hour. Learn how to standardize multi-turn traces across any framework using OpenTelemetry and OpenInference, pair LLM judges with deterministic checkers, and catch silent quality regressions before shipping.   
     
-  [Watch here](https://youtu.be/wPdoZRbvaF4?si=9JrwgwVLzOepNmqq&t=1)
+  [**Watch here**](https://youtu.be/wPdoZRbvaF4?si=9JrwgwVLzOepNmqq&t=1)
 * **Drive AI impact: Join Google's Agentic Data Cloud event on Nov 4**Every enterprise plans to adopt agentic AI within two years, but data bottlenecks hold them back—AI accesses just 45% of enterprise data today (*MIT, 2026*). Google's Agentic Data Cloud provides the trustworthy foundation and real-time context AI needs. [Join our product leaders November 4th](https://cloudonair.withgoogle.com/events/trusted-agents-real-outcomes-agentic-data-cloud) to explore the latest innovations across databases, analytics, business intelligence, and storage, and get direct answers in our executive Q&A with Google Data Cloud VP & GM Andi Gutmans.   
     
   [**Register today!**](https://cloudonair.withgoogle.com/events/trusted-agents-real-outcomes-agentic-data-cloud)

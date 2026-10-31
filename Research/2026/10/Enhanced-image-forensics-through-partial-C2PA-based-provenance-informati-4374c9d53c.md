@@ -1,0 +1,20 @@
+---
+title: "Enhanced image forensics through partial C2PA-based provenance information"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-10-30T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.38639"
+tags: ["C2PA", "图像取证", "合成图像检测"]
+---
+
+# Enhanced image forensics through partial C2PA-based provenance information
+
+利用部分C2PA内容凭证重建编辑操作，并自适应取证检测器以提升合成图像检测。
+
+[阅读原文](https://arxiv.org/abs/2610.38639)
+
+## 内容
+
+arXiv:2610.38639v1 Announce Type: cross
+Abstract: Cryptographically verifiable C2PA-based Content Credentials (CCs) can be attached to freshly acquired or generated digital images but also to already existing ones with no previous provenance information, for instance after processing through trusted C2PA-enabled software tools. The latter case leads to images with so-called partial CCs, which capture only the last operations applied, while prior provenance remains unknown and can be investigated through signal forensics. This paper addresses the forensic analysis of such images, highlighting the opportunity to leverage the partial CCs as additional trusted knowledge to adapt forensic detectors towards the statistical characteristics of the image under analysis and mitigate potential distribution shifts. To this end, a two-step strategy is envisioned: (i) reconstructing the operations applied by the last signer through a structural analysis of the partial CCs; (ii) exploiting the obtained reconstruction to enhance the forensic detector of the analyst through an adaptation process. An empirical analysis on partial CCs produced by commercial C2PA-enabled software tools through different editing operations is carried out, providing evidence on the feasibility of the reconstruction in practical cases. An experimental case study on the forensic task of synthetic image detection is then presented, showing that the proposed strategy can significantly enhance the performance of state-of-the-art detectors on test images that are postprocessed via C2PA-enabled software tools after being generated/acquired.

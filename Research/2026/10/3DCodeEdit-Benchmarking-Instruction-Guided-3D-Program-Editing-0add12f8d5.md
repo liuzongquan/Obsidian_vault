@@ -1,0 +1,20 @@
+---
+title: "3DCodeEdit: Benchmarking Instruction-Guided 3D Program Editing"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-10-30T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.38231"
+tags: ["3DCodeEdit", "Blender程序", "指令编辑"]
+---
+
+# 3DCodeEdit: Benchmarking Instruction-Guided 3D Program Editing
+
+提出3DCodeEdit基准，2,592个Blender程序编辑任务，17个模型平均成功率仅37%。
+
+[阅读原文](https://arxiv.org/abs/2610.38231)
+
+## 内容
+
+arXiv:2610.38231v1 Announce Type: new
+Abstract: Language models increasingly create 3D content through code, with practical workflows often relying on editing existing programs rather than regenerating them, for speed and precise control. Such edits require understanding what a program builds and foreseeing how a change reshapes it, yet prior benchmarks mostly evaluate generation or simple edits against a reference. In this paper, we introduce 3DCodeEdit, a benchmark of 2,592 instruction-guided editing tasks over 108 Blender programs that construct objects entirely in code. Its edits range from parameter to structural changes, style redesign, and scene composition, and are judged from renders against human-reviewed checklists. Across 17 models, the average success rate is only 37%, and even the strongest models complete fewer than 60% of structural and style edits. As models become more capable, their failures shift to geometric foresight, where the code runs but builds the wrong shape. We therefore study whether multi-turn feedback can compensate for this missing foresight. Feedback from a separate reviewer model that describes how the renders differ from the request helps most, more than maximum reasoning effort or an agent harness, and can let a 27B model surpass the single-shot rate of a 2.8T-parameter model.

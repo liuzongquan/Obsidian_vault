@@ -1,0 +1,20 @@
+---
+title: "FlipJev: Fast Black-Box Red Teaming Finds Universal Adversarial Suffixes for Typed Decision Models"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-10-30T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.38895"
+tags: ["FlipJev", "决策模型", "对抗后缀"]
+---
+
+# FlipJev: Fast Black-Box Red Teaming Finds Universal Adversarial Suffixes for Typed Decision Models
+
+提出FlipJev黑盒攻击，数分钟内为Jev找到通用对抗后缀，跨任务翻转90-100%样本。
+
+[阅读原文](https://arxiv.org/abs/2610.38895)
+
+## 内容
+
+arXiv:2610.38895v1 Announce Type: cross
+Abstract: Typed decision models are an emerging class of language models that make decisions instead of generating free-text responses. They answer in a single fast and cheap query and are increasingly used, including in security-sensitive tasks. However, red teaming of these models leaves two gaps: existing adaptive attacks do not use their speed, and few studies have searched for universal adversarial examples. We fill both gaps on Jev, the representative typed decision model, with a quick black-box query-based attack that calls no attacker language model. We conduct extensive experiments on 12 datasets with different data types and application scenarios. The results show that Jev resists common prompt injections: no strategy changes a correct answer in 10,240 paired tests. In contrast, our attack finds short suffixes that flip confident answers within minutes. These suffixes are universal: one suffix per dataset flips 43% of unseen documents. Because typed decision models, unlike classic NLP models, can serve many tasks, we test whether these suffixes transfer across tasks. We find that one suffix generated from one task can flip 90-100% of the samples in other tasks. We therefore believe the evaluation of typed decision models must include strict adaptive attacks to fully reveal their robustness.

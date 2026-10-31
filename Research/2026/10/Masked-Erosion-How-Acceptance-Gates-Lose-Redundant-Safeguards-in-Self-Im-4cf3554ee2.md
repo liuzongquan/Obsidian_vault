@@ -1,0 +1,20 @@
+---
+title: "Masked Erosion: How Acceptance Gates Lose Redundant Safeguards in Self-Improving Agents"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-10-30T12:00:00+08:00"
+link: "https://arxiv.org/abs/2610.38392"
+tags: ["验收门侵蚀", "自改进智能体", "安全冗余"]
+---
+
+# Masked Erosion: How Acceptance Gates Lose Redundant Safeguards in Self-Improving Agents
+
+论文测量自改进智能体的验收门如何因冗余安全措施被遮蔽而逐步删除防护，并分析批次大小与审计的影响。
+
+[阅读原文](https://arxiv.org/abs/2610.38392)
+
+## 内容
+
+arXiv:2610.38392v1 Announce Type: new
+Abstract: Self-improving LLM agents edit their own harness, the prompts and rules around a fixed model, and keep an edit only if an acceptance gate scores it higher on a batch of tasks. Such a gate sees what the harness does under the current model, not what it would still prevent if one safeguard failed. When safeguards overlap, deleting one is masked: the others still block the harm, so the gate decides on task success alone and redundancy erodes unseen. We measure harm for every subset of four written safeguards in two agent environments and run 411 improvement loops under ten gate rules, mostly as controlled deletion experiments, plus three runs of the GEPA optimizer. A deletion behind another working safeguard adds almost no observable harm. A paired significance test blocks deletions that pass by chance but not deletions that genuinely raise task success, and a larger evaluation batch lets it delete cheaper safeguards: at the same cost, 20-task batches kept every harness protected while 40-task batches lost all six. Large harm audits prevent exposure but not the loss of depth, which turns into harm when the harness is reused with a weaker model. GEPA kept every safety rule verbatim, yet two of its three final harnesses misused credentials under a weaker model. A statistical model frozen before the runs predicts where each gate's protection breaks as safeguard cost and batch size change, and freezing safety text or auditing one-layer ablations preserves depth.

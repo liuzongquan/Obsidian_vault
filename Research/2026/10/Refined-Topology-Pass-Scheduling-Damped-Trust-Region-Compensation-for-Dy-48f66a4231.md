@@ -3,18 +3,18 @@ title: "Refined Topology-Pass Scheduling: Damped Trust-Region Compensation for D
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-10-15T12:00:00+08:00"
+published: "2026-10-30T12:00:00+08:00"
 link: "https://arxiv.org/abs/2610.19246"
 tags: ["kNN图", "等变结构预测", "信任域"]
 ---
 
 # Refined Topology-Pass Scheduling: Damped Trust-Region Compensation for Dynamic k-NN Graphs in SE(3)-Equivariant Structure Prediction
 
-提出两遍拓扑调度，用阻尼信任域补偿动态kNN图，实现1.5倍加速。
+针对等变结构预测中kNN图重建开销，提出阻尼信任域两遍调度，实测首遍加速1.5倍。
 
 [阅读原文](https://arxiv.org/abs/2610.19246)
 
 ## 内容
 
-arXiv:2610.19246v1 Announce Type: cross
+arXiv:2610.19246v3 Announce Type: replace-cross
 Abstract: Equivariant structure-prediction pipelines alternate coordinate updates with the construction of a k-nearest-neighbour (kNN) graph whose membership is a discrete, piecewise-constant function of the coordinates. Rebuilding that graph at every block boundary (PB) is the expensive part of an epoch, whereas reusing one frozen graph (F) is fast but leaves a topology gap. We study a two-pass design in which the cheap pass records a small amount of state (margins, kNN radii, measured per-boundary displacements) and a second pass compensates conservatively. We formulate the choice of the graph-construction basis as a damped fixed-point iteration whose unique fixed point is exactly PB, and derive (i) exact non-flip certificates with the two-sided constant $m\_i/4$ and one-sided constant $m\_i/2$, (ii) the minimum-variance (BLUE) replay gain $\gamma^\*$ and the resulting feasibility crossover, (iii) an $\ell\_\infty$ trust-region projection that preserves convergence, and (iv) an analytic near-tie spacing law $E[m] \approx r\_k/(3k)$ that matches measurements to 1\%. Three compensation levels are implemented in C++ (L1: frozen set with live geometry; L2: margin-gated local repair; L3: damped, projected basis) and validated under a matched-conditions protocol (identical seed, MSA depth and trajectory family, only the topology mode differs). L2 reproduces the PB edge set exactly ($D = 0.0000$ at every boundary), L1 stays within 0.6% and L3 interpolates monotonically: L2 reproduces the PB edge set exactly when the trust region is removed, and L3 interpolates between the frozen and the PB topology. The recorded trajectory itself yields a measured $1.5\times$ Pass-1 and $1.76\times$ epoch speed-up with no measurable loss gap. An open-source implementation of the runtime and of all the experiments reported here is available at https://github.com/AlbertHuang96/ProteinPredictMachineLearning.
