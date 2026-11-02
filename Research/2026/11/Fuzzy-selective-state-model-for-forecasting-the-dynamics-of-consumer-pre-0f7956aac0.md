@@ -1,0 +1,20 @@
+---
+title: "Fuzzy selective state model for forecasting the dynamics of consumer preferences"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 72
+published: "2026-11-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.41879"
+tags: ["三角模糊数", "Mamba状态空间", "消费偏好预测"]
+---
+
+# Fuzzy selective state model for forecasting the dynamics of consumer preferences
+
+用隐藏状态为三角模糊数的Mamba型选择状态空间模型预测客户偏好演化，107参数模型中心MAE为0.154。
+
+[阅读原文](https://arxiv.org/abs/2610.41879)
+
+## 内容
+
+arXiv:2610.41879v1 Announce Type: new
+Abstract: We consider forecasting the dynamics of consumer preferences of retail chain customers. A customer's preference is described by a triangular fuzzy number. The evolution of the preference over time is governed by a Mamba-type selective state space model whose hidden state is a triangular number, with computations carried out in M.G.~Matveev's two-component algebra of fuzzy numbers. The recurrence parameters are computed from crisp features, while the fuzzy part of the model remains linear with non-negative coefficients. We show that the state then always remains a proper triangular number and is a convex combination of past observations, so that the fuzziness of the forecast does not accumulate over time and the algebraic computations coincide with Zadeh's extension principle. On a synthetic example with competitor promotions and customer switching, a lightweight 107-parameter model reaches a mean absolute error of the forecast centre of 0.154 versus 0.163 for the constant-inertia evolution operator and 0.179 for the naive forecast, matches a crisp model of the same architecture and additionally provides a linguistically interpretable estimate of forecast vagueness. We also show how the linguistic readout of the forecast can be used to detect a permanent switch of a customer to a competitor.

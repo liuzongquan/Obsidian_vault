@@ -1,0 +1,20 @@
+---
+title: "Shared Modular Recurrence in Contextual MDPs for Universal Morphology Control"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-11-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2506.08630"
+tags: ["模块化循环", "形态控制", "零样本泛化"]
+---
+
+# Shared Modular Recurrence in Contextual MDPs for Universal Morphology Control
+
+提出共享模块化循环Transformer，在MuJoCo多种机器人上提升未见动力学、运动学和拓扑的零样本泛化。
+
+[阅读原文](https://arxiv.org/abs/2506.08630)
+
+## 内容
+
+arXiv:2506.08630v4 Announce Type: replace
+Abstract: A universal controller for any robot morphology would greatly improve computational and data efficiency. Steps have been made towards such multi-robot control by utilizing contextual information about the properties of individual robots and exploiting their modular structure in the architecture of deep reinforcement learning agents. When the robots have highly dissimilar morphologies, however, this becomes a challenging problem, especially when the agent must generalize to new, unseen robots. In this paper, we consider the fact that contextual features are often only partially available, but that they can be recovered through modular interactions. This can allow for better multi-robot control and generalization to contexts that are not seen during training. To this extent, we implement a transformer-based architecture with shared modular recurrence and evaluate its (generalization) performance on a large set of MuJoCo robots. The results show a substantial improvement in zero-shot generalization performance on robots with unseen dynamics, kinematics, and topologies, in four different environments.

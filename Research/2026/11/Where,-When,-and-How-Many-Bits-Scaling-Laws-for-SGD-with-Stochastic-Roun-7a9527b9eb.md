@@ -1,0 +1,20 @@
+---
+title: "Where, When, and How Many Bits? Scaling Laws for SGD with Stochastic Rounding"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.41074"
+tags: ["随机舍入", "缩放律", "低精度训练"]
+---
+
+# Where, When, and How Many Bits? Scaling Laws for SGD with Stochastic Rounding
+
+理论分析随机舍入下SGD预测风险随模型规模、训练时长与位宽的变化，给出匹配的误差上下界、最优算力尺度与位宽需求。
+
+[阅读原文](https://arxiv.org/abs/2610.41074)
+
+## 内容
+
+arXiv:2610.41074v1 Announce Type: cross
+Abstract: Low-precision training reduces computation but introduces additional rounding error. We theoretically study how stochastic rounding (SR) affects prediction risk as model size, training time, and precision change. We consider a two-layer linear network with a fixed random first layer, trained by mini-batch SGD on fresh Gaussian data with power-law spectra. At each SGD step, the features used in forward and backward computations are rounded independently. We prove matched upper and lower bounds on prediction error for the final model and for uniform parameter averaging, with general learning-rate and precision schedules chosen before training. For fixed precisions and constant learning rates with parameter averaging, we derive how the smallest prediction error decreases with compute, and we identify model sizes and training times that achieve this optimal-compute scaling. Rounding only the forward features preserves the compute scaling of exact arithmetic, while rounding backward features changes it. Averaging parameters can change which computation needs higher precision and when higher precision is useful. Our results also give bit requirements for a given accuracy tolerance and show how backward rounding can change learning-rate schedule design. At a fixed compute budget, lower precision can improve prediction when the benefit of a larger model or longer training outweighs the additional SR-induced error. Model simulations illustrate these tradeoffs, and experiments with an MLP and a small transformer examine rounding choices beyond the theoretical model.
