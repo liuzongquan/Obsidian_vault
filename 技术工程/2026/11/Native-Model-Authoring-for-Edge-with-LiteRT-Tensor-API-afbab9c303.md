@@ -10,7 +10,7 @@ tags: ["LiteRT", "Tensor API", "边缘推理"]
 
 # Native Model Authoring for Edge with LiteRT Tensor API
 
-Google 推出 LiteRT Tensor API，提供 C++ 原生控制模型图以统一异构边缘硬件计算。
+Google 发布 LiteRT Tensor API，用原生 C++ 控制边缘设备上的模型计算图。
 
 [阅读原文](https://developers.googleblog.com/native-model-authoring-for-edge-with-litert-tensor-api/)
 

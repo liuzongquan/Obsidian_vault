@@ -10,7 +10,7 @@ tags: ["vLLM", "SGLang", "TPU推理"]
 
 # Announcing New vLLM and SGLang Inference Engines on TPU
 
-Google 发布基于 TorchTPU 的 vLLM 与 SGLang 原生 PyTorch 后端，称在 Ironwood TPU 上性能与成本领先。
+vLLM 与 SGLang 新增 TorchTPU 原生后端，在 Ironwood TPU 上公布推理基准。
 
 [阅读原文](https://developers.googleblog.com/announcing-new-vllm-and-sglang-inference-engines-on-tpu/)
 

@@ -2,15 +2,15 @@
 title: "Integrating TorchTPU into TorchTitan and Optimizing Models for TPU"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 76
+score: 78
 published: ""
 link: "https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/"
-tags: ["TorchTPU", "TorchTitan", "MoE训练"]
+tags: ["TorchTPU", "TorchTitan", "TPU训练"]
 ---
 
 # Integrating TorchTPU into TorchTitan and Optimizing Models for TPU
 
-Google 将 TorchTPU 原生 tpu 后端集成进 PyTorch 与 TorchTitan，支持大规模稠密及 MoE 模型训练。
+TorchTPU 接入 TorchTitan，支持在 TPU 上以 PyTorch 原生方式训练大规模模型。
 
 [阅读原文](https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/)
 
