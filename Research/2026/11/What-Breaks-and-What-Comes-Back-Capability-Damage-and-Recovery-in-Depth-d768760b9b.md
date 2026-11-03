@@ -1,0 +1,20 @@
+---
+title: "What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 82
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.00877"
+tags: ["深度剪枝", "函数调用", "能力恢复"]
+---
+
+# What Breaks and What Comes Back: Capability Damage and Recovery in Depth-Pruned Small Language Models
+
+研究深度剪枝对1.2-1.7B小模型六项能力的影响，发现函数调用与数学能力崩塌，并对比不同微调恢复策略。
+
+[阅读原文](https://arxiv.org/abs/2611.00877)
+
+## 内容
+
+arXiv:2611.00877v1 Announce Type: new
+Abstract: Depth pruning removes whole Transformer blocks to make a language model smaller and faster, but the damage is not spread evenly across what the model can do, and a short fine-tuning run, called healing, decides what comes back. We measure this for small models used as agents. Four instruction-tuned models of 1.2-1.7B parameters (Llama-3.2-1B, Qwen2.5-1.5B, SmolLM2-1.7B and OLMo-2-1B) are pruned and healed, and six capabilities are tracked: structured output, function calling, instruction following, mathematical reasoning, safety refusal and knowledge. Three results hold across the families. First, function calling and math collapse in every model (retention 0.00-0.07 of the unpruned score), and the order in which capabilities break agrees closely across the four (Kendall's W = 0.92; 0.62 after correcting for chance floors). Second, which parameters are trained matters as much as which data: fully tuning the last three blocks instead of adding low-rank adapters to all blocks costs up to 0.18 in capped mean retention on three families, and one 300k-token pilot per scope detects this. Third, we test a planner that allocates a 1M-token healing budget from 21 short pilot heals. At a fixed budget it raises the weakest capability on two families, although only one of these gains survives a test that also resamples training seeds. Once its 3.48M pilot tokens are counted, uniform healing with the same total number of training tokens matches or beats every planned variant on every family and retains math significantly better on three of them in an item-level test (on one when seeds are also resampled). Healing longer is a strong and simple baseline that planned recovery must beat. Code, per-item predictions and every result are public.

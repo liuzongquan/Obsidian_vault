@@ -1,0 +1,20 @@
+---
+title: "CERBO: Certified Recourse at a Requested Rate for Gradient-Boosted Trees"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.03222"
+tags: ["CERBO", "可诉性认证", "GBDT"]
+---
+
+# CERBO: Certified Recourse at a Requested Rate for Gradient-Boosted Trees
+
+CERBO按请求的可诉率训练带认证动作的GBDT，12个设置全部提升准确率-可诉性前沿面积。
+
+[阅读原文](https://arxiv.org/abs/2611.03222)
+
+## 内容
+
+arXiv:2611.03222v1 Announce Type: cross
+Abstract: Recourse-aware learning trains models so that people who receive an adverse decision can reverse it with an affordable change. For gradient-boosted decision trees (GBDTs), the existing method, RABIT, exposes a single recourse weight whose effect on the recourse rate is abrupt and data-dependent, and its training bound cannot certify recourse for any rejected individual. We present Certified Recourse Boosting (CERBO), which takes a requested recourse rate and returns a GBDT with certified actions: it tracks exact additive effort along tree paths, trains against committed boxes (a family of bounds that contains RABIT's and certifies a within-budget action for each training sample) and adjusts the weight after every tree until the certified rate meets the request. A calibration step guarantees the rate on new individuals, and the certifier runs on any tree ensemble, including XGBoost and LightGBM, in milliseconds per person without a solver. In RABIT's own experimental protocol, at equal accuracy, CERBO raises the recourse ratio from 0.90 to 0.99 on FICO and from 0.64 to 0.77 on Bail. Under additive costs on six data sets, it raises the area under the accuracy-recourse frontier in all 12 settings, and in simulated deployments it guarantees recourse to 70% of rejected individuals in 11 of 12 settings, against 2 for RABIT.

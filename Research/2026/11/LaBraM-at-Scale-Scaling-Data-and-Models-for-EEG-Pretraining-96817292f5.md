@@ -1,0 +1,20 @@
+---
+title: "LaBraM at Scale: Scaling Data and Models for EEG Pretraining"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.03165"
+tags: ["LaBraM", "EEG预训练", "Atom-L"]
+---
+
+# LaBraM at Scale: Scaling Data and Models for EEG Pretraining
+
+扩展LaBraM数据与模型至19.7亿参数，23个EEG任务上Atom-L平均平衡准确率59.05%，超基线3.61点。
+
+[阅读原文](https://arxiv.org/abs/2611.03165)
+
+## 内容
+
+arXiv:2611.03165v1 Announce Type: cross
+Abstract: LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretraining can yield strong representations for diverse downstream tasks. Building on this foundation, we expand pretraining data and model capacity while retaining its core encoder and objective. We train ten encoders with 5.8 million to 1.97 billion parameters on three EEG collections spanning 25,067 to 79,910 hours, adapting signal preparation and training to heterogeneous recordings. Across 23 tasks, Atom-L\* reaches 59.05% mean balanced accuracy at its best evaluated full fine-tuning (Full-FT) checkpoint, 3.61 percentage points above the strongest baseline EEG foundation model. Quark-G leads linear probing (LP) at 54.33%, a 1.24-point margin. Both also lead average task rank. At the last evaluated checkpoints, larger encoders improve Full-FT more consistently than LP, and stronger LP does not guarantee stronger Full-FT. Preserving patch structure improves LP over average pooling. Data-fraction experiments suggest capacity-dependent saturation, while checkpoint trajectories show that downstream performance can decline as pretraining loss falls. Joint classification with a shared Qwen3 readout reaches 50.50% with Molecule-H and Qwen3-8B; increasing language-model size provides no consistent gain. These results demonstrate the value of scaling LaBraM and the importance of matching pretraining scale to downstream adaptation.

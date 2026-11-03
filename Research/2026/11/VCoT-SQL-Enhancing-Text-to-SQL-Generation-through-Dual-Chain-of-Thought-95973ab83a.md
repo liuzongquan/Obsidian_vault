@@ -1,0 +1,20 @@
+---
+title: "VCoT-SQL: Enhancing Text-to-SQL Generation through Dual Chain-of-Thought Validation Training"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.00815"
+tags: ["VCoT-SQL", "思维链校验", "BIRD"]
+---
+
+# VCoT-SQL: Enhancing Text-to-SQL Generation through Dual Chain-of-Thought Validation Training
+
+提出VCoT-SQL用逐步校验的CoT监督训练7B模型，BIRD执行准确率达66.82%。
+
+[阅读原文](https://arxiv.org/abs/2611.00815)
+
+## 内容
+
+arXiv:2611.00815v1 Announce Type: new
+Abstract: Open-source LLMs provide a flexible alternative to closed-source models for Text-to-SQL but still struggle with complex queries. Finetuning with chain-of-thought (CoT) data improves reasoning, yet standard datasets lack CoT annotations, requiring synthetic generation. Existing synthesis methods only verify the final answer, allowing flawed reasoning steps to corrupt the training data. We propose VCoT-SQL, a framework that improves Text-to-SQL generation through intermediate-step validated CoT supervision and a dedicated SQL validator, which enables small open-source models to outperform frontier closed-source models. VCoT-SQL trains two complementary models on curated reasoning traces: an SQL generator using clause-level CoT templates where reasoning steps are verified via execution and schema alignment checks, and an SQL validator using diagnostic CoT templates to detect syntactic, semantic, and type level errors. We further design a hierarchical schema filtering pipeline that integrates and refines complementary retrieval strategies to distill relevant database elements. VCoT-SQL achieves 66.82% execution accuracy on challenging dataset BIRD dev and 86.8% on Spider test, improving the base 7B model by 7% on BIRD. Notably, our CoT synthesis relies on 7B models yet outperforms methods that use 72B-scale or even proprietary closed source teachers for data generation, demonstrating that rigorous step-level validation can be more effective than scaling up teacher model size. Our dataset and code are available at https://github.com/INTREBID/VCoT-SQL.

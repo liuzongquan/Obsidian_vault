@@ -1,0 +1,20 @@
+---
+title: "The Presupposition Problem in Representation Genesis"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 70
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2603.21745"
+tags: ["表征起源", "预设问题", "心智哲学"]
+---
+
+# The Presupposition Problem in Representation Genesis
+
+论文指出心智哲学主要框架在解释表征起源时共享“表征预设”结构并导致解释回退，提出两条最低充分性条件。
+
+[阅读原文](https://arxiv.org/abs/2603.21745)
+
+## 内容
+
+arXiv:2603.21745v3 Announce Type: replace
+Abstract: Large language models are the first systems to achieve high cognitive performance without clearly undergoing representation genesis: the transition from a non-representing physical system to one whose states guide behavior in a content-sensitive way. Prior cognitive systems had already made this transition before we could examine it, and philosophy of mind treated genesis as a background condition rather than an explanatory target. LLMs provide a case that does not clearly involve this transition, making the genesis question newly urgent: if genesis did not occur, which cognitive capacities are affected, and why? We currently lack the conceptual resources to answer this. The reason, this paper argues, is structural. Major frameworks in philosophy of mind, including the Language of Thought hypothesis, teleosemantics, predictive processing, enactivism, and genetic phenomenology, share a common feature when applied to the genesis question: at some explanatory step, each deploys concepts whose explanatory purchase depends on the system already being organized as a representer. This pattern, which we call the Representation Presupposition structure, generates systematic explanatory deferral. Attempts to explain the first acquisition of content-manipulable representation within the existing categorical vocabulary import resources from the representational side of the transition itself. We call this the Representation Regress. The paper offers a conceptual diagnosis rather than a new theory, establishing the structure of the problem and deriving two minimum adequacy conditions for any account that avoids this pattern. LLMs make the absence of such a theory consequential rather than merely theoretical.

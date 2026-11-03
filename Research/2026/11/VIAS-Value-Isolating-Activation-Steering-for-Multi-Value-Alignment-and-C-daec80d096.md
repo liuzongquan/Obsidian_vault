@@ -1,0 +1,20 @@
+---
+title: "VIAS: Value-Isolating Activation Steering for Multi-Value Alignment and Compliance for Organisations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.03518"
+tags: ["激活引导", "多价值观对齐", "PROTECT"]
+---
+
+# VIAS: Value-Isolating Activation Steering for Multi-Value Alignment and Compliance for Organisations
+
+提出VIAS价值隔离激活引导，减少不同价值向量重叠，结合提示使Qwen2.5-7B在69.6%场景满足全部价值要求。
+
+[阅读原文](https://arxiv.org/abs/2611.03518)
+
+## 内容
+
+arXiv:2611.03518v1 Announce Type: cross
+Abstract: Organisations increasingly deploy large language model agents that must follow organisational values. We check whether activation steering, which adds vectors to a model's internal activations during generation without changing its weights, can improve compliance beyond prompting alone. Since most scenarios involve several values at once, we focus on multi-value steering. A simple way to build these vectors is to contrast responses that follow all values relevant to a scenario with responses that violate them. However, this gives nearly identical vectors for different values: they capture a general compliance signal rather than individual values, which limits their use when combining several values. We propose Value-Isolating Activation Steering (VIAS), which contrasts responses to the same scenario under two prompts, one listing all relevant values and one omitting a single target value. We keep a pair only if the target value changes from compliant to non-compliant and both responses still meet a minimum compliance level on the other values. We evaluate VIAS on PROTECT, a workplace compliance dataset where each scenario is tagged with relevant values from a 21-value taxonomy. VIAS reduces overlap between value vectors, making them better suited for multi-value steering, although this alone does not lead to independent control over each value. Combined with prompting, VIAS complies with every tagged value on 69.6% of scenarios for Qwen2.5-7B, 75.2% for Mistral-7B, and 72.6% for Phi-3.5-mini, outperforming prompting alone for all three models.

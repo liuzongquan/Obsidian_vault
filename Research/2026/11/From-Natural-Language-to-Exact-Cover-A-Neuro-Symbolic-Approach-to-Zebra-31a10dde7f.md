@@ -1,0 +1,20 @@
+---
+title: "From Natural Language to Exact Cover: A Neuro-Symbolic Approach to Zebra Puzzles"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 72
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.03641"
+tags: ["斑马逻辑题", "神经符号", "精确覆盖"]
+---
+
+# From Natural Language to Exact Cover: A Neuro-Symbolic Approach to Zebra Puzzles
+
+结合LLM语义解析与精确覆盖求解器解斑马逻辑题，用求解反馈迭代修正约束编码。
+
+[阅读原文](https://arxiv.org/abs/2611.03641)
+
+## 内容
+
+arXiv:2611.03641v1 Announce Type: new
+Abstract: Chain-of-Thought (CoT) generation has substantially improved the performance of Large Language Models (LLMs) on complex reasoning tasks, including code generation, data analysis, and exam-style question answering. Despite these advances, purely neural LLMs continue to struggle with elementary logical reasoning problems and lack the determinism, soundness, and reliability characteristic of symbolic reasoning systems. Conversely, classical symbolic methods such as SAT solving and exact cover guarantee correctness and completeness, but require problems to be expressed in highly specialized formal encodings, limiting their applicability to natural language inputs. In this work, we present a synergistic neuro-symbolic framework that bridges this gap by combining neural semantic parsing with deterministic exact cover reasoning. Given a Zebra-style logic puzzle in natural language, an LLM translates entities and constraints into structured tool calls that construct an exact cover instance. A symbolic solver then computes the solution and provides feedback to iteratively refine invalid, under- or overconstrained encodings, exploiting the uniqueness property of Zebra puzzles. We conduct a comprehensive empirical evaluation across multiple parameter scales, post-training paradigms, and LLM families. The results demonstrate that our hybrid approach consistently outperforms strong plain neural baselines, including CoT prompting, as well as recent neuro-symbolic methods.

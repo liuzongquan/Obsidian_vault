@@ -1,0 +1,20 @@
+---
+title: "Aes3D: Aesthetic Assessment in 3D Gaussian Splatting"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-11-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2605.05155"
+tags: ["Aes3D", "3D高斯泼溅", "美学评估"]
+---
+
+# Aes3D: Aesthetic Assessment in 3D Gaussian Splatting
+
+发布首个3DGS美学数据集与轻量模型Aes3DGSNet，直接由高斯基元回归场景美学分，无需多视图渲染。
+
+[阅读原文](https://arxiv.org/abs/2605.05155)
+
+## 内容
+
+arXiv:2605.05155v5 Announce Type: replace-cross
+Abstract: As 3D Gaussian Splatting (3DGS) gains attention in immersive media and digital content creation, assessing the aesthetics of 3D scenes becomes important in helping creators build more visually compelling 3D content. However, existing evaluation methods for 3D scenes primarily emphasize reconstruction fidelity and perceptual realism, largely overlooking higher-level aesthetic attributes such as composition, harmony, and visual appeal. This limitation comes from two key challenges: (1) the absence of general 3DGS datasets with aesthetic annotations, and (2) the intrinsic nature of 3DGS as a low-level primitive representation, which makes it difficult to capture high-level aesthetic features. To address these challenges, we propose Aes3D, the first systematic framework for assessing the aesthetics of 3D neural rendering scenes. Aes3D includes Aesthetic3D, the first dataset dedicated to 3D scene aesthetic assessment, built on our proposed annotation strategy for 3D scene aesthetics. In addition, we present Aes3DGSNet, a lightweight model that directly predicts scene-level aesthetic scores from 3DGS representations. Notably, our model operates solely on 3D Gaussian primitives, eliminating the need for rendering multi-view images and thus reducing computational cost and hardware requirements. Through aesthetics-supervised learning on multi-view 3DGS scene representations, Aes3DGSNet effectively captures high-level aesthetic cues and accurately regresses aesthetic scores. Experimental results demonstrate that our approach achieves strong performance while maintaining a lightweight design, establishing a new benchmark for 3D scene aesthetic assessment.
