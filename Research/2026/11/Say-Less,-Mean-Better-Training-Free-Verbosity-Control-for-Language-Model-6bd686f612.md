@@ -1,0 +1,20 @@
+---
+title: "Say Less, Mean Better: Training-Free Verbosity Control for Language Models"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-11-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.04107"
+tags: ["MinimalLM", "冗长度控制", "免训练"]
+---
+
+# Say Less, Mean Better: Training-Free Verbosity Control for Language Models
+
+提出免训练冗长控制框架，结合不确定性停token调整与结构完整性护栏，token减少47.6%而质量仅小幅下降。
+
+[阅读原文](https://arxiv.org/abs/2611.04107)
+
+## 内容
+
+arXiv:2611.04107v1 Announce Type: new
+Abstract: Large language models (LLMs) often generate responses longer than necessary, increasing inference latency and computational cost. While prompting can encourage conciseness, controlling output length without compromising response completeness remains challenging. Aggressive early stopping can reduce generation costs but risks terminating responses prematurely. We introduce MinimalLM, a training-free framework for reliable verbosity control that combines uncertainty-aware, length-dependent stop-token adjustment with structural completeness guardrails. MinimalLM separates the decision of when to stop from whether stopping is structurally appropriate, coordinating response-level instructions, decoding-time intervention, and completion checks without modifying model parameters or requiring auxiliary models. We evaluate MinimalLM across three open-source LLMs and 330 questions, producing 5,940 responses across baseline and ablation configurations. MinimalLM reduces generated tokens by 47.6%, accelerates individual responses by 19-68%, and eliminates structurally truncated outputs in the primary evaluation. Despite substantial token savings, it achieves an average quality score of 8.04/10, compared with 8.42/10 for unmodified models and 6.46/10 for length-matched truncation. Evaluations across diverse subject domains (such as healthcare, programming, law, and science) demonstrate robust efficiency gains, while ablations establish the complementary roles of decoding control and completeness constraints. Our findings highlight that efficient generation requires more than producing fewer tokens: it requires controlling when generation ends while preserving response integrity. MinimalLM offers a lightweight, training-free approach toward this goal.

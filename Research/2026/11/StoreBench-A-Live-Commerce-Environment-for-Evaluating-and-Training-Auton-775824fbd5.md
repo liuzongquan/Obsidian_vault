@@ -1,0 +1,20 @@
+---
+title: "StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-11-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.10942"
+tags: ["StoreBench", "电商环境", "强化学习"]
+---
+
+# StoreBench: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents
+
+发布在线零售经营智能体环境StoreBench，最强模型DeepSeek-V4-Pro通过率仅49%，不敌脚本策略97%。
+
+[阅读原文](https://arxiv.org/abs/2610.10942)
+
+## 内容
+
+arXiv:2610.10942v2 Announce Type: replace
+Abstract: Reinforcement learning environments are now a primary lever for improving large language model (LLM) capabilities in post-training, yet most agentic benchmarks remain static: the world moves only when the agent acts, the reward is a terminal verdict, and the pass bar is set arbitrarily. We introduce StoreBench, a live-commerce environment in which an agent runs a mid-size online apparel store on a production-grade commerce backend, testing long-horizon planning and economic judgment under uncertainty. Customers order around the clock, suppliers reprice and fail, and market shocks arrive with partial or no warning. The agent acts through the same 29 merchant tools a human operator would use, under a windowed operation budget that makes simulated time a function of actions taken, so model latency cannot influence simulated time. Pass thresholds are calibrated against scripted anchor policies, the reward is hardened against a catalogue of reward hacks, and every episode replays identically given a sequence of actions. We evaluate seven frontier LLMs on 11 scenarios of 30 to 45 days and a full simulated year, over three world seeds at matched reasoning effort. No model matches the scripted smart-triage policy on average: the best, DeepSeek-V4-Pro, passes 49% of task-seed cells against the heuristic's 97%. Human experts working through the same tools and budgets outscore every model (mean composite 0.708 vs. 0.700). Over a full simulated year under the Claude Code harness, most models show dramatic performance improvement. In a GRPO post-training run, Qwen3.5-27B trained on only five disjoint tasks raises its mean composite on the held-out evaluation tasks from 0.136 to 0.373. We release five example training-split tasks, ten sample trajectories, and the scoring and verification tooling; the full environment and evaluation suite are withheld to keep the benchmark uncontaminated.

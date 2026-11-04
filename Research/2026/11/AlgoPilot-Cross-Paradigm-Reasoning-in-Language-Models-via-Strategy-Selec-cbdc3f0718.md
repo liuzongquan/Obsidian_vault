@@ -1,0 +1,20 @@
+---
+title: "AlgoPilot: Cross-Paradigm Reasoning in Language Models via Strategy Selection and Guidance"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-11-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.04079"
+tags: ["AlgoPilot", "策略选择", "Qwen3-8B"]
+---
+
+# AlgoPilot: Cross-Paradigm Reasoning in Language Models via Strategy Selection and Guidance
+
+提出AlgoPilot框架自适应选择解题策略，Qwen3-8B平均准确率从38.4%升至72.9%。
+
+[阅读原文](https://arxiv.org/abs/2611.04079)
+
+## 内容
+
+arXiv:2611.04079v1 Announce Type: new
+Abstract: Real-world problems span diverse domains, including program synthesis, symbolic reasoning, planning, and optimization, and often require fundamentally different solution paradigms. A central challenge for LLM-based reasoning is twofold: identifying an appropriate problem-solving approach and formulating it correctly. In this paper, we propose AlgoPilot, a cross-paradigm reasoning framework that enables adaptive selection of the solving approaches and structured problem formulation prior to execution. The AlgoPilot framework contains three components: 1) a SteerLM, trained via supervised fine-tuning (SFT) and reinforcement learning (RL), that adaptively selects the solving strategy (paradigm and modes) based on input problems, 2) the corresponding expert GuideLM, trained via SFT, that generates structured formulation guidance tailored to the selected strategy, and 3) an ExecutionLM that generates solutions conditioned on both the selected strategy and its formulation. Unlike prompting-based methods that rely on fixed reasoning templates, our approach learns to adaptively choose and structure problem-solving strategies based on the input. We build AlgoPilot on Qwen3-8B and evaluate across 5 problem categories and 13 benchmarks with 66 unique domains, comparing against both the latest similarly scaled small models and large LLMs. AlgoPilot significantly improves average accuracy for the same model from 38.4% to 72.9%, outperforming the best large LLM prompting baseline GLM-5 by 11.7%. Ablation studies confirm the effectiveness of each component. Notably, we show that the learned steering and formulation modules can transfer across execution models, suggesting their potential to improve other LLMs. Project page: https://sites.google.com/view/algopilot.
