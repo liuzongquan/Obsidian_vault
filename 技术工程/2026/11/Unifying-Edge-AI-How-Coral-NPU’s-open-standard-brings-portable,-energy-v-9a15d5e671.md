@@ -2,15 +2,15 @@
 title: "Unifying Edge AI: How Coral NPU’s open standard brings portable, energy-viable intelligence from model to silicon"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 77
 published: ""
 link: "https://developers.googleblog.com/unifying-edge-ai-how-coral-npus-open-standard-brings-portable-energy-viable-intelligence-from-model-to-silicon/"
-tags: ["Coral NPU", "1 TOPS", "IREE编译器"]
+tags: ["Coral NPU", "RISC-V", "1 TOPS"]
 ---
 
 # Unifying Edge AI: How Coral NPU’s open standard brings portable, energy-viable intelligence from model to silicon
 
-Google 完成开源 Coral NPU 架构，矩阵单元达 1 TOPS，并发布 v1.0 IREE/MLIR 编译器。
+Google开源Coral NPU 32位RISC-V架构，矩阵执行单元达1 TOPS、目标10mW。
 
 [阅读原文](https://developers.googleblog.com/unifying-edge-ai-how-coral-npus-open-standard-brings-portable-energy-viable-intelligence-from-model-to-silicon/)
 

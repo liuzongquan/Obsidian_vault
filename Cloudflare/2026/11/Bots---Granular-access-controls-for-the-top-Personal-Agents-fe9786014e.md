@@ -2,15 +2,15 @@
 title: "Bots - Granular access controls for the top Personal Agents"
 source: "Cloudflare Developers"
 category: "Cloudflare"
-score: 70
+score: 66
 published: "2026-11-04T08:00:00+08:00"
 link: "https://developers.cloudflare.com/changelog/post/2026-11-04-personal-agent-policies/"
-tags: ["Cloudflare", "Personal Agents", "访问控制"]
+tags: ["AI爬虫", "Agent访问策略", "Cloudflare"]
 ---
 
 # Bots - Granular access controls for the top Personal Agents
 
-Cloudflare将AI机器人策略更名为AI爬虫与Agent访问策略，可对主流个人Agent逐个设置权限。
+Cloudflare将AI机器人策略更名为AI爬虫与Agent访问策略，可对主流个人Agent单独设置访问权限
 
 [阅读原文](https://developers.cloudflare.com/changelog/post/2026-11-04-personal-agent-policies/)
 
@@ -22,8 +22,6 @@ Personal agents act on a person's behalf, fetching information or browsing in re
 
 Customize how Personal Agents access your site via **Security** > **Settings** > **AI Crawler and Agent access policies**.
 
-![AI Crawler and Agent access policies dialog showing the Agents policy and individual Personal Agents settings](https://developers.cloudflare.com/cdn-cgi/image/onerror=redirect,width=950,height=841,format=webp/_astro/personal-agent-policies.CPPzzzej.png)
-
-**Personal Agents** inherit your existing **Agents** policy by default. Cloudflare recommends *Allow (do not block)* for Personal Agents.
+![AI Crawler and Agent access policies dialog showing the Agents policy and individual Personal Agents settings](https://developers.cloudflare.com/cdn-cgi/image/onerror=redirect,width=791,height=723,format=webp/_astro/personal-agent-policies.BgzIAR6T.png)
 
 For more information, check out our [blog ↗︎](https://blog.cloudflare.com/personal-agents-visibility-control) or refer to our documentation for [AI Crawler and Agent access policies](https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/).

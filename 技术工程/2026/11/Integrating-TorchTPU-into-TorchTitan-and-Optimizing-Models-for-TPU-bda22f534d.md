@@ -2,15 +2,15 @@
 title: "Integrating TorchTPU into TorchTitan and Optimizing Models for TPU"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 75
 published: ""
 link: "https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/"
-tags: ["TorchTPU", "TorchTitan", "TPU训练"]
+tags: ["TorchTPU", "TorchTitan", "Pallas内核"]
 ---
 
 # Integrating TorchTPU into TorchTitan and Optimizing Models for TPU
 
-TorchTPU 接入 TorchTitan，支持在 TPU 上以 PyTorch 原生方式训练大规模模型。
+TorchTPU接入PyTorch原生tpu设备后端，TorchTitan TPU分支提供SimpleFSDP与Pallas内核。
 
 [阅读原文](https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu/)
 

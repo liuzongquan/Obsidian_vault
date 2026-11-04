@@ -2,15 +2,15 @@
 title: "Building Conversational Commerce with Multi-Agent Swarms on GCP: A Working Prototype"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 70
+score: 66
 published: ""
 link: "https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/"
-tags: ["多智能体集群", "GCP", "对话式商务"]
+tags: ["多Agent集群", "对话式电商", "GCP原型"]
 ---
 
 # Building Conversational Commerce with Multi-Agent Swarms on GCP: A Working Prototype
 
-Google 介绍在 GCP 上以多智能体集群构建对话式商务界面的工作原型。
+Google发布在GCP上用多Agent集群构建对话式电商的原型与框架说明。
 
 [阅读原文](https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/)
 

@@ -2,7 +2,7 @@
 title: "Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 72
+score: 70
 published: ""
 link: "https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/"
 tags: ["ADK", "语音Agent", "gemini-3.8-live"]
@@ -10,7 +10,7 @@ tags: ["ADK", "语音Agent", "gemini-3.8-live"]
 
 # Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK
 
-Google 教程用 ADK 与 gemini-3.8-live 构建长时间不静默的语音智能体。
+Google ADK教程：用gemini-3.8-live与非阻塞工具构建不会沉默的语音Agent。
 
 [阅读原文](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/)
 

@@ -2,15 +2,15 @@
 title: "Fast, reliable A2UI, with swappable inference formats"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 80
+score: 76
 published: ""
 link: "https://developers.googleblog.com/fast-reliable-a2ui/"
-tags: ["A2UI Express", "token省3倍", "Agent SDK"]
+tags: ["A2UI Express", "Token省3倍", "延迟降低"]
 ---
 
 # Fast, reliable A2UI, with swappable inference formats
 
-Google 推出 A2UI Express，通过编译紧凑语法把 token 用量降至三分之一并降低延迟。
+A2UI新增可换推理格式，A2UI Express显著减少Token并降低延迟，前端渲染无需改动。
 
 [阅读原文](https://developers.googleblog.com/fast-reliable-a2ui/)
 

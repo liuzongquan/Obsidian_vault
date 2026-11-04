@@ -2,19 +2,19 @@
 title: "CoLa3D: Composable Latent 3D Decomposition"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 79
-published: "2026-11-03T13:00:00+08:00"
+score: 76
+published: "2026-11-04T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.03533"
 tags: ["CoLa3D", "3D场景分解", "可组合网格"]
 ---
 
 # CoLa3D: Composable Latent 3D Decomposition
 
-CoLa3D在整场景潜空间中直接分解出可组合物体网格，速度快2倍且训练数据不足SAM 3D的1%。
+提出CoLa3D从单一场景潜变量直接输出可组合物体网格，比SAM 3D训练数据少用99%且速度快2倍。
 
 [阅读原文](https://arxiv.org/abs/2611.03533)
 
 ## 内容
 
-arXiv:2611.03533v1 Announce Type: new
+arXiv:2611.03533v2 Announce Type: replace
 Abstract: We introduce CoLa3D, a simple and effective model for composable 3D scene decomposition that, given a single whole-scene latent from either a single image or an existing scene mesh as input, directly outputs a set of object meshes with consistent spatial layout that can be assembled back into a coherent scene. CoLa3D introduces a novel paradigm for 3D scene decomposition within a shared whole-scene latent, unlike alternatives that perform per-object generation in canonical spaces and then glue the objects back together with fragile pose and scale estimation. The network is a lightweight, flexible, and scalable query-based transformer that accepts various types of queries, including 2D masks, 3D points, and learnable queries, and learns to decompose the scene into objects in a compact latent space. On both synthetic and real-world datasets, CoLa3D achieves state-of-the-art performance on composable 3D scene decomposition, substantially improving global scene-level consistency and object-level quality while running 2 times faster and using less than 1% of SAM 3D's training data. Visible depth on par with MoGe2 further confirms that latent decomposition preserves accurate visible scene geometry while producing physically complete, decomposable object meshes.
