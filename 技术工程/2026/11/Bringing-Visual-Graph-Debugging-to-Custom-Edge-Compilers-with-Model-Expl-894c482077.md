@@ -2,15 +2,15 @@
 title: "Bringing Visual Graph Debugging to Custom Edge Compilers with Model Explorer"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 73
+score: 70
 published: ""
 link: "https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer/"
-tags: ["Model Explorer", "边缘编译", "图调试"]
+tags: ["Model Explorer", "图调试", "端侧ML"]
 ---
 
 # Bringing Visual Graph Debugging to Custom Edge Compilers with Model Explorer
 
-Google AI Edge的Model Explorer新增对自定义编译器中间表示及TOSA、VGF、PTE适配器的可视化图调试支持。
+Google AI Edge Model Explorer支持自定义编译器IR，可视化调试端侧模型执行图。
 
 [阅读原文](https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer/)
 
