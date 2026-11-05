@@ -1,0 +1,20 @@
+---
+title: "Iterated creation, grading, and revision of data science projects by language models"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.05548"
+tags: ["数据科学项目", "写评改循环", "智能体评测"]
+---
+
+# Iterated creation, grading, and revision of data science projects by language models
+
+论文让7个模型互为写手与评分者，三轮反馈后平均得分从59%升至76%。
+
+[阅读原文](https://arxiv.org/abs/2611.05548)
+
+## 内容
+
+arXiv:2611.05548v1 Announce Type: new
+Abstract: We evaluate the extent to which agentic AI models can complete an end-to-end data science project, and how this improves with feedback. A 'writer' model with specific tools creates a complete data science project including downloading, cleaning, and analyzing a dataset, and writing a short paper about it. The project is executed and a 'grader' model evaluates it. The writer can then revise its submission, and this repeats for a total of three rounds. We consider seven models from five developers: Anthropic, OpenAI, Google, DeepSeek, and Z.AI. Each model is both a writer and a grader, so there are 49 writer-grader pairs and we run each pair three times. Of the 147 initial submissions, 107 run and render, and the average score increases from 59 per cent to 76 per cent after the final round of feedback. By writer the extent of the increase ranges from 3 percentage points for Anthropic's Opus 5.5 to 46 percentage points for Anthropic's Haiku 4.5, and by grader it ranges from 13 percentage points for Google's Gemini 3.8 Flash to 32 percentage points for Anthropic's Haiku 4.5. When a model grades its own writing the score tends to be about 9 percentage points higher than the average of what the other models give it. About half of the difference that we see from round to round is within the grader's own noise. Feedback generally results in the highest marks, but even just having the chance to revise, or having the additional budget, in terms of time or tool calls, without any feedback, results in considerable increases for some of the models but not for others. We find that how much such a loop helps depends on which model plays which role, but weaker models generally do not improve stronger models.

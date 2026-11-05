@@ -1,0 +1,20 @@
+---
+title: "Homology Features for X-Ray Hyperspectral Images Segmentation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 69
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.06230"
+tags: ["持续同调", "X射线高光谱", "图像分割"]
+---
+
+# Homology Features for X-Ray Hyperspectral Images Segmentation
+
+将UMAP投影点云的持续同调拓扑特征与CNN、图网络结合用于多能X射线高光谱图像分割，优于基线。
+
+[阅读原文](https://arxiv.org/abs/2611.06230)
+
+## 内容
+
+arXiv:2611.06230v1 Announce Type: new
+Abstract: Characterizing Multi-Energy X-ray Transmission (XRT) hyperspectral images presents significant challenges for traditional classification frameworks due to high-dimensional redundancy and non-linear spectral overlaps. Although manifold learning techniques such as UMAP enhance spectral representation by preserving non-linear correlations, they do not explicitly utilize the geometric structure of the embedded manifold for segmentation. This study introduces a hybrid architecture that integrates topological features derived from persistent homology with convolutional and graph neural networks. The approach computes Vietoris-Rips persistent homology on UMAP-projected superpixel point clouds to capture H 1 cyclic structures that encode spectral heterogeneity. These topological descriptors are combined with pixel-level CNN features through a broadcasting mechanism that propagates superpixel-level graph representations to full spatial resolution. Experimental results on XRT multi-energy imagery demonstrate that the proposed hybrid model significantly outperforms both CNN-only and superpixel-pooling fusion baselines, suggesting that topological features provide complementary discriminative information to local spectralspatial descriptors.

@@ -1,0 +1,20 @@
+---
+title: "Semantic Prior-Guided Incomplete Cross-Modal Retrieval with Noisy Labels"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 74
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.06113"
+tags: ["SPIRN", "不完整跨模态检索", "标签噪声"]
+---
+
+# Semantic Prior-Guided Incomplete Cross-Modal Retrieval with Noisy Labels
+
+提出语义先验引导框架SPIRN，同时处理跨模态检索中的模态缺失与标签噪声，在四个基准上优于11种方法。
+
+[阅读原文](https://arxiv.org/abs/2611.06113)
+
+## 内容
+
+arXiv:2611.06113v1 Announce Type: new
+Abstract: Cross-modal retrieval (CMR) aims to bridge the semantic gaps between modalities by learning shared representations. Unfortunately, due to the dynamism and inconsistencies in real-world data acquisition, multimodal datasets frequently encounter severe modality incompleteness. Existing incomplete CMR methods adhere to a label-driven paradigm, relying heavily on categorical annotations as the semantic benchmark. However, label noise is difficult to avoid and often coexists with modality incompleteness. To address this challenge, we propose a novel semantic prior-guided framework for incomplete cross-modal retrieval with noisy labels, termed SPIRN. Specifically, SPIRN uses fixed semantic priors as a consistent reference for robust representation learning, noisy-label handling, and missing-modality completion. Based on this reference, Semantic Priors Guidance (SPG) establishes a stable category-level semantic space, Quality-aware Robust Learning (QRL) dynamically evaluates sample quality to distinguish clean samples from noisy ones and handles noise via reverse learning, Prior-guided Global Label Calibration (PGLC) rectifies corrupted annotations for refined supervision, and Confidence-driven Selective Imputation (CSI) recovers missing modalities from a cross-modal memory bank while filtering unreliable imputations with an increasing threshold. To the best of our knowledge, this is the first framework to jointly tackle the dual challenges of modality incompleteness and label noise in the CMR community. Extensive experiments on four widely used benchmark datasets demonstrate that SPIRN outperforms 11 state-of-the-art methods in various scenarios involving both missing modalities and noisy labels.

@@ -2,19 +2,19 @@
 title: "Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 82
-published: "2026-11-03T13:00:00+08:00"
+score: 81
+published: "2026-11-05T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.02474"
-tags: ["Gnomon4D", "世界动作模型", "4D几何场"]
+tags: ["Gnomon4D", "世界动作模型", "机器人"]
 ---
 
 # Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling
 
-提出联合预测未来视频、机器人动作与4D几何运动场的世界动作模型，在RoboTwin 2.0等基准领先。
+提出Gnomon4D联合生成未来视频、机器人动作与4D几何运动场，在RoboTwin 2.0等基准领先。
 
 [阅读原文](https://arxiv.org/abs/2611.02474)
 
 ## 内容
 
-arXiv:2611.02474v1 Announce Type: new
-Abstract: World-action models (WAMs) use video-generation priors to jointly predict future observations and robot actions. Yet RGB futures entangle physical state changes with appearance, while frame-wise depth and point maps lack temporal correspondence. Existing 4D approaches either keep motion implicit in visual features or translate predicted traces into actions through a separate interface. We present Gnomon4D, a WAM that jointly generates future video, robot actions, and GeoDelta, a video-aligned 4D geometric motion field encoding the cross-frame image-plane displacement and depth change of embodiment and object points. By placing embodiment motion and object responses in a shared space, GeoDelta exposes their motion relations to the action expert at inference. Interaction-Salient Attention (InSAttn) uses these relations to focus spatial readout on task-relevant interaction regions, while Transition-Anchored Aggregation (TransAgg) aggregates evidence around changes in their relative motion, such as grasp and release. GeoDelta describes surface motion independently of embodiment-specific controls, providing a shared human--robot quasi-action for action-free pretraining on EgoManip-5000H followed by robot mid-training on Robot-30H. Gnomon4D leads on RoboTwin~2.0, VLABench, and RoboDojo, and outperforms the strongest real-robot baseline by 7.0 and 16.0 percentage points under in-distribution and out-of-distribution settings, respectively.
+arXiv:2611.02474v2 Announce Type: replace
+Abstract: World-action models (WAMs) predict scene changes to guide robot actions, yet their RGB futures entangle state changes with appearance and lack 3D geometry. Recent WAMs add geometry as a training signal or a control interface, or build native 3D models, but decide what geometry to model rather than how the action should read it. Intuitively, control-relevant cues lie at embodiment--object interactions and their transitions, yet probing existing WAMs reveals that their action attention underweights these interactions in favor of the rest of the embodiment. To focus the action on these interactions, we present Gnomon4D, a WAM that jointly generates future video, robot actions, and GeoDelta, a video-aligned 4D geometric motion field recording the image-plane displacement and depth change of embodiment and object points. With the embodiment and objects in one field, their relative motion, which marks an interaction, can be read off. Guided by this motion and the task, Interaction-Salient Attention (InSAttn) selects where the action reads, and Transition-Anchored Aggregation (TransAgg) selects when, around grasp and release. As GeoDelta encodes surface motion rather than embodiment-specific controls, it serves as a human--robot quasi-action that links action-free pretraining on EgoManip-5000H, which we curate, to robot mid-training on Robot-30H. Gnomon4D leads on RoboTwin~2.0, VLABench, and RoboDojo, and outperforms real-robot baselines, especially under visual shifts. Project page: https://droliven.github.io/Gnomon4D.

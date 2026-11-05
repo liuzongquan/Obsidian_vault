@@ -1,0 +1,20 @@
+---
+title: "Auditable Unlearning for LLMs"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.05866"
+tags: ["机器遗忘", "可审计性", "GapWiden"]
+---
+
+# Auditable Unlearning for LLMs
+
+论文提出可审计性作为遗忘第四维度，用GapWiden与GapVeil使审计与遗忘达到oracle水平。
+
+[阅读原文](https://arxiv.org/abs/2611.05866)
+
+## 内容
+
+arXiv:2611.05866v1 Announce Type: new
+Abstract: Machine unlearning aims to remove a user's data from a trained model after a deletion request. Existing methods are majorly evaluated on three axes - how well they forget, how much capability they retain, and how robust they are to membership inference attacks, but not on whether the provider can offer the user any evidence that the deletion occurred. To fill this gap, we introduce auditability as a fourth axis, defined as the separation between requested (forget set) and retained (retain set) data under a statistic the provider computes. We show that across eleven unlearning methods on TOFU, MUSE and RWKU no method satisfies all four axes, with different methods falling short on different axes. To address this, we propose a two stage method that can be used on top of any unlearning method, in the the first stage we propose ${GapWiden}$ which uses a hinge loss to increase the difference between audit statistics of forget set and retain set. In the second stage we propose ${GapVeil}$, an inference time rejection-sampler which uses the base model as the drafter and re-samples based on the audit statistics of the drafted response. We observe that using our method, auditability and leakage reach oracle parity for every unlearning method, and forget performance converges to the oracle; retain performance improves for nine of eleven methods but remains short of parity. Our results show that evidence of deletion or auditability can be constructed by design, and that treating it as an explicit requirement changes the viability of existing unlearning methods.

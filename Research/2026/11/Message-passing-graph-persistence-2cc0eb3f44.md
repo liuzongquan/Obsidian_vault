@@ -1,0 +1,20 @@
+---
+title: "Message-passing graph persistence"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 73
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.06801"
+tags: ["图持续同调", "消息传递", "表达能力"]
+---
+
+# Message-passing graph persistence
+
+提出消息传递图持续同调描述子MGP，证明其严格强于所扩展的PH描述子。
+
+[阅读原文](https://arxiv.org/abs/2611.06801)
+
+## 内容
+
+arXiv:2611.06801v1 Announce Type: cross
+Abstract: Message-passing graph neural networks (GNNs) are limited in expressive power by the one-dimensional Weisfeiler-Leman test. Persistent homology (PH) provides topological descriptors that can complement GNN representations, but existing approaches typically compute persistence separately from the representation learning process. In this paper, we introduce Message-Passing Graph Persistence (MGP), a family of topological descriptors that incorporates message passing into graph filtrations. At each filtration step, node embeddings are updated using the current subgraph and associated with persistence events. These embeddings also determine the representatives of connected components during persistence computation. We prove that MGP is invariant under graph isomorphism and that it is strictly more expressive than the PH-based descriptors it extends. We evaluate MGP on an expressivity benchmark and on several graph classification and regression datasets. Experiments show that MGP outperforms other PH-based descriptors on most of these datasets.

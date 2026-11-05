@@ -1,0 +1,20 @@
+---
+title: "GIST: Gibbs-Targeted Hierarchical Data Selection for Offline RLVR"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 77
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.06395"
+tags: ["GIST", "离线RLVR", "数据选择"]
+---
+
+# GIST: Gibbs-Targeted Hierarchical Data Selection for Offline RLVR
+
+论文提出GIST两级数据选择方法，在GSM8K等基准提升准确率并减少66.6%监督token。
+
+[阅读原文](https://arxiv.org/abs/2611.06395)
+
+## 内容
+
+arXiv:2611.06395v1 Announce Type: new
+Abstract: Offline reinforcement learning with verifiable rewards (RLVR) trains on a fixed pool of sampled responses and typically supervises every token of every response, although responses and tokens are not equally informative. We study which ones to supervise through the Gibbs-optimal policy of KL-regularized RLVR, which offline training targets, and measure the mismatch between a policy and this target with a bidirectional KL divergence. At the reference policy, this mismatch factorizes exactly and separates the two outcomes: correct responses contribute mainly through the forward term, concentrated on their low-probability tokens, and incorrect responses through the reverse term, concentrated on the responses the policy generates often and on their high-probability tokens. Based on this analysis, we propose GIST (Gibbs-Targeted Hierarchical Data Selection), a two-level selection method that approximates these principles with signals available before training. GIST uses the sampling temperature to select correct responses on-policy and incorrect responses near the policy's mode, and it uses the initial policy's token probabilities to supervise only the tokens where the mismatch lies. Applied to two offline training objectives, GIST raises the average accuracy over GSM8K, MATH-500, and MBPP for all three models under both objectives. In a controlled comparison on Qwen3-0.6B/GSM8K, it outperforms seven selection baselines that choose from the same candidates while supervising 66.6% fewer tokens than training on all candidates of the same prompts.

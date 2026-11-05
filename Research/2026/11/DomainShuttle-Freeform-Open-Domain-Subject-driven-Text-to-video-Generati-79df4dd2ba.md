@@ -1,0 +1,20 @@
+---
+title: "DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 83
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2606.26058"
+tags: ["DomainShuttle", "文本生视频", "跨域定制"]
+---
+
+# DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation
+
+提出DomainShuttle，用域感知MoF与双RoPE实现开放域主体定制视频生成，兼顾保真与可编辑性。
+
+[阅读原文](https://arxiv.org/abs/2606.26058)
+
+## 内容
+
+arXiv:2606.26058v2 Announce Type: replace
+Abstract: Open domain subject-driven text-to-video (S2V) generation has drawn significant interest in academia and industry. Open domain S2V mainly involves two scenarios: in-domain, which requires retaining the reference subject features as much as possible, and cross-domain, which preserves the intrinsic features of the subject while allowing subject-irrelevant properties to vary flexibly according to the text prompt. Existing methods primarily focus on maximizing subject fidelity in in-domain scenarios, which limits their editability and adaptability in cross-domain scenarios, such as novel styles, semantic combinations, or domain attributes. In this study, we propose that an ideal S2V method should flexibly shuttle between different domains, achieving strong performance in both in-domain and cross-domain scenarios. To this end, we propose DomainShuttle, which could achieve high fidelity and generative flexibility for open domain video personalization. Specifically, we introduce Domain-MoT, which decouples videos and reference features and introduces the domain-aware AdaLN for domain-specific modeling of reference images. We then introduce the Video-Reference DualRoPE scheme, which places reference image tokens and video tokens in separate RoPE spaces to enable precise subject-level spatial modeling, and Cross-Pair Consistent Loss, which aims to extract intrinsic subject features unaffected by irrelevant features. Extensive experiments demonstrate that DomainShuttle achieves significant performance improvements over existing methods, exhibiting high subject fidelity and generative flexibility across diverse open domain application scenarios.

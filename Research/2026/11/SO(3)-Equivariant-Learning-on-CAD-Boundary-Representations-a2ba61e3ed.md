@@ -1,0 +1,20 @@
+---
+title: "SO(3)-Equivariant Learning on CAD Boundary Representations"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 79
+published: "2026-11-05T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.05449"
+tags: ["SO3brep", "等变GNN", "B-rep"]
+---
+
+# SO(3)-Equivariant Learning on CAD Boundary Representations
+
+提出SO3brep，在B-rep面邻接图上做SO(3)等变消息传递，提升旋转鲁棒分割与分类。
+
+[阅读原文](https://arxiv.org/abs/2611.05449)
+
+## 内容
+
+arXiv:2611.05449v1 Announce Type: new
+Abstract: Learning on boundary representations (B-reps) requires robustness to the pose of a part, since CAD models are not stored in a canonical orientation. Existing B-rep networks either operate on world-frame coordinates and normals, and thus degrade under rotation, or encode each face in a local reference frame. Local frames yield invariance, but reduce inter-face messages to scalars and discard the relative orientation of adjacent faces. We propose SO3brep, an SO(3)-equivariant graph neural network on the B-rep face-adjacency graph. Node features are computed in local frames and mapped into a shared frame by Wigner D-matrices. Clebsch-Gordan tensor products couple these features with the directions between adjacent faces, so that relative orientation is preserved throughout message passing and the output remains SE(3)-invariant. Across three face-segmentation and two classification benchmarks with randomly rotated test parts, SO3brep achieves the highest accuracy among the compared B-rep networks and equivariant point cloud networks, with the fewest parameters. Its advantage is largest with few labeled parts, a setting typical of industrial CAD. Code is available at https://github.com/UGent-CVAMO/so3brep.
