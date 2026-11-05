@@ -2,7 +2,7 @@
 title: "GeoRA: 为RLVR设计的LoRA——ACL 2026杰出论文解析"
 source: "美团技术团队"
 category: "学术研究"
-score: 85
+score: 88
 published: ""
 link: "https://tech.meituan.com/2026/08/27/ACL-Outstanding-Paper-GeoRA.html"
 tags: ["GeoRA", "RLVR", "LoRA"]
@@ -10,7 +10,7 @@ tags: ["GeoRA", "RLVR", "LoRA"]
 
 # GeoRA: 为RLVR设计的LoRA——ACL 2026杰出论文解析
 
-美团与北大提出面向 RLVR 几何对齐的低秩适配方法 GeoRA，在 1.5B-32B 模型三类任务上优于低秩基线。
+美团与北大提出GeoRA，将低秩适配对齐RLVR更新几何，在多项任务优于基线。
 
 [阅读原文](https://tech.meituan.com/2026/08/27/ACL-Outstanding-Paper-GeoRA.html)
 
