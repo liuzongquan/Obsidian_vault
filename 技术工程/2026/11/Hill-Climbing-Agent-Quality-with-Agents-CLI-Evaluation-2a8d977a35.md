@@ -5,12 +5,12 @@ category: "技术工程"
 score: 70
 published: ""
 link: "https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/"
-tags: ["Agents CLI", "提示词回归", "自动评估"]
+tags: ["Agents CLI", "评估循环", "提示词回归"]
 ---
 
 # Hill-Climbing Agent Quality with Agents CLI Evaluation
 
-Google介绍用Agents CLI评估循环持续测试Agent，捕获提示词回归并自动跑评测。
+Google 介绍 Agents CLI 评估闭环，用并排轨迹对比发现提示词回归、评估模型后端替换并定时跑评测。
 
 [阅读原文](https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/)
 

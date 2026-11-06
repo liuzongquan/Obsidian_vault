@@ -2,15 +2,15 @@
 title: "Architecting Governed, Self-Evolving AI Agents on Google Cloud"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 78
 published: ""
 link: "https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/"
-tags: ["Project Chrysalis", "Gemini ADK", "自愈Agent"]
+tags: ["Project Chrysalis", "ADK", "Agent治理"]
 ---
 
 # Architecting Governed, Self-Evolving AI Agents on Google Cloud
 
-Google介绍Project Chrysalis架构，用ADK与四层安全栈构建1.8秒自愈生产的受控Agent。高度规范
+Google 介绍 Project Chrysalis 架构，用 Gemini 企业代理平台、ADK、BigQuery 与四层安全栈构建受治理的自演化代理。
 
 [阅读原文](https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/)
 

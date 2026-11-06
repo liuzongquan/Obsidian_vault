@@ -2,19 +2,19 @@
 title: "TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-04T13:00:00+08:00"
+score: 78
+published: "2026-11-05T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.04878"
-tags: ["TraceRouter++", "安全干预", "最优传输"]
+tags: ["TraceRouter", "越狱防御"]
 ---
 
 # TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport
 
-提出发现-追踪-重对齐框架，用稀疏自编码器与约束最优传输软重路由有害激活，兼顾鲁棒性与通用能力。
+提出TraceRouter++在路由层追踪有害语义通路，用最优传输软重定向做安全干预，兼顾鲁棒性与可用性。
 
 [阅读原文](https://arxiv.org/abs/2611.04878)
 
 ## 内容
 
-arXiv:2611.04878v1 Announce Type: new
+arXiv:2611.04878v2 Announce Type: replace
 Abstract: Despite their remarkable capabilities, large foundation models (LFMs) remain susceptible to adversarial manipulation. Current safety intervention methods primarily rely on the \textit{locality hypothesis}, rigidly suppressing isolated neurons or features. However, harmful semantics manifest as distributed, cross-layer circuits, rendering localized ablations both brittle against complex jailbreaks and detrimental to general utility. To bridge this gap, we propose TraceRouter++, a routing-level safety intervention framework that explicitly traces safety-relevant causal routing pathways activated under harmful inputs and realigns their unsafe activation states. Our framework operates in a \textit{Discover-Trace-Realign} paradigm: it first pinpoints a sensitive onset layer via attention divergence and disentangles dense activations into interpretable routing features using sparse autoencoders (SAEs). Subsequently, it maps these features to downstream causal circuits via feature influence scores (FIS). Crucially, departing from rigid suppression paradigms, TraceRouter++ introduces a constrained optimal transport (OT)-based soft routing realignment. By formulating safety intervention as a tractable coordinate-wise marginal optimal transport approximation, our method redirects unsafe activation marginals toward safe-reference marginals within causally identified routing subspaces while preserving non-selected coordinates at the intervention point. This mechanism safely redirects malicious semantic flows while leaving orthogonal computational routes intact. Extensive experiments across representative large language models (LLMs), multimodal large language models (MLLMs), and diffusion models (DMs) show that TraceRouter++ outperforms evaluated baselines, improving adversarial robustness while maintaining a favorable safety-utility trade-off. WARNING: This paper contains unsafe model responses.
