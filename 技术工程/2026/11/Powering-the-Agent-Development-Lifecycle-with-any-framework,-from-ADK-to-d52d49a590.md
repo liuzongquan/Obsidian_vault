@@ -2,15 +2,15 @@
 title: "Powering the Agent Development Lifecycle with any framework, from ADK to LangChain and beyond"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 72
 published: ""
 link: "https://developers.googleblog.com/powering-the-agent-development-lifecycle-with-any-framework-from-adk-to-langchain-and-beyond/"
-tags: ["Agents CLI", "LangChain", "部署评测"]
+tags: ["Agents CLI", "LangChain", "Agent开发"]
 ---
 
 # Powering the Agent Development Lifecycle with any framework, from ADK to LangChain and beyond
 
-Google Agents CLI扩展系统让LangChain等框架共用统一部署与评测流程。
+Agents CLI扩展系统支持LangChain等框架统一部署与评估Agent。
 
 [阅读原文](https://developers.googleblog.com/powering-the-agent-development-lifecycle-with-any-framework-from-adk-to-langchain-and-beyond/)
 

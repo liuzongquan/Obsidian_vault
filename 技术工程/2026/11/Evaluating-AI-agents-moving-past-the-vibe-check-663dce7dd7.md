@@ -2,15 +2,15 @@
 title: "Evaluating AI agents: moving past the vibe check"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 76
 published: ""
 link: "https://developers.googleblog.com/evaluating-ai-agents-moving-past-the-vibe-check/"
-tags: ["Agent评估", "Google ADK", "OpenInference"]
+tags: ["Agent评估", "评测流水线", "OpenInference"]
 ---
 
 # Evaluating AI agents: moving past the vibe check
 
-Google 发布多轮 AI 代理持续评估的工程指南与参考架构，基于 Gemini 企业代理平台与 ADK。
+Google给出多轮AI Agent持续评估流水线的工程指南与参考架构。
 
 [阅读原文](https://developers.googleblog.com/evaluating-ai-agents-moving-past-the-vibe-check/)
 

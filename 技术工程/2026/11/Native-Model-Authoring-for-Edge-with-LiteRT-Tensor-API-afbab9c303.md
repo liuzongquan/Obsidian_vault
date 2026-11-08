@@ -2,15 +2,15 @@
 title: "Native Model Authoring for Edge with LiteRT Tensor API"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 71
+score: 70
 published: ""
 link: "https://developers.googleblog.com/native-model-authoring-for-edge-with-litert-tensor-api/"
-tags: ["LiteRT", "边缘ML", "C++ API"]
+tags: ["LiteRT", "Tensor API", "C++"]
 ---
 
 # Native Model Authoring for Edge with LiteRT Tensor API
 
-Google推出LiteRT Tensor API，让开发者在C++层直接控制边缘模型图。
+LiteRT Tensor API提供C++原生控制模型图，统一边缘ML计算。
 
 [阅读原文](https://developers.googleblog.com/native-model-authoring-for-edge-with-litert-tensor-api/)
 
