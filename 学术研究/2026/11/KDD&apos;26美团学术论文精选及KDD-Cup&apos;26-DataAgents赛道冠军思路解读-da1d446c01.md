@@ -2,15 +2,15 @@
 title: "KDD&apos;26美团学术论文精选及KDD Cup&apos;26 DataAgents赛道冠军思路解读"
 source: "美团技术团队"
 category: "学术研究"
-score: 80
+score: 82
 published: ""
 link: "https://tech.meituan.com/2026/08/13/KDD-2026-meituan-papers.html"
-tags: ["KDD 2026", "LocalSearchBench", "CDRRM"]
+tags: ["KDD 2026", "CDRRM", "LocalSearchBench"]
 ---
 
 # KDD&apos;26美团学术论文精选及KDD Cup&apos;26 DataAgents赛道冠军思路解读
 
-美团分享 KDD 2026 收录的 8 篇论文，涵盖 MTFM 推荐基座、CDRRM 奖励建模、LocalSearchBench 智能体搜索基准，并解读 KDD Cup DataAgents 赛道冠军思路。
+美团精选8篇KDD 2026收录论文，涵盖MTFM、对比式奖励建模与本地生活智能体搜索基准，并解读KDD Cup夺冠思路。
 
 [阅读原文](https://tech.meituan.com/2026/08/13/KDD-2026-meituan-papers.html)
 
