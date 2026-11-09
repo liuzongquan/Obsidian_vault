@@ -1,0 +1,20 @@
+---
+title: "RouteAlign: Aligning Task Requirements with Model Profiles for LLM Service Selection"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 76
+published: "2026-11-09T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.08162"
+tags: ["RouteAlign", "服务选择", "成本优化"]
+---
+
+# RouteAlign: Aligning Task Requirements with Model Profiles for LLM Service Selection
+
+RouteAlign按任务能力与难度需求对齐模型画像来选择LLM服务，扩展质量成本前沿。
+
+[阅读原文](https://arxiv.org/abs/2611.08162)
+
+## 内容
+
+arXiv:2611.08162v2 Announce Type: replace-cross
+Abstract: LLM service selection requires performance evidence that reflects the demands of the current task. Aggregate scores obscure differences in capability and difficulty, while semantically related examples can involve different combinations of skills. We present RouteAlign, which uses task requirements to structure both the measurement of model performance and the selection of services. Task requirements describe capability demand and difficulty, enabling alignment with corresponding model performance measurements. Historical requirements determine how outcomes contribute to global profiles and local capability estimates; incoming requirements determine how those measurements inform the current decision. A shared scorer integrates the evidence, and a generation-cost preference controls selection among eligible services. Evaluation across diverse tasks and heterogeneous LLM services shows that RouteAlign extends the empirical quality-cost frontier toward higher task quality. Comparisons with open Jev-style decision backends show consistent quality gains, with lower generation cost than their strongest tested configuration. Ablations support the contribution of local performance evidence, while catalog-update experiments demonstrate effective reuse of the fitted scorer with refreshed model measurements.

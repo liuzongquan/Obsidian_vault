@@ -1,0 +1,20 @@
+---
+title: "MSR-ABC: Complementary Feature Fusion for Clear Cell Renal Cell Carcinoma Classification"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 70
+published: "2026-11-09T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.09583"
+tags: ["MSR-ABC", "ccRCC分级", "多源融合"]
+---
+
+# MSR-ABC: Complementary Feature Fusion for Clear Cell Renal Cell Carcinoma Classification
+
+提出MSR-ABC融合MedVAE、MedSigLIP与影像组学，肾癌分型内部0.806、外部0.879 AUROC。
+
+[阅读原文](https://arxiv.org/abs/2611.09583)
+
+## 内容
+
+arXiv:2611.09583v1 Announce Type: new
+Abstract: Clear cell renal cell carcinoma (ccRCC) classification from computed tomography (CT) may benefit from representations that capture different aspects of tumour phenotype. However, simply concatenating reconstruction-derived features, image--text embeddings, and radiomic descriptors may not fully exploit their complementary information. We propose MSR-ABC, a global--local framework integrating MedVAE, MedSigLIP, and radiomics. Spatially matched local image descriptors interact through cross-representation attention, while radiomic auxiliary supervision encourages the pooled local representation to retain quantitative tumour attributes. A gated residual mechanism integrates local information with global summaries. Area-aware pooling and visual and soft-text prompting complete the framework. We evaluate discrimination using a patient-level split of 396 KiTS23 cases and an external cohort of 111 TCGA/TCIA cases, reporting mean AUROC over three training seeds with 95% patient-bootstrap confidence intervals. MSR-ABC achieves mean AUROCs of 0.806 internally and 0.879 externally. Internally, it exceeds global MedVAE--radiomics and three-source concatenation by 3.35 and 3.61 AUROC percentage points, respectively. Removing any source lowers mean AUROC in both cohorts, with the largest decreases following radiomics removal. Individual removal of cross-representation attention, auxiliary supervision, or gated fusion also lowers internal mean AUROC. These findings are consistent with complementary contributions within the integrated architecture and support further investigation of structured representation fusion for non-invasive renal tumour characterisation.

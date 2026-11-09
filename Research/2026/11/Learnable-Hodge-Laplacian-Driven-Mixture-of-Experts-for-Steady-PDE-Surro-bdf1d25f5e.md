@@ -2,19 +2,19 @@
 title: "Learnable Hodge-Laplacian Driven Mixture of Experts for Steady-PDE Surrogates on Coarse Unstructured Meshes"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 80
-published: "2026-11-03T13:00:00+08:00"
+score: 79
+published: "2026-11-09T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.20585"
-tags: ["Hodge算子", "PDE代理", "专家混合"]
+tags: ["HL-MoE", "PDE代理", "混合专家"]
 ---
 
 # Learnable Hodge-Laplacian Driven Mixture of Experts for Steady-PDE Surrogates on Coarse Unstructured Meshes
 
-提出基于可学习Hodge-Laplacian的专家混合架构，用于粗网格稳态PDE代理建模。
+提出可学习Hodge-Laplacian混合专家，用于粗非结构网格稳态PDE代理，降低误差。
 
 [阅读原文](https://arxiv.org/abs/2610.20585)
 
 ## 内容
 
-arXiv:2610.20585v3 Announce Type: replace-cross
-Abstract: Current approaches for steady partial differential equations surrogate models on unstructured meshes apply a single mixing mechanism to the whole solution. This paper proposes an architecture that partitions the solution among vanilla transformer experts, each focused on a different spectral scale. The partition is built from a discrete Hodge Laplacian $L\_0=\star\_0^{-1} d\_0^{\top}\star\_1 d\_0$, that serves as a fitting layer measuring high-frequency content. A gating mechanism takes the mesh as input and produces the per-vertex weights that recombine the expert outputs. AirFRANS is a steady Reynolds-averaged Navier--Stokes (RANS) airfoil benchmark. We evaluate our approach in a reduced remeshed version of the benchmark with each unstructured mesh counting 9.6K faces and 4.9K vertices. We compare our approach with the Transolver on the same dataset and dataset slit. Our approach reduces relative $L\_2$ error by 31% and interior mean squared error by 47%.
+arXiv:2610.20585v4 Announce Type: replace-cross
+Abstract: Surrogate models approximate the solutions of partial differential equations given a certain geometry and boundary conditions. Traditional transformer-based approaches employ a single mixing mechanism to the whole solution. although the solution fields exhibit variations across multiple spatial scales. We propose a mixture of transformer experts that combines a routing mechanism with multiscale supervision. Specifically, the individual experts are routed through a controller that utilizes learnable Laplacian matrices to compute weights that are subsequently used to define a weighted sum of the experts for the output feature vectors at each point of the domain. Subsequently, a decoder receives the weighted sum of the experts output and predicts the solution fields. During training, the reference fields are decomposed into components at different spatial scales by repeated smoothing with a mesh Laplacian. We evaluate our approach on the official AirFRANS dataset using remeshed solution domains leading to unstructured triangular meshes of $4.9$k vertices. The experimental outcomes reveal lower mean relative $L\_2$ error and interior mean squared errors among the compared models of this study.
