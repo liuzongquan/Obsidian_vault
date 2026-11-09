@@ -2,7 +2,7 @@
 title: "Build Generative UI Apps with A2UI & CopilotKit Agents"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 72
+score: 68
 published: ""
 link: "https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/"
 tags: ["A2UI", "CopilotKit", "生成式UI"]
@@ -10,7 +10,7 @@ tags: ["A2UI", "CopilotKit", "生成式UI"]
 
 # Build Generative UI Apps with A2UI & CopilotKit Agents
 
-Google演示用A2UI与CopilotKit在多框架中渲染生成式UI。
+Google演示用A2UI与CopilotKit在各智能体框架中原生渲染生成式UI。
 
 [阅读原文](https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/)
 

@@ -2,15 +2,15 @@
 title: "Agent Distraction"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 85
+score: 80
 published: ""
 link: "https://developers.googleblog.com/agent-distraction/"
-tags: ["Agent分心", "91.3万会话", "代码库卫生"]
+tags: ["Agent Distraction", "TODO注释", "91万会话"]
 ---
 
 # Agent Distraction
 
-Google分析91.3万次编码Agent会话，13%遇TODO注释，6%会执行并致额外开销。
+Google分析91.3万个编码智能体会话，13%暴露内联TODO注释，6%会据此行事，步骤与token显著增加。
 
 [阅读原文](https://developers.googleblog.com/agent-distraction/)
 

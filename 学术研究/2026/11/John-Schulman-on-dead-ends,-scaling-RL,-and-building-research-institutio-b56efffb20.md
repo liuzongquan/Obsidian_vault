@@ -2,14 +2,14 @@
 title: "John Schulman on dead ends, scaling RL, and building research institutions"
 source: "Cursor Blog"
 category: "学术研究"
-score: 74
-published: "2026-11-08T13:45:23+08:00"
+score: 80
+published: "2026-11-10T04:45:24+08:00"
 link: "https://youtu.be/29BYxvvF1iM?si=LRmoeWAwilHKmjGY"
-tags: ["John Schulman", "强化学习", "Cursor"]
+tags: ["John Schulman", "强化学习Scaling", "研究机构"]
 ---
 
 # John Schulman on dead ends, scaling RL, and building research institutions
 
-Cursor发布John Schulman访谈，谈强化学习扩展与研究机构建设。
+Cursor播客中John Schulman谈研究中的死胡同、RL规模化路径以及如何建设研究机构。
 
 [阅读原文](https://youtu.be/29BYxvvF1iM?si=LRmoeWAwilHKmjGY)
