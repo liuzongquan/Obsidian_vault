@@ -2,19 +2,19 @@
 title: "EvoAgent: An Evolvable Agent Framework with Skill Learning and Multi-Agent Delegation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-11-09T13:00:00+08:00"
+score: 82
+published: "2026-11-10T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.20133"
-tags: ["EvoAgent", "技能学习", "子智能体委派"]
+tags: ["EvoAgent", "技能自学习", "多Agent委派"]
 ---
 
 # EvoAgent: An Evolvable Agent Framework with Skill Learning and Multi-Agent Delegation
 
-提出EvoAgent，用结构化技能与层级委派实现可进化智能体，评委打分提升约28%。
+论文提出EvoAgent可进化Agent框架，以外贸助手为场景，172条测试用例上GPT-5.2得分较直接调用高约28%。
 
 [阅读原文](https://arxiv.org/abs/2604.20133)
 
 ## 内容
 
-arXiv:2604.20133v4 Announce Type: replace
-Abstract: This paper proposes EvoAgent--an evolvable large language model (LLM) agent framework that integrates structured skill learning with a hierarchical sub-agent delegation mechanism. EvoAgent models skills as multi-file structured capability units equipped with triggering mechanisms and evolutionary metadata, and is designed to enable continuous skill generation and optimization through a user-feedback-driven closed-loop process. In addition, by incorporating a three-stage skill matching strategy and organizing the agent as a harness whose only self-modified component is a persistent, user-owned state (profile, memory and skills), the framework supports dynamic task decomposition for complex problems and long-term capability accumulation. Experimental results based on real-world foreign trade scenarios demonstrate that, after integrating EvoAgent, GPT-5.2 achieves substantial improvements in professionalism, accuracy, and practical utility. Under a five-dimensional LLM-as-Judge evaluation protocol, the overall average score increases by approximately 28%. Further model transfer experiments indicate that the performance of an agent system depends not only on the intrinsic capabilities of the underlying model, but also on the degree of synergy between the model and the agent architecture. Code and documentation are released at https://github.com/Focus-AI-Center/Mentarc-EvoAgent; the evaluation corpus contains proprietary business data that cannot be released, so the reported results are for reference only.
+arXiv:2604.20133v5 Announce Type: replace
+Abstract: Large language model (LLM) agents increasingly rely on reusable skills, but skills are usually written by hand, and letting an agent change them on its own calls for explicit user control. We report on EvoAgent, an evolvable agent framework built for a foreign trade assistant, and share the engineering choices behind it. We organize the agent as a harness of four components (reasoning, context engineering, tools and state) and confine self-improvement to the user's persistent state: profile, memory and skills. Skills are multi-file packages with lazily loaded references, matched in three stages (keyword, embedding, LLM). The main agent can delegate to sub-agents with their own context, and long histories are compressed while an index of recoverable resources is kept. An offline loop reviews completed sessions to update the profile and memory and to propose skills; in the open-source release a skill changes only after the user confirms the proposal. On 172 foreign trade test cases scored by an LLM judge on five dimensions, GPT-5.2 with EvoAgent scored about 28% higher than GPT-5.2 called directly with only the final query. This is a single run judged by the model under test, so it measures the harness as a whole rather than any one mechanism, and swapping in GPT-4.1 or Qwen3.5-35B-A3B lowered the scores relative to calling those models directly. Several mechanisms described here were added after the version we evaluated and are not evaluated. The evaluation data is proprietary, so the results are for reference only. An open-source release of the code, which is not the evaluated business version, is available at https://github.com/Focus-AI-Center/Mentarc-EvoAgent

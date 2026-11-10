@@ -2,20 +2,19 @@
 title: "Structure is in the zoom: probing neural symmetry through dimensionality scaling"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-09T13:00:00+08:00"
+score: 74
+published: "2026-11-10T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.08506"
-tags: ["维度缩放", "神经对称性", "V1"]
+tags: ["神经维度指数", "表征分析", "GPT-2电路"]
 ---
 
 # Structure is in the zoom: probing neural symmetry through dimensionality scaling
 
-将参与率对子采样规模的斜率拆为采样下限与结构偏移，在V1与语言模型层上分别解析出对称性成分。
+论文将神经维度缩放指数分解为随机子采样底值与刺激类别带来的偏移，并开源分析工具rung。
 
 [阅读原文](https://arxiv.org/abs/2611.08506)
 
 ## 内容
 
-arXiv:2611.08506v1 Announce Type: cross
-Abstract: How much of a neural population's measured dimensionality is the code, and how much is the act of measuring it? The slope of the participation ratio against subsample size is reported for cortical populations and for the layers of language models as a number that belongs to the system. It does not. One patch of eleven thousand mouse V1 neurons returns three slopes, 0.25 along random stimulus subsets, 0.31 along drift direction, 0.35 along neuron count, and only the middle one carries structure; the other two are the sampling floor.
-We split every exponent into that floor and a shift earned along a declared axis, and read the shift against two nulls: permuting the labels, and permuting them only among samples that share a nuisance. On V1 the direction-aligned shift clears the label null in eight of eight grating recordings, is positive in 32 of 32 animals in a second laboratory, and reads both sectors of the code's O(2) symmetry. The even sector sets how the ladder starts: it decides which order of adding classes climbs faster, predicts the opposite order in an equivariant network, and flows under coarse-graining by a closed-form factor that says what orientation columns do to mesoscale signals. The odd sector, carried by the direction-selective neurons, keeps the ladder climbing past half the classes. On language models the same split separates content inherited from the tokens from construction built with depth, on five architectures, and the second null shows that a grammaticality signal of twenty standard deviations is entirely carrier composition. With a floor and a declared axis, dimensionality scaling is an axis-resolved measurement, and where the axis follows a known symmetry it resolves the sector content of the code. The instrument, rung, trains no probe and reads any array or any Hugging Face model layer by layer (https://github.com/adilamin89/structure-in-the-zoom).
+arXiv:2611.08506v2 Announce Type: replace-cross
+Abstract: Scaling exponents of neural dimensionality are read as properties of the code, and used to compare representations and benchmark models against cortex. Yet one recording of 11,311 mouse V1 neurons gives 0.25, 0.30 or 0.35, depending only on how it is subsampled. We show that such an exponent measures the population and the probe together. We split it exactly into a floor, which random subsets of the same sizes give, and a shift, which a declared axis of stimulus classes adds. The usual random-subsample exponent is almost all floor. Stimulus direction lifts the exponent in every grating recording by reading both symmetry sectors of the code: orientation, which repeats every half turn, and direction, which does not. The lift lives in trial-to-trial fluctuations that differ between directions, while the class means, which linear decoders read, pull it down. Two measured terms, how much the classes' fluctuations overlap and how the means sit against them, account for the shift. They give its sign where it changes: in Allen Neuropixels recordings, whose class means mostly raise the exponent, and in macaque V1. In an XY lattice whose classes stay on one orbit, temperature flips the sign as the two terms say, and in GPT-2 the shift ranks the indirect-object circuit's name-mover and backup heads. Reported with its path, its floor and its shift, an exponent says how much structure a probe finds and what carries it. Our open tool, rung, reports all three for any labelled neural recording or language-model layer: https://github.com/adilamin89/structure-in-the-zoom
