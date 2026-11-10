@@ -1,0 +1,20 @@
+---
+title: "Key Institutional Considerations for Designing Effective Independent Verification Organizations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 73
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10168"
+tags: ["独立验证组织", "AI治理", "政策设计"]
+---
+
+# Key Institutional Considerations for Designing Effective Independent Verification Organizations
+
+论文讨论独立验证组织的制度设计，覆盖资助、访问与治理结构。
+
+[阅读原文](https://arxiv.org/abs/2611.10168)
+
+## 内容
+
+arXiv:2611.10168v1 Announce Type: new
+Abstract: Independent verification organizations (IVOs) have emerged as a popular, bipartisan solution for facilitating high-quality independent evaluations of AI technologies. But momentum is outpacing design: there is emerging consensus on the necessary operating conditions for robust IVOs, but little discourse on institutional and policy specifications to ensure those conditions are met. IVOs are currently envisioned primarily as a mechanism operating at the AI frontier and model level to evaluate catastrophic risks. Little work has yet been done on how to establish or enforce an IVO ecosystem that is equipped to handle myriad risks (i.e., beyond catastrophic ones) and operate at the system and application level across the deployment and use stages of the AI lifecycle. This paper argues that IVO design should ensure the capacity for evaluating AI models, systems, and applications in context for both frontier companies and enterprise companies & AI-adopting organizations. Additionally, this paper provides early considerations to advance IVO discourse from normative to operative, and from existential to everyday risks. Drawing from existing institutional constructs in financial services, education, public health, and science, we outline key considerations on whom IVOs serve, what access they require, how they interact with external governing structures, how they are funded, and how they fit into the wider assurance ecosystem. Much of the structure and knowledge necessary to holistically design IVOs and their ecosystem does not yet exist, even as companies rush to ink agreements with their chosen evaluators.

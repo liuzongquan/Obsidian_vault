@@ -1,0 +1,20 @@
+---
+title: "Machine Hearing: Can Audio LLMs Generalize Beyond Human Auditory Perception?"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 79
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10693"
+tags: ["机器听觉", "MHB", "MachEar"]
+---
+
+# Machine Hearing: Can Audio LLMs Generalize Beyond Human Auditory Perception?
+
+论文提出含6128个实例、13项任务的机器听觉基准MHB，并给出轻量编码器扩展MachEar以弥补音频前端与机器听觉输入的错配。
+
+[阅读原文](https://arxiv.org/abs/2611.10693)
+
+## 内容
+
+arXiv:2611.10693v1 Announce Type: cross
+Abstract: Multimodal LLMs have made remarkable progress in perceiving the physical world, while their perceptual scope remains largely human-centric, focusing on what humans can directly see or hear. This progress raises the prospect of perception beyond human limits, such as extending hearing to sounds that are inaudible to humans. More broadly, the physical world is full of waves, vibrations, and oscillations, only a small fraction of which are directly audible to humans. This invites the extension of multimodal LLMs toward a broader form of machine hearing, which remains largely underexplored. To investigate this direction, we introduce the Machine Hearing Benchmark (MHB), comprising 6,128 instances across 13 tasks and seven domains. MHB spans highly heterogeneous input regimes, with sampling rates from approximately $10^{-5}$ to $10^6$ Hz, sequence lengths from $10^1$ to $10^6$ samples, and both single- and multi-channel inputs. Evaluations of current open-source and proprietary Audio LLMs (ALLMs) reveal limited zero-shot transfer to machine hearing. Supervised adaptation on machine-hearing data alone does not close this gap, suggesting that the challenge extends beyond data exposure to a systematic mismatch between existing audio front ends and machine-hearing inputs. To address this mismatch, we introduce MachEar, a lightweight encoder extension that complements the pretrained Audio LLM for machine-hearing inputs. The results show that MachEar equips a pretrained Audio LLM with stronger machine-hearing capabilities while largely preserving its existing audio understanding performance.

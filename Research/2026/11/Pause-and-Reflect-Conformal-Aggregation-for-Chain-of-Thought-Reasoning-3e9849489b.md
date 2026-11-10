@@ -1,0 +1,20 @@
+---
+title: "Pause and Reflect: Conformal Aggregation for Chain-of-Thought Reasoning"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 84
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2605.14098"
+tags: ["共形风险控制", "CoT聚合", "选择性回答"]
+---
+
+# Pause and Reflect: Conformal Aggregation for Chain-of-Thought Reasoning
+
+提出共形聚合方法用加权分数聚合替代多数投票并以共形风险控制校准弃答规则，在GSM8K上以弃答少于5%达90.1%选择性准确率。
+
+[阅读原文](https://arxiv.org/abs/2605.14098)
+
+## 内容
+
+arXiv:2605.14098v2 Announce Type: replace-cross
+Abstract: Chain-of-thought (CoT) reasoning with self-consistency improves performance by aggregating multiple sampled reasoning paths. In this setting, correctness is no longer tied to a single reasoning trace but to the aggregation rule over a pool of candidate paths, making aggregation uncertainty the central challenge. This issue is critical where confidently incorrect answers are far more costly than abstentions. We introduce a conformal procedure for CoT reasoning that directly addresses aggregation uncertainty. Our approach replaces majority voting with weighted score aggregation over reasoning paths and calibrates an abstention rule using conformal risk control. This approach leads to finite-sample guarantees on the confident-error rate--the probability that the system answers and is wrong. We further identify score separability as the key condition under which abstention provably improves selective accuracy, and derive closed-form expressions that predict accuracy gains from calibration data alone. The method is fully inference-time, and requires no retraining. Across four benchmarks, four open-source models, and three score classes, realized confident-error rates are consistent with the prescribed targets up to calibration-split and test-set variability. Our method achieves $90.1\%$ selective accuracy on GSM8K by abstaining on fewer than $5\%$ of problems, compared with $82.3\%$ accuracy under majority voting and $87.4\%$ under score-weighted voting without abstention, while conformal risk control keeps the expected rate of confidently wrong answers below $10\%$.

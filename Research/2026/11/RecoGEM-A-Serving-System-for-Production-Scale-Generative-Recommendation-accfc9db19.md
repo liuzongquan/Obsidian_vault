@@ -1,0 +1,20 @@
+---
+title: "RecoGEM: A Serving System for Production-Scale Generative Recommendation"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.12296"
+tags: ["RecoGEM", "生成式推荐", "推理服务"]
+---
+
+# RecoGEM: A Serving System for Production-Scale Generative Recommendation
+
+生产级生成式推荐服务系统RecoGEM上线九个月，单实例超1000 QPS、P99低于35ms。
+
+[阅读原文](https://arxiv.org/abs/2611.12296)
+
+## 内容
+
+arXiv:2611.12296v1 Announce Type: cross
+Abstract: Generative recommendation (GR) is moving industrial recommender systems (RecSys) from scoring candidate items to autoregressively generating item identifiers. This shift promises higher recommendation quality, but makes serving substantially harder: each request executes a short sequence of dependent decoding steps that explore a large item space and select promising candidates on the latency-critical path. GR not only creates structural mismatches with conventional RecSys pipelines, but also challenges the architectural and optimization assumptions of LLM serving stacks, making direct adoption of existing systems difficult. We present RecoGEM, our production GR serving system. RecoGEM uses a runtime--engine decoupling architecture to move GR-specific serving responsibilities, such as candidate-state transitions and live artifact updates, to a dedicated runtime. Its execution engine exploits GR's short token sequences, large candidate populations, and predictable step shapes to optimize self-attention, candidate selection, and execution planning. RecoGEM has been deployed for over nine months across our production lines, serving applications with hundreds of millions of users and supporting more than ten GR model families. On our OneModel production workloads, RecoGEM reaches over 1,000 QPS per serving instance with P99 latency below 35 ms and a 2.88$\times$ throughput improvement over representative baselines.

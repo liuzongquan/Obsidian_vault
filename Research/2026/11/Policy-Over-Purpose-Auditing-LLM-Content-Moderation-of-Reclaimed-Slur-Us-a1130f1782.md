@@ -1,0 +1,20 @@
+---
+title: "Policy Over Purpose: Auditing LLM Content Moderation of Reclaimed Slur Usage"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 79
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10327"
+tags: ["内容审核", "回收性蔑称", "政策透明度"]
+---
+
+# Policy Over Purpose: Auditing LLM Content Moderation of Reclaimed Slur Usage
+
+审计八个LLM审核系统对回收性蔑称的处理，发现无系统可靠符合社区判断，政策透明度影响可纠正性。
+
+[阅读原文](https://arxiv.org/abs/2611.10327)
+
+## 内容
+
+arXiv:2611.10327v1 Announce Type: new
+Abstract: As Perspective API is deprecated, platforms are turning to large language models for content moderation, encoding policy as natural language that the model must interpret at inference time. Reclaimed slurs test this design directly. The same term can express in-group pride or target the community that reclaimed it, and misreading it silences the speech moderation is meant to protect. We audit four general-purpose LLMs and four moderation-specific systems, with Perspective API as a legacy baseline, on IYKYK, a corpus of reclaimed and derogatory usage of three slurs annotated by community members. Across the policy, decision, reasoning, disparity, and steering layers of this audit, we find that whether a system was purpose-built for moderation explains little about how it handles reclaimed language. No system reliably agrees with community judgment, and all fail most on language reclaimed within Black communities. What separates systems is instead how their policy is represented. Only systems whose policy is expressed in the prompt can be steered at all, and even then, explicit definitions change how models justify a decision more than how they make it. We argue that policy transparency determines whether moderation failures can be corrected, but that correcting them requires contextual judgment that definitions supplied at inference time cannot provide.

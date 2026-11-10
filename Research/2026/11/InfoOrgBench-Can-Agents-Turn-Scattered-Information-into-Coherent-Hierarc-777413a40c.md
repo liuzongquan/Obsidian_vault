@@ -1,0 +1,20 @@
+---
+title: "InfoOrgBench: Can Agents Turn Scattered Information into Coherent Hierarchies?"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10600"
+tags: ["InfoOrgBench", "信息组织", "层级结构"]
+---
+
+# InfoOrgBench: Can Agents Turn Scattered Information into Coherent Hierarchies?
+
+InfoOrgBench用150个任务评估智能体将散乱记录组织成层级结构的能力。
+
+[阅读原文](https://arxiv.org/abs/2611.10600)
+
+## 内容
+
+arXiv:2611.10600v1 Announce Type: new
+Abstract: When agents organize records into folders, they may correctly group the excerpts of a design proposal yet place the proposal under the wrong owning group. Existing agent benchmarks do not directly measure such higher-level errors. We introduce InfoOrgBench, a benchmark of 150 tasks in which agents organize scattered records from meeting recaps, issue threads and design proposals into hierarchies. Integrity checks verify that every record is preserved, and a Structure Score measures agreement with the source hierarchy at every level, independent of folder names and order. We evaluate 45 systems that pair nine models with five agent harnesses. The best system scores 83.2 out of 100, but no system exceeds 78 on meeting recaps or issue threads. Model choice affects scores far more than harness choice: model means span about 27 points, whereas the average effect of each harness is below one point. More importantly, parent-level relations have higher error rates than leaf-level relations in all three domains. In design proposals, nearly half of the outputs analyzed by level make exactly this kind of error. These results show that evaluating information organization requires measuring higher-level relations separately from record preservation and local grouping.

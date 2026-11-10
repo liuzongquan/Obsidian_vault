@@ -1,0 +1,20 @@
+---
+title: "Type-logical grammars and formal languages"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 68
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.12618"
+tags: ["类型逻辑语法", "形式语言", "线性逻辑"]
+---
+
+# Type-logical grammars and formal languages
+
+论文证明带积、结合、提取与中缀规则的类型逻辑语法识别问题为NP完全，一阶线性逻辑语法可模拟非线性时间可识别语法类。
+
+[阅读原文](https://arxiv.org/abs/2611.12618)
+
+## 内容
+
+arXiv:2611.12618v1 Announce Type: cross
+Abstract: We show that type-logical grammars with the standard rules for product, associativity, extraction and infixation have an NP-complete fixed recognition problem, adapting a construction for first-order linear logic from Pshenitsyn (2025), who already showed that grammars in first-order linear logic are closed under intersection and therefore not semilinear and not mildly context-sensitive. We strengthen these results and shown that grammars in first-order linear logic can simulate the quasi-linear grammars of Book \& Greibach (1970), the grammars recognised in non-deterministic linear time (NSPACE(n) or. NLIN). I argue that NLIN is an interesting class of formal languages as well, and a useful upper bound on the time complexity of formalisms used for natural language, just like LOGCFL is a useful upper bound on the space complexity. Taken together this means that first-order linear logic can be seen as the logic of non-deterministic linear-time string languages, graph languages and automata.

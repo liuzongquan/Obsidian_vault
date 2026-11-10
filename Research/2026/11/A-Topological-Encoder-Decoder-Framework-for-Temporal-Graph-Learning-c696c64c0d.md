@@ -1,0 +1,20 @@
+---
+title: "A Topological Encoder Decoder Framework for Temporal Graph Learning"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10385"
+tags: ["时序图", "拓扑描述", "图预测"]
+---
+
+# A Topological Encoder Decoder Framework for Temporal Graph Learning
+
+TOPOGED将时序图预测转化为逆拓扑问题，先预测拓扑描述再重建图。
+
+[阅读原文](https://arxiv.org/abs/2611.10385)
+
+## 内容
+
+arXiv:2611.10385v1 Announce Type: new
+Abstract: Most temporal graph learning methods reduce future prediction to discriminative inference over past interactions, focusing on edges or node labels for a largely persistent set of nodes. This view breaks down when new nodes and edges appear, since the future graph becomes a new object with changing size, composition, and structure. We address this gap by framing temporal graph prediction as an inverse topology problem. Instead of predicting edges directly, we first predict a multiscale topological descriptor of the future graph and then reconstruct a plausible future snapshot that realizes this descriptor under inductive constraints. This approach makes global structure and node churn explicit prediction targets and produces forecasted graphs that downstream tasks can evaluate without retraining. Across 14 temporal graph datasets, we evaluate our method, TOPOGED, on node, link, and graph property prediction and compare it against state-of-the-art temporal graph models. TOPOGED significantly improves node-level forecasting accuracy over the strongest baseline, with a macro average of 0.49 versus 0.05. It also outperforms baselines in 60% of graph-structure metric evaluations and substantially increases macro-average edge prediction metrics, from near-zero to 0.12. Our results show that topology-guided graph forecasting can predict inductive future snapshots whose structure supports multiple downstream evaluations.

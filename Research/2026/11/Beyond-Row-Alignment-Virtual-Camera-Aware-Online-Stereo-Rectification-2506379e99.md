@@ -1,0 +1,20 @@
+---
+title: "Beyond Row Alignment: Virtual-Camera-Aware Online Stereo Rectification"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 80
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10518"
+tags: ["VirtualRect", "立体校正", "在线标定"]
+---
+
+# Beyond Row Alignment: Virtual-Camera-Aware Online Stereo Rectification
+
+提出VirtualRect在线立体校正，联合估计虚拟相机与图像变形，深度MAE降低30-41%。
+
+[阅读原文](https://arxiv.org/abs/2611.10518)
+
+## 内容
+
+arXiv:2611.10518v1 Announce Type: new
+Abstract: Stereo matchers estimate depth by comparing the left and right images from a stereo camera pair, but they assume that the two cameras are accurately calibrated and rectified. In real deployments, small physical shifts after calibration, caused by camera motion, mechanical drift, vibration, or installation changes, can break this assumption and degrade depth estimation. Online stereo rectification is therefore needed to correct the image pair during operation and recover a stereo geometry where standard stereo matching can work reliably. Recent online rectification methods mainly optimize row alignment, making the left and right views of the same scene point fall on the same image row. We show that this target, while necessary, is insufficient for deployable stereo depth estimation. A rectifier may make a small set of matched points look well row-aligned, but still distort the full images in ways that hurt stereo matching: useful image regions may be cut off, large blank areas may appear, objects may be stretched or squeezed, or image scale may change unevenly across the view. We propose VirtualRect, an online stereo rectification method designed for reliable real-world deployment. Rather than treating rectification as simply making the left and right image rows line up, this method estimates a rectified virtual stereo camera and combines image-wide supervision of image warp behavior. This makes the rectified images and the camera parameters come from the same geometry, so the images used for matching and the model used for depth computation remain consistent. Experiments on multiple datasets show that, compared with the prior state-of-the-art online rectifier, VirtualRect reduces vertical flow error by 17% on Carla-Flowguided and 7% on Semi-Truck Highway, and lowers depth MAE by 30-41% on Carla-Flowguided across three downstream stereo matchers.

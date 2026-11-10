@@ -1,0 +1,20 @@
+---
+title: "Conformal Fair Decoding for Large Language Model Recommenders"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.10285"
+tags: ["公平解码", "推荐系统", "保形预测"]
+---
+
+# Conformal Fair Decoding for Large Language Model Recommenders
+
+Fair-Rec在解码阶段控制LLM推荐列表的语义差异，降低反事实不公平。
+
+[阅读原文](https://arxiv.org/abs/2611.10285)
+
+## 内容
+
+arXiv:2611.10285v1 Announce Type: new
+Abstract: Large language models (LLMs) can generate personalized recommendations without task-specific training, but changing a protected attribute while holding interaction history fixed can alter the semantic content of recommended items. We study fairness control when model weights and full-vocabulary logits are unavailable. We propose Fair- Rec, an item-level decoding framework that uses an offline-calibrated semantic-disparity threshold and controls candidate selection as recommendation lists are generated. A hard variant filters candidates against the threshold; a soft variant trades off candidate likelihood and disparity while adapting a penalty using observed violations. Under an explicit uniform enforceability assumption, we establish a pathwise O(1/T) upper bound on the excess empirical violation rate of the soft decoder. Experiments on MovieLens-1M and Amazon Movies & TV using Qwen3-8B and Llama3.1-8B-Instruct show that the soft variant lowers measured counterfactual disparity relative to zero- =shot recommendation, UP5, and FACTER, while retaining competitive HR@10 and NDCG@10.

@@ -2,19 +2,19 @@
 title: "XDecideBench: Evaluating Typed Decision Models and Confidence Policies Across Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-03T13:00:00+08:00"
+score: 80
+published: "2026-11-10T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.01370"
-tags: ["XDecideBench", "置信阈值", "多语言基准"]
+tags: ["XDecideBench", "类型化决策", "多语言校准"]
 ---
 
 # XDecideBench: Evaluating Typed Decision Models and Confidence Policies Across Languages
 
-发布覆盖122种语言的类型化决策基准，发现模型排名随任务变化，英文阈值在其他语言失效。
+提出覆盖122种语言的XDecideBench，发现类型化决策模型在十二语言套件上均优于Qwen基座，但英语拟合的置信阈值在其他语言误差更高。
 
 [阅读原文](https://arxiv.org/abs/2611.01370)
 
 ## 内容
 
-arXiv:2611.01370v1 Announce Type: new
-Abstract: Applications use Typed Decision Models to route and moderate text in many languages, and they often act only on decisions above a confidence threshold. We introduce XDecideBench, a benchmark of nine suites in 122 languages with 88,425 texts and 153,875 typed questions. All suites share one scoring contract, and we report aligned, locally labelled and native items separately. Model rankings change from suite to suite. The model that is best in English, chosen in hindsight, loses significantly in about a quarter of the suite-language cells, and on Burmese Belebele it falls far behind the best model. Three open models fine-tuned for typed decisions beat the Qwen models they were built from in all twelve development languages. When the Qwen models are run locally, a pre-registered held-out cohort confirms that the accuracy gain is larger in the four languages with the least web text than in the six with the most. In both sets of languages, however, fine-tuning fixes a similar share of the base model's errors, so the larger gain may reflect weaker base models. A confidence threshold set on English data to allow 5% errors exceeds that error rate on XNLI, even in German and French.
+arXiv:2611.01370v2 Announce Type: replace
+Abstract: Typed Decision Models such as Jev, Clef and pplx-decider return a probability for each answer an application provides. Applications use them in many languages, but are compared mostly in English. We introduce XDecideBench, a multilingual benchmark of nine suites in 122 languages. On our twelve-language suite, three open models fine-tuned for typed decisions beat their Qwen base models in every language. On new test data with local base models, their accuracy gain is larger in languages with less web text than in those with more. They fix a similar share of base-model errors in both, so the larger gain may reflect weaker base models. The best model on the twelve-language suite is best on only two other suites. The best English model on each suite, chosen in hindsight, is significantly beaten in about a quarter of suite and language combinations. On Belebele, Decision-1 is best in English but falls far behind Jev in Burmese. A confidence threshold fitted on English to allow 5% errors gives a higher error rate on XNLI, even in German and French. XDecideBench shows that results from one suite or from English are a poor guide to how a model and its threshold behave in other languages.

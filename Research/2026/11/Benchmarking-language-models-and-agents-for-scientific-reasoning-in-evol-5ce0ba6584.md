@@ -1,0 +1,20 @@
+---
+title: "Benchmarking language models and agents for scientific reasoning in evolving materials laboratories"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 77
+published: "2026-11-10T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.12014"
+tags: ["MatScope", "材料推理", "科学智能体"]
+---
+
+# Benchmarking language models and agents for scientific reasoning in evolving materials laboratories
+
+发布MatScope基准评估材料科学推理三项能力，模型擅长计算与解释，细粒度估计与相似状态比较明显偏弱。
+
+[阅读原文](https://arxiv.org/abs/2611.12014)
+
+## 内容
+
+arXiv:2611.12014v1 Announce Type: new
+Abstract: Large language models and the multi-agent systems built around them could accelerate materials discovery by connecting scientific knowledge with experimental decisions. Existing benchmarks establish capabilities in domain knowledge, multimodal interpretation and scientific tool use. As language models increasingly support materials research workflows, their ability to distinguish closely related material states and reason accurately with quantitative evidence remains insufficiently evaluated. These abilities are essential for comparing material responses, assessing mechanisms and maintaining reliable judgements as experimental evidence accumulates. We introduce MatScope to evaluate three connected capabilities. M1 tests unaided, condition-specific reasoning through 200 tasks spanning ten research functions, using aluminium and high-entropy alloys as representative material systems. M2 tests agent-assisted transfer of related knowledge to unresolved materials questions. MatEvoBench-20 tests initial forecasts across scientific dependency chains and revisions of still-hidden responses as observations accumulate. Across eleven model deployments, including GPT-6 Astra and Claude Fable 5.1, given-input calculations and many physical explanations are handled well. Fine-grained response estimates, comparisons between similar states and quantitatively supported choices remain substantially weaker. Related literature improves selected estimates, while condition and baseline mismatches limit transfer. Progressive observations calibrate some downstream responses and destabilize earlier accurate predictions. MatScope establishes measurable targets for developing reliable scientific reasoning in future self-evolving materials laboratories and materials-aware world models.
