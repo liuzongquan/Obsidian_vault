@@ -1,0 +1,20 @@
+---
+title: "Multimodal Model Diffing for Feature Discovery and Control"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-11T13:00:00+08:00"
+link: "https://arxiv.org/abs/2608.09928"
+tags: ["MMDiff", "稀疏自编码器", "特征控制"]
+---
+
+# Multimodal Model Diffing for Feature Discovery and Control
+
+提出MMDiff，用多模态稀疏自编码器差分定位多模态训练改变的特征，可定向削弱或增强行为。
+
+[阅读原文](https://arxiv.org/abs/2608.09928)
+
+## 内容
+
+arXiv:2608.09928v2 Announce Type: replace-cross
+Abstract: Multimodal Large Language Models (MLLMs) exhibit strong visual understanding, yet the internal features that cause these behaviors remain difficult to identify, audit, or control. While applicable to post-hoc inspection, hidden states that are decomposed into interpretable feature directions using sparse autoencoders (SAEs) neither readily isolate which features are changed by multimodal training, nor are they directly useful for targeted control. We introduce MMDiff, a multimodal model-diffing framework that trains multimodal SAEs and turns them into feature-level interfaces for discovering and controlling multimodal behavior. MMDiff supports three uses: (i) feature isolation, by diffing a base-LM SAE against its multimodal-adapted counterpart to identify features altered by multimodal training; (ii) task-specific feature detection, via per-token contrastive firing analysis that isolates causal features; and (iii) feature-level control, by causally removing or steering the discovered feature directions. We train multimodal SAEs for three MLLM families, LLaVA-MORE, PaliGemma 2, and InternVL3.5, and evaluate on visual-spatial understanding, multimodal safety, and OCR. MMDiff discovers sparse, causally specific features whose removal selectively degrades target behaviors by an average of 12% on spatial tasks and 17% on OCR, and reduces attack success rate by 24% on multimodal safety attacks, with no impact on VQA performance. Steering these features improves spatial and OCR accuracy by +3.6% and +1.8% on average over a standard single-layer steering baseline. These results show that multimodal SAEs can serve not only as interpretability tools, but as mechanisms for auditing, steering, and controlling MLLMs behavior toward safer and more capable generations.

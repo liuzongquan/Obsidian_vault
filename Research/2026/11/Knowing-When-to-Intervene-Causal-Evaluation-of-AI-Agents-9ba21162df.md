@@ -2,19 +2,19 @@
 title: "Knowing When to Intervene: Causal Evaluation of AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-09T13:00:00+08:00"
+score: 84
+published: "2026-11-11T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.09792"
-tags: ["因果推断", "智能体评估", "干预策略"]
+tags: ["干预因果效应", "Agent评测", "安全排行榜"]
 ---
 
 # Knowing When to Intervene: Causal Evaluation of AI Agents
 
-提出评估智能体轨迹中随机干预因果效应的框架，在tau-bench Retail等基准发现干预效果随动作与状态差异很大。
+提出评估Agent轨迹内随机干预因果效应的框架，并基于tau-bench等构建安全排行榜。
 
 [阅读原文](https://arxiv.org/abs/2611.09792)
 
 ## 内容
 
-arXiv:2611.09792v1 Announce Type: new
+arXiv:2611.09792v2 Announce Type: replace
 Abstract: Current evaluations of agentic AI systems primarily rely on benchmarks. However, the static nature of benchmarks makes them uninformative about the value of auditing interventions at deployment time. For reliable deployment, we often need to determine within an agent's trajectory whether or not to intervene, e.g., by verifying the agent's current output or steering it toward different behavior, using either human review or more costly models or time-consuming agentic supervision. The value of such interventions is fundamentally a causal inference question, asking whether the causal effect of such an intervention is beneficial for the final outcome. Estimating this causal effect is particularly challenging due to the dynamic nature of the problem: the impact of an intervention depends on the current context and environment, as well as the agent's future behavior. We develop the first methodologically grounded framework for evaluating the causal effects of randomized interventions within agent trajectories. By leveraging a relatively small dataset of agent trajectories collected under randomized interventions such as verification or screening, we can estimate the dynamic causal effect of a rich class of (contextual) intervention policies. The structural parameters that we estimate can also be used to construct safety leaderboards that capture the risk of various agentic actions, which can be used by practitioners for audit prioritization. Applying our methods to tau-bench Retail, ToolSandbox, and ImpossibleBench, we find that intervention effects vary substantially across agent actions and states. More broadly, our work suggests a rich research agenda at the intersection of causal inference and agentic evaluation, which we believe is essential for the reliable and safe deployment of AI agents in the real world.

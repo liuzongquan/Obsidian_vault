@@ -1,0 +1,20 @@
+---
+title: "AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 77
+published: "2026-11-11T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.13183"
+tags: ["AgentScript-Eval", "Agentforce", "DSL"]
+---
+
+# AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL
+
+发布Salesforce Agentforce DSL的100任务执行评测基准，最强模型pass@3仅25%，从零编写全部得0分。
+
+[阅读原文](https://arxiv.org/abs/2611.13183)
+
+## 内容
+
+arXiv:2611.13183v1 Announce Type: cross
+Abstract: Domain-specific languages (DSLs) are widely used in enterprise software, giving a compact interface to complex tasks, from data access to infrastructure automation. Platforms increasingly extend them to agents, where a developer declares the topics, permitted actions, and guardrails of an agent rather than writing general-purpose code. Large language models (LLMs) write general-purpose code well, but that ability has been measured almost entirely on languages abundant in public pretraining data, and enterprise DSLs are neither abundant nor public. We introduce AgentScript-Eval, an execution-graded benchmark of 100 real tasks for AgentScript, the declarative DSL that Salesforce uses in Agentforce to build conversational agents. Tasks span authoring an agent from a specification, debugging a broken definition, and optimizing a working one. Evaluating five models zero-shot, we find that the regime is hard: the best model reaches only 25.0% pass@3, and every model scores 0% on authoring from scratch. We further find that model scale and price are weak predictors of success -- a 31B open-weight model attains the highest compilation rate of any model tested (48.0%) and matches the strongest frontier model on partial-credit accuracy at the lowest token cost. Adding an agentic compile-and-edit loop is the single largest lever, roughly doubling partial-credit accuracy. Beyond that gain, the wording of domain guidance matters more than its packaging. The same skill pack scores 28% as plain documentation but only 14% as a live plugin. Rewriting one skill inside that plugin then raises it to 37%, our best result, with catalog and tooling untouched. Larger models did not reliably outperform smaller ones; what mattered was the harness surrounding the model and the guidance supplied to it.

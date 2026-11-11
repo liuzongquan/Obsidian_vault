@@ -1,0 +1,20 @@
+---
+title: "From AGI to ASI"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-11T13:00:00+08:00"
+link: "https://arxiv.org/abs/2606.12683"
+tags: ["AGI", "ASI", "递归改进"]
+---
+
+# From AGI to ASI
+
+报告讨论从人类级AGI到ASI的四条路径、摩擦瓶颈及开放研究问题。
+
+[阅读原文](https://arxiv.org/abs/2606.12683)
+
+## 内容
+
+arXiv:2606.12683v3 Announce Type: replace
+Abstract: Over the last decade, building human-level artificial general intelligence has moved from far-fetched speculation to being a concrete next-decade target for many of the largest AI organizations. Achieving this goal would have profound and far-reaching impacts on human society, which raises many complex questions for the decade ahead. This report investigates how AI itself might continue to develop in a post-AGI world along the continuum of machine intelligence. The endpoint of this continuum, Universal AI, is theoretically well understood, which provides some formal grounding for the main focus of this report: the transition from human-level AGI to artificial general superintelligence, which can intuitively be understood as a system that is more intelligent and cognitively capable than large organizations of humans. After characterizing ASI, the report discusses four potential pathways from AGI to ASI: scaling AGI, AI paradigm shifts, ASI emerging from large-scale multi-agent collectives, and recursive improvement. The report then discusses possible frictions and bottlenecks along these pathways. Determining whether the impact of these frictions will be negligible or substantial raises a number of concrete open research questions. While large uncertainties for predicting ASI progress remain, it cannot be ruled out that AI progress might continue to accelerate over the next years. This would imply that the image of a single transformative step change, caused by the introduction of human-level AGI into our society, could be inaccurate. More apt might be the prospect of a series of transformative societal changes caused by AI-enabled progress and breakthroughs across many areas of science and technology. Preparing for this prospect requires a massively interdisciplinary endeavor of global scope and interest.

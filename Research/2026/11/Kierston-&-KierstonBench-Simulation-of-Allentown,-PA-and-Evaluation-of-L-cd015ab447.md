@@ -3,18 +3,18 @@ title: "Kierston & KierstonBench: Simulation of Allentown, PA and Evaluation of 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-11-04T13:00:00+08:00"
+published: "2026-11-11T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.04785"
-tags: ["Kierston", "犯罪侦查", "城市仿真"]
+tags: ["城市模拟", "犯罪调查", "LLM评测"]
 ---
 
 # Kierston & KierstonBench: Simulation of Allentown, PA and Evaluation of Language Models in Crime Investigation and Surveillance Tasks
 
-发布模拟12.5万居民的城市仿真引擎与KierstonBench，16个模型中多数无法完成跨源记录侦查。
+构建约12.5万居民城市模拟与32类调查任务基准，评估16个LLM的记录关联与侦查能力。
 
 [阅读原文](https://arxiv.org/abs/2611.04785)
 
 ## 内容
 
-arXiv:2611.04785v1 Announce Type: new
+arXiv:2611.04785v2 Announce Type: replace
 Abstract: Large language models are candidates for collecting and analyzing records in criminal investigations and mass surveillance. Their capability and accuracy in this work cannot currently be measured. Real deployments lack the ground truth needed to score a model's conclusions, and no benchmark evaluates these capabilities in a simulated environment. We present Kierston, a city-scale simulation engine, and KierstonBench, a benchmark that tests these capabilities against known simulated events. Kierston models approximately 125,000 residents of Allentown, Pennsylvania, generating their daily activities and the telecommunications, financial, administrative and license-plate records that surveillance and investigative systems collect about them. These records derive from a common behavioral timeline and are distributed across sources representing separate providers. Models investigate through a restricted records interface, linking observations across sources without access to the underlying simulation. The benchmark comprises 32 task families covering record linkage, routine reconstruction, incident investigation and assessment of deceptive accounts. In an evaluation of sixteen language models, most could not perform records investigation and submitted identifications the records did not support. A small number of frontier models solved most of the tasks and abstained when evidence was insufficient. In some cases these models still fell for common deceptions and assumptions, and none replaced an investigator.
