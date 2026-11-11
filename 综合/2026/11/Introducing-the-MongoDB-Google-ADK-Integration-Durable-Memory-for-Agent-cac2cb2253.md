@@ -2,15 +2,15 @@
 title: "Introducing the MongoDB Google ADK Integration: Durable Memory for Agent State"
 source: "MongoDB Blog"
 category: "综合"
-score: 74
-published: "2026-11-04T23:29:17+08:00"
+score: 73
+published: "2026-11-12T04:14:25+08:00"
 link: "https://www.mongodb.com/company/blog/product-release-announcements/introducing-mongodb-google-adk-integration-durable-memory-agent-state"
-tags: ["MongoDB", "Google ADK", "Agent记忆"]
+tags: ["Google ADK", "Agent状态", "MongoDB"]
 ---
 
 # Introducing the MongoDB Google ADK Integration: Durable Memory for Agent State
 
-MongoDB与Google ADK集成，为Agent会话状态与长期记忆提供持久化存储。
+MongoDB 推出 Google ADK 集成，为 Agent 提供持久化状态和长期记忆的数据层。
 
 [阅读原文](https://www.mongodb.com/company/blog/product-release-announcements/introducing-mongodb-google-adk-integration-durable-memory-agent-state)
 

@@ -2,15 +2,15 @@
 title: "Introducing the MongoDB Vercel AI SDK Integration: Persistent Memory for AI Applications"
 source: "MongoDB Blog"
 category: "人工智能"
-score: 75
-published: "2026-11-05T23:00:01+08:00"
+score: 71
+published: "2026-11-12T04:14:04+08:00"
 link: "https://www.mongodb.com/company/blog/product-release-announcements/introducing-mongodb-vercel-ai-sdk-integration-persistent-memory-applications"
 tags: ["Vercel AI SDK", "MongoDB Atlas", "持久记忆"]
 ---
 
 # Introducing the MongoDB Vercel AI SDK Integration: Persistent Memory for AI Applications
 
-MongoDB发布Vercel AI SDK集成，为AI应用与Agent提供基于Atlas的持久记忆存储，已在npm开源并正式可用。
+MongoDB 发布 Vercel AI SDK 集成包，用 Atlas 为 AI 应用自动分类存储五类记忆，并已在 npm 开源。
 
 [阅读原文](https://www.mongodb.com/company/blog/product-release-announcements/introducing-mongodb-vercel-ai-sdk-integration-persistent-memory-applications)
 
