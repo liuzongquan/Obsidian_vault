@@ -2,15 +2,15 @@
 title: "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 76
+score: 77
 published: ""
 link: "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/"
-tags: ["Gemini路由", "廉价分类器", "单任务成本"]
+tags: ["Gemini", "成本路由", "分类器"]
 ---
 
 # Cost per task: Using cheap classifiers to route across Gemini models and thinking levels
 
-Google介绍用廉价分类器在Gemini不同模型与思考档位间路由，以压低单任务成本。
+Google展示用低成本分类器在Gemini模型与思考层级间路由以优化单任务成本。
 
 [阅读原文](https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/)
 

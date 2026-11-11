@@ -2,15 +2,15 @@
 title: "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化"
 source: "美团技术团队"
 category: "技术工程"
-score: 86
+score: 82
 published: ""
 link: "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"
-tags: ["SLM推理引擎", "有效MFU 67%", "吞吐提升10倍"]
+tags: ["SLM推理", "有效MFU 67%", "SGLang"]
 ---
 
 # SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化
 
-美团为有界生成负载设计静态DAG推理引擎，Prefill-only有效MFU达67%，吞吐约为SGLang的10倍。
+美团设计面向有界生成负载的SLM推理引擎，Prefill-only有效MFU达67%，吞吐为SGLang的10倍。
 
 [阅读原文](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html)
 

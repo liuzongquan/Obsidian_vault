@@ -2,15 +2,15 @@
 title: "From prompt to app: Build with Google Maps in AI Studio"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 72
+score: 76
 published: ""
 link: "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/"
-tags: ["AI Studio", "Google Maps", "一键密钥"]
+tags: ["Google Maps", "AI Studio", "Gemini"]
 ---
 
 # From prompt to app: Build with Google Maps in AI Studio
 
-Google AI Studio支持直接调用Maps、Places、Routes接口构建地理空间应用并提供沙箱配额。
+Google AI Studio集成Google Maps Platform，开发者可用提示构建地理空间应用。
 
 [阅读原文](https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/)
 

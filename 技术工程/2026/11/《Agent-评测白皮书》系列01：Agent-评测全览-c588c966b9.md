@@ -2,15 +2,15 @@
 title: "《Agent 评测白皮书》系列01：Agent 评测全览"
 source: "美团技术团队"
 category: "技术工程"
-score: 75
+score: 74
 published: ""
 link: "https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html"
-tags: ["Agent评测", "评测白皮书", "评测体系"]
+tags: ["Agent评测", "白皮书", "评测体系"]
 ---
 
 # 《Agent 评测白皮书》系列01：Agent 评测全览
 
-美团发布《Agent评测白皮书》系列第一篇，梳理评测体系的四个模块与两条Loop等框架。
+美团发布Agent评测白皮书系列首篇，梳理评测四模块、三能力与两循环框架。
 
 [阅读原文](https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html)
 

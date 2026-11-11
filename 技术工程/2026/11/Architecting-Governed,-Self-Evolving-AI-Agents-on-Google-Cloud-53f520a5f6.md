@@ -2,15 +2,15 @@
 title: "Architecting Governed, Self-Evolving AI Agents on Google Cloud"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 78
 published: ""
 link: "https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/"
-tags: ["Project Chrysalis", "四层防护", "1.8秒恢复"]
+tags: ["Project Chrysalis", "自进化Agent", "1.8秒"]
 ---
 
 # Architecting Governed, Self-Evolving AI Agents on Google Cloud
 
-Google展示用Gemini企业平台与四层防护构建可自演进的受治理智能体，1.8秒处置生产故障。
+Google介绍Project Chrysalis，用Gemini企业智能体平台与四层安全栈治理自进化智能体，1.8秒修复生产故障。
 
 [阅读原文](https://developers.googleblog.com/architecting-governed-self-evolving-ai-agents-on-gemini-agent-platform/)
 

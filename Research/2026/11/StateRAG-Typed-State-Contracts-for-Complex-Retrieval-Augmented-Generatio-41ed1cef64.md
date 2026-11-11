@@ -2,19 +2,19 @@
 title: "StateRAG: Typed State Contracts for Complex Retrieval-Augmented Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 87
-published: "2026-11-10T13:00:00+08:00"
+score: 80
+published: "2026-11-11T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25379"
-tags: ["StateRAG", "类型化状态", "RAG控制"]
+tags: ["StateRAG", "检索增强生成", "状态契约"]
 ---
 
 # StateRAG: Typed State Contracts for Complex Retrieval-Augmented Generation
 
-提出StateRAG将检索控制表示为外部类型化状态，在LongBench等11项指标中10项最佳，宏平均EM/F1超ReAct约6点。
+论文提出StateRAG，用带校验的类型化检索状态协调规划、导航、检索与验证，LongBench Macro F1提升7.7。
 
 [阅读原文](https://arxiv.org/abs/2605.25379)
 
 ## 内容
 
-arXiv:2605.25379v3 Announce Type: replace
-Abstract: Complex retrieval-augmented generation requires evidence retrieval and control over what to retrieve next, which paths to explore, whether evidence is sufficient, and which intermediate results to retain. Existing RAG paradigms encode these decisions through method-specific model contexts, traversal procedures, verification signals, and memory. We introduce StateRAG, which represents retrieval control as a typed state external to the final reader. The state records the query plan, typed traversal path, candidate evidence, verification verdict, and reusable artifacts, with defined field semantics and designated update sources. Ordered role operators propose field values, and the controller validates and commits accepted proposals. A one-time compact-evidence check may select Bypass. Otherwise, the controller combines the committed verdict with the remaining budget to select Release, Revise, or Fallback. The final reader is invoked only after a terminal action and at most once per query. Among the evaluated methods, StateRAG achieves the best score on 10 of 11 reported quality metrics across LongBench, QASPER, and DocVQA. Its LongBench macro-average EM and F1 exceed ReAct by 6.3 and 6.1 percentage points, and its largest task-level gain is 9.8 F1 points on MuSiQue. Under normalized model-size weighting, StateRAG records lower mean LLM-token use per query than ReAct across all five workloads. In a matched LongBench control, the typed, role-owned carrier exceeds a free-form shared carrier by 1.3, 2.2, and 3.0 percentage points in macro EM, F1, and accuracy, with 6.2% lower mean RET. Removing TAM, MARS, or SMP lowers every reported LongBench and QASPER ablation metric.
+arXiv:2605.25379v4 Announce Type: replace
+Abstract: Multi-step retrieval-augmented generation requires tracking evolving information needs, selected evidence, and unresolved gaps. However, free-form trajectories conflate this history, forcing each step to implicitly reconstruct the current state, while existing explicit-state methods remain vulnerable to inconsistent state overwrites. To address these limitations, we introduce StateRAG, a framework that coordinates a Planner, Navigator, Retriever, and Verifier through an explicit retrieval state with checked updates. These roles propose updates across four state fields: the plan, retrieval trace, evidence, and sufficiency assessment. A dedicated controller validates each proposal against the accepted state, rejecting inconsistent updates and guiding revisions within the query budget. A final Reader then answers strictly from the validated evidence. Ablation experiments on a shared graph backend show that StateRAG outperforms free-form trajectory and unverified explicit-state baselines on LongBench by 7.7 and 4.1 Macro F1 points, respectively. These gains consistently extend to document QA and flat passage retrieval. Furthermore, StateRAG surpasses the strongest external baselines by 5.3, 5.0, and 4.3 points on LongBench, QASPER, and DocVQA.

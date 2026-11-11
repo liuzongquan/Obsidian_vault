@@ -2,19 +2,19 @@
 title: "Veterans' Mental Health Crisis Severity Annotation: Do LLMs Agree More Than Human Experts?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-10T13:00:00+08:00"
+score: 74
+published: "2026-11-11T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.10048"
-tags: ["LLM标注", "心理健康", "危机严重度"]
+tags: ["退伍军人", "心理健康标注", "LLM评估"]
 ---
 
 # Veterans' Mental Health Crisis Severity Annotation: Do LLMs Agree More Than Human Experts?
 
-研究用149条推文评估25个LLM标注退伍军人心理危机严重度。
+论文比较25个LLM与8名专家对退伍军人危机严重度标注，专有模型一致性更高但不等于专家一致。
 
 [阅读原文](https://arxiv.org/abs/2611.10048)
 
 ## 内容
 
-arXiv:2611.10048v1 Announce Type: new
+arXiv:2611.10048v2 Announce Type: replace
 Abstract: Large language models (LLMs) offer a scalable approach for annotating mental health and crisis-related social media content, but their reliability in safety-critical tasks remains unclear. This study evaluates LLM-based crisis-severity annotation of veteran-related social media posts against annotations from eight Veteran Subject Matter Experts (SMEs). Using 149 tweets and five severity categories, we evaluate 15 open-source and 10 proprietary LLMs across eight prompt variants, examining annotation performance, inter-model agreement, prompt sensitivity, and high-severity crisis detection. Human reviewers showed higher ordinal than nominal agreement ({\alpha} = 0.494), indicating that disagreements often occurred between neighboring severity levels. In contrast, selected LLMs demonstrated substantially higher inter-model consistency, with ordinal agreement ({\alpha}) reaching 0.8336 under the baseline prompt. Proprietary models generally showed better agreement with expert annotations and greater stability than open-source models. GPT-5.6-Terra achieved the best overall performance, while the open-source Qwen2.5-7B showed the strongest performance in identifying Acute Crisis with Suicidal Ideation cases. However, higher model consistency did not necessarily correspond to agreement with human judgments or reliable detection of rare high-severity cases. Label-flipped demonstration experiments also revealed model-specific sensitivity to misleading in-context examples, while explanatory demonstrations did not consistently improve performance. Overall, LLMs show promise as scalable complements to expert annotation, but require careful evaluation before use in high-stakes mental health applications.

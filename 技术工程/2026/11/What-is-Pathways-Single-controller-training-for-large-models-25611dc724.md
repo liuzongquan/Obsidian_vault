@@ -2,7 +2,7 @@
 title: "What is Pathways? Single-controller training for large models"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 72
+score: 77
 published: ""
 link: "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/"
 tags: ["Pathways", "单控制器训练", "数据流图"]
@@ -10,7 +10,7 @@ tags: ["Pathways", "单控制器训练", "数据流图"]
 
 # What is Pathways? Single-controller training for large models
 
-Google介绍Pathways的单控制器训练机制，以全局数据流图与异步调度提升硬件利用率。
+Google解释Pathways以全局数据流图和异步调度协调大规模模型训练。
 
 [阅读原文](https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/)
 
