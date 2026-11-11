@@ -1,0 +1,67 @@
+---
+title: "Qwen4-Max 预览版上线，Qwen Code 1.0 Preview 发布"
+source: "阿里技术"
+category: "技术工程"
+score: 92
+published: "2026-11-11T11:45:00+08:00"
+link: "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512488&idx=1&sn=8a921e6683912e7b07038d4b16e25f58"
+tags: ["Qwen4-Max", "Qwen Code 1.0", "开源"]
+---
+
+# Qwen4-Max 预览版上线，Qwen Code 1.0 Preview 发布
+
+阿里官方发布Qwen4-Max预览版并上线Token Plan，同步开源Qwen Code 1.0 Preview智能体运行框架。
+
+[阅读原文](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512488&idx=1&sn=8a921e6683912e7b07038d4b16e25f58)
+
+## 内容
+
+阿里技术 2026-11-11 11:45 浙江
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=9235106f&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FkN3t5R6pdz5O9vzoBjLRZ5QQ1icmLmPQLfXrsAKXz83cib8kXsMLNAibnKl1D3NGc5FpcJFMdoorYBGInFV5GkYZad08eiczFibLTmooOMrbZ7iaQ%2F0%3Fwx_fmt%3Djpeg)
+
+![图片](https://wechat2rss.bestblogs.dev/img-proxy/?k=0a2c1391&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_png%2FPumlTvTP6p3tTRLKaQPAb3HwqchFqjPyRtqfsFquIRwVhkIOn7Kibwg5bA6ZMc0APS6DcpibaTatcic434ILVk9MrtJ1t1DFW6ZOiaT0ZbggflI%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg%26tp%3Dwebp%26wxfrom%3D5%26wx_lazy%3D1%23imgIndex%3D0)
+
+今天，Qwen4-Max 预览版首发上线阿里 Token Plan，Qwen Code 1.0 Preview 同步开源。
+
+Qwen4-Max 预览版首发上线
+
+全新一代千问大模型 Qwen4 即将发布：知识理解更深入，世界感知更立体，Coding 与 Agentic 能力持续进阶。从复杂编程、专业办公，到前端设计、专业软件操作，Qwen4 在实际任务测试中，交出了让我们眼前一亮的成果。
+
+现在，Qwen4-Max 预览版已首发上线阿里 Token Plan。同时，千问办公、Qoder、千问 APP、QwenStudio 等也已第一时间接入新模型。
+
+欢迎大家抢先体验，把真实难题交给 Qwen4 试试看。
+
+## Qwen Code 1.0：以事件为语言，连接 Agent 与世界
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=e46c238c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_png%2FkN3t5R6pdz4Yicgtj4gRpzpb7u52eC9qe9drkx5qibhftWes3yYficNPGZYZib2hWBQ7JZ9dKI26xuE8WgI0Znalm817FFz3QXpZZC83Ph5J2Zc%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+智能正在走向更持续的理解与行动。围绕一个目标，Agent 理解上下文、制定计划，在执行中验证判断；面对新的信息，它重新评估已有结论，调整行动路径，继续推进任务。未来，更多智能将融入我们日常使用的应用。需求发生调整，Agent 理解变化对当前计划的影响；工具返回意外结果，它追查原因、尝试新的路径；协作者提出意见，它结合任务进展判断如何回应。智能需要在不断变化的环境中，理解发生了什么，以及接下来该做什么。
+
+智能将无所不在，而每一处落地的智能，都需要 Harness 将模型能力嵌入具体的应用和流程。它负责接收外界变化、调用工具、管理任务，让 Agent 能在真实环境中持续工作。
+
+Qwen Code 1.0 正是为这样的集成与嵌入而打造。今天，我们发布 Qwen Code 1.0 Preview，融合 Qoder 与 Qwen Code 的 Harness 能力并开源，为开发者提供可嵌入自身产品的 Agent 运行基础。
+
+以事件为语言，用户要求、工具结果和系统反馈能够进入对应任务，推动后续处理。一次执行的结果，为下一步判断提供依据；一条新的反馈，补充任务上下文，让后续行动接续已有进展。事件将外界变化与 Agent 的工作连接起来。
+
+开发者可以接入自己的工具与业务流程，将 Agent 嵌入已有产品，让智能融入用户熟悉的工作方式。用户提出目标、补充信息、参与关键判断，Agent 在相应的上下文中推进工作，减少反复传话和交代背景。
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=f9fa141d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_png%2FkN3t5R6pdz6zFB4A8aG01RaT1grAxfBoOnoullyYb7WGA4d3I9n3Q46neMlCOvqk93EkOI0H0EvVBBlyOmOtg1o0olQ9kKrwFmjQbHLZibu4%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+Qwen Code 1.0 架构演进示意
+
+一起体验 Qwen4 与 Qwen Code 1.0
+
+Qwen4-Max 预览版：<https://platform.qianwenai.com/pricing/token-plan>
+
+Qwen Code GitHub 地址：<https://github.com/QwenLM/qwen-code>
+
+同时，如果想快速体验最新的 Qwen Code，可以前往 <https://qwen.ai/qwencode>，下载安装后接入自带的 API Key，或登录 Qoder 账号领取免费额度快速试用。11 月 11 日至 11 月 24 日，在 Qwen Code 通过 Qoder 账号登录可领取 Qwen4 免费体验额度，领取后 30 天内有效。
+
+![图片](https://wechat2rss.bestblogs.dev/img-proxy/?k=87879033&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_gif%2FOmCbZ5JK30GbpbpADRYqgC6MMvNfRPY8cGySPF2f9miavJibvCOiaUelcS2LX6uSMGEic1ztD9ECCvN2rcupEseySg%2F640%3Fwx_fmt%3Dgif%26wxfrom%3D5%26wx_lazy%3D1%26tp%3Dwebp%23imgIndex%3D14)
+
+![图片](https://wechat2rss.bestblogs.dev/img-proxy/?k=f004f652&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_gif%2FOmCbZ5JK30GMpsz1kdxGBRiclB5yjhBh5iamZLYrF2BOK4YNhXbjibibx63B6o5ubgOvYGRyUa0DK6gpI9YibkKUUCQ%2F640%3Fwx_fmt%3Dgif%26wxfrom%3D5%26wx_lazy%3D1%26tp%3Dwebp%23imgIndex%3D15)
+
+欢迎留言一起参与讨论~
+
+[跳转微信打开](https://wechat2rss.bestblogs.dev/link-proxy/?k=2f1f9dc2&r=1&u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzg4NTczNzg2OA%3D%3D%26mid%3D2247512488%26idx%3D1%26sn%3D8a921e6683912e7b07038d4b16e25f58)
