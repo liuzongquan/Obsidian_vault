@@ -2,19 +2,27 @@
 title: "What’s new with Google Data Cloud"
 source: "Google Cloud Blog"
 category: "综合"
-score: 62
-published: "2026-11-06T01:00:00+08:00"
+score: 72
+published: "2026-11-13T01:00:00+08:00"
 link: "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/"
-tags: ["BigQuery", "AlloyDB", "数据代理"]
+tags: ["Data Cloud connectors", "AlloyDB Express", "Gemini"]
 ---
 
 # What’s new with Google Data Cloud
 
-Google Data Cloud 周报：BigQuery 数据代理可观测性 GA、Iceberg 变更历史 GA、AlloyDB 推出 AI SQL 调优。
+Google Data Cloud周报：Gemini中的数据连接器进入预览、AlloyDB支持直查Iceberg表、AlloyDB Express可缩容到零。
 
 [阅读原文](https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/)
 
 ## 内容
+
+### ****November 9 - November 13****
+
+* **Bringing conversational analytics to Gemini with Data Cloud connectors**: Data Cloud connectors in Gemini are now in preview, enabling knowledge workers to query live enterprise data using natural language directly within tools like Google Docs, Gmail, and Google Slides. The capability connects across BigQuery, Looker, Spanner, AlloyDB for PostgreSQL, and Cloud SQL without requiring data movement, grounded by Knowledge Catalog semantic models under user-identity IAM governance. [Read the announcement blog](https://cloud.google.com/blog/products/data-analytics/query-enterprise-data-in-gemini-with-data-cloud-connectors).
+* **Direct Apache Iceberg access in AlloyDB enables unified lakehouse querying**: AlloyDB for PostgreSQL now supports direct querying of Apache Iceberg tables stored in Cloud Storage without requiring ETL pipelines or data duplication. Transactional applications can join operational data with analytical lakehouses in real time using standard PostgreSQL queries, accelerating cross-system analysis while maintaining complete relational integrity. Together with AlloyDB sync and lakehouse federation, you now have three integration approaches to choose from, depending on your use case. [Read the launch blog](https://cloud.google.com/blog/products/databases/direct-iceberg-access-in-alloydb).
+* **AlloyDB Express delivers instant scale-to-zero PostgreSQL for developer prototyping**: AlloyDB Express is now available, providing a lightweight, fast-provisioning PostgreSQL environment tailored for developers, testing, and AI coding agents like Antigravity. It scales to zero when idle to minimize costs while maintaining full PostgreSQL compatibility, allowing engineering teams to transition prototype workloads to production AlloyDB instances when ready. AlloyDB Express offers a free tier, with easy-to-understand pricing for higher usage. [Read the announcement blog](https://cloud.google.com/blog/products/databases/introducing-alloydb-express-for-rapid-testing-and-prototyping).
+* **Carwow unifies its data foundation with BigQuery, Knowledge Catalog, and Looker to scale AI innovation**: Europe's largest online car-changing marketplace migrated to BigQuery, Knowledge Catalog, and Looker to establish a governed single source of truth and enable trusted self-service analytics across the business. Paired with Gemini, Carwow automated vehicle document verification and PII redaction to save £2 million annually while cutting MLOps deployment cycles from months to weeks. [Watch the Carwow customer story video](https://www.youtube.com/watch?v=_jr6CmgpOVA).
+* **Geospatial Analytics Playground enables natural-language exploration of BigQuery maps datasets**: Google Maps Platform launched the Geospatial Analytics Playground, a natural-language evaluation environment built on top of Places Insights, Roads Management Insights, and Street View Insights datasets in BigQuery. Powered by Gemini, the open-source Agent Development Kit (ADK), and modular agent skills, the playground lets teams test spatial queries and validate dataset coverage without upfront spatial engineering. [Read the announcement blog](https://mapsplatform.google.com/resources/blog/meet-the-geospatial-analytics-playground-explore-maps-insights-with-ai/).
 
 ### ****November 2 - November 6****
 
