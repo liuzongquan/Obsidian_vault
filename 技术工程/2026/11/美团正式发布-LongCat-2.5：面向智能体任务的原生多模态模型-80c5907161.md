@@ -2,15 +2,15 @@
 title: "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型"
 source: "美团技术团队"
 category: "技术工程"
-score: 90
+score: 92
 published: ""
 link: "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"
-tags: ["LongCat-2.5", "1.6万亿参数", "长程智能体"]
+tags: ["LongCat-2.5", "1.6万亿参数", "原生多模态"]
 ---
 
 # 美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型
 
-美团发布LongCat-2.5原生多模态模型，总参数1.6万亿、激活480亿，强化长程Agent任务与视觉理解。
+美团发布 LongCat-2.5 原生多模态模型，总参数 1.6 万亿、单 token 激活约 480 亿，强化长程智能体与视觉编程能力。
 
 [阅读原文](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html)
 
