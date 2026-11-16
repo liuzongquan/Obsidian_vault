@@ -5,12 +5,12 @@ category: "技术工程"
 score: 92
 published: ""
 link: "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html"
-tags: ["LongCat-2.5", "1.6万亿参数", "原生多模态"]
+tags: ["LongCat-2.5", "原生多模态", "智能体RL"]
 ---
 
 # 美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型
 
-美团发布 LongCat-2.5 原生多模态模型，总参数 1.6 万亿、单 token 激活约 480 亿，强化长程智能体与视觉编程能力。
+美团发布LongCat-2.5，1.6万亿总参数、每token激活约480亿，强化长程智能体编程与原生视觉理解。
 
 [阅读原文](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html)
 

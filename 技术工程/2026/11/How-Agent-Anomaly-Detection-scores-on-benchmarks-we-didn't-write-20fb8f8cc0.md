@@ -2,15 +2,15 @@
 title: "How Agent Anomaly Detection scores on benchmarks we didn't write"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 82
+score: 78
 published: ""
 link: "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/"
-tags: ["Agent Anomaly Detection", "OpenTelemetry", "87%拦截"]
+tags: ["Agent Anomaly Detection", "OpenTelemetry", "目标劫持"]
 ---
 
 # How Agent Anomaly Detection scores on benchmarks we didn't write
 
-Google 介绍 Agent Anomaly Detection，基于 OTel 追踪监测 AI Agent，在五个公开基准上拦截 87% 有害指令且不增运行时延迟。
+Google发布Agent异常检测AAD，基于OpenTelemetry轨迹异步监测目标劫持与工具滥用，五个基准检出率87%。
 
 [阅读原文](https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/)
 
