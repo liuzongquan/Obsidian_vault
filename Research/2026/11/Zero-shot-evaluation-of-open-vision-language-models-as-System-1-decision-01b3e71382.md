@@ -1,20 +1,20 @@
 ---
 title: "Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 78
-published: "2026-11-03T13:00:00+08:00"
+score: 80
+published: "2026-11-17T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.01631"
-tags: ["医学影像", "System 1", "零样本评估"]
+tags: ["单token读出", "放射学任务", "Clef 27B"]
 ---
 
 # Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks
 
-零样本比较Clef、Qwen与d1在七项放射任务上的表现，System 1模型准确率高且能耗更低。
+零样本评测五个视觉语言模型在七项放射学任务，单token读出即可转为可用决策模型。
 
 [阅读原文](https://arxiv.org/abs/2611.01631)
 
 ## 内容
 
-arXiv:2611.01631v1 Announce Type: cross
-Abstract: Purpose: We compared two multimodal System 1 decision models, Clef 27B and d1 3B, with a traditional LLM (Qwen 3.8-27B) on seven radiology tasks covering text, radiographs, CT and MRI. Methods: Three models were compared: Clef, Qwen3.8-27B and d1. Three tasks were interpretation of text and 4 were detection of finding in images. The tasks were: 1. finding presence of finding in CT-RATE chest CT reports; 2. Presence of finding in PadChest chest radiograph reports; 3. the same 18 findings on CT-RATE chest CT but 3D volumes; 4. MR safety status of devices from AccessGUDID device records; 5. line and tube position on RANZCR CLiP chest radiographs; 6. motion-artifact severity on MR-ART T1-weighted brain MRI and 7. sequence identification on BraTS 2021 brain MRI. The primary endpoint was AUROC. There was no fine-tuning of the models on the tasks. Results: All models completed all tests without a failed request. All retrieved findings from reports almost perfectly (AUROC >0.95). Clef ranked higher than its Qwen backbone on CT-RATE volumes and RANZCR lower on MR-ART. The two did not differ on BraTS, GUDID or PadChest, and differed by 0.002 on CT-RATE reports. On BraTS, Clef correctly identified 90 of 100 FLAIR volumes while Qwen never chose it. d1 ranked lower than Clef on six of seven tasks. No model performed well on motion severity. Clef was faster per request than Qwen on tasks with many questions per input. d1 used 3 to 9 times less energy per request than Clef. Conclusions: System 1 models can perform important tasks in radiology with high accuracy, at lower compute cost than LLMs used in the usual way. When an LLM is constrained to a single answer token, its cost and performance is similar to System 1 models unless multiple questions are asked. A 3B System 1 model was close to the 27B models on report text but not on images. No model performed well on motion severity.
+arXiv:2611.01631v2 Announce Type: replace
+Abstract: Purpose: To compare two multimodal System 1 decision models (Clef 27B, d1 3B) with three generative vision-language models read out zero-shot from a single answer token (Qwen3.8-27B, which is Clef's backbone; Gemma 4 31B; MedGemma 1.5 4B) on seven radiology tasks. Methods: All models ran locally on one NVIDIA DGX Spark. The System 1 models returned a probability for each option in one pass; for the generative models, probabilities were read from the log-probabilities of the option letters. Tasks covered chest CT and radiograph reports (CT-RATE, PadChest), device MR safety records (GUDID), tubes and lines on chest radiographs (RANZCR CLiP), chest CT volumes (CT-RATE), brain MRI motion (MR-ART) and MRI sequence (BraTS 2021), 4,435 cases in total. The primary endpoint was AUROC with bootstrap 95% CIs. Results: All five models retrieved report findings well (AUROC 0.93-0.99). Clef ranked higher than its backbone on CT volumes (0.749 vs 0.668) and tube and line radiographs (0.812 vs 0.766) and lower on motion (0.625 vs 0.709), but it changed decisions more than ranking: it identified 90 of 100 FLAIR volumes, a class its backbone never chose, and cut calibration error on CT volumes from 0.436 to 0.072. d1 was within 0.04 of Clef on reports while using 3 to 9 times less energy per request, but was weak on images. Gemma 4 31B ranked device MR safety best (0.854) and MedGemma 1.5 4B ranked motion best (0.821), yet MedGemma was at chance on MRI sequences and answered "severe" for 93% of motion scans. Conclusion: A single-token readout turns open generative models from several families into usable decision models without retraining, but no model was best on every task and each had task-specific answer biases, so models and decision thresholds should be chosen on local cases.

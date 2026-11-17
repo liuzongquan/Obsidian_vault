@@ -1,0 +1,20 @@
+---
+title: "A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 74
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2511.11934"
+tags: ["OOD检测", "置信度评分", "表征坍缩"]
+---
+
+# A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts
+
+系统评测CNN与ViT下OOD检测评分函数，并用Neural Collapse指标解释排序变化。
+
+[阅读原文](https://arxiv.org/abs/2511.11934)
+
+## 内容
+
+arXiv:2511.11934v4 Announce Type: replace-cross
+Abstract: We present a systematic benchmark of out-of-distribution (OOD) detection confidence scoring functions (CSFs) through a representation-centric lens. Our study spans CNN and ViT backbones, multiple training paradigms, four image-classification source datasets (CIFAR-10, CIFAR-100, SuperCIFAR-100, and TinyImageNet), and OOD datasets grouped into near, mid, and far regimes based on CLIP-derived semantic distances. To compare CSFs across these settings, we employ a rank-based pipeline of Friedman and Conover tests that identifies top cliques of statistically indistinguishable winners under threshold-free ranking metrics (AURC and AUGRC). The main empirical finding is that the family of CSFs that are competitive detectors correlates with characteristics of the learned representation. For both CNNs and ViTs, simple probabilistic scores dominate misclassification detection. On CNNs, margin-based scores are strongest in near-OOD regimes, while geometry-aware scores such as NNGuide, fDBD, and CTM become more competitive as shift severity increases. On fine-tuned ViTs, the top cliques are led mainly by reconstruction- and residual-based scores. To interpret these ranking shifts, we analyze the last-layer representation using Neural Collapse (NC) metrics. The resulting picture is consistent across architectures: prototype- and boundary-aware scores become stronger when the representation is more collapsed and better aligned with classifier weights, whereas weaker-collapse regimes favor gradient- and manifold-based scores. Building on these insights, we propose two contributions: a simple PCA-based projection-filtering procedure that improves detector performance, and an approach that uses only the NC measurements of a trained classifier to predict its competitive out-of-distribution detector shortlist, without OOD data for that classifier and without knowledge of the shift.

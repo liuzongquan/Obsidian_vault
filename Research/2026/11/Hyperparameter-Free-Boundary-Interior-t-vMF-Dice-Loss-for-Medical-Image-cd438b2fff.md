@@ -1,0 +1,20 @@
+---
+title: "Hyperparameter-Free Boundary-Interior t-vMF Dice Loss for Medical Image Segmentation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 72
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.32266"
+tags: ["STB-tvMF", "Dice损失", "医学分割"]
+---
+
+# Hyperparameter-Free Boundary-Interior t-vMF Dice Loss for Medical Image Segmentation
+
+提出免调参的边界-内部自适应t-vMF Dice损失，Synapse上DSC从63.03%升至70.75%。
+
+[阅读原文](https://arxiv.org/abs/2610.32266)
+
+## 内容
+
+arXiv:2610.32266v2 Announce Type: replace
+Abstract: Class imbalance and errors near anatomical boundaries remain challenges in medical image segmentation, motivating loss functions that account for these difficulties. Adaptive t-vMF Dice Loss adjusts the similarity function during training but requires hyperparameter tuning. We propose Self-Tuned Boundary-Aware t-vMF Dice Loss (STB-tvMF Dice), which adapts the function separately for boundary and interior regions without tuning shape-adaptation parameters. Each region's shape parameter of t-vMF function is determined from its mean prediction-target cosine similarity in the preceding epoch and remains fixed throughout the current epoch. This rule maximizes the slope of the similarity function at the observed mean similarity, providing a principled basis for adaptation without validation-based parameter selection. Experiments on three datasets and architectures demonstrated its effectiveness. On Synapse with U-Net, STB-tvMF Dice achieved a mean DSC of 70.75%, compared with 63.03% for Adaptive t-vMF Dice Loss. Our code will be available soon.

@@ -2,19 +2,19 @@
 title: "TRUCO: A Scalable Lock-Free Algorithm for Parallel Contour Extraction"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 75
-published: "2026-11-03T13:00:00+08:00"
+score: 70
+published: "2026-11-17T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.37297"
-tags: ["TRUCO", "轮廓提取", "无锁并行"]
+tags: ["TRUCO", "并行轮廓提取", "Suzuki-Abe"]
 ---
 
 # TRUCO: A Scalable Lock-Free Algorithm for Parallel Contour Extraction
 
-提出TRUCO多核无锁轮廓提取算法，输出与Suzuki-Abe一致并实现数倍加速。
+TRUCO提出无锁并行轮廓提取算法，输出与Suzuki-Abe一致，加速最高17.8倍。
 
 [阅读原文](https://arxiv.org/abs/2610.37297)
 
 ## 内容
 
-arXiv:2610.37297v2 Announce Type: replace
-Abstract: Extracting closed pixel contours from a binary image, together with the hierarchy that records which contours enclose which, is a basic step in many computer vision pipelines, from fiducial marker detection to the vectorization of segmentation masks. The reference algorithm, by Suzuki and Abe, is inherently sequential: each contour is found by a raster scan that depends on the labels left by all previous contours, and its parent is obtained from the last contour met by the scan. This paper presents TRUCO (Threaded Raster Unrestricted Contour Ownership), a multi-core algorithm that returns exactly the output of Suzuki--Abe (the same contours, in the same order, with the same hierarchy) without locks, read-modify-write operations or a stitching phase. The method rests on two ideas. First, the image is divided into horizontal stripes, one per thread, and two rules, row-local writes and geometric contour ownership, let each thread trace complete contours independently of the others. Second, the tracing of the contours is separated from the computation of the hierarchy, which is recovered afterwards from one reference per contour; the trace therefore stores no contour numbers in the label image, which also makes it more efficient than that of the original algorithm when a single thread is used. We prove that the output is deterministic and identical to that of Suzuki--Abe, and that the algorithm is free of data races. Experiments on synthetic images, high-resolution photographs and segmentation masks, on a desktop and a server CPU, show that TRUCO scales with the number of threads and is several times faster than the fastest sequential methods, with and without the hierarchy. With a single thread, it is already faster than Suzuki--Abe.
+arXiv:2610.37297v3 Announce Type: replace
+Abstract: Extracting binary contours and their containment hierarchy is a fundamental step in many computer vision pipelines. While the standard Suzuki--Abe algorithm is inherently sequential, existing parallel tracers neither preserve its exact contours nor compute their hierarchy. This paper presents TRUCO (Threaded Raster Unrestricted Contour Ownership), a lock-free parallel algorithm for multi-core CPUs that produces the exact output of Suzuki--Abe. TRUCO relies on two core ideas. First, the image is partitioned into horizontal stripes, and a geometric ownership rule allows each thread to trace complete contours independently across stripe boundaries, avoiding both locks and post-processing merges. Second, contour tracing is decoupled from hierarchy reconstruction, which is performed in a subsequent parallel pass and can be skipped entirely when only the contours are needed. We formally prove that TRUCO is deterministic, data-race-free, and identical in output to Suzuki--Abe regardless of thread count. Across diverse high-resolution datasets-from sparse segmentation masks to dense real-world photographs-TRUCO achieves speedups of 4.7x to 17.4x over the fastest sequential baseline with hierarchy computation, and 2.3x to 17.8x without it.

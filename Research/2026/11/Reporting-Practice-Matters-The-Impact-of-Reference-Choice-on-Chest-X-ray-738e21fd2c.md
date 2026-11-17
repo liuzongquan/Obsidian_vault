@@ -1,0 +1,20 @@
+---
+title: "Reporting Practice Matters: The Impact of Reference Choice on Chest X-ray Report Evaluation"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 74
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2609.19093"
+tags: ["ReRef", "胸片报告", "评测偏差"]
+---
+
+# Reporting Practice Matters: The Impact of Reference Choice on Chest X-ray Report Evaluation
+
+量化报告书写习惯对胸片报告生成指标与模型排名的影响，并发布120对改写参考报告数据集。
+
+[阅读原文](https://arxiv.org/abs/2609.19093)
+
+## 内容
+
+arXiv:2609.19093v2 Announce Type: replace
+Abstract: Radiologists follow heterogeneous reporting practices. Two radiologists examining the same image and identifying the same clinical findings might nevertheless compose superficially distinct reports, varying in terminology, shorthand, formatting, and level of detail. These variations in reporting norms represent an under-appreciated obstacle in efforts to evaluate AI-based radiology report generation (RRG) models, where machine-generated reports are typically assessed based on their concordance with human-generated references. In this paper, we quantify the sensitivity of established evaluation metrics to variations in reporting practices, revealing impacts large enough to alter the rankings of models. We introduce a radiologist-informed taxonomy of variations in radiology reporting practice and a method (ReRef) that rewrites reference reports along the axes of our taxonomy while preserving clinical interpretation. For instance, when comparing the performance of nine RRG models on MIMIC-CXR using RadCliQ-v1, condensing the discussion of normal findings in the reference reports causes Libra to drop from first to second place while CheXOne rises from third to first. Our results suggest that many current metrics fail to decouple clinical interpretation from conformity to reporting practices and that choosing the "right" references that accurately reflect the desired reporting practices can be important in practice. To support future research, we release MIMIC-CXR-Ext-ReRef, a radiologist-validated dataset of 120 (original, alternative) reference report pairs derived from MIMIC-CXR.

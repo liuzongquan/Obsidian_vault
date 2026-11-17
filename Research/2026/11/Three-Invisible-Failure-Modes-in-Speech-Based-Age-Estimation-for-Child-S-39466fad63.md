@@ -1,0 +1,20 @@
+---
+title: "Three Invisible Failure Modes in Speech-Based Age Estimation for Child Safety"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.18971"
+tags: ["语音年龄估计", "儿童安全", "失效模式"]
+---
+
+# Three Invisible Failure Modes in Speech-Based Age Estimation for Child Safety
+
+评测三款语音大模型预测儿童年龄，发现2.5%-42.5%被误判为13岁以上，并揭示三种无告警的管线失效模式。
+
+[阅读原文](https://arxiv.org/abs/2611.18971)
+
+## 内容
+
+arXiv:2611.18971v1 Announce Type: cross
+Abstract: Child safety in AI depends on the accurate identification of minor users. Young children tend to talk rather than type when interacting with AI, so in practice this identification requires predicting age from speech. We evaluated whether three audio-capable large language models can predict a child's age from their speech across five studies using two speech corpora of children under the age of 13. Models classified children as over 13 on 2.5% to 42.5% of audio responses, and every model that answered placed some 5- to 11-year-olds over 18. While measuring these rates, we uncovered three distinct failure modes. A client library silently double-encoded speech samples, leading one model to classify children aged 5 to 10 years old as being in their thirties and forties with hallucinated explanations. A second model's endpoint was replaced by a successor that refused nearly every age-related question and never produced an age. Every model sometimes placed the same speech sample under 13 and over 18 years of age, but a third model went further, giving threshold answers that contradicted its own numeric estimates. None of these failure modes produced a warning, a status code, or a change in output format, so they would all pass standard monitoring. These results demonstrate why child-safety claims about age assurance should be evaluated at the level of the pipeline rather than the model. We describe the reporting practices that would make such failures detectable.

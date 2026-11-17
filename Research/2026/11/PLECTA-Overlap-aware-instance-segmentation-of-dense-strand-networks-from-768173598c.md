@@ -1,0 +1,20 @@
+---
+title: "PLECTA: Overlap-aware instance segmentation of dense strand networks from binary masks"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 72
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.21283"
+tags: ["PLECTA", "纤维分割", "显微图像"]
+---
+
+# PLECTA: Overlap-aware instance segmentation of dense strand networks from binary masks
+
+提出仅依赖二值中心线掩码的确定性方法，将交叉点处连线判定为最大权部分匹配，合成场景中优于三个对比方法。
+
+[阅读原文](https://arxiv.org/abs/2611.21283)
+
+## 内容
+
+arXiv:2611.21283v1 Announce Type: new
+Abstract: Many materials and tissues, including carbon-nanotube sheets, collagen and paper, comprise overlapping strands whose arrangement influences their effective properties. Measuring this geometry from micrographs requires individual strands to be traced through crossings and signal gaps, which merge distinct strands or split one strand into disconnected fragments. We present PLECTA (from Latin plecta, a braid), a deterministic method that segments individual strands using only a binary image whose foreground pixels mark strand centrelines. At each junction, PLECTA selects which strand segments continue into one another while allowing segments to terminate. It formulates this decision as an exact maximum-weight partial-matching problem, with an explicit penalty for unpaired segments and no restriction on the number of segments entering a junction. The output permits crossing pixels to belong to multiple strands. On synthetic scenes, PLECTA resolved strand identities more accurately than three released alternatives at every density tested. The same ranking held on an independently published generator run at its own settings. A separate stage uses the corresponding greyscale micrograph to estimate which strand lies on top at each crossing. The complete workflow is demonstrated on scanning electron micrographs of carbon nanotube sheets, from raw images to individual strand instances with estimated crossing order, without manual annotations for training or as pipeline inputs.

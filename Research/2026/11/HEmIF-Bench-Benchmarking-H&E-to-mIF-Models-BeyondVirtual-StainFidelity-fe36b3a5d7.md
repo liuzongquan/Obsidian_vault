@@ -1,0 +1,20 @@
+---
+title: "HEmIF-Bench: Benchmarking H&E-to-mIF Models BeyondVirtual-StainFidelity"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 77
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.19905"
+tags: ["HEmIF-Bench", "虚拟染色", "病理基准"]
+---
+
+# HEmIF-Bench: Benchmarking H&E-to-mIF Models BeyondVirtual-StainFidelity
+
+提出HEmIF-Bench，从分子、细胞、组织和患者多尺度评估H&E到mIF生成模型的下游效用。
+
+[阅读原文](https://arxiv.org/abs/2611.19905)
+
+## 内容
+
+arXiv:2611.19905v1 Announce Type: new
+Abstract: Hematoxylin and eosin (H&E)-to-multiplex immunofluorescence (mIF) generators predict spatial protein expression from routine histology, yet pixel-level marker reconstruction does not establish downstream utility. We present HEmIF-Bench, evaluating five frozen generators across eight datasets spanning molecular, cellular, tissue, and patient scales. HEmIF-Bench decouples internal encoder features from generated outputs, benchmarking both against the pathology foundation reference UNI2. Mirroring the clinical workflow where pathologists rely on mIF to define cell phenotypes, delineate tertiary lymphoid structures (TLSs) and germinal centers (GCs), and stratify patient risk, we evaluate external CD3 recovery, single-cell classification, dense nuclear segmentation, TLS/GC segmentation, and patient survival prediction. Across the benchmark, foundation-model-based MIPHEI-ViT leads among the generators, while non-foundation models show task-specific strengths. Comparing the two routes reveals that internal encoder features generally outperform generated outputs, and larger output marker panels do not guarantee stronger downstream utility across datasets. Moreover, neither internal encoder features nor generated outputs consistently surpass frozen UNI2. These findings show that pixel-level stain fidelity does not equate to downstream utility, and that generators trained at current paired-data scales have yet to surpass large-scale pure-H&E foundation models. With the expansion of paired translation cohorts and the advancement of foundation-based generative architectures, HEmIF-Bench establishes a definitive benchmark for tracking when H&E-to-mIF generation crosses the threshold to deliver genuine value beyond routine histology for tumor microenvironment analysis and precision oncology.
