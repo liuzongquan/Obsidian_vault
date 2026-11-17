@@ -1,0 +1,20 @@
+---
+title: "Typing Matters: Muscle, Language and Typing Behaviour in Live Keystroke Decoding from sEMG"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-11-17T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.18464"
+tags: ["sEMG解码", "打字行为", "状态空间模型"]
+---
+
+# Typing Matters: Muscle, Language and Typing Behaviour in Live Keystroke Decoding from sEMG
+
+论文提出基于状态空间模型的全因果sEMG打字解码器，融合语言模型后在跨用户基准上字符错误率降至25.13%。
+
+[阅读原文](https://arxiv.org/abs/2611.18464)
+
+## 内容
+
+arXiv:2611.18464v2 Announce Type: replace
+Abstract: Surface electromyography (sEMG) from the wrists can recover typed text without a keyboard. It is usually posed as a signal-inference problem: characters are read out of the muscle signal and character error rate is reported offline. We argue that this framing removes most of the problem. The decoder is constrained simultaneously by the muscles, by the language being typed, and by typing behaviour such as typos, corrections, backspaces and line breaks, and a usable system must predict keys live while the hand keeps moving. Existing systems fall short on two counts: (1) they process sEMG in fixed windows and carry nothing from one window to the next, discarding context accumulated over a session, and (2) they lack any understanding of the linguistic structure that drives typing, so every keystroke is inferred from the muscle signal alone. We propose a fully causal, zero-lookahead sEMG typing decoder built on a state space model (SSM), in which a single model decodes a whole session without windowed partitions, conditioned on what has already been typed. We achieve this by fusing a traditional typing decoder with an efficient autoregressive language model, instilling both sEMG and linguistic understanding in one model. To train such a model for per-character typing rather than whole-word text, we introduce a retokenization method that rewrites ordinary prose as human-like typing, with keystrokes, typos, backspaces and line breaks included, converting WikiText into a large typing corpus where none existed. Our model, having never seen a single sEMG-to-character transcript in typing, achieves a state-of-the-art character error rate of 25.13% on emg2qwerty's cross-user benchmark, a 5.4% relative improvement over the previous best with 6.7 times fewer parameters, while running strictly causally with no future context.

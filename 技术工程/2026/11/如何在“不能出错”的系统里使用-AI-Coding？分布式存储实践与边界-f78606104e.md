@@ -2,15 +2,15 @@
 title: "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界"
 source: "美团技术团队"
 category: "技术工程"
-score: 78
+score: 76
 published: ""
 link: "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html"
-tags: ["AI Coding", "分布式存储", "代码评审"]
+tags: ["AI Coding", "分布式存储", "AI评审"]
 ---
 
 # 如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界
 
-美团分享在分布式存储系统中使用AI评审、排查与自动化开发的实践及边界。
+美团基础技术部总结在分布式存储系统中落地AI Coding的实践，包括AI评审、Debug与自动化验证的能力边界。
 
 [阅读原文](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)
 
