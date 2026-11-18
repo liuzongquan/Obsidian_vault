@@ -1,0 +1,20 @@
+---
+title: "WATERFALL: Workflow for Adaptive Training with Evolutionary Reward Formulation and Automated Learning Loops"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.22854"
+tags: ["WATERFALL", "奖励发现", "POMDP"]
+---
+
+# WATERFALL: Workflow for Adaptive Training with Evolutionary Reward Formulation and Automated Learning Loops
+
+提出迭代种群式工作流WATERFALL，在无可信先验信息的POMDP环境中用角色化生成候选奖励程序、VLM裁判的瑞士制锦标赛筛选并纵向演化。
+
+[阅读原文](https://arxiv.org/abs/2611.22854)
+
+## 内容
+
+arXiv:2611.22854v1 Announce Type: cross
+Abstract: Reward design remains a central bottleneck in reinforcement learning (RL), particularly in sparse-reward, long-horizon and partially observable settings requiring dependency chaining, memory, and deceptive affordance disambiguation. While recent foundation-model approaches reduce manual reward engineering, most assume goal-conditioning, task descriptions, expert demonstrations, or ground-truth metrics. These assumptions are problematic in partially observable environments, where task-relevant objectives, affordances, and dynamics must be discovered through interaction rather than disclosed a priori. We formalise this problem setting by introducing WATERFALL, an iterative population-based workflow for automated reward discovery under the strict observability constraints inherent in POMDP environments. WATERFALL achieves this by (i) synthesising diverse programmatic reward candidates via persona-conditioned generation, (ii) evaluating candidate behaviour from raw visual rollouts utilising a Swiss-system evolutionary tournament judged by vision-language models to identify elites, and (iii) leveraging longitudinal assessment histories to iteratively mutate, escalate, or prune candidates. We evaluate WATERFALL across fully observable and reveal-gated partially observable environments ranging from discrete to continuous, comparing against sparse-reward RL, intrinsic-motivation and foundation-model reward-synthesis baselines. Our results indicate that WATERFALL discovers and refines reward programs without access to privileged information, outperforming baselines that retain their native information advantages, most clearly in the POMDP regime. Extensive ablations substantiate that visual evidence, tournament-based selection, and iterative refinement are jointly important. Enforcing this contract is what separates autonomous reward discovery from benchmark-privileged reward shaping.

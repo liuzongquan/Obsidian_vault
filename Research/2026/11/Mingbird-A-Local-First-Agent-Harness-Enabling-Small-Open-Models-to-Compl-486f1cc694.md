@@ -1,0 +1,20 @@
+---
+title: "Mingbird: A Local-First Agent Harness Enabling Small Open Models to Complete Real Tasks"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.02001"
+tags: ["Mingbird", "小模型", "本地Agent"]
+---
+
+# Mingbird: A Local-First Agent Harness Enabling Small Open Models to Complete Real Tasks
+
+发布Mingbird本地Agent执行框架，通过完成检查和上下文机制让小开源模型完成多步任务。
+
+[阅读原文](https://arxiv.org/abs/2610.02001)
+
+## 内容
+
+arXiv:2610.02001v2 Announce Type: replace
+Abstract: Small open-weight language models now run on a laptop, but they fail at multi-step work in ways a large model does not: they stop with the files missing, repeat one action until the budget ends, and report success without checking. At the one-to-nine-billion-parameter tier the harness supplies almost all of the procedural control that a large model supplies for itself.We present Mingbird, an open-source harness for that tier on a consumer graphics card: 12k lines of Python, a 628-test suite, and eighteen mechanisms for context economy, completion, time budget and the host boundary, plus a crawl guard outside those four groups. Its design point is completion control: the harness runs executable checks on the working directory and refuses a claim of completion when they fail.Five evaluations accompany it. A configuration-surface audit finds four defects that the 625-test suite of v3.1.1 missed, each because a test checked a property adjacent to the one that broke. A ten-task probe suite gives each mechanism a reason to fire and reports where the change reaches the artifact, including one mechanism that cuts the signal it protects. Disabling five of six completion-time checks costs 0.152 of the artifact score on eighteen held-out tasks, three replications per cell (95% CI [+0.064, +0.246], Holm p = 0.014). On a 288-cell matrix the harness reaches 0.886 against 0.631, 0.479 and 0.405 for three open scaffolds, and on {\tau} 2 -bench it ranks first or tied first in all three domains against the arms evaluated.Tasks, scorer, source and every per-cell result are public.

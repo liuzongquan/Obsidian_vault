@@ -3,18 +3,18 @@ title: "Enhancing Stock Market Information Retrieval with Retrieval-Augmented Ge
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 70
-published: "2026-11-04T13:00:00+08:00"
+published: "2026-11-18T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.03747"
-tags: ["RAG", "股票信息", "ROUGE"]
+tags: ["RAG", "股票信息检索", "ROUGE"]
 ---
 
 # Enhancing Stock Market Information Retrieval with Retrieval-Augmented Generation
 
-构建面向股票市场信息检索的RAG系统，100条查询上ROUGE得分较高，平均响应时间1.16秒。
+构建股票市场信息RAG系统，100条查询上ROUGE分数较高，平均响应时间1.16秒。
 
 [阅读原文](https://arxiv.org/abs/2611.03747)
 
 ## 内容
 
-arXiv:2611.03747v1 Announce Type: cross
+arXiv:2611.03747v2 Announce Type: replace-cross
 Abstract: Natural Language Processing (NLP) has been widely applied in financial domains, enabling automated analysis and retrieval of stock market information. However, traditional NLP-based systems often struggle with maintaining contextual accuracy and generating relevant responses in dynamic financial environments. To address these challenges, Retrieval-Augmented Generation (RAG) models have emerged as a powerful solution, combining retrieval-based methods with generative capabilities to enhance response quality. In this study, we present a Retrieval-Augmented Generation (RAG) system designed to generate responses related to stock market information. The system integrates retrieval-based and generative approaches to enhance the accuracy and relevance of financial text generation. To evaluate its effectiveness, we employ the ROUGE metric, specifically ROUGE-1, ROUGE-2, and ROUGE-L, to measure lexical and structural similarity between generated and reference texts. Experimental results on a dataset of 100 stock market-related queries demonstrate high ROUGE scores, indicating strong alignment with reference documents. Additionally, we assess latency to evaluate the system responsiveness, achieving an average response time of 1.16 seconds. These findings confirm that our RAG model is capable of providing accurate and timely stock market insights, making it a promising approach for financial information retrieval.

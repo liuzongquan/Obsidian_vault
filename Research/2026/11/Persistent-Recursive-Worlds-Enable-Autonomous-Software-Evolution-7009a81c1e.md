@@ -1,0 +1,20 @@
+---
+title: "Persistent Recursive Worlds Enable Autonomous Software Evolution"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2608.10450"
+tags: ["EvoX Genesis", "自主软件演化", "C编译器"]
+---
+
+# Persistent Recursive Worlds Enable Autonomous Software Evolution
+
+EvoX Genesis以持久递归软件世界组织开发，1019个Agent回合生成21.9万行Rust编译器代码。
+
+[阅读原文](https://arxiv.org/abs/2608.10450)
+
+## 内容
+
+arXiv:2608.10450v4 Announce Type: replace-cross
+Abstract: Software systems accumulate dependencies and design commitments over time, while the agents that modify them operate within bounded sessions. How, then, can development remain cumulative across generations of transient agents? We introduce EvoX Genesis, which organizes development as a persistent recursive software world. Agents enter an accepted repository version, delegate work within local scopes, and submit changes for verification and parent review. Once accepted, those changes pass to later episodes together with the contracts and tests used to assess them. The project thus preserves both earlier work and a basis for evaluating what comes next. We examine this continuity through four studies of formation, continuation and redevelopment. Starting without compiler code, Genesis built a C compiler with 219,676 lines of Rust source through 1,019 agent episodes over 123.4 hours. Within this growing implementation, repairs increased passes on a fixed set of 100 Csmith programs from 61 to 93; a subsequent revision retained all 93 passes. Development also continued in a separate compiler lineage when DeepSeek V4 Flash inherited a GLM 5.2 snapshot. To examine continuity when the implementation itself changes, Genesis redeveloped selected MESA functionality in Rust, with numerical agreement assessed against the Fortran reference across six workloads. The WebGL trajectory, meanwhile, exposed both repairs and regressions as repeated checks recorded progress towards 2,017/2,019 conformance pages passed. A complementary EvoX Compiler case connects program-merging performance to executable graph and backend contracts. Together, these records trace how accepted work becomes a foundation for further development: later agents inherit both usable implementations and concrete ways to assess further revisions.

@@ -1,0 +1,20 @@
+---
+title: "Hierarchical Diffusion Transformer for End-to-End Image Generation"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.22962"
+tags: ["HiT", "层次扩散Transformer", "像素空间生成"]
+---
+
+# Hierarchical Diffusion Transformer for End-to-End Image Generation
+
+提出层次扩散Transformer HiT，在主干中逐步分组token形成视觉层级，ImageNet 256取得1.48 FID，文本生图以约1/6去噪参数超过UniLiP均分。
+
+[阅读原文](https://arxiv.org/abs/2611.22962)
+
+## 内容
+
+arXiv:2611.22962v1 Announce Type: cross
+Abstract: Pixel-space diffusion learns visual representations and image generation jointly in a single end-to-end training stage, without a separately pretrained visual encoder. However, plain pixel-space Transformers still trail leading two-stage latent diffusion models in generation quality and training efficiency. We hypothesize that part of this gap arises from retaining one token per patch throughout the backbone, which does not explicitly encourage a visual hierarchy that summarizes related content at progressively coarser levels. To address this, we introduce Hierarchical Diffusion Transformers (HiT), which progressively group related tokens and represent each group with a single token. The main Transformer bottleneck processes these compact group tokens, and ungrouping restores features to their original image positions. A compression budget regulates the average compression ratio across the batch, allowing group memberships and counts to vary across images and diffusion timesteps during both training and generation. The model exhibits emergent semantic structure, learning to group coherent objects and object parts without segmentation labels. In text-to-image generation, HiT further learns to group caption words with image patches depicting the same concepts, without region annotations. HiT achieves 1.48 FID on ImageNet $256\times256$ and reaches comparable generation quality to JiT using approximately 40\% of its cumulative training FLOPs. For text-to-image generation, HiT exceeds UniLiP's average score across five benchmarks with roughly $6\times$ fewer denoiser parameters and $3\times$ fewer forward FLOPs. These results suggest that learning a visual hierarchy within the generator breaks down the barrier to stronger image generation without external visual pretraining.

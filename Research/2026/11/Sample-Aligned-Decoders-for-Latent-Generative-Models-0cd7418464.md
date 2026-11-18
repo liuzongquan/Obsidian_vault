@@ -1,0 +1,20 @@
+---
+title: "Sample-Aligned Decoders for Latent Generative Models"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 81
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.22458"
+tags: ["SAD", "潜空间生成", "解码器微调"]
+---
+
+# Sample-Aligned Decoders for Latent Generative Models
+
+提出仅微调解码器的样本对齐解码器后训练方案，将REPA-E的ImageNet FID-50K从1.15降至0.98且推理零开销。
+
+[阅读原文](https://arxiv.org/abs/2611.22458)
+
+## 内容
+
+arXiv:2611.22458v1 Announce Type: new
+Abstract: Latent generative models synthesize images by decoding generated latents, yet their decoder is trained only to reconstruct encoder latents and never sees the latents it decodes at test time, so the residual errors of the generator are rendered directly into the final image. Existing remedies retrain the generator, add cost at every sampling step, or make the decoder robust to perturbed real latents, assuming that generator errors resemble such perturbations. We find that they do not. Generated latents lie on the encoder latent manifold as closely as real ones, yet follow a different distribution. The decoder should therefore be adapted to the distribution of generated latents, which raises two challenges: (1) unpaired supervision, since a generated latent has no ground-truth image, and (2) latent-space drift, since a decoder freed from paired targets forgets the latent space it must decode. We propose Sample-Aligned Decoders (SAD), a post-training framework that fine-tunes only the decoder of a frozen generator at no inference cost. Generated-Sample Distribution Alignment matches decoded generated latents to unpaired real images in a frozen foundation-model feature space, and Encoder Anchor Preservation keeps the decoder close to the original one on encoder latents. Our analysis shows that the alignment is effective only on generated latents, where it corrects each sample in proportion to how much more often the generator produces such latents than the encoder; on encoder latents it can only work against the anchor. SAD improves four state-of-the-art ImageNet generators across three tokenizers, e.g., FID-50K from 1.15 to 0.98 for REPA-E, complements discriminator guidance, and extends to text-to-image generation. Our code and models are available at https://torpedo2003.github.io/SAD/.

@@ -1,0 +1,20 @@
+---
+title: "Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-11-18T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.22605"
+tags: ["DCPS", "提示词优化", "成本审计"]
+---
+
+# Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search
+
+以生成-选择为对照审计提示优化器，DCPS在约三分之一成本下追平PPO方案，比GEPA少55%采样。
+
+[阅读原文](https://arxiv.org/abs/2611.22605)
+
+## 内容
+
+arXiv:2611.22605v1 Announce Type: new
+Abstract: Automatic prompt optimization is growing more elaborate. Recent methods stack policy-gradient updates, trace reflection, and evolutionary search. These methods share a generate-and-select step; without controlling for it, reported gains may conflate the contributions of optimizer mechanisms and larger sampling budgets. We isolate this step as Demonstration-Conditioned Prompt Search (DCPS), repurposing the Automatic Prompt Engineer (APE) recipe as a mechanism-attribution control: it freezes the generator, conditions it on randomly sampled demonstrations, scores candidates on validation data, and keeps the best---no learned update, reflection, or evolution. Across two optimizer families, DCPS replaces Proximal Policy Optimization (PPO) in StablePrompt, matching classification accuracy within 0.5 pp at roughly one-third the measured cost; in DSPy-based compound AI systems, under the reported budgets, it matches GEPA's macro accuracy on GPT-4.1-mini while using 55% fewer rollouts at 32% lower measured API cost on average. The audit reveals a task-dependent pattern: proposal and selection recover much of heavier optimizers' performance on structured and instruction-following tasks, while additional mechanisms retain advantages in some open-ended and reasoning-heavy settings. We recommend benchmarking prompt optimizers against generate-and-select controls and reporting rollout counts, token usage, and dollar costs alongside accuracy. Code and artifacts: https://github.com/bhc6/DCPS.
