@@ -2,15 +2,15 @@
 title: "Build Once, Grow Freely: Search and Vector Search on Atlas Infinite"
 source: "MongoDB Blog"
 category: "综合"
-score: 66
-published: "2026-11-17T23:00:03+08:00"
+score: 68
+published: "2026-11-19T00:40:36+08:00"
 link: "https://www.mongodb.com/company/blog/product-release-announcements/build-once-grow-freely-search-vector-search-on-atlas-infinite"
-tags: ["Atlas Infinite", "Vector Search", "公开预览"]
+tags: ["Atlas Infinite", "向量检索", "存算分离"]
 ---
 
 # Build Once, Grow Freely: Search and Vector Search on Atlas Infinite
 
-MongoDB 宣布 Atlas Infinite 上支持 Search 与 Vector Search 公开预览，存储与计算分离以应对激增的 Agent 负载。
+MongoDB 在 Atlas Infinite 上公测 Search 与 Vector Search，以存算分离应对突发负载。
 
 [阅读原文](https://www.mongodb.com/company/blog/product-release-announcements/build-once-grow-freely-search-vector-search-on-atlas-infinite)
 
@@ -37,7 +37,7 @@ The separation of storage and compute matters most where agentic applications gr
 Many retrieval stacks are cobbled together from disconnected components—a database, a search engine, and a vector database—which means running all of those separate parts, plus managing the pipelines that keep everything in sync. On Atlas Infinite, retrieval is part of the platform, so there are fewer pieces to build, secure, and maintain. Here is what that looks like:
 
 * **One platform, nothing to stitch together:** On Atlas Infinite, your database and retrieval work together seamlessly, with no separate search engine or vector database to stand up, sync, or monitor. MongoDB Atlas keeps your indexes in sync with your data automatically, so there is no pipeline for your team to build or maintain, and no extra systems to copy sensitive data into or secure. With Atlas Infinite, retrieval is built in, alongside the ability to scale to absorb unpredictable demand with zero waste.
-* **Start small, never outgrow your data platform:** A team can start with a 5GB prototype that includes semantic search and keep building on the same foundation. Rather than sizing and maintaining two infrastructures, storage grows automatically with your data, billed only for what you store. The operational data behind your search has room to grow to petabyte scale on Atlas Infinite, with no re-platforming when the application takes off.
+* **Start small, never outgrow your data platform:** A team can start with a 5 GB prototype that includes semantic search and keep building on the same foundation. Rather than sizing and maintaining two infrastructures, storage grows automatically with your data, billed only for what you store. The operational data behind your search has room to grow to petabyte scale on Atlas Infinite, with no re-platforming when the application takes off.
 * **Agent memory and context retrieval:** Give agents one place to store and retrieve context, history, and state alongside your operational data. Support thousands of agents hitting your retrieval layer while also persisting agent memory and context within a single, durable system that scales when they need it.
 
 **Figure 2.** Search and Vector Search run alongside the database on Atlas Infinite, with indexes kept in sync automatically and data stored once in Atlas-managed storage.
@@ -56,9 +56,9 @@ Vector workloads tend to be storage-driven because high-dimension embeddings are
 
 On Atlas Infinite, compute and storage scale independently. Storage is billed per logical (uncompressed) GB of data you store, metered hourly. Replication across availability zones happens inside the storage layer and isn't billed separately. There's no headroom to provision, and because a shard holds up to 128 TB, a growing dataset doesn't push you to a larger compute tier or to more shards. Because embeddings barely compress, their logical size and their size on disk are nearly the same, so you pay only for the data you store and nothing for the copies and headroom underneath it. As vector collections grow to hundreds of millions of documents, that billing model becomes an advantage.
 
-Here is an example. For a collection with 100 million documents, each with a 1,024-dimension float32 embedding and about 1 KB of other fields, storage is roughly 500 GB uncompressed.  Assuming moderate query traffic, an M30 cluster tier’s compute is sufficient.
+Here is an example. For a collection with 100 million documents, each with a 1,024-dimension float32 embedding and about 1 KB of other fields, storage is roughly 500 GB uncompressed. Assuming moderate query traffic, an M30 cluster tier’s compute is sufficient.
 
-On Atlas Core, since embeddings barely compress, the data shrinks to ~435GB on disk. Each node also needs space for the oplog and room for the collection to grow. At 1.3× headroom, that comes to about 565 GB per node, more than the 512 GB an M30 supports, so the cluster has to move up to an M40 for the disk. On Atlas Infinite, the cluster stays at the compute tier its queries need, and storage is billed once on the 500 GB it holds. With storage billed once and no tier-up for disk, the total monthly cost of this deployment, Search Nodes included, comes out about 25% lower than on Core. At 1 billion vectors (about 5 TB), it is about 30% lower, and the gap keeps widening as vector data grows. These figures are modeled on list prices in US East, with Search Nodes sized to the smallest tier that fits the index, so your results will vary.
+On Atlas Core, since embeddings barely compress, the data shrinks to ~435 GB on disk. Each node also needs space for the oplog and room for the collection to grow. At 1.3× headroom, that comes to about 565 GB per node, more than the 512 GB an M30 supports, so the cluster has to move up to an M40 for the disk. On Atlas Infinite, the cluster stays at the compute tier its queries need, and storage is billed once on the 500 GB it holds. With storage billed once and no tier-up for disk, the total monthly cost of this deployment, Search Nodes included, comes out about 25% lower than on Core. At 1 billion vectors (about 5 TB), it is about 30% lower, and the gap keeps widening as vector data grows. These figures are modeled on list prices in US East, with Search Nodes sized to the smallest tier that fits the index, so your results will vary.
 
 ### Where the difference is smaller
 

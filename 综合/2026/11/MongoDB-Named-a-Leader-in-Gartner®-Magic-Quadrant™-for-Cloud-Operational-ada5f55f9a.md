@@ -2,21 +2,21 @@
 title: "MongoDB Named a Leader in Gartner® Magic Quadrant™ for Cloud Operational Database Management Systems 2026"
 source: "MongoDB Blog"
 category: "综合"
-score: 60
-published: "2026-11-17T04:01:16+08:00"
+score: 62
+published: "2026-11-18T02:07:13+08:00"
 link: "https://www.mongodb.com/company/blog/news/mongodb-named-leader-gartner-magic-quadrant-for-cloud-operational-database-management-systems-2026"
-tags: ["MongoDB", "Gartner魔力象限", "运营数据库"]
+tags: ["Gartner MQ", "运营数据库", "MongoDB"]
 ---
 
 # MongoDB Named a Leader in Gartner® Magic Quadrant™ for Cloud Operational Database Management Systems 2026
 
-MongoDB 宣布在 2026 年 Gartner 云运营数据库管理系统魔力象限中被评为领导者。
+MongoDB 称在新设的 Gartner 云运营数据库魔力象限中获评领导者。
 
 [阅读原文](https://www.mongodb.com/company/blog/news/mongodb-named-leader-gartner-magic-quadrant-for-cloud-operational-database-management-systems-2026)
 
 ## 内容
 
-I’m thrilled to share that MongoDB has been named a Leader in the new Gartner Magic Quadrant for Cloud Operational Database Management Systems.
+I’m thrilled to share that MongoDB has been named a Leader in the new [Gartner Magic Quadrant for Cloud Operational Database Management Systems](https://www.mongodb.com/resources/solutions/use-cases/gartner-magic-quadrant-leader).
 
 We believe our placement as a Leader in a brand-new category reflects the investments MongoDB has made in our data platform and the strength of our product offerings. We also believe it reflects the trust our more than 70,000 customers, including ~75% of the Fortune 100, have placed in MongoDB.
 
@@ -24,7 +24,7 @@ Agents are changing what an operational database has to do: absorb spiky demand,
 
 ## What is the operational database category?
 
-This year, the former Gartner Magic Quadrant for Cloud Database Management Systems has been split into separate Magic Quadrant reports for Operational Database and Lakehouse, because the buying criteria and decision-makers associated with each differ. If you’re choosing the database that runs your apps and agents, you now have a report written for that decision.
+This year, the former Gartner Magic Quadrant for Cloud Database Management Systems has been split into separate Magic Quadrant reports for Operational Database and Lakehouse, because we believe the buying criteria and decision-makers associated with each differ. If you’re choosing the database that runs your apps and agents, you now have a report written for that decision.
 
 Gartner defines the market for cloud operational database management systems (DBMS) as software designed to store and manipulate data and delivered primarily as platform as a service (PaaS) in the cloud. These systems primarily optimize routine business transactions, data writes, and application state management. They prioritize high concurrency and low latency while enforcing transactional guarantees to ensure data integrity.¹
 
@@ -52,7 +52,7 @@ The product releases and capabilities we shared this year reinforce the importan
 
 * **Atlas Infinite**
 
-+ [Atlas Infinite](https://www.mongodb.com/products/platform/atlas-database/deployment-options#atlas-infinite) is the largest architectural innovation for MongoDB Atlas ever. It was built for the reality of the agentic era, [when demand is constant, unpredictable, and extreme](https://www.mongodb.com/company/blog/product-release-announcements/ai-demand-constant-unpredictable-extreme-mongodb-is-built-for-it). It absorbs bursts of traffic and scales from prototype to petabyte on the same foundation, so you never outgrow it.e on the same high-performance foundation, so organizations never outgrow it.
++ [Atlas Infinite](https://www.mongodb.com/products/platform/atlas-database/deployment-options#atlas-infinite) is the largest architectural innovation for MongoDB Atlas ever. It was built for the reality of the agentic era, [when demand is constant, unpredictable, and extreme](https://www.mongodb.com/company/blog/product-release-announcements/ai-demand-constant-unpredictable-extreme-mongodb-is-built-for-it). It absorbs bursts of traffic and scales from prototype to petabyte on the same high-performance foundation, so organizations never outgrow it.
 
 * **Atlas Agent Engine**
 
@@ -76,4 +76,4 @@ Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates
 
 Gartner does not endorse any company, vendor, product, or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
 
-1. [Gartner, Magic Quadrant for Cloud Operational Database Management Systems, market definition, November 12, 2026](https://www.gartner.com/document-reader/document/8622033?ref=TypeAheadSearch&toggle=1&viewType=Full)
+1. [Gartner, Magic Quadrant for Cloud Operational Database Management Systems, 12 November 2026, Masud Miraz Et Al](https://www.gartner.com/document-reader/document/8622033?ref=TypeAheadSearch&toggle=1&viewType=Full).
