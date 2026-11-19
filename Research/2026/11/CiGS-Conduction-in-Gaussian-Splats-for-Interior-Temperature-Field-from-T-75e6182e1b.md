@@ -2,19 +2,19 @@
 title: "CiGS: Conduction in Gaussian Splats for Interior Temperature Field from Thermal Images"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 76
-published: "2026-11-17T13:00:00+08:00"
+score: 64
+published: "2026-11-19T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.20283"
-tags: ["高斯泼溅", "热成像", "温度场重建"]
+tags: ["CiGS", "热成像", "高斯泼溅"]
 ---
 
 # CiGS: Conduction in Gaussian Splats for Interior Temperature Field from Thermal Images
 
-用高斯泼溅重建边界几何结合热像数据，免网格求解边值问题推断物体内部温度场。
+用高斯泼溅几何加边界积分方程，从多视角热像推断物体内部温度场。
 
 [阅读原文](https://arxiv.org/abs/2611.20283)
 
 ## 内容
 
-arXiv:2611.20283v1 Announce Type: new
+arXiv:2611.20283v2 Announce Type: replace
 Abstract: We present a method for inferring the interior temperature distribution of a solid object from registered multi-view visible-spectrum and thermal images, even when the thermal views cover only part of its surface. We formulate steady-state heat conduction as a Laplace boundary value problem and solve it with a direct boundary integral equation discretized over a point cloud: a Gaussian reconstruction of the visible-spectrum images supplies the boundary geometry, and the thermal images supply the boundary data. We do not build surface or volume meshes at any stage in our method. Instead, we sample collocation points from rendered depth without the pixels at depth discontinuities, and use a density subtraction that keeps the interior evaluation accurate up to the surface. The whole chain is differentiable, and we use it to recover the pose and depth of heating pipes, insulation defects, and the shape of cracks from thermal images. We validate our method through experiments on boundary value problems with Dirichlet-only and mixed Dirichlet and Robin boundaries, using synthetic and real captured data on scenes with challenging topology. These experiments show that our method matches analytical solutions and has better accuracy than FEM solvers.

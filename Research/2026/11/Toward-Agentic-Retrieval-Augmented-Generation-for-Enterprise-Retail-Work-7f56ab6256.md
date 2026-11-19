@@ -1,0 +1,20 @@
+---
+title: "Toward Agentic Retrieval-Augmented Generation for Enterprise Retail Workflows over Heterogeneous Data Sources"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-11-19T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.25096"
+tags: ["RetailRAG", "Agentic RAG", "零售工作流"]
+---
+
+# Toward Agentic Retrieval-Augmented Generation for Enterprise Retail Workflows over Heterogeneous Data Sources
+
+发布RetailBridge异构数据零售基准与RetailRAG框架，指出多源证据串联是各家模型主要瓶颈。
+
+[阅读原文](https://arxiv.org/abs/2610.25096)
+
+## 内容
+
+arXiv:2610.25096v3 Announce Type: replace
+Abstract: Enterprise retail workflows require agents to chain evidence across heterogeneous sources, from structured product and order records to unstructured inquiries and reviews, yet existing agentic RAG benchmarks rarely capture this challenge. To enable controlled evaluation of such workflows, we introduce RetailBridge, a compositional retail benchmark built from persona-driven simulations. Its questions are constructed by linking entities and intermediate answers across heterogeneous sources, requiring agents to identify the relevant sources, carry evidence between them, and produce a grounded answer. To systematically evaluate LLMs on these retail workflows, we develop RetailRAG, a retail-aware framework equipped with auto-schema briefing, source-routed plan chaining, and diagnostic plan revision. RetailRAG consistently outperforms existing agentic RAG baselines across all evaluation axes, serving as a strong reference system for assessing LLM agents on retail workflows. On RetailBridge, evaluating ten LLM backbones with RetailRAG reveals multi-source chaining as the dominant bottleneck across providers and model scales, suggesting that reliable retail agents require explicit cross-source orchestration rather than scaling alone. Code and data are publicly available at https://github.com/DISL-Lab/RetailBridge.

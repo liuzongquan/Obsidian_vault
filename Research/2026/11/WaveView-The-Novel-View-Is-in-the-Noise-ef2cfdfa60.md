@@ -1,0 +1,20 @@
+---
+title: "WaveView: The Novel View Is in the Noise"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 75
+published: "2026-11-19T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.23994"
+tags: ["WaveView", "新视角合成", "噪声相位"]
+---
+
+# WaveView: The Novel View Is in the Noise
+
+提出WaveView将扭曲源图注入初始噪声相位，以零额外架构实现生成式新视角合成。
+
+[阅读原文](https://arxiv.org/abs/2611.23994)
+
+## 内容
+
+arXiv:2611.23994v1 Announce Type: new
+Abstract: Generative novel view synthesis (NVS) employs a diffusion model to render a static or dynamic scene from a target camera view. Explicit warp methods complete a reprojection of the source with video diffusion models, and implicit methods encode the camera parameters or 3D cues. Both add inference overhead, and the generated layout often drifts from the ground truth. We present WaveView, which injects the warped source into the phase of the initial noise of a pretrained generator. The Dual-Tree Complex Wavelet Packet Transform (DT-CWPT) allows local and anisotropic phase injection. The generator is thus constrained less in disoccluded regions and along the epipolar line. WaveView keeps the architecture and adds negligible overhead. On the DL3DV benchmark, it outperforms all baselines in every overlap bin. In the hardest bin, it gains 0.84 dB PSNR on the covisible region over MetaView, which shares its generator, while running 2.1 times faster. For dynamic NVS, fine-tuning AnyView with the same noise raises its zero-shot PSNR on AnyViewBench from 11.58 to 12.35 dB.
