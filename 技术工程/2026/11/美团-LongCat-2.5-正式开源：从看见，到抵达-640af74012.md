@@ -10,7 +10,7 @@ tags: ["LongCat-2.5", "1.6万亿参数", "MIT开源"]
 
 # 美团 LongCat-2.5 正式开源：从看见，到抵达
 
-美团正式开源原生多模态模型LongCat-2.5，总参数1.6万亿、激活约480亿、支持百万上下文，MIT协议可商用。
+美团以MIT协议开源1.6万亿参数原生多模态模型LongCat-2.5，支持百万上下文与W4A4推理。
 
 [阅读原文](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)
 

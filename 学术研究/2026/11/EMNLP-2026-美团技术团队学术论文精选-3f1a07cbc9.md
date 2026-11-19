@@ -2,15 +2,15 @@
 title: "EMNLP 2026 | 美团技术团队学术论文精选"
 source: "美团技术团队"
 category: "学术研究"
-score: 85
+score: 80
 published: ""
 link: "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"
-tags: ["EMNLP 2026", "美团技术团队", "Latent-GRPO"]
+tags: ["EMNLP 2026", "LTS-Agent", "Latent-GRPO"]
 ---
 
 # EMNLP 2026 | 美团技术团队学术论文精选
 
-美团技术团队精选12篇EMNLP 2026主会长文，涉及流式语音推理、潜空间奖励建模与指令遵循评估。
+美团技术团队精选12篇EMNLP 2026主会长文，涵盖流式语音智能体、强化学习与评测框架。
 
 [阅读原文](https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html)
 

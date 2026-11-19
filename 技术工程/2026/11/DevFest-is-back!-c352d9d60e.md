@@ -5,12 +5,12 @@ category: "技术工程"
 score: 60
 published: ""
 link: "https://developers.googleblog.com/devfest-is-back/"
-tags: ["DevFest 2026", "Gemini", "开发者活动"]
+tags: ["DevFest 2026", "开发者大会"]
 ---
 
 # DevFest is back!
 
-Google宣布DevFest 2026于10月至12月举办，覆盖800场活动，主题为Agentic AI。
+谷歌DevFest 2026于10至12月在全球800余场活动中举行，主题聚焦Agentic AI。
 
 [阅读原文](https://developers.googleblog.com/devfest-is-back/)
 
