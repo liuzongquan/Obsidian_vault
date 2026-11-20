@@ -2,19 +2,19 @@
 title: "An Empirical Study on Learning Rooftop Solar Potential from Satellite Imagery Directly Without Explicit Geometry"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 68
-published: "2026-11-02T13:00:00+08:00"
+score: 74
+published: "2026-11-20T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.41111"
-tags: ["屋顶光伏", "卫星影像", "端到端预测"]
+tags: ["屋顶光伏", "卫星影像", "DRSP"]
 ---
 
 # An Empirical Study on Learning Rooftop Solar Potential from Satellite Imagery Directly Without Explicit Geometry
 
-提出直接从卫星影像回归屋顶太阳能潜力的端到端方法，无需显式几何中间表示，并构建约15万屋顶数据集。
+提出直接从卫星影像预测屋顶光伏潜力的端到端方法，不经几何中间量，并构建约6万与8.7万屋顶两套数据集。
 
 [阅读原文](https://arxiv.org/abs/2610.41111)
 
 ## 内容
 
-arXiv:2610.41111v1 Announce Type: new
+arXiv:2610.41111v2 Announce Type: replace
 Abstract: Rooftop solar potential estimation often relies on LiDAR, digital surface models (DSMs), or pipelines that explicitly reconstruct roof geometry before estimating solar potential. We propose Direct Rooftop Solar Prediction (DRSP), an end-to-end formulation that maps satellite imagery and coarse regional sunlight information directly to application-level solar outputs. DRSP neither requires explicit geometric representations as input nor predicts roof orientation, slope, height, DSMs, or other geometric quantities as intermediate outputs, and therefore requires no geometric intermediate supervision. To enable large-scale study of this formulation, we develop a programmatic data-curation pipeline that converts per-panel information from the Google Solar API into usable-rooftop masks and spatial solar-energy targets, yielding two geographically distinct datasets containing approximately 60K rooftops from the U.S. Midwest and 87K from Texas. We demonstrate the feasibility of DRSP and systematically characterize the effects of geographic training distribution, model depth, image resolution, regional sunlight conditioning, and heatmap regression objectives. Overall, our results suggest that useful rooftop-scale solar information can be learned directly from 2D imagery without explicit geometric intermediate representations, offering a simpler path toward large-scale solar assessment. Our code and dataset are available at https://github.com/joshualee124/direct\_rooftop\_solar\_prediction.

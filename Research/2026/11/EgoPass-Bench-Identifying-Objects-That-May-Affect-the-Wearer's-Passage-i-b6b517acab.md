@@ -1,0 +1,20 @@
+---
+title: "EgoPass-Bench: Identifying Objects That May Affect the Wearer's Passage in Egocentric Video"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 78
+published: "2026-11-20T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.24995"
+tags: ["EgoPass-Bench", "第一视角视频", "GPT-6 Astra"]
+---
+
+# EgoPass-Bench: Identifying Objects That May Affect the Wearer's Passage in Egocentric Video
+
+发布284段智能眼镜视频的通行相关实体基准，发现模型运动识别达91.37%但通行约束判断仅66.50%。
+
+[阅读原文](https://arxiv.org/abs/2611.24995)
+
+## 内容
+
+arXiv:2611.24995v1 Announce Type: new
+Abstract: Understanding an egocentric environment requires reasoning about how surrounding entities affect the observer's actions. Existing evaluations of multimodal foundation models (MFMs) examine observer localization, motion trajectories, and action feasibility, but leave the discovery and interpretation of evolving observer-entity interactions insufficiently assessed. We introduce EgoPass-Bench, a benchmark for observer-relative interaction understanding in real-world egocentric video. EgoPass-Bench comprises 284 manually reviewed evaluation clips recorded using Ray-Ban Meta (Gen 2) smart glasses and 2,201 distinct questions across five tasks assessing motion perception, interaction judgments about specified entities, and relevant-entity discovery without target cues. Our evaluation of eight frame-based and six native-video configurations reveals a pronounced discrepancy between motion perception and interaction understanding. The strongest evaluated model, GPT-6 Astra, correctly recognizes object motion in 91.37% of 394 comparisons involving the same targets, but correctly identifies changes in passage constraints in only 66.50%. Across all 574 entity-discovery questions, it trails the two-person human baseline by $23.65 \pm 7.45$ percentage points (paired 95% CI), while exceeding the always-empty baseline (36.76%) by at least 18.9 percentage points. Further analysis reveals frequent inclusion of entities that neither pose a plausible physical conflict nor constrain passage, showing that accurate motion recognition does not ensure reliable relevant-entity discovery.

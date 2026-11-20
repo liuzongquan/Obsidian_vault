@@ -1,0 +1,20 @@
+---
+title: "BEVPredFormer: Spatio-temporal Attention for BEV Instance Prediction in Autonomous Driving"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 68
+published: "2026-11-20T13:00:00+08:00"
+link: "https://arxiv.org/abs/2604.02930"
+tags: ["BEV实例预测", "自动驾驶", "时空注意力"]
+---
+
+# BEVPredFormer: Spatio-temporal Attention for BEV Instance Prediction in Autonomous Driving
+
+提出BEVPredFormer多相机BEV实例预测架构，用门控Transformer与分解时空注意力。
+
+[阅读原文](https://arxiv.org/abs/2604.02930)
+
+## 内容
+
+arXiv:2604.02930v2 Announce Type: replace
+Abstract: A robust awareness of how dynamic scenes evolve is essential for Autonomous Driving systems, as they must accurately detect, track, and predict the behaviour of surrounding obstacles. Traditional perception pipelines that rely on modular architectures tend to suffer from cumulative errors and latency. Instance Prediction models provide a unified solution, performing Bird's-Eye-View segmentation and motion estimation across current and future frames using information directly obtained from different sensors. However, a key challenge in these models lies in the effective processing of the dense spatial and temporal information inherent in dynamic driving environments. This level of complexity demands architectures capable of capturing fine-grained motion patterns and long-range dependencies. We introduce BEVPredFormer, a novel multi-camera architecture for Bird's-Eye-View Instance Prediction that uses attention-based temporal processing to improve temporal and spatial comprehension of the scene and relies on an attention-based 3D projection of the camera information. BEVPredFormer employs a recurrent-free design that incorporates gated transformer layers, divided spatio-temporal attention mechanisms, and multi-scale prediction heads. Additionally, we incorporate a difference-guided feature extraction module that enhances temporal representations. Extensive ablation studies validate the design of the temporal module, including the configuration of the spatio-temporal attention blocks and the difference module, as well as the choice of feature extractor and view transform, the training strategy and the input resolution. When evaluated on the nuScenes dataset, BEVPredFormer performs on par with or surpasses state-of-the-art methods, particularly in long-range scenarios, at a moderate computational cost. Code is available at https://github.com/miguelag99/BEVPredFormer.

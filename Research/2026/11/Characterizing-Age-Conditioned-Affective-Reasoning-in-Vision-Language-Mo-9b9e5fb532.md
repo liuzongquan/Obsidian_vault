@@ -1,0 +1,20 @@
+---
+title: "Characterizing Age-Conditioned Affective Reasoning in Vision-Language Models"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 76
+published: "2026-11-20T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.25593"
+tags: ["年龄条件化", "情感推理", "VLM评测"]
+---
+
+# Characterizing Age-Conditioned Affective Reasoning in Vision-Language Models
+
+评测17个视觉语言模型在年龄提示下的情感判断，发现模型年龄效应与人类评分相关性极低。
+
+[阅读原文](https://arxiv.org/abs/2611.25593)
+
+## 内容
+
+arXiv:2611.25593v1 Announce Type: new
+Abstract: An age prompt can change how a vision-language model (VLM) rates the emotion evoked by an image. Does the change predict how people of different ages rate that same image? We evaluate 17 VLMs on 900 OASIS images using young-, middle-, and older-adult prompts and estimate image-specific age differences from ratings by 822 participants. Without an age cue, models closely track average human valence (median Pearson $r=0.891$). Under an older-adult prompt, 16 of 17 models assign lower valence on average than under a young-adult prompt. Yet after adjusting for image pleasantness, correlations between model and human age effects range from $-0.030$ to $0.093$, against an estimated ceiling of $0.595$. The discrepancy is clearest on 54 sensitive images rated as pleasant. Across models, the older prompt reduces valence by $0.845$ points on average, while older participants rate these images $0.443$ points higher than younger participants. Providing human ratings from other images improves agreement on the direction of age differences, although image-specific fidelity remains modest on 600 held-out images ($r\_{\mathrm{part}}=0.105$). These results show why evaluations of demographic personalization in foundation models need human comparisons at the level of individual stimuli. Project page available at https://shahriyar-zaman.github.io/age-conditioned-emotion-reasoning/

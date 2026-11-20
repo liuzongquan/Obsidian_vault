@@ -1,0 +1,20 @@
+---
+title: "Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-20T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.25257"
+tags: ["Keel", "权重编辑", "VLM修复"]
+---
+
+# Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights
+
+提出Keel智能体权重编辑方法，由前沿多模态模型定位并修改VLM权重以消除图像问答循环，无需训练。
+
+[阅读原文](https://arxiv.org/abs/2611.25257)
+
+## 内容
+
+arXiv:2611.25257v1 Announce Type: cross
+Abstract: Can a frontier model repair a vision-language model (VLM) by rewriting its weights? Small reasoning VLMs such as Qwen3.5 need such a repair: in thinking mode they fall into loops on many image questions, repeating themselves until the token limit, spending the whole budget and losing the answer. The usual remedies act on the decoding, leaving the looping model as it was, or must be told what to change. Yet the cause is written in the weights. Keel, the first agentic weight-editing method for VLMs on image tasks, finds and removes it there. Told only the symptom, an editor, a frontier multimodal LLM acting as an agent, locates the cause, edits the weights and tests them, with a failure census and instruments showing it the failing images and where the VLM attends; among several editors, the harness keeps only edits that clearly reduce the failure without lowering accuracy on questions no editor saw. The repair needs no training, keeps the model's size and per-token cost, and applies to already-edited weights. The editors expose where the loops live: from the original weights, independent editors on both models trace them to the attention outputs of the middle layers, and the smaller VLM stops consulting the image inside a loop. On Qwen3.5-0.8B and Qwen3.5-2B, across six image benchmarks from visual mathematics to GUI grounding, the edit removes most loops on every benchmark and shortens answers, and the edited models are significantly more accurate than the thinking models on average; the larger one gains most on GUI grounding, a task absent from the practice questions. Because the repair lives in the weights, it combines with budget forcing where held-out questions favor it: on the best available weights, Keel has the best average accuracy on both models, significantly above every training-free baseline we compare on the larger one.

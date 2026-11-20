@@ -1,0 +1,20 @@
+---
+title: "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 70
+published: "2026-11-20T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.26035"
+tags: ["路侧LiDAR", "数字孪生", "仿真到真实"]
+---
+
+# Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data
+
+介绍UrbanTwin Sim2Real挑战赛LUMPI赛道第一方案，主要通过校正数字孪生与真实站点差异提分。
+
+[阅读原文](https://arxiv.org/abs/2611.26035)
+
+## 内容
+
+arXiv:2611.26035v1 Announce Type: new
+Abstract: Roadside LiDAR detectors are expensive to train on real labels, and digital twins promise to replace these labels, but a detector trained on a twin meets a different sensor, different objects and different annotation conventions on the real site. We describe the pipeline that placed first in the LUMPI track of the UrbanTwin Sim2Real LiDAR Challenge (IEEE BigData 2026 Cup, 0.5541 combined score) and fifth on its V2X-Real track (0.8102). Every detector is a CenterPoint model trained only on synthetic data, on a single 8 GB laptop GPU. Most of the gain came from correcting differences between the twin and the real site rather than from the detector. We align the twin's coordinates, point density and box convention with the test sensor, generate the pedestrians and riders that the twins lack, plus street clutter as unlabeled negatives, and rebuild twin objects at real size and real point density. A non-learned resampling to the per-cell point density of unlabeled real frames lifts LUMPI realism from 0.589 to 0.947, against 0.949 between real frames. Label-free post-processing then exploits what a fixed roadside sensor guarantees: static structures recur in every frame, and real objects have characteristic point statistics. Reporting the validation and test gain of each component side by side, we find that corrections of systematic sim-to-real differences transfer to the test set, typically keeping a quarter to three quarters of their validation gain, while choices that fit the few objects of a validation set do not.
