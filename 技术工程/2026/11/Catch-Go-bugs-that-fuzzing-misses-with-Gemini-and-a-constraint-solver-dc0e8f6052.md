@@ -2,15 +2,15 @@
 title: "Catch Go bugs that fuzzing misses with Gemini and a constraint solver"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 70
+score: 71
 published: ""
 link: "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/"
-tags: ["Gemini 4 Argon", "Z3求解器", "Go越界"]
+tags: ["Gemini 4", "Go", "Z3约束求解"]
 ---
 
 # Catch Go bugs that fuzzing misses with Gemini and a constraint solver
 
-谷歌演示用 Gemini 4 Argon 结合 Z3 约束求解器发现 Go 代码中 fuzz 漏掉的越界 panic。
+谷歌展示Gemini 4 Argon配合Z3求解器，捕获Go fuzz遗漏的越界panic。
 
 [阅读原文](https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/)
 

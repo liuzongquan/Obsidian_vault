@@ -2,19 +2,19 @@
 title: "Mapping the Design Space of Feature Sampling for Optical Flow"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 74
-published: "2026-11-19T13:00:00+08:00"
+score: 76
+published: "2026-11-20T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.23822"
-tags: ["SAGE", "光流", "各向异性采样"]
+tags: ["SAGE", "光流", "各向异性高斯"]
 ---
 
 # Mapping the Design Space of Feature Sampling for Optical Flow
 
-提出逐像素各向异性高斯期望采样SAGE，以少量额外计算提升光流跨数据集泛化。
+论文提出SAGE用逐像素各向异性高斯期望替代固定半径采样，仅增1.5%计算量使Sintel EPE降24.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.23822)
 
 ## 内容
 
-arXiv:2611.23822v1 Announce Type: new
+arXiv:2611.23822v2 Announce Type: replace
 Abstract: The computation of correlation features is crucial for optical flow estimation. Existing methods (e.g., RAFT) perform fixed-radius lookups on a cost volume, yielding a set of correlation features for each position; alternatively, WAFT performs single-point feature indexing, yielding one correlation feature vector per position. None of them designs a suitable correlation feature sampling scheme for each position according to regional characteristics. Our insight is that not every position requires the same sampling scheme. Applying an identical sampling scheme to every position is either redundant or insufficient and ignores the specific characteristics of the corresponding region. This paper rethinks the design of feature sampling and investigates the following question: should the support of feature sampling---i.e., the extent and directions over which evidence is aggregated---be learned separately for each query position? To study this question, we propose SAGE (Sampling with Anisotropic Gaussian Expectation). This method replaces single-point sampling with a per-pixel anisotropic Gaussian expectation on a fixed candidate grid centered on the current optical flow estimate. A positive-definite precision matrix controls the scale, anisotropy, and orientation of the sampling support, with single-point sampling included as its limiting case. Consequently, the sampling support becomes an explicit and analyzable design variable and provides a principled way to analyze how directional feature aggregation affects correspondence learning. Extensive experiments show that SAGE, while adding only 1.5% multiply-accumulate operations (MACs), effectively improves zero-shot cross-dataset generalization. When trained only on FlyingChairs and FlyingThings, SAGE reduces the end-point error (EPE) by 24.2% and 16.4% on Sintel clean and final, and reduces KITTI F1-epe and F1-all by 7.2% and 11.6%.
