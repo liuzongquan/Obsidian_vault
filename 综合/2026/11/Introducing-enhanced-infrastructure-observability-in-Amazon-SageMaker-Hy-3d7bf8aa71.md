@@ -2,15 +2,15 @@
 title: "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod"
 source: "AWS Machine Learning Blog"
 category: "综合"
-score: 72
-published: "2026-11-20T00:41:35+08:00"
+score: 75
+published: "2026-11-21T02:24:06+08:00"
 link: "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/"
-tags: ["SageMaker", "HyperPod", "GPU诊断"]
+tags: ["SageMaker HyperPod", "GPU故障诊断", "CloudWatch"]
 ---
 
 # Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod
 
-AWS为SageMaker HyperPod推出增强可观测性，可定位GPU异常与训练降速原因。
+AWS为SageMaker HyperPod推出增强可观测性，用CloudWatch自动识别异常GPU，以定位训练变慢的原因。
 
 [阅读原文](https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/)
 

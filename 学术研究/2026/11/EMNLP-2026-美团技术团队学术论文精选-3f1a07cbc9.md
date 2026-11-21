@@ -10,7 +10,7 @@ tags: ["EMNLP 2026", "LTS-Agent", "Latent-GRPO"]
 
 # EMNLP 2026 | 美团技术团队学术论文精选
 
-美团技术团队精选12篇EMNLP 2026主会长文，涵盖流式语音智能体、强化学习与评测框架。
+美团技术团队精选12篇EMNLP 2026主会长文，涵盖流式语音LTS-Agent、潜空间自验证强化学习等方向。
 
 [阅读原文](https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html)
 

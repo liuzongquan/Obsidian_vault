@@ -5,12 +5,12 @@ category: "技术工程"
 score: 78
 published: ""
 link: "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/"
-tags: ["Pathways", "分布式训练", "单控制器"]
+tags: ["Pathways", "单控制器", "异步调度"]
 ---
 
 # What is Pathways? Single-controller training for large models
 
-谷歌博文解释Pathways单控制器训练系统，以全局数据流图异步调度多组加速器。
+Google博文解析Pathways单控制器分布式训练系统，用全局数据流图与异步调度提升大规模模型训练硬件利用率。
 
 [阅读原文](https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/)
 

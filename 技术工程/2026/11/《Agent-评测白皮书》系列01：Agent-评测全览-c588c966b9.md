@@ -10,7 +10,7 @@ tags: ["Agent评测", "白皮书", "评测体系"]
 
 # 《Agent 评测白皮书》系列01：Agent 评测全览
 
-美团发布《Agent评测白皮书》首篇，提出四模块、三能力、两Loop、一套资产的评测框架。
+美团发布《Agent评测白皮书》首篇，梳理评测四模块、三能力与两Loop的完整体系与落地路径。
 
 [阅读原文](https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html)
 
