@@ -5,12 +5,12 @@ category: "技术工程"
 score: 88
 published: ""
 link: "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
-tags: ["Gemini 4 Hydrogen", "机器人", "MuJoCo仿真"]
+tags: ["Gemini 4 Hydrogen", "机器人", "Antigravity"]
 ---
 
 # Gemini 4 Hydrogen: a faster model for general purpose robotics
 
-Google发布面向通用机器人的高效模型Gemini 4 Hydrogen，并推出Antigravity机器人插件支持仿真与闭环控制。
+Google 发布面向通用机器人的轻量模型 Gemini 4 Hydrogen，并推出 Antigravity 机器人插件支持仿真与闭环控制。
 
 [阅读原文](https://developers.googleblog.com/gemini-hydrogen-for-robotics/)
 

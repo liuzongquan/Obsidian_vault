@@ -5,12 +5,12 @@ category: "技术工程"
 score: 80
 published: ""
 link: "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/"
-tags: ["Gemma 4", "Tunix", "GRPO"]
+tags: ["Gemma 4", "GRPO", "Tunix"]
 ---
 
 # Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs
 
-Google博文介绍用Tunix与Gemma 4在TPU上做多轮工具调用Agent强化学习，采用GRPO与异步vLLM采样。
+Google 博客介绍用 Tunix 与 Gemma 4 在 TPU 上训练多轮工具调用智能体，采用 agentic GRPO 与异步 vLLM 采样。
 
 [阅读原文](https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/)
 
