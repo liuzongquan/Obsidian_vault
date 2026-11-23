@@ -2,19 +2,19 @@
 title: "Carry the Fine Print: Budget-Aware Visual Token Compression for Document OCR"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 78
-published: "2026-11-20T13:00:00+08:00"
+score: 81
+published: "2026-11-23T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.25506"
-tags: ["视觉Token压缩", "文档OCR", "Select and Compensate"]
+tags: ["文档OCR", "视觉Token压缩", "锚点补偿"]
 ---
 
 # Carry the Fine Print: Budget-Aware Visual Token Compression for Document OCR
 
-提出选择-补偿两阶段视觉token压缩，一半token下OmniDocBench达95.42，接近未压缩模型。
+提出Select and Compensate视觉token压缩，保留锚点并用邻近内容补偿；50% token下OmniDocBench 95.42，批量处理快35-40%。
 
 [阅读原文](https://arxiv.org/abs/2611.25506)
 
 ## 内容
 
-arXiv:2611.25506v1 Announce Type: new
+arXiv:2611.25506v2 Announce Type: replace
 Abstract: Visual token compression often treats salience or similarity as a proxy for transcription importance. Complete document OCR breaks this assumption: small symbols and repeated entries can be indispensable to the transcript despite being visually inconspicuous. We present Select and Compensate, a two-stage framework built on a simple idea: choosing where to retain a token need not determine all the evidence it carries. Selection combines adaptive encoding resolution with global importance and local contrast to choose which tokens to retain as anchors. Compensation enriches these anchors with nearby discarded content and its relative position, without adding tokens. The OCR backbone remains frozen, and native coordinates and structural tokens are preserved. We evaluate complete page transcription across five backbones on OmniDocBench and document reconstruction on MPDocBench. With half the original visual tokens, our input-adapted configuration reaches 95.42 OmniDocBench Overall on Ovis versus 96.09 for the uncompressed model, and paired evaluations show gains over simply reducing the input resolution on both benchmarks. With the original input grid, our method stays within 0.17 points of the uncompressed model at 75% retention and exceeds a learned global selector by 4.70 points at 25%. On a fixed 200-page Ovis workload at the same 50% visual-token budget, only 3 of its outputs hit the length limit, versus 30-34 for the evaluated RTPrune, DivPrune, and HiPrune adaptations, and it finishes the batch 35-40% sooner. Code will be made publicly available.
