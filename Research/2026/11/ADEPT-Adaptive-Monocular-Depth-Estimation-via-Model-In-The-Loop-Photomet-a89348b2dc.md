@@ -1,16 +1,16 @@
 ---
 title: "ADEPT: Adaptive Monocular Depth Estimation via Model-In-The-Loop Photometric Tuning with Capture Risk Prediction"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 81
-published: "2026-11-23T13:00:00+08:00"
+score: 76
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.27423"
-tags: ["ADEPT", "单目深度", "曝光控制"]
+tags: ["ADEPT", "单目深度估计", "曝光控制"]
 ---
 
 # ADEPT: Adaptive Monocular Depth Estimation via Model-In-The-Loop Photometric Tuning with Capture Risk Prediction
 
-提出ADEPT，用冻结深度模型反馈自适应调节曝光增益，降低移动机器人单目深度误差。
+论文提出ADEPT，用冻结深度模型反馈调曝光与增益，Abs_rel较自动曝光降低14.6%。
 
 [阅读原文](https://arxiv.org/abs/2611.27423)
 

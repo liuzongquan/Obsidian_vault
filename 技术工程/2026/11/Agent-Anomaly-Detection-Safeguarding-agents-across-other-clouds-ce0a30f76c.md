@@ -2,15 +2,15 @@
 title: "Agent Anomaly Detection: Safeguarding agents across other clouds"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 76
+score: 74
 published: ""
 link: "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/"
-tags: ["Agent Anomaly Detection", "跨云监控", "OpenTelemetry"]
+tags: ["Agent异常检测", "ADK", "多云监控"]
 ---
 
 # Agent Anomaly Detection: Safeguarding agents across other clouds
 
-Google 的 Agent 异常检测功能现可监控运行在 AWS、Azure 或本地环境中的 ADK 智能体。
+Agent异常检测支持监控运行在AWS、Azure或本地的ADK智能体，基于OTel日志识别行为漂移。
 
 [阅读原文](https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/)
 
