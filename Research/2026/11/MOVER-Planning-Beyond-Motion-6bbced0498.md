@@ -1,0 +1,20 @@
+---
+title: "MOVER: Planning Beyond Motion"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 80
+published: "2026-11-24T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.30022"
+tags: ["MOVER", "世界模型", "nuScenes"]
+---
+
+# MOVER: Planning Beyond Motion
+
+MOVER以事件路由补足残差世界模型弱时变证据，nuScenes平均L2降至0.55米、碰撞率0.12%。
+
+[阅读原文](https://arxiv.org/abs/2611.30022)
+
+## 内容
+
+arXiv:2611.30022v1 Announce Type: new
+Abstract: Residual world models forecast a driving scene through its temporal change, so feature components that stay constant over time vanish from the residual pathway. We ask whether evidence with weak temporal change, such as a waiting pedestrian or a stopped vehicle, can be used more effectively for planning, and introduce MOVER, a complementary event-routing mechanism. A training-time teacher measures how each spatially grounded event query responds when a past frame is removed from shared history and contrasts that sensitivity with the event's pooled temporal residual, prioritizing events that depend on history but receive weak residual evidence. A student predicts the resulting priorities from unperturbed history, so the teacher adds no inference cost. Under fixed total routing mass, one distribution scales a low-rank future bird's-eye-view update and biases trajectory-conditioned event reading. On nuScenes, MOVER reduces ResWorld's UniAD-style average L2 from 0.65 to 0.55 m and its collision rate from 0.23% to 0.12% without direct planner ego status (0.50 m and 0.09% with it), adding 4.1 ms per frame. Matched controls show that the complementary teacher outperforms either signal alone and that the allocation acts mainly during training. Adapted to BridgeDrive-LEAD, MOVER reaches a 96.52 +/- 0.65 driving score over three seeds on the 220-route Bench2Drive closed-loop benchmark, exceeding matched controls in each paired seed by a margin within seed variation.

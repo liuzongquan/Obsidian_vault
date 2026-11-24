@@ -1,16 +1,16 @@
 ---
 title: "Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction"
-source: "arXiv Papers(cs.CV)"
+source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-10T13:00:00+08:00"
+score: 80
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.12603"
-tags: ["fMRI", "音频扩散", "脑活动"]
+tags: ["MAAS", "fMRI", "音频重建"]
 ---
 
 # Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction
 
-提出MAAS，将音频扩散Transformer直接条件于ROI级fMRI响应，并引入听觉神经保真度指标。
+提出MAAS框架，将预训练音频扩散Transformer直接条件化于fMRI响应以重建声音并分析皮层贡献。
 
 [阅读原文](https://arxiv.org/abs/2611.12603)
 

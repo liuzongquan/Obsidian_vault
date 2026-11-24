@@ -1,0 +1,20 @@
+---
+title: "Co-speech Gesture Attribute Annotation with 3D Human Mesh Recovery"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 72
+published: "2026-11-24T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.30725"
+tags: ["手势标注", "3D人体网格", "GESRes"]
+---
+
+# Co-speech Gesture Attribute Annotation with 3D Human Mesh Recovery
+
+利用3D人体网格恢复自动标注十类共语手势属性，在GESRes的2020个手势上评估规则与SL-GCN。
+
+[阅读原文](https://arxiv.org/abs/2611.30725)
+
+## 内容
+
+arXiv:2611.30725v1 Announce Type: new
+Abstract: Co-speech gestures convey meaning alongside speech, but annotating their physical attributes in video is labour-intensive. We propose two approaches to automate annotation of ten gesture attributes using human mesh recovery (HMR), which estimates a full 3D body skeleton from a single video frame: AI-assisted geometrical rules and a graph convolutional network (SL-GCN). Both use pose estimates from SAM 3D Body, evaluated on 2,020 gestures from the GESRes dataset. For physically defined attributes such as height, arm swivel and movement speed, both methods achieve agreement with expert annotation comparable to that between human annotators. For attributes whose annotation requires higher-level multimodal contextual inference, performance remains lower. The rule-based approach requires substantially less annotated data, is fully transparent, and can be adapted to different annotation schemes, offering a practical and interpretable complement to data-driven methods

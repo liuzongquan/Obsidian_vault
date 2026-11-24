@@ -1,0 +1,20 @@
+---
+title: "Human-in-the-Loop Runbook Improvement with Agentic Support Automation"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-11-24T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.28441"
+tags: ["Runbook", "Agentic AI", "运维"]
+---
+
+# Human-in-the-Loop Runbook Improvement with Agentic Support Automation
+
+论文研究Agentic AI辅助的运维runbook改进流程，基于232起生产事故的17周实验。
+
+[阅读原文](https://arxiv.org/abs/2611.28441)
+
+## 内容
+
+arXiv:2611.28441v1 Announce Type: new
+Abstract: Operational support is an important component of production software services. Support requests are often emergent and can come in many forms such as customer escalations or unplanned service interruption. Engineers across organizations have been successful in implementing automation to help streamline support processes but many solutions remain in the hands of human operators. A successful strategy to improve operator response times is to maintain up-to-date runbooks which are documents enumerating triage steps and remediation procedures in the face of identified incidents. This paper is an investigation into an operational system which incorporates Agentic AI into a runbook based incident resolution pattern. The bot uses information in the runbook corpus along with some system-specific tooling to guide the manual operator through the mitigation process then evaluate the outcome and suggest edits to the runbook where it found gaps and in its ability to triage the situation. By using the runbook as a medium to bridge humans and automation, the process maintains explainability and can be decoupled from the agent system. This paper demonstrates a collaboration between human operators and Agentic AI with results from an 17 week study involving 232 production incidents. We conclude with lessons on integrating LLMs into DevOps workflows, related work in AI-assisted operations, and guidance for reproducibility.

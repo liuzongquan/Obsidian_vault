@@ -3,18 +3,18 @@ title: "Region-aware error triage for medical image segmentation with groupwise 
 source: "arXiv Papers(cs.CV)"
 category: "Research"
 score: 78
-published: "2026-11-09T13:00:00+08:00"
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.08962"
-tags: ["RACE-Triage", "保形风险控制", "分割误差"]
+tags: ["RACE-Triage", "保形风险控制", "误差分诊"]
 ---
 
 # Region-aware error triage for medical image segmentation with groupwise conformal risk control
 
-RACE-Triage按边界带与非边界区分别做保形风险控制，提升非边界错误召回并量化增加告警面积。
+在边界带与非边界区域分别做保形风险控制以分诊分割误差，将非边界漏检率从31.8%与36.4%降至19.3%与20.9%。
 
 [阅读原文](https://arxiv.org/abs/2611.08962)
 
 ## 内容
 
-arXiv:2611.08962v1 Announce Type: new
+arXiv:2611.08962v2 Announce Type: replace
 Abstract: Segmentation masks are increasingly reviewed rather than redrawn, which requires knowing where a mask is likely wrong. Learned error maps rank pixels by risk, but the number of pixels to warn is chosen ad hoc, and calibrating one warning threshold over all error pixels may leave errors far from the predicted contour under-flagged. We propose RACE-Triage, a post-hoc error triage framework that leaves the segmentation mask unchanged. A risk network is trained on out-of-fold predictions from backbone-independent inputs. The predicted contour partitions each image into a boundary band and a non-boundary region, and conformal risk control is applied separately in each region to bound the expected fraction of missed errors among cases with errors there. On ISIC 2018 dermoscopy and BUSI breast ultrasound (where patient identifiers are unavailable, so independence across images is assumed), pooled control met its overall target but missed on average 31.8% and 36.4% of non-boundary errors. Regional control reduced these fractions to 19.3% and 20.9% and raised the recall of size-filtered false-negative components from 0.722 to 0.818 and from 0.611 to 0.763. The mean warned area grew by 1.6 and 4.9 percentage points, and its 95th percentile reached 23.5% and 38.5%. The effect held across three seeds and a second backbone, and area-matched heuristics did not reproduce it. On the external PH$^2$ set, frozen thresholds exceeded both targets, whereas recalibration with 100 local images brought the mean over repeated splits below them. Regional calibration improves non-boundary error coverage at a measured increase in warned area.

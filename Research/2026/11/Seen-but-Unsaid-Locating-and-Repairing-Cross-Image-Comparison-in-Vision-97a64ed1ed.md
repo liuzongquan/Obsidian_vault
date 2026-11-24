@@ -2,19 +2,19 @@
 title: "Seen but Unsaid: Locating and Repairing Cross-Image Comparison in Vision-Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-11-17T13:00:00+08:00"
+score: 82
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.21539"
-tags: ["跨图比较", "注意力头", "VLM"]
+tags: ["VLM", "跨图匹配", "注意力头"]
 ---
 
 # Seen but Unsaid: Locating and Repairing Cross-Image Comparison in Vision-Language Models
 
-定位视觉语言模型跨图比较的失败点与承载比较的注意力头，仅训练这些头即可提升SPair-71k达28.3点。
+定位VLM跨图比较失败于16-32个注意力头，仅训练0.02%参数回升25-28点。
 
 [阅读原文](https://arxiv.org/abs/2611.21539)
 
 ## 内容
 
-arXiv:2611.21539v1 Announce Type: cross
-Abstract: Vision-language models (VLMs) often fail to match a point or an object across two images, even when the answer can be decoded from their own hidden states. We trace this failure from the visual tokens to the answer letter, in Qwen3-VL (2B-32B), InternVL3.5-8B, and Gemma-3-12B, on synthetic shape matching, same-instance point correspondence (HPatches), and semantic correspondence (SPair-71k), and find two distinct failure points, a small set of attention heads that carries the comparison, and a repair that touches 0.02% of the parameters. Two failure points: exact copies are compared but not read out. An answer-position probe exceeds the calibrated output by 15 to 25 points in every family, for nameable and unnameable shapes alike, and steering along the probe's direction moves no more answers than random directions. Semantic correspondences are present in the visual tokens but never reach the answer. One pathway: redistributing the cross-image attention of 16-32 heads, with its mass preserved, removes 17-22 points of synthetic and 15-32 points of HPatches accuracy, against at most 7 for random or attention-matched heads. A lever that training finds on its own: training only these heads' query and key projections raises SPair-71k accuracy by 28.3 points (Qwen3-VL-8B) and 25.1 points (InternVL3.5-8B), beats both layer-matched and attention-matched heads, and transfers to HPatches and BLINK. An unconstrained all-layer adapter routes 21-51% of its gain through the attention of the same heads, against at most 7% for random heads, and does so by changing what they read (83-86% of the effect) rather than their weights. Every decision rule was frozen before its run, and every reported number is recomputed by independent verification scripts.
+arXiv:2611.21539v2 Announce Type: replace-cross
+Abstract: Vision-language models (VLMs) often fail to match a point or an object across two images, even when the match can be decoded from their hidden states. We trace where this information is lost in Qwen3-VL-2B/4B/8B/32B, InternVL3.5-8B, and Gemma-3-12B on synthetic shape matching, HPatches point correspondence, and SPair-71k semantic correspondence, comparing input-matched probes with calibrated outputs. The models fail at two distinct points. Exact copies are compared and the result reaches the answer position, but the output does not use it, whether or not the shapes have names. Semantic correspondences are present in the visual tokens but are only weakly compared and never reach the answer position. The comparison runs through 16 to 32 attention heads that let tokens of the second image attend to the first. Redistributing their attention at fixed mass removes up to 32 points of accuracy, against at most 7 for random or attention-matched heads, and their attention is gated by salience and weighted by content. Training only these heads (0.02% of the parameters) recovers 25 to 28 points on SPair-71k and transfers to HPatches and BLINK. Unconstrained LoRA adapters, which reach higher accuracy, converge on the same heads: inserting only these heads' attention into the base model recovers 21-51% of an adapter's gain, mostly through changed inputs to the heads. Across all 14 trained arms, the selectivity of this small head set tracks the accuracy they reach, and it is read directly from attention, without probes or retraining. The gain in selectivity is not a by-product of more attention to the first image: it comes mostly from the wrong options no longer being drawn to the marked reference.

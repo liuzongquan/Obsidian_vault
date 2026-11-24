@@ -1,0 +1,20 @@
+---
+title: "Empirical Margin Sensitivity: An Interventional Neuron-Level Probe of Post-Trained Medical LLMs"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-11-24T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.30675"
+tags: ["边缘敏感性", "医学LLM", "神经元探针"]
+---
+
+# Empirical Margin Sensitivity: An Interventional Neuron-Level Probe of Post-Trained Medical LLMs
+
+用单列干预度量医学LLM的边缘敏感性并定位锚点列，消融后MedQA准确率降6-28点。
+
+[阅读原文](https://arxiv.org/abs/2611.30675)
+
+## 内容
+
+arXiv:2611.30675v1 Announce Type: new
+Abstract: Medical post-training raises benchmark accuracy, but accuracy does not show which internal components a model's decisions depend on, or whether components that support one benchmark also support another. We apply the weight-space intervention paradigm of ROME and MEMIT at the granularity of one MLP down-projection column. Our measurement, Empirical Margin Sensitivity (EMS), replaces each coordinate magnitude of a column by its mean while preserving the column's sign pattern and L1 scale, and records the resulting change in the logit margin between the correct option and its hardest-wrong competitor. This isolates the margin's dependence on a column's fine-grained coordinate structure while the column stays in place. We discover high-EMS columns (anchors) on MedQA in ten public checkpoints (four general-purpose bases and six medical post-trained variants) across the Gemma, Llama, Qwen, and AFM families, and measure the same columns on MedMCQA and PubMedQA. Mean-ablating each discovered anchor set lowers MedQA accuracy in all six post-trained models, by 6 to 28 points. In the two pure-SFT checkpoints, crushing anchors raises the PubMedQA margin on correctly answered items (negative EMS), and anchors with this property sit significantly deeper than the same model's other anchors; the four checkpoints trained with RL or mixed recipes show positive PubMedQA EMS and no significant depth shift. The depth association recurs in each of three held-out checkpoints. Because the checkpoints differ in data and pipeline as well as objective, we report these as per-checkpoint observations.

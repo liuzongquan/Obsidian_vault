@@ -2,19 +2,19 @@
 title: "KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-19T13:00:00+08:00"
+score: 73
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.23702"
-tags: ["KnowMe", "论文发现", "NDCG@10"]
+tags: ["KnowMe", "论文发现", "作者信用"]
 ---
 
 # KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch
 
-论文提出KnowMe Paper Radar，融合多源证据做个性化论文发现，缓存摘要使NDCG@10从0.412升至0.598。
+提出按作者与机构声誉加权论文相关性的轻量arXiv发现工具KnowMe，密封测试中作者信用使进入早期引用前十的概率翻倍。
 
 [阅读原文](https://arxiv.org/abs/2611.23702)
 
 ## 内容
 
-arXiv:2611.23702v1 Announce Type: new
-Abstract: The growing volume of topically similar papers makes it difficult to identify new work that can offer useful research insights or methodological guidance. We present KnowMe Paper Radar, a lightweight discovery tool that combines multiple sources of evidence into personalized reading priorities. Users specify topics, priorities, exclusions and dates; the system brings together topical relevance, recency, author research histories, collaboration paths and direction-specific institutional context. By exposing each score component and its supporting sources, KnowMe helps readers select promising papers for their current questions and discover relevant work beyond familiar authors. Automatic acquisition, version merging and graph-cache reuse keep this workflow convenient without large language model (LLM) inference during ordinary use. Experiments on 174,640 acquired records show more than threefold faster repeated context preparation, while cached abstracts improve normalized discounted cumulative gain at rank 10 (NDCG@10) from 0.412 to 0.598 on expert-judged retrieval tasks. Complementary analyses examine how the same accumulated records support semantic retrieval, research-history modeling and literature-grounded planning. A browser interface and a structured command-line interface (CLI) make these capabilities available to both researchers and research agents, positioning KnowMe as a practical upstream tool for literature-informed recursive self-improvement (RSI) workflows.
+arXiv:2611.23702v2 Announce Type: replace
+Abstract: Large language models (LLMs) are pushing research toward semi-automation: ideas turn into preprints ever faster, and autoresearch pipelines add papers of uneven rigor. When a technique can be overtaken within months, citations arrive too late to tell which new papers deserve reading, so strong work goes unnoticed and newcomers lose their bearings. Yet from the day it appears, a preprint carries the track records of the people and institutions behind it. Established researchers guard their reputations and choose problems and collaborators with research taste, so their involvement tends to raise a paper's quality floor. Building on this signal, we present KnowMe Paper Radar, a lightweight arXiv discovery tool that weights each paper's topical relevance by the reputation its authors and institutions stake on it. Author credit also diffuses by message passing along collaborations to surface rising stars, and institutions are profiled through the researchers they hold in each direction rather than by headcount. In a sealed test on 10,386 new papers, author credit doubled the chance of reaching the top tenth of early citations. As its library grows into a scholarly knowledge graph that research agents can query through a command-line interface (CLI), KnowMe also offers a promising literature entry point for future autoresearch and recursive self-improvement (RSI).

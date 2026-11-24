@@ -2,19 +2,19 @@
 title: "MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-10T13:00:00+08:00"
+score: 77
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.11334"
-tags: ["MoT3DVG", "3D视觉定位", "DynaVG"]
+tags: ["MoT3DVG", "3D视觉定位", "运动描述"]
 ---
 
 # MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues
 
-发布850场景、14.5万条运动描述的外景3D视觉定位数据集，并提出建模短长期时序线索的DynaVG框架。
+发布含850场景、144568条运动描述的户外动态3D视觉定位数据集及DynaVG方法。
 
 [阅读原文](https://arxiv.org/abs/2611.11334)
 
 ## 内容
 
-arXiv:2611.11334v1 Announce Type: cross
+arXiv:2611.11334v2 Announce Type: replace-cross
 Abstract: 3D visual grounding (3DVG) localizes language-referred objects in 3D scenes, with broad applicability in both indoor and outdoor environments. However, existing 3DVG research focuses on static indoor objects, limiting its use in dynamic outdoor autonomous driving. Motion descriptions, which capture the temporal dynamics of moving objects, offer a promising way to address this challenge. We therefore introduce MoT3DVG, a large-scale dataset for dynamic-aware outdoor 3DVG with temporally evolving motion descriptions. It contains 850 scenarios with 31,128 frames from nuScenes dataset, and provides 144,568 language prompts with motion-aware descriptions for dynamic objects across time. We further propose DynaVG, a novel framework that effectively leverages temporal cues for outdoor 3DVG. In addition to the standard modality-specific encoders, DynaVG introduces a Short-Long Integrated Dynamic Encoding (SLIDE) module before the language-point cloud alignment. SLIDE models both local motion cues and global temporal context via short-term window encoding and long-term window shifting. Extensive experiments demonstrate its state-of-the-art performance on MoT3DVG, validating the effectiveness of motion-aware encoding. Our work reveals open challenges and promising directions for future research in outdoor 3DVG.

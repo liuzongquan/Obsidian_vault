@@ -2,19 +2,19 @@
 title: "Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-02T13:00:00+08:00"
+score: 76
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.41790"
-tags: ["CoFailMed", "医学分割", "失败相关性"]
+tags: ["医学分割", "失效相关性", "编码器池"]
 ---
 
 # Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation
 
-CoFailMed审计医学分割编码器池，发现失败高度相关，有效池规模仅1.56-2.92，并发布逐例轨迹。
+审计11个预训练编码器在医学分割中的相关性失效，建议同时报告有效池规模。
 
 [阅读原文](https://arxiv.org/abs/2610.41790)
 
 ## 内容
 
-arXiv:2610.41790v1 Announce Type: cross
+arXiv:2610.41790v2 Announce Type: replace-cross
 Abstract: Average segmentation accuracy and model count do not reveal whether models fail on the same cases. We present CoFailMed, an audit of correlated failures in pretrained-encoder pools for medical segmentation. Across five 2D tasks, we evaluate 11 public pretrained encoders (a controlled sample, not a census) using frozen features and separately trained $1\times 1$ readouts with four seeds per encoder. Shared-checkpoint pairs have the highest mean per-case Dice correlation. An expanded 17-encoder analysis shows that distinct checkpoints within the same encoder family remain more correlated than cross-family pairs. At the pooled 33rd-percentile Dice threshold, four-member pools drawn from distinct encoders have mean effective sizes of 1.56-2.92, estimated from failure correlations in pools with enough failures and passes per member. In the primary pool, richer readouts and fine-tuning narrow the Dice-correlation gap between pairs sharing a checkpoint (or the DINOv2-B/S release) and all other pairs. Yet dependence between different encoders can increase, and fine-tuning does not consistently increase effective pool size at 33rd-percentile thresholds recomputed for each training recipe. A smaller between-group gap can coexist with greater dependence. Pool evaluation should therefore report absolute dependence and threshold-specific effective size alongside accuracy and nominal pool size. The CoFailMed release provides aligned per-case traces, analysis scripts and study code to reproduce the central audit results.

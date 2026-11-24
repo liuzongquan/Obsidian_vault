@@ -1,0 +1,20 @@
+---
+title: "DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-11-24T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.30534"
+tags: ["DelayOPSD", "异步VLA", "在策略自蒸馏"]
+---
+
+# DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies
+
+用同步教师对自身延迟rollout做在策略蒸馏，真实机器人成功率由46%升至62%。
+
+[阅读原文](https://arxiv.org/abs/2611.30534)
+
+## 内容
+
+arXiv:2611.30534v1 Announce Type: cross
+Abstract: Flow-based vision-language-action (VLA) policies incur substantial inference latency due to their large vision-language backbones and iterative denoising. Asynchronous execution reduces this latency by generating the next action chunk while executing the current one, but the new chunk is conditioned on a stale observation, degrading performance as the delay increases. We investigate this mismatch by comparing actions predicted from observations at planning and execution times. We find that these predictions differ little on expert demonstrations but diverge substantially on the policy's own delayed rollouts, particularly in failed episodes. Motivated by this observation, we propose DelayOPSD, which trains an asynchronous policy to imitate its synchronous counterpart on the policy's own rollouts. Specifically, a synchronous teacher, obtained from the same policy using the observation at execution time, supervises a delayed student that observes only the earlier frame and the actions still being executed. The student learns to match the teacher throughout its own denoising process. Under a 10-step delay, training SmolVLA on demonstrations achieves only 70.2% success, comparable to naive asynchronous execution (70.4%), whereas training on its own rollouts improves success to 78.7%. Across LIBERO and Kinetix, DelayOPSD achieves the highest average success among the compared methods, without introducing additional modules at deployment. On a real robot, it further improves success from 46% to 62%.

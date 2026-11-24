@@ -2,19 +2,19 @@
 title: "Auditable Clinical Support with Decision Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-19T13:00:00+08:00"
+score: 78
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.23700"
-tags: ["Decision2Care", "临床决策", "可审计"]
+tags: ["Decision2Care", "急诊决策", "可审计"]
 ---
 
 # Auditable Clinical Support with Decision Agents
 
-论文提出Decision2Care决策智能体，546例急诊诊断准确率86.5%，每次2.2秒且可审计。
+提出决策智能体Decision2Care为每步每选项输出概率，546例急诊入院诊断准确率86.5%、中位2.2秒，用药医嘱更符合指南。
 
 [阅读原文](https://arxiv.org/abs/2611.23700)
 
 ## 内容
 
-arXiv:2611.23700v1 Announce Type: new
-Abstract: Clinicians reviewing a diagnostic work-up will ask what was considered at each step and why the assessment changed. Agents powered by free text can reach physician-level diagnostic accuracy, but their written reasoning does not always reflect the factors that went into the decision. Here, we present Decision2Care, a decision agent that works up the acutely ill patient without producing any text. A decision model assigns a probability to each permitted EHR action, and fixed rules carry out the most probable one. We evaluated Decision2Care on the records of 546 emergency admissions across 12 diseases. Decision2Care reached a diagnostic accuracy of 86.5%, compared with 86.1% for the MIRA-v2 agent, and required a median of 2.2 s per work-up, compared with 92-100 s. Each work-up tracked which options Decision2Care was considering at each step. In 10 of the 12 diseases, the differential diagnosis changed most at the test on which the guideline bases the diagnosis. Where Decision2Care was most confident after a single work-up, all but four of its diagnoses were correct (98.5%). We traced each of these four errors back to a single imaging report. Three of them were corrected when that report was removed. The same kind of decision was used to select the treatments, and Decision2Care's drug orders were judged guideline-adherent more often than MIRA-v2's. In emergency patients, its prediction of death was comparable to that of three intensivists on the same cases. In five of the eight intensive care cohorts, it exceeded the best of the three 24-h severity scores within 2-6 h of records. Our results show that decision agents can carry out clinical work-ups while recording the options, probabilities, and execution rules behind each action for audit.
+arXiv:2611.23700v2 Announce Type: replace
+Abstract: Emergency care requires auditable decisions, but a language-model agent just outputs text. We introduce Decision2Care, a decision agent that generates a probability for every option at each step. It diagnosed 546 emergency admissions across 12 diseases with 86.5% accuracy in a median of 2.2 s; language-model agents reached 86.1 to 91.7% but took more than 90 s. Its drug orders were judged guideline-adherent more often than documented first-day care and with about half as many records, it predicted death as well as three ICU clinicians. In the four cases where it was confident but wrong, we traced each decision to one imaging report. Our study suggests that an agent's work-up can be reviewed like a clinician's, motivating prospective trials.

@@ -2,19 +2,19 @@
 title: "RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-04T13:00:00+08:00"
+score: 79
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.03850"
-tags: ["RoboScope", "具身评测", "LIBERO"]
+tags: ["RoboScope Kit", "具身智能评测", "加速15.8倍"]
 ---
 
 # RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation
 
-提出统一具身策略评测框架RoboScope Kit，分离仿真与策略进程池，LIBERO-Long上500回合评测比官方快4.45倍。
+统一LIBERO与RoboTwin评测接口，四卡下5000回合RoboTwin评测从17.5小时降至66分钟。
 
 [阅读原文](https://arxiv.org/abs/2611.03850)
 
 ## 内容
 
-arXiv:2611.03850v1 Announce Type: cross
-Abstract: Simulation benchmarks are the standard way to compare robot policies, but each benchmark brings its own evaluator, observation layout, and action convention, and evaluation is slow: 500 RoboTwin Easy episodes with one simulator and one model on one GPU take 359.7 minutes. Profiling the official StarVLA evaluator shows that simulation occupies CPU cores while the GPU averages 14.3% utilization. RoboScope Kit wraps each model once in a Python class called a Policy, and each benchmark once in an adapter around the benchmark's own evaluator, so the benchmark's rules and scoring stay unchanged. Scheduling runs simulator workers and Policy replicas as separate pools, sizes both from measured probes, and shards work deterministically across GPU instances; runtime optimization renders only the observations an action-chunk Policy reads. Adapters cover six benchmark families. On LIBERO-Long with a StarVLA checkpoint on one 48 GiB RTX 4090, the concurrency search selects twelve simulator workers sharing three Policy replicas, which evaluate 500 episodes 4.45$\times$ faster than the official StarVLA evaluation with equivalent success rates, 2.78$\times$ faster than RLinf, and 1.52$\times$ faster than vla-eval at its tuned configuration. With CUDA MPS, which lets the replicas run their kernels concurrently, the search selects sixteen workers sharing four replicas, 6.16$\times$ faster than StarVLA, 3.85$\times$ faster than RLinf, and 2.10$\times$ faster than vla-eval. On RoboTwin Easy, four GPUs with chunk-boundary observation complete the 500 episodes in 14.4 minutes, 25.04$\times$ faster than the single-GPU baseline, with identical success outcomes and terminal steps.
+arXiv:2611.03850v2 Announce Type: replace-cross
+Abstract: Evaluating embodied-AI policies in closed loop across simulation benchmarks such as LIBERO and RoboTwin requires repeated integration, as each benchmark defines its own evaluator, observation layout, and action convention. Evaluation can also be slow: with a StarVLA checkpoint, the 5,000 episodes of RoboTwin Easy take 17.5 hours on four RTX PRO 5000 GPUs. Profiling the official StarVLA evaluators identifies two bottlenecks: alternating between one simulator and inference leaves the GPU at only 14.3% average utilization on LIBERO-Long, while rendering at every control step on RoboTwin means an action-chunk policy reads only one of every 16 rendered observations. We present RoboScope Kit, an evaluation toolkit that integrates each model and benchmark once through a unified interface, keeping each benchmark's native evaluator and scoring, and accelerates evaluation through two mechanisms. (1) Scheduling: simulator workers and policy replicas scale independently, with autotuning sizing both pools to each workload and host. (2) Runtime optimization: the simulation runtime skips unconsumed simulation and rendering work without changing the policy's inputs or outcomes. On a single RTX 4090, RoboScope Kit runs LIBERO-Long 6.2$\times$ faster and 500 RoboTwin Easy episodes 13.2$\times$ faster than StarVLA, and 2.1-7.3$\times$ faster than RLinf and vla-eval. Scaling to four RTX PRO 5000 GPUs, it evaluates all 5,000 RoboTwin Easy episodes in 66 minutes (15.8$\times$ faster). LIBERO-Long success rates stay within 0.3 percentage points of StarVLA, and every RoboTwin episode matches its exact outcome and terminal step.

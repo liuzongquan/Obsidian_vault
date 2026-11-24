@@ -2,19 +2,19 @@
 title: "Towards Foundation Decision Models: Drex"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 85
-published: "2026-11-11T13:00:00+08:00"
+score: 82
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.07854"
 tags: ["Drex", "决策模型", "RLAF"]
 ---
 
 # Towards Foundation Decision Models: Drex
 
-发布Drex系列四个开源决策模型（8B/9B/35B-A3B/27B），Decision Index 0.4.1达67.52，单请求183ms。
+发布Drex系列四个开源决策模型（8B至35B-A3B），不依赖自回归解码，Max在Decision Index 0.4.1上达67.52并单请求183毫秒响应。
 
 [阅读原文](https://arxiv.org/abs/2611.07854)
 
 ## 内容
 
-arXiv:2611.07854v2 Announce Type: replace
+arXiv:2611.07854v3 Announce Type: replace
 Abstract: Autoregressive approaches with large language models, such as long chain-of-thought reasoning, have become the default for new AI applications because they reach higher accuracy on a wide range of tasks. In production, however, they give inconsistent answers, require parsing of outputs, and add cost and latency. Decision models address this: given a question and a set of options supplied by the user, they return a probability distribution over the options without autoregressive decoding. We present Drex, a family of four open decision models with 8B (DLM), 9B (v1.5), 35B with 3B active (v2.0), and 27B (Max) parameters. Each request consists of a state (a document, record, or agent context, optionally with images) and questions about it, each asking for a choice among options, a yes/no judgment, or a score on an ordered scale. Training combines supervised fine-tuning with reinforcement learning from adjusted feedback (RLAF), plus vision tuning for Max. Ablations show that RLAF improves accuracy and that consistency losses improve robustness to option order. On Decision Index 0.4.1, Max sets a new state of the art among the decision models we compare (67.52 on the public suite vs. 60.70 for Jev 1.14.0). On Decision Bench v4, it is statistically tied with d3-turbo and GPT-6 Sol and trails Claude Opus 5.5 by 1.6 points, and it has the highest accuracy among decision models on DecideBench. Max answers a typical request in 183 ms, against about 2.0 s for GPT-6 Sol and 3.5 s for Claude Opus 5.5, and its outputs are stable under option reordering. All four models are open source: https://github.com/nace-ai/drex-decision-models

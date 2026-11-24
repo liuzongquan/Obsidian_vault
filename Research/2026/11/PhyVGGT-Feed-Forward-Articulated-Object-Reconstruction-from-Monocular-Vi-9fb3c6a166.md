@@ -3,18 +3,18 @@ title: "PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular V
 source: "arXiv Papers(cs.CV)"
 category: "Research"
 score: 82
-published: "2026-11-18T13:00:00+08:00"
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.22244"
 tags: ["PhyVGGT", "关节物体重建", "单目视频"]
 ---
 
 # PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular Videos
 
-基于冻结3D基础模型单次前向重建关节物体的部件与铰链参数，48帧视频仅需6.8秒，五个基准达SOTA。
+单次前向从单目视频重建关节物体部件与关节参数，仅用合成数据训练，48帧仅需6.8秒。
 
 [阅读原文](https://arxiv.org/abs/2611.22244)
 
 ## 内容
 
-arXiv:2611.22244v1 Announce Type: new
+arXiv:2611.22244v2 Announce Type: replace
 Abstract: Reconstructing an articulated object with its 3D movable parts, joint parameters and unseen articulation states from an uncalibrated monocular video is essential for robot manipulation and interactive digital twins. Existing per-scene optimisation methods require minutes to hours and external depth or camera poses, whereas feed-forward 3D foundation models reconstruct dense point maps in one pass without segmenting movable parts or inferring joints. Even on these monocular point maps, regressing or fitting continuous joints directly fails on casual videos, since cross-frame attention blurs moving part boundaries in deep layers, underestimates motion along the viewing ray and leaves continuous axes ill-conditioned under small opening angles. To address these challenges, we propose PhyVGGT, a single-pass framework on a frozen 3D foundation model that anchors moving-part matching and closed-form joint estimation to the undistorted geometry of the stationary base. First, our Part and Motion Decoder fuses intermediate per-frame tokens with global tokens and references part queries to a static-base query to segment 3D parts, align point maps on the static base and predict learned Bingham priors. Second, our Kinematic Inference Layer fits an orthogonal Manhattan frame to static surface normals, selects the joint axis in closed form under a Bingham posterior combining pairwise motion scatter with the learned priors, and solves a linear system for the hinge pivot to drive unseen states. Trained solely on synthetic data, PhyVGGT achieves state-of-the-art monocular performance across five benchmarks, outperforming FAMOS and monocular ArtiPoint, surpassing posed RGB-D ArtiPoint in median error, and running in 6.8 s per 48-frame video against hours of per-scene optimisation in Articulat3D. Project page: https://phyvggt.github.io.

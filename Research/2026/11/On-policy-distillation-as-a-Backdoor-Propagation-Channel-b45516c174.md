@@ -2,19 +2,19 @@
 title: "On-policy distillation as a Backdoor Propagation Channel"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-17T13:00:00+08:00"
+score: 79
+published: "2026-11-24T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.19207"
-tags: ["On-policy distillation", "后门传播", "安全风险"]
+tags: ["在线策略蒸馏", "后门传播", "教师模型"]
 ---
 
 # On-policy distillation as a Backdoor Propagation Channel
 
-揭示在策略蒸馏可将教师模型的条件后门以极少触发样本迁移至学生模型，并提出抑制该传播的训练方法。
+揭示SFT植入的条件后门可经在线策略蒸馏在极少触发样本下高效传给学生模型。
 
 [阅读原文](https://arxiv.org/abs/2611.19207)
 
 ## 内容
 
-arXiv:2611.19207v1 Announce Type: cross
+arXiv:2611.19207v2 Announce Type: replace-cross
 Abstract: On-policy distillation (OPD) is emerging as an important paradigm for the post training of large language models, improving student models by leveraging supervision generated online by teacher models. However, whether this process also transfers latent security risks from teacher models to student models remains insufficiently studied. In this work, we reveal a new security risk in which an attacker first implants a conditional backdoor into the teacher model through supervised fine tuning (SFT), after which OPD can transfer the backdoor to the student model with only an extremely small proportion of trigger prompt exposure. More concerningly, we find that such backdoor transfer is substantially stronger under OPD than under conventional distillation methods, suggesting that OPD may provide an efficient channel for propagating backdoors across models. Our mechanistic analysis shows that the backdoor signal is primarily transmitted through anomalous differences in the conditional probabilities produced by the teacher model for triggered and clean inputs, and is gradually internalized into the internal representations of the student model during training. Furthermore, we investigate how to suppress such anomalous conditional probability signals at the source of distillation supervision and, based on this analysis, propose an OPD training method tailored to this conditional backdoor propagation setting to mitigate the risk of backdoor transfer induced by untrusted teacher supervision.
