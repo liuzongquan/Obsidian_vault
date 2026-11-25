@@ -1,0 +1,20 @@
+---
+title: "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 83
+published: "2026-11-25T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.32954"
+tags: ["LoomKV", "KV缓存压缩", "无损压缩"]
+---
+
+# LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving
+
+提出LoomKV，在外部层级与GPU池做无损KV压缩，压缩层等效1.4倍容量，AgentX上吞吐提升2.7-3.6倍、首字延迟降低1.9-3.1倍。
+
+[阅读原文](https://arxiv.org/abs/2611.32954)
+
+## 内容
+
+arXiv:2611.32954v1 Announce Type: new
+Abstract: Large language model (LLM) serving engines offload the key/value (KV) cache from GPU memory to host DRAM and SSD so multi-turn and agent requests can reuse prompt prefixes. Capacity then limits service at two levels: external tiers govern prefix reuse before eviction, while the GPU KV pool bounds concurrent long requests, and lossy compression alters KV values and outputs. LoomKV brings lossless KV compression to both external tiers (tier mode) and the GPU pool (pool mode) on an unmodified engine. Using a calibrated per-head two-level 3-bit code over BF16 high bytes (sign and upper seven exponent bits), LoomKV stores BF16 KV at 0.71 of its raw size across nine models and FP8 KV at 0.85-0.87. In tier mode, TileStream writes exact-length records with length readback off the load path, leaving tier storage, eviction, and prefetch unchanged, and decompresses fetched records straight into scattered GPU pages. In pool mode, FragPack packs variable-length records into smaller shared-budget GPU pages read in place by a fused decode-attention kernel faster than FlashAttention-3 on BF16. Built with LMCache and vLLM, LoomKV makes compressed tiers act as 1.4x larger raw tiers on AgentX: across LMCache's LRU cliff, tier mode delivers 2.7-3.6x raw's goodput and 1.9-3.1x lower mean time-to-first-token (TTFT), shifts the cliff identically under other simulated replacement policies, and cuts repeated-prompt TTFT up to 1.7x via SSD-to-DRAM promotion. When tiers hold the working set, pool mode fits 1.31-1.34x as many GPU tokens, admitting 12 long requests with roughly raw's queue and goodput at 8. On an AI IDE trace where both tiers and the GPU pool are constrained, tier and pool modes raise goodput by 1.24x and 1.59x. Where raw capacity suffices, compression costs at most 2.2% throughput; tier mode is bit-exact with raw tiers, and pool mode matches FlashAttention-3's numerical accuracy.

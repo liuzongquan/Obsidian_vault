@@ -2,19 +2,19 @@
 title: "On Agentic Manipulation Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-20T13:00:00+08:00"
+score: 87
+published: "2026-11-25T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.09892"
 tags: ["AMP1", "机器人操作", "零样本"]
 ---
 
 # On Agentic Manipulation Policies
 
-论文显示通用AI模型直接操控机械臂的AMP1在RoboLab-120零样本达85.6%，远超VLA与WAM基线。
+提出AMP1通用智能体操作框架，零样本成功率85.6%，优于VLA和WAM策略。
 
 [阅读原文](https://arxiv.org/abs/2611.09892)
 
 ## 内容
 
-arXiv:2611.09892v3 Announce Type: replace-cross
+arXiv:2611.09892v4 Announce Type: replace-cross
 Abstract: Recent work on robot manipulation has focused on specialist policies trained on demonstrations. We show that generalist AI models can control manipulators more reliably than specialist policies such as vision-language-action models (VLAs) and world-action models (WAMs). We systematically analyze agentic manipulation policies (AMPs), in which a generalist AI model commands the manipulator directly, adapting its actions as the task unfolds. We present AMP1, a reference harness that runs unchanged across single-arm, bimanual, and mobile manipulation. AMP1 achieves state-of-the-art results on the RoboLab-120 and CaP-Gym benchmarks, with no demonstrations or task-specific training. On RoboLab-120, AMP1 reaches an 85.6% success rate zero-shot, compared to 49.2% and 42.9% for leading VLA and WAM policies. The agent succeeds zero-shot in 104 of 108 real-world trials spanning twelve tasks and three robot instances, reducing failure rates by 20x and 15x relative to strong VLA and WAM baselines. The basic harness supplies no grasping, pushing, or placing skills; the agent develops its own strategies, such as searching for hidden objects, using objects as tools, and calibrating its cameras. With the addition of a persistent memory store, the agent can also learn from experience: an augmented harness with a memory representation that is carried across episodes lowers the failure rate on RoboDojo bimanual manipulation tasks by 4.6x relative to zero-shot deployment. Our analysis suggests that AMPs are substantially more general and robust than specialist manipulation policies, providing a promising foundation for robot manipulation. See https://apple-aiml-research.github.io/ml-amp/ for code and videos.

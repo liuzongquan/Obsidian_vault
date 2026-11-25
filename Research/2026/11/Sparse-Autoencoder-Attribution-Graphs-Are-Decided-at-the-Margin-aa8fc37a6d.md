@@ -1,20 +1,20 @@
 ---
 title: "Sparse Autoencoder Attribution Graphs Are Decided at the Margin"
-source: "arXiv Papers(cs.CL)"
+source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-17T13:00:00+08:00"
+score: 77
+published: "2026-11-25T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.00606"
-tags: ["稀疏自编码器", "归因图", "TopK"]
+tags: ["稀疏自编码器", "归因图", "margin graph"]
 ---
 
 # Sparse Autoencoder Attribution Graphs Are Decided at the Margin
 
-指出SAE归因图忽略TopK阈值边缘效应，提出margin graph将预测激活误差中位数从0.739降至0.121。
+分析TopK稀疏自编码器归因图，提出边际图重选特征，系数变化预测误差中位数由0.739降至0.121。
 
 [阅读原文](https://arxiv.org/abs/2611.00606)
 
 ## 内容
 
-arXiv:2611.00606v2 Announce Type: replace-cross
-Abstract: Attribution graphs predict sparse autoencoder (SAE) ablations to first order on the active features, but a TopK SAE passes only its k largest preactivations, so small changes often swap active features. On five public TopK SAEs, zeroing one feature changes the active set of the next layer's SAE in 74% to 89% of cases. Our margin graph adds the first order change to every downstream preactivation, then selects the k largest again. On Pythia-70M the margin graph cuts the median error of predicted activations, relative to their exact change, from the attribution graph's 0.739 to 0.121, 84% lower. Exact recomputation of 48 interventions runs 3.5 times faster than the margin graph on our GPU. Patched into Pythia-70M with the clean reconstruction error, the margin graph's activations predict the change in the subject verb agreement logit difference with 1.95 times the attribution graph's mean error, on interventions above a fixed floor. Between seeds of our SAEs, which share one auxiliary loss coefficient, sparse feature maps recover 85% of a graph's squared norm on active features but 47% with each graph masked to its own, 38 percentage points less. Unmasking the inactive tenth nearest the TopK threshold recovers 73% of the masking loss, against 11% for a random tenth, so the margin to that threshold decides how ablations change activations and what graphs carry between seeds.
+arXiv:2611.00606v3 Announce Type: replace-cross
+Abstract: Interpretability research writes a language model's activation as a weighted sum of learned directions, called features. A sparse autoencoder (SAE) learns the features and gives each a coefficient, its weight in that sum. The SAE's encoder first gives every feature a score. A TopK SAE selects the k features with the largest positive scores and zeroes the rest. A feature's margin is how far its score must move before the selection changes. An intervention on one feature's coefficient changes the encoder scores of the SAE at the next layer. An attribution graph predicts that change from the scores' derivatives with respect to the coefficient, taken before the intervention. The graph keeps the original selection, so it misses every feature that enters or leaves. We propose the margin graph, which adds the predicted change to every score and selects again. When one feature is zeroed in a public pair of Pythia-70M SAEs, the median error of the predicted coefficient change, relative to the true change, falls from 0.739 for the attribution graph to 0.121 for the margin graph. Written back into the model, the margin graph's coefficients predict the change in the model's output on subject verb agreement less accurately than the attribution graph's. Selecting again better predicts which features change, but on the task and pair we tested, not the model's output.

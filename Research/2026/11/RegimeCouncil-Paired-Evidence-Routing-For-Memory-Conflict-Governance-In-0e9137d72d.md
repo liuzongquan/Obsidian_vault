@@ -2,19 +2,19 @@
 title: "RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-23T13:00:00+08:00"
+score: 82
+published: "2026-11-25T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.22113"
-tags: ["记忆冲突", "LLM Agent", "路由治理"]
+tags: ["记忆冲突", "LLM智能体", "路由仲裁"]
 ---
 
 # RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents
 
-提出RegimeCouncil治理LLM智能体记忆冲突，在30个LongMemEval等设置中优于固定局部或全局策略。
+提出RegimeCouncil路由，在隐藏有效性与延迟反馈下治理智能体记忆冲突，30个留出设置均优于固定策略。
 
 [阅读原文](https://arxiv.org/abs/2611.22113)
 
 ## 内容
 
-arXiv:2611.22113v2 Announce Type: replace
+arXiv:2611.22113v3 Announce Type: replace
 Abstract: Alongside memory storage and retrieval, a fundamental challenge in long-term LLM agent systems is how the agent should act when stored memories conflict with an evolving world. Facts often go stale without explicit deletion, so the conflict surfaces before the store is refreshed: delayed feedback shows that acting on one outdated record hurt, but not whether suppression should stay on that fact (a local policy) or extend to other stored facts (a global policy). Existing systems hard-code one of these scopes at design time. We formulate this online choice, under hidden validity and delayed feedback, as memory conflict governance, and propose RegimeCouncil, a lightweight router that keeps both scopes as advisors and arbitrates between them without retraining the LLM. Each memory-assisted response is scored against a no-memory anchor, by off-path paired comparison or by inverse-propensity estimation from the executed action alone. A Local Advisor tracks only the queried fact, a Global Advisor pools recent outcomes across the store, and an asymmetric Meta Governor follows Local by default, switching to Global only when pooling yields a strictly positive recent utility margin. We prove that using delayed outcomes escapes the prompt-only regret floor, that neither fixed scope suffices alone, and that this margin gate switches within bounded time. On LongMemEval streams, historical drift in TempLAMA and TAQA, delays $\tau \in [1, 96]$, and sparse or bandit feedback, with Qwen3-30B-A3B and GPT-4o, RegimeCouncil outperforms the better fixed scope in all 30 held-out settings, by 5.2-7.3 points on disagreement episodes and +27.9 points over standalone cold-start fallback under clustered shifts, while cutting harmful stale-memory use at microsecond overhead.
