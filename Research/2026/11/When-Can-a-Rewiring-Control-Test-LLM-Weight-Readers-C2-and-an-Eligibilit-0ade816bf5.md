@@ -1,16 +1,16 @@
 ---
 title: "When Can a Rewiring Control Test LLM Weight Readers? C2 and an Eligibility Protocol"
-source: "arXiv Papers(cs.CL)"
+source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-24T13:00:00+08:00"
+published: "2026-11-25T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.29120"
-tags: ["C2反事实", "权重读取", "资格协议"]
+tags: ["C2", "权重读取", "可解释性"]
 ---
 
 # When Can a Rewiring Control Test LLM Weight Readers? C2 and an Eligibility Protocol
 
-提出置换末层线性读出列的C2反事实及资格协议，用于区分LLM读权重时是识别指纹还是真实计算，多数自然场景不满足条件。
+论文提出 C2 反事实置换方法区分 LLM 读权重时是计算还是指纹识别，并给出准入协议。
 
 [阅读原文](https://arxiv.org/abs/2611.29120)
 

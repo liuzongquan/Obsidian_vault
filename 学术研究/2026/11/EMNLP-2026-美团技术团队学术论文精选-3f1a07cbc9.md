@@ -5,12 +5,12 @@ category: "学术研究"
 score: 80
 published: ""
 link: "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"
-tags: ["EMNLP 2026", "Latent-GRPO", "LTS-Agent"]
+tags: ["EMNLP 2026", "LTS-Agent", "Latent-GRPO"]
 ---
 
 # EMNLP 2026 | 美团技术团队学术论文精选
 
-美团技术团队精选 12 篇 EMNLP 2026 主会长文，涵盖流式语音推理框架 LTS-Agent 与 Latent-GRPO 等。
+美团技术团队精选 EMNLP 2026 的12篇主会长文，涵盖流式语音推理、自验证强化学习等方向。
 
 [阅读原文](https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html)
 

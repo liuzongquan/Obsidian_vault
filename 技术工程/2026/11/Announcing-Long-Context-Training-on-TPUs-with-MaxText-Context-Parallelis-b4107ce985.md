@@ -10,7 +10,7 @@ tags: ["MaxText", "上下文并行", "1400万token"]
 
 # Announcing Long-Context Training on TPUs with MaxText Context Parallelism
 
-MaxText v0.2.4 通过四种上下文并行策略，在 Cloud TPU 上实现最长 1400 万 token 的长上下文训练。
+MaxText 支持在 Cloud TPU 上训练最长1400万 token 上下文，提供四种上下文并行策略与 Splash Attention 内核。
 
 [阅读原文](https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/)
 

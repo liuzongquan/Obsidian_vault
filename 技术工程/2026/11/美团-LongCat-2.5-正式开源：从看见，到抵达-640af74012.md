@@ -5,12 +5,12 @@ category: "技术工程"
 score: 90
 published: ""
 link: "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"
-tags: ["LongCat-2.5", "1.6万亿参数", "MIT开源"]
+tags: ["LongCat-2.5", "MIT开源", "1.6万亿参数"]
 ---
 
 # 美团 LongCat-2.5 正式开源：从看见，到抵达
 
-美团以 MIT 协议开源原生多模态模型 LongCat-2.5，总参数 1.6 万亿、激活 480 亿，支持百万上下文与 W4A4 推理。
+美团正式开源原生多模态模型 LongCat-2.5，总参数1.6万亿、激活480亿、支持百万上下文与 W4A4 推理。
 
 [阅读原文](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)
 
