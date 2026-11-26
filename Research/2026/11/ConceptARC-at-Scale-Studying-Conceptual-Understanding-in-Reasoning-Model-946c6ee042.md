@@ -2,19 +2,19 @@
 title: "ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-05T13:00:00+08:00"
+score: 82
+published: "2026-11-26T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.06732"
-tags: ["ConceptARC-100", "抽象推理", "推理模型"]
+tags: ["ConceptARC", "抽象推理", "ARC生成器"]
 ---
 
 # ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models
 
-发布ConceptARC-100，1600个按16个概念生成并人工审核的ARC任务，分析推理模型的抽象能力。
+构建ConceptARC-100含1600个任务，评测推理模型的抽象概念理解与内部表示。
 
 [阅读原文](https://arxiv.org/abs/2611.06732)
 
 ## 内容
 
-arXiv:2611.06732v1 Announce Type: new
+arXiv:2611.06732v2 Announce Type: replace
 Abstract: Large reasoning models (LRMs) perform well on challenging benchmarks, yet it remains unclear whether they form generalizable abstractions across conceptually related reasoning tasks. The Abstraction and Reasoning Corpus (ARC) provides a controlled testbed for studying abstraction, requiring solvers to infer transformation rules over two-dimensional grids from a small set of examples. While ARC evaluates rule abstraction within individual tasks, different tasks may share higher-level structure despite requiring different transformations$\unicode{x2014}$for example, several tasks may involve reasoning about objects contained within other objects. Benchmarks such as ConceptARC capture this structure by grouping ARC-style tasks into recurring spatial and semantic concepts, but they often contain only a few manually constructed tasks per concept. We introduce ConceptARC at Scale, a generator for creating thousands of ARC-style tasks targeting a specific concept. Using this generator, we construct ConceptARC-100, a dataset of 1,600 new, manually reviewed tasks, with 100 tasks for each of the 16 concepts defined by ConceptARC$\unicode{x2014}$ten times the size of the original benchmark. We evaluate a range of recent LRMs and models trained from scratch on ConceptARC-100 to characterize which concepts they solve reliably and where they struggle. We further analyze the models' internal representations and find clear semantic structure: task representations cluster according to the operations applied to objects, such as recoloring, removal, or translation, even when realized through substantially different rules and scenarios. Together, our results suggest that models form stable abstractions of transformation operations that generalize across diverse tasks.

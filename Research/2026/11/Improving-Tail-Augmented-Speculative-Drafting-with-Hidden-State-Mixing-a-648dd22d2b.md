@@ -1,0 +1,20 @@
+---
+title: "Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.34092"
+tags: ["HSM", "EAGLE-3", "投机解码"]
+---
+
+# Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach
+
+提出训练期隐状态混合与梯度截断两种方法缓解投机草稿器训练推理不匹配，冻结骨干下平均接受长度最高提升52.2%。
+
+[阅读原文](https://arxiv.org/abs/2611.34092)
+
+## 内容
+
+arXiv:2611.34092v1 Announce Type: cross
+Abstract: Multi-token prediction (MTP) modules and EAGLE-style drafters support efficient speculative decoding by reusing target-model hidden states. Their autoregressive use, however, introduces a training-inference mismatch: training supplies sequences of hidden states from the backbone or a single MTP step, whereas inference attends to a target-model prefix followed by a growing tail of recurrently generated MTP states. EAGLE-3's training-time test (TTT) explicitly simulates this behavior during training, at the cost of additional memory and specialized attention masks. We introduce two training-only methods for improving autoregressive drafting. Hidden State Mixing (HSM) samples among backbone and MTP hidden states aligned to the same prediction target, exposing the drafter to mixtures of states from different MTP steps without explicitly simulating inference. Hidden State Gradient Detach (HSGD) is a regularization method that stochastically blocks gradients through hidden state and embedding pathways while preserving the forward computation. Neither method adds inference cost. In joint pretraining followed by supervised fine-tuning, HSGD yields the highest acceptance rates at early draft positions, while HSM performs best later in the draft. These acceptance rate trends favor HSM for long-draft-length serving and HSGD for short-draft-length serving. Furthermore, across four Nemotron models and DeepSeek-V4-Pro, HSM-based MTP boosting with a frozen backbone improves mean acceptance length by up to 52.2% over the co-trained MTP. For EAGLE-3 drafters, HSM offers competitive acceptance with TTT, with 48% lower peak reserved training memory in a four-step Qwen3-8B comparison. HSM implementations are publicly available in Megatron-LM and NVIDIA Model Optimizer.

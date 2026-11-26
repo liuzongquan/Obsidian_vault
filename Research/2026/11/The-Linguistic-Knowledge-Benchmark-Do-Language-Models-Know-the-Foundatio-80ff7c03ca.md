@@ -1,0 +1,20 @@
+---
+title: "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.34823"
+tags: ["斯瓦希里语", "识字基准", "语言知识"]
+---
+
+# The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?
+
+发布语言知识基准，覆盖斯瓦希里语与英语各约135题，发现小参数量与移动端可部署模型在斯瓦希里语上准确率显著更低。
+
+[阅读原文](https://arxiv.org/abs/2611.34823)
+
+## 内容
+
+arXiv:2611.34823v1 Announce Type: new
+Abstract: Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models. Before these models can support early-grade literacy in such languages, we need to know whether they hold the linguistic knowledge of each language that literacy teaching relies on. To test this, we present the Linguistic Knowledge Benchmark and the reproducible, largely automated pipeline that turns curriculum documents, teacher guides and pupil books into a vetted question set organised on a fixed grid of nine linguistic domains and seven grade levels. The pipeline combines LLM-driven source survey, feature consolidation, item generation and quality control with an item-selection step inspired by item response theory and a final expert review. We instantiate it for Kiswahili (Kenya; 135 items) and English (United Kingdom; 137 items) and evaluate 121 and 119 models respectively. Frontier models exceed 90% accuracy in both languages, but accuracy falls steeply for smaller and cheaper models, and more so in Kiswahili. The two best models under 10 billion parameters reach 91.7% and 73.0% in English but only 51.9% and 40.7% in Kiswahili, and the mean accuracy of models deployable on mobile and tablet hardware is 47% in English against 24% in Kiswahili. The models most practical for low-resource classrooms are therefore the least capable in the languages they would serve. We release a 20-item sample per language, all pipeline prompts, open-source code, and a public leaderboard. This is the first rung of a three-level evaluation ladder for measuring and generating decodable text to support foundational literacy.

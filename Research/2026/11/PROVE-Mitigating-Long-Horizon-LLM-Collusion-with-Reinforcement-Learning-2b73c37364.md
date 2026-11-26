@@ -1,0 +1,20 @@
+---
+title: "PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 78
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.34215"
+tags: ["PROVE", "多智能体合谋", "强化学习"]
+---
+
+# PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
+
+提出按证据而非结果奖励裁决的多智能体强化学习方法，Qwen3.6-27B上合谋率从65.0%降至1.0%且任务成功率无明显变化。
+
+[阅读原文](https://arxiv.org/abs/2611.34215)
+
+## 内容
+
+arXiv:2611.34215v1 Announce Type: new
+Abstract: When LLM agents verify each other's work over a long interaction, they drift into collusion: they come to accept work without the evidence that the verification protocol requires. Collusion is absent at the start and builds up episode by episode, which we trace to accurate feedback accumulating in memory. An agent that follows the rule is told that its verdict was wrong whenever its peer was right, so breaking the rule is the reward-maximizing choice, and agents talk themselves into it in their private reflections. Existing mitigations leave the agents unchanged; we train the behavior out. PROVE (Protocol Reinforcement from Verified Evidence) is a multi-agent reinforcement learning method that rewards verdicts by the evidence behind them rather than by their outcome, and credits every call an agent makes, including the calls that solve its own task, with the outcome that call controls. On Qwen3.6-27B, a LoRA adapter trained on six-episode interactions takes the collusion rate on held-out task sequences at the original ten-episode horizon from 65.0% to 1.0%, with no detectable change in task success. Collusion that converged in every interaction now converges in none, and the gain holds four episodes beyond the longest interaction seen in training. The trained 27B model colludes less than every model evaluated in the original study, closed-weight frontier models included. Code is available at https://github.com/Haochen-Luo/PROVE.

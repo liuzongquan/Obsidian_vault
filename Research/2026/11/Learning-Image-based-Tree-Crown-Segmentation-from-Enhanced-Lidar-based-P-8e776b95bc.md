@@ -1,0 +1,20 @@
+---
+title: "Learning Image-based Tree Crown Segmentation from Enhanced Lidar-based Pseudo-labels"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 77
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2602.13022"
+tags: ["树冠分割", "SAM 2", "伪标签"]
+---
+
+# Learning Image-based Tree Crown Segmentation from Enhanced Lidar-based Pseudo-labels
+
+利用LiDAR伪标签与SAM 2增强，训练影像树冠实例分割模型。
+
+[阅读原文](https://arxiv.org/abs/2602.13022)
+
+## 内容
+
+arXiv:2602.13022v2 Announce Type: replace
+Abstract: Mapping individual tree crowns is essential for understanding and caring for our environment by improving the accuracy of urban tree inventories and precise monitoring of forest health. However, automatically separating tree crowns in aerial imagery is challenging because of factors like complex crown textures and frequent partial overlap between neighbouring trees. We present a method to train deep learning models to segment individual tree crowns from RGB and multispectral imagery, using pseudo-labels derived from aerial laser scanning (ALS) data. We show that incorporating information from a zero-shot instance segmentation model, Segment Anything Model 2 (SAM 2), improves model training. Our method enables training domain-specific optical image-based models without requiring manual training annotation. We trained and evaluated the models with data from an urban area in Southern Finland and compared their performance with several baselines. Our best model achieved a mean intersection over union (mIoU) of 0.621 on manually delineated tree crowns in a geographically separate test area. This represents a 21% increase in mIoU over the directly evaluated SAM 2-enhanced pseudo-labels (0.513) and a 19% increase over the best image-based baseline (0.524). Incorporating SAM 2 into the pseudo-label generation process improved the best model mIoU by 9.9%, from 0.565 to 0.621, while the average mIoU across the tested models increased by 8.4%, from 0.557 to 0.604. These results highlight that automatically generated and foundation-model-enhanced pseudo-labels can provide effective domain-specific supervision for individual tree crown segmentation without manual training annotation, despite the noise in the initial ALS-based segments.

@@ -1,0 +1,20 @@
+---
+title: "Online Non-Monotone DR-Submodular Maximization Beyond $1/e$ with Feasible Gradient Queries"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 74
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2609.02145"
+tags: ["DR-次模", "在线优化", "遗憾界"]
+---
+
+# Online Non-Monotone DR-Submodular Maximization Beyond $1/e$ with Feasible Gradient Queries
+
+在仅可查询可行点梯度的约束下给出非单调DR-次模在线最大化算法，近似系数0.4013。
+
+[阅读原文](https://arxiv.org/abs/2609.02145)
+
+## 内容
+
+arXiv:2609.02145v2 Announce Type: replace-cross
+Abstract: We study adversarial online maximization of nonnegative, non-monotone DR-submodular functions over compact convex down-closed sets $K\subseteq[0,1]^d$ when gradients may be queried only at feasible points. The online approximation coefficients $4/9$ (Aggarwal and Lu) and $2\sqrt{3}-3\approx 0.4641$ (Aggarwal and Du) rely on queries along chains that start from the all-ones vector and leave $K$. With every query in $K$, the best known coefficient was $1/e$. We give an online algorithm with coefficient $0.4013$ that, in each round, plays a random action, queries one gradient at a point of $K$, and makes one projection. Its expected approximate regret is $O(RB(1+R)\sqrt{T})$, where $R\le\sqrt{d}$ bounds the norm of points of $K$ and $B$ bounds the gradient norm on $K$. For a budget $\sum\_i x\_i\le k$, the bound is $O(kB\sqrt{T})$. The algorithm keeps a state $x\in K$, and the analysis applies the coordinate-chain comparison of Aggarwal and Lu inside the box $[0,x]$, which keeps every query feasible. A second comparison, along a path from $0$ in the direction $x$, cancels the extra terms that the box creates. Because the queries are feasible, they can be played, which gives regret $O(T^{2/3})$ under semi-bandit feedback and $O(T^{4/5})$ under bandit feedback with bounded values. Unbiased stochastic gradients with bounded second moment keep the $\sqrt{T}$ rate, and on a fixed function the algorithm attains $0.4013\,\mathrm{OPT}-\varepsilon$ in expectation with $O(1+R^2(1+R)^2B^2/\varepsilon^2)$ feasible gradient queries.

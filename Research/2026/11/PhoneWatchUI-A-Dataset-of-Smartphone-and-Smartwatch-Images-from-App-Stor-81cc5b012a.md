@@ -1,0 +1,20 @@
+---
+title: "PhoneWatchUI: A Dataset of Smartphone and Smartwatch Images from App Stores"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 76
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.33196"
+tags: ["PhoneWatchUI", "智能手表", "GUI数据集"]
+---
+
+# PhoneWatchUI: A Dataset of Smartphone and Smartwatch Images from App Stores
+
+发布PhoneWatchUI数据集，含约96.6万张手机与智能手表应用商店图片。
+
+[阅读原文](https://arxiv.org/abs/2611.33196)
+
+## 内容
+
+arXiv:2611.33196v1 Announce Type: cross
+Abstract: Smartwatch apps are unique as they must condense functionality into a tiny screen of a few square centimeters. Yet, public GUI datasets are almost exclusively phone- or web-centric. We present PhoneWatchUI: 966.2k publisher-curated gallery image records from 72k store-specific app IDs on the US Apple App Store and Google Play, collected during October 2026. The Apple App Store part covers 37.6k apps with explicit Apple Watch platform metadata: 143.8k watch and 212.2k phone images labeled by their source galleries. The Google Play part covers 34.3k keyword-selected apps and 610.2k gallery images, provisionally labeled as watch, phone, or others by aspect ratio. Image records link to app metadata (title, description, category, ratings, developer, price) and retain source URLs, device-label provenance, and dimensions where available. We describe the dataset composition, image properties, and limitations. PhoneWatchUI enables research on cross-device GUI adaptation, wearable GUI retrieval and generation, as well as app-store analysis that links textual claims to visual evidence. Dataset is available at: https://huggingface.co/datasets/Jl-wei/PhoneWatchUI

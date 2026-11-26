@@ -1,0 +1,20 @@
+---
+title: "VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 84
+published: "2026-11-26T13:00:00+08:00"
+link: "https://arxiv.org/abs/2605.06068"
+tags: ["VibeServe", "编码Agent", "LLM服务系统"]
+---
+
+# VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?
+
+提出VibeServe由编码Agent端到端生成服务系统，397B MoE上goodput达调优SGLang的2.3倍。
+
+[阅读原文](https://arxiv.org/abs/2605.06068)
+
+## 内容
+
+arXiv:2605.06068v3 Announce Type: replace
+Abstract: For years, we have built LLM serving systems like any other critical infrastructure, with a single general-purpose stack hand-tuned over many engineer-years to support every model and workload. In this paper, we instead let coding agents build bespoke serving systems for different usage scenarios. We propose VibeServe, the first agentic loop that generates entire LLM serving stacks end-to-end. VibeServe uses an outer loop to plan and track the search over system designs, and an inner loop to implement candidates, check correctness, and measure performance on the target benchmark. In standard serving settings, VibeServe matches vLLM and SGLang on Llama-3.1-8B, and delivers 2.3x the goodput of a tuned SGLang for a 397B MoE model on four AMD MI300As. In five non-standard scenarios, VibeServe outperforms existing systems by exploiting opportunities that generic systems miss, spanning non-standard model architectures, workload knowledge, and hardware-specific optimizations. Together, these results show that coding agents can construct and specialize competitive serving systems across heterogeneous deployment targets. Code is available at https://github.com/uw-syfi/vibesys.
