@@ -3,18 +3,18 @@ title: "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-25T13:00:00+08:00"
+published: "2026-11-26T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.32316"
 tags: ["ASTERISM", "多图基准", "CICA"]
 ---
 
 # ASTERISM: Do Multimodal LLMs Actually Look at All the Images?
 
-审计19个多图基准发现24.2%题目单图即可作答，据此构建18.7k题ASTERISM并提出跨图信用分配。
+论文审计19个多图基准发现24.2%题目可由单图作答，构建ASTERISM基准并提出跨图信用分配CICA提升2.6-6.0分。
 
 [阅读原文](https://arxiv.org/abs/2611.32316)
 
 ## 内容
 
-arXiv:2611.32316v1 Announce Type: cross
+arXiv:2611.32316v2 Announce Type: replace-cross
 Abstract: Multi-image benchmarks aim to test whether a multimodal large language model (MLLM) combines evidence across images, but many of their items can be answered from a single image. Across about 33k items from 19 public benchmarks, our audit and a two-stage single-image filter find that one image or the question alone settles 24.2% of them. On these items, MLLMs recover from one image a median 78% of the accuracy that all images add over the text alone, so these items reward answering from one image, which we call the single-image shortcut. MLLMs take this shortcut even on items where one image is not enough. On such items, most of their wrong answers repeat an answer they give from one image, at a rate well above chance. We build ASTERISM, to our knowledge the largest audited multi-image benchmark, from these 19 benchmarks by keeping their items that need more than one image. Its 18.7k items, 2.0k of them corrected or rewritten, share one format, one scorer and seven task categories. We also release ASTERISM-Train with 49k training items and ASTERISM-Lite, a hard subset whose items we manually verify one by one. On ASTERISM-Lite, the strongest proprietary MLLM scores 68%. Reinforcement learning with verifiable rewards (RLVR), now common in MLLM post-training, rewards the shortcut as well, because a correct answer read off one image earns as much reward as one that combines images. In line with this, existing RLVR objectives add little to the ASTERISM score. To stop rewarding the shortcut in training as ASTERISM does in evaluation, we propose cross-image credit assignment (CICA), an extension of RLVR that moves the credit toward the tokens that need more than one image. On three open-source MLLMs, CICA raises the ASTERISM score by 2.6 to 6.0 points, more than twice the gain of each general and vision-specific RL objective trained on the same data.

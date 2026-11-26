@@ -2,15 +2,15 @@
 title: "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路"
 source: "美团技术团队"
 category: "学术研究"
-score: 78
+score: 82
 published: ""
 link: "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"
-tags: ["AutoResearch", "图探索", "自进化系统"]
+tags: ["AutoResearch", "CyclicGraph", "算法自进化"]
 ---
 
 # 从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路
 
-美团分享AutoResearch自进化系统三次架构重构，两个项目中单任务耗时较人工降约85%和83%。
+美团分享AutoResearch自进化系统三次架构重构，单任务耗时较人工基线减少约85%与83%，一方案已上线。
 
 [阅读原文](https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html)
 

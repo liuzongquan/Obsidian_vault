@@ -3,14 +3,14 @@ title: "MongoDB Mastra Integration Adds Hybrid Search, Auto Embedding, and Reran
 source: "MongoDB Blog"
 category: "综合"
 score: 75
-published: "2026-11-24T23:17:15+08:00"
+published: "2026-11-26T00:56:10+08:00"
 link: "https://www.mongodb.com/company/blog/product-release-announcements/mastra-integration-adds-hybrid-search-auto-embedding-reranking"
-tags: ["Mastra", "混合检索", "自动向量化"]
+tags: ["Mastra v1.28", "混合检索", "自动向量化"]
 ---
 
 # MongoDB Mastra Integration Adds Hybrid Search, Auto Embedding, and Reranking
 
-MongoDB与Mastra集成将混合检索、自动向量化、预过滤与原生重排合并为一次查询。
+MongoDB与Mastra v1.28集成，将混合检索、自动向量化、预过滤与重排合并到单条查询。
 
 [阅读原文](https://www.mongodb.com/company/blog/product-release-announcements/mastra-integration-adds-hybrid-search-auto-embedding-reranking)
 
@@ -18,13 +18,13 @@ MongoDB与Mastra集成将混合检索、自动向量化、预过滤与原生重�
 
 Builders use Mastra, an open-source TypeScript framework, to create increasingly capable agents with MongoDB. But preparing retrieval for those agents can mean copying operational data into a separate collection, generating and syncing embeddings, merging semantic and keyword results, reranking, and fetching full records: a lot of code to maintain, and a lot of places for data to drift.
 
-Today, we're bringing all of it into a single query in Mastra: Hybrid Search now works together with Automated Embedding, BYOC, pre-filtering, and Native Reranking to return the most relevant full documents from your existing collection, with no separate copy or sync job.
+Today, we're bringing all of it into a single query in Mastra (v1.28): Hybrid Search now works together with Automated Embedding, BYOC, pre-filtering, and Native Reranking to return the most relevant full documents from your existing collection, with no separate copy or sync job.
 
 Here's what each piece does:
 
 * **Hybrid Search** combines [semantic and keyword matching](https://www.mongodb.com/resources/products/capabilities/hybrid-search) in one query, so your application doesn’t have to coordinate separate searches.
 * [**Automated Embedding**](https://www.mongodb.com/company/blog/product-release-announcements/unlocking-ai-search-introducing-automated-embedding-in-mongodb-vector-search) generates and maintains embeddings for text fields and queries, removing application-side embedding and synchronization work.
-* **Bring Your Own Collection (BYOC)** lets Mastra search your original MongoDB collection and return full documents, avoiding the need for a separate retrieval copy, ID tracking, and follow-up fetches. If you are starting a new Mastra application, we recommend using BYOC so that Mastra can query your operational data, rather than creating a separate copy for semantic search and retrieval.
+* **Bring Your Own Collection (BYOC)** lets Mastra search your existing MongoDB collection and return full documents, avoiding the need for a separate retrieval copy, ID tracking, and follow-up fetches. If you are starting a new Mastra application, we recommend using BYOC so that Mastra can query your operational data, rather than creating a separate copy for semantic search and retrieval.
 * **Pre-filtering** narrows vector search candidates inside $vectorSearch, using fields you declare in filterFields, and applies the same filter to keyword results, helping keep results focused as your collections grow.
 * **Native Reranking** reorders search candidates to surface the most relevant results.
 
@@ -71,7 +71,7 @@ A hybrid search call combining all these features looks like this:
 
 ## Get started with hybrid search and Automated Embedding in Mastra
 
-Install the latest MongoDB integration for Mastra to start using these features today:
+Install the latest MongoDB integration for Mastra (available from v1.28) to start using these features today:
 
 Have a look at the [Automated Embedding docs](https://www.mongodb.com/docs/vector-search/crud-embeddings/automated-embedding/) to check the requirements.
 

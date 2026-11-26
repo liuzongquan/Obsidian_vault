@@ -10,7 +10,7 @@ tags: ["AI Edge Gallery", "端侧ASR", "Gemini Nano"]
 
 # On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery
 
-Google AI Edge Gallery新增离线端侧语音识别与合成，可与Gemini Nano、Gemma 4本地串联。
+Google AI Edge Gallery新增离线端侧语音识别与合成，可与Gemini Nano、Gemma 4等端侧模型组合使用。
 
 [阅读原文](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/)
 
