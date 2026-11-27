@@ -2,15 +2,15 @@
 title: "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.28202"
-tags: ["AFK-Bench", "实时游戏Agent", "AutoPILOT"]
+tags: ["AutoPILOT", "实时游戏", "AFK-Bench"]
 ---
 
 # AutoPILOT: A Visual Agent Harness for Real-Time Gameplay
 
-提出AutoPILOT让模型调用中写闭环控制器，实时游戏成功率68.6%对VISTA 38.3%。
+提出让模型可发送宏或闭环控制器的harness AutoPILOT，在AFK-Bench上实时成功率68.6%对VISTA的38.3%。
 
 [阅读原文](https://arxiv.org/abs/2611.28202)
 

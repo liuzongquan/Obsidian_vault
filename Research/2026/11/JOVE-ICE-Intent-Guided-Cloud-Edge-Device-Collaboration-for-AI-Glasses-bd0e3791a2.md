@@ -2,15 +2,15 @@
 title: "JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33735"
-tags: ["JOVE ICE", "AI眼镜", "意图路由"]
+tags: ["JOVE ICE", "AI眼镜", "端云协同"]
 ---
 
 # JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses
 
-提出意图引导的云边端协同框架JOVE ICE，将请求按意图路由到眼镜、手机与云，首token时间降低约13%、token用量减少逾11%。
+论文提出意图引导的AI眼镜端-边-云协同框架，在三个基准上首token时间降约13%、token用量降超11%。
 
 [阅读原文](https://arxiv.org/abs/2611.33735)
 

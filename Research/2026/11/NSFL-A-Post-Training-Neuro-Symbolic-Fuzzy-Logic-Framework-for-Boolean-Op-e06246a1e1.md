@@ -2,15 +2,15 @@
 title: "NSFL: A Post-Training Neuro-Symbolic Fuzzy Logic Framework for Boolean Operators in Neural Embeddings"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.10604"
-tags: ["NSFL", "布尔检索", "模糊逻辑"]
+tags: ["NSFL", "神经符号", "布尔检索"]
 ---
 
 # NSFL: A Post-Training Neuro-Symbolic Fuzzy Logic Framework for Boolean Operators in Neural Embeddings
 
-提出免训练神经符号模糊逻辑框架，为稠密检索注入布尔算子，QUEST上mAP@100最高提升81%。
+提出免训练NSFL框架，把模糊逻辑引入嵌入空间做布尔检索，mAP最高提升81%。
 
 [阅读原文](https://arxiv.org/abs/2604.10604)
 

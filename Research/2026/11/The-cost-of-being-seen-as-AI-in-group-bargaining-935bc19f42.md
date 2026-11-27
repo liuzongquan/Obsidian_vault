@@ -2,15 +2,15 @@
 title: "The cost of being seen as AI in group bargaining"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34322"
-tags: ["AI身份", "议价实验", "收益差"]
+tags: ["AI身份", "群体博弈", "薪酬差距"]
 ---
 
 # The cost of being seen as AI in group bargaining
 
-2234人参与的三人议价实验中，被标注为AI的玩家每轮收益比标注为人类的低约18%。
+论文用2234人三人多数决博弈实验发现，被标记为AI的玩家每轮收益约低18%。
 
 [阅读原文](https://arxiv.org/abs/2611.34322)
 

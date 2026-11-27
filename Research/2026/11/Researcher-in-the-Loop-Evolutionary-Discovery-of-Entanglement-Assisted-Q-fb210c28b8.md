@@ -2,15 +2,15 @@
 title: "Researcher-in-the-Loop Evolutionary Discovery of Entanglement-Assisted Quantum Code Families"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.41183"
-tags: ["EAQECC", "LLM程序演化", "量子纠错码"]
+tags: ["LLM程序进化", "量子纠错码", "Lean验证"]
 ---
 
 # Researcher-in-the-Loop Evolutionary Discovery of Entanglement-Assisted Quantum Code Families
 
-结合LLM程序演化与人工验证发现纠缠辅助量子码族，填补54个表格空缺。
+构建研究者参与的LLM程序进化流程，发现纠缠辅助量子码家族并由Lean验证代数核心，填补54个表格空缺。
 
 [阅读原文](https://arxiv.org/abs/2610.41183)
 

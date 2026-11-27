@@ -2,15 +2,15 @@
 title: "DosePET: An Open-Source Dataset with 2100 Radiation Dose Maps for PET/CT"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34008"
-tags: ["DosePET", "PET/CT", "辐射剂量"]
+tags: ["DosePET", "剂量图", "PET/CT"]
 ---
 
 # DosePET: An Open-Source Dataset with 2100 Radiation Dose Maps for PET/CT
 
-发布DosePET开源数据集，含2100例PET/CT蒙特卡洛吸收剂量图、117个器官掩码及剂量学报告，支持内照射剂量AI研究。
+开源DosePET数据集，含2100例蒙特卡洛生成的PET/CT吸收剂量图与117个器官掩膜。
 
 [阅读原文](https://arxiv.org/abs/2611.34008)
 

@@ -2,15 +2,15 @@
 title: "Digital sovereignty in professional translation workflows: a case study of migrating from Windows to Linux"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 66
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.41561"
 tags: ["数字主权", "翻译工作流", "Linux迁移"]
 ---
 
 # Digital sovereignty in professional translation workflows: a case study of migrating from Windows to Linux
 
-案例研究职业翻译工作流从Windows迁移到Linux，用本地可运行核心与本地TranslateGemma实现控制、连续性与退出三项主权原则。
+案例研究译者工作站从Windows迁至Linux，以本地TranslateGemma等工具重建工作流。
 
 [阅读原文](https://arxiv.org/abs/2610.41561)
 

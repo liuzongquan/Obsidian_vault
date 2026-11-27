@@ -2,15 +2,15 @@
 title: "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34539"
-tags: ["医患沟通", "LLM标注", "临床信息学"]
+tags: ["患者门户消息", "沟通行为", "标注框架"]
 ---
 
 # EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages
 
-提出EPPC-CARE分阶段标注医患消息中的沟通行为，三元组F1平均提升2.9个百分点。
+论文提出EPPC-CARE框架，对医患安全消息做分阶段层级标注，最佳Triplet F1达64.4%。
 
 [阅读原文](https://arxiv.org/abs/2611.34539)
 

@@ -2,15 +2,15 @@
 title: "BLADE: Better Language Answers through Dialogue and Explanations"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.03236"
 tags: ["BLADE", "RAG助教", "引用对话"]
 ---
 
 # BLADE: Better Language Answers through Dialogue and Explanations
 
-提出BLADE基于课程资料RAG的对话助教，先给引用线索而非直接答案，课程实验显示仅用BLADE时测验成绩最高。
+提出BLADE课程RAG对话助手，学生更常选其而非直接材料，单独使用测验表现最高。
 
 [阅读原文](https://arxiv.org/abs/2604.03236)
 

@@ -2,15 +2,15 @@
 title: "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33402"
-tags: ["Partial Routing", "模型路由", "ViBench"]
+tags: ["部分路由", "子任务委派", "Agent工作流"]
 ---
 
 # Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows
 
-提出partial routing让前沿模型将子任务委派给廉价模型，ViBench得分从70.2升至78.5且成本降19%，Terminal-Bench通过率54%升至61%。
+论文提出部分路由，让前沿模型将合适子任务委派给廉价模型，在ViBench和Terminal-Bench上以更低成本提升表现。
 
 [阅读原文](https://arxiv.org/abs/2611.33402)
 

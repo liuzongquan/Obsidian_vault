@@ -2,15 +2,15 @@
 title: "The Missing Root: Geometric Imagination Without Images in Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33841"
-tags: ["空间理解", "物体token", "Qwen3-1.7B"]
+tags: ["空间理解", "Qwen3-1.7B", "几何token"]
 ---
 
 # The Missing Root: Geometric Imagination Without Images in Large Language Models
 
-提出在单个Transformer序列中混入连续物体token（位姿与有符号距离形状嵌入），在Qwen3-1.7B上加4.4%参数实现二维空间推理。
+在Qwen3-1.7B旁接连续物体token与空间工作区，使LLM从英文描述构建并更新二维场景。
 
 [阅读原文](https://arxiv.org/abs/2611.33841)
 

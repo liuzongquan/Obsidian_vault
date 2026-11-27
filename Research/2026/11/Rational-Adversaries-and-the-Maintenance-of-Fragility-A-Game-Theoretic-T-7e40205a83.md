@@ -2,15 +2,15 @@
 title: "Rational Adversaries and the Maintenance of Fragility: A Game-Theoretic Theory of Rational Stagnation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 71
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2510.22232"
-tags: ["理性停滞", "博弈论", "脆弱合作带"]
+tags: ["理性停滞", "博弈论", "对抗理性"]
 ---
 
 # Rational Adversaries and the Maintenance of Fragility: A Game-Theoretic Theory of Rational Stagnation
 
-用博弈论模型解释合作系统长期停滞，提出理性对手维持的脆弱合作带与三种策略区间。
+用潜在损失效用的理性对手模型解释合作系统的脆弱均衡带，并给出立即破坏、理性停滞与干预放弃三种策略区间。
 
 [阅读原文](https://arxiv.org/abs/2510.22232)
 

@@ -2,15 +2,15 @@
 title: "ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.37054"
-tags: ["ACTR", "多语言安全", "越狱攻击"]
+tags: ["ACTR", "多语言安全", "推理LLM"]
 ---
 
 # ACTR: Aligning Thoughts and Responses for Multilingual Safety in Reasoning LLMs
 
-提出ACTR对齐跨语言思维与回答，在AdvBench-X和MultiJail上降低攻击成功率。
+提出对齐跨语言思维与回答的ACTR框架，通过神经元级一致性优化降低多语言越狱攻击成功率并保持通用能力。
 
 [阅读原文](https://arxiv.org/abs/2609.37054)
 

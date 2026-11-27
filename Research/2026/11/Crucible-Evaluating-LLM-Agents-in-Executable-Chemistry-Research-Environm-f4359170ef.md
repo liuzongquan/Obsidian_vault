@@ -2,15 +2,15 @@
 title: "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34254"
-tags: ["Crucible Bench", "化学智能体", "DMTA"]
+tags: ["Crucible", "化学Agent", "DMTA"]
 ---
 
 # Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments
 
-发布覆盖DMTA四阶段的化学研究智能体基准，含1078个任务与75个领域工具，最佳模型总分0.545，合成规划与闭环优化最难。
+论文发布Crucible Bench，含1078个化学研究任务，最佳LLM Agent总体得分0.545，合成规划与闭环优化最难。
 
 [阅读原文](https://arxiv.org/abs/2611.34254)
 

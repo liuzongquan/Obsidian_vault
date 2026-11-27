@@ -2,15 +2,15 @@
 title: "ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.16368"
-tags: ["ReliaGuard", "水印溯源", "编辑定位"]
+tags: ["ReliaGuard", "图像水印", "编辑定位"]
 ---
 
 # ReliaGuard: Reconstruction-Aware Watermarking for Source Attribution and Blind Edit Localization
 
-提出重建感知水印框架，兼顾来源归因与盲编辑定位，完整编辑输出IoU达85.61%。
+ReliaGuard在生成编辑下兼顾来源归因与盲编辑定位，完整编辑IoU达85.61%。
 
 [阅读原文](https://arxiv.org/abs/2611.16368)
 

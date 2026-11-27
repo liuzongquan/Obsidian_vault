@@ -2,15 +2,15 @@
 title: "CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33775"
-tags: ["CHD-Bench", "先心病诊断", "VLM交互"]
+tags: ["CHD-Bench", "先心病诊断", "VLM"]
 ---
 
 # CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination
 
-发布首个交互式先心病诊断基准CHD-Bench及CHD-Harness工具，Gemini 4 Argon三队列宏观F1最高，交互检查较静态视图提升最多20分。
+论文发布CHD-Bench与CHD-Harness，评估VLM在3D slicer环境中交互诊断38种先心病，Gemini 4 Argon取得最高macro F1。
 
 [阅读原文](https://arxiv.org/abs/2611.33775)
 

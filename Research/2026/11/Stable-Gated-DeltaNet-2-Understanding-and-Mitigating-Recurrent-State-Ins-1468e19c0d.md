@@ -2,15 +2,15 @@
 title: "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 85
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34051"
-tags: ["GDN-2", "对称擦除", "长上下文"]
+tags: ["DeltaNet-2", "长上下文", "训练稳定"]
 ---
 
 # Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability
 
-分析Gated DeltaNet-2长上下文训练失败源于擦除方向不对称，提出对称擦除与衰减残差写入，128K RULER提升6.80分。
+提出稳定化GDN-2的对称擦除与衰减残差写入，128K RULER提升6.80分。
 
 [阅读原文](https://arxiv.org/abs/2611.34051)
 

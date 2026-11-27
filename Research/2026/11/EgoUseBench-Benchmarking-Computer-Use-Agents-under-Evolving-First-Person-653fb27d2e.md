@@ -2,15 +2,15 @@
 title: "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34466"
 tags: ["EgoUseBench", "第一人称上下文", "Computer-Use"]
 ---
 
 # EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts
 
-提出EgoUseBench基准，基于74小时第一人称录像构建693个任务，在线Ego Use成功率比Computer-Use低26.3%。
+论文发布EgoUseBench，基于74小时真实第一人称录像构建693个任务，发现在线Ego Use成功率比Computer-Use低26.3%。
 
 [阅读原文](https://arxiv.org/abs/2611.34466)
 

@@ -3,14 +3,14 @@ title: "Same behavior, different mechanism: what finite experiments can certify 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.08469"
-tags: ["机制认证", "干预实验", "可辨识性"]
+tags: ["机制可解释性", "干预实验", "信息距离"]
 ---
 
 # Same behavior, different mechanism: what finite experiments can certify about how a network computes
 
-给出机制类主张的可认证性度量理论，在最高76亿参数语言模型上验证223条电路主张中的220条。
+提出机制主张的可认证性测量理论，在最多76亿参数模型中认证220/223项电路主张。
 
 [阅读原文](https://arxiv.org/abs/2611.08469)
 

@@ -2,15 +2,15 @@
 title: "Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34019"
 tags: ["AlphaEarth", "农业制图", "嵌入可解释性"]
 ---
 
 # Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping
 
-在摩洛哥农业制图任务上评测AlphaEarth嵌入，精度接近时序特征且省去人工特征工程。
+论文评测AlphaEarth嵌入在摩洛哥农业LULC与灌溉制图中的表现，精度接近多时相特征。
 
 [阅读原文](https://arxiv.org/abs/2611.34019)
 

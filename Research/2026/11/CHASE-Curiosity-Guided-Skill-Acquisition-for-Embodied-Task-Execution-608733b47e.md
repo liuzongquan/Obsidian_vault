@@ -2,15 +2,15 @@
 title: "CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34416"
-tags: ["好奇心", "技能获取", "具身智能"]
+tags: ["CHASE", "好奇心探索", "技能获取"]
 ---
 
 # CHASE: Curiosity-Guided Skill Acquisition for Embodied Task Execution
 
-提出CHASE把好奇心操作化为选择可消解任务不确定性的探查，信息与能力双缺口下成功率50-80%。
+论文提出CHASE，用好奇心选择调查以解决任务不确定性，并在执行中获取缺失技能，任务成功率达50-80%。
 
 [阅读原文](https://arxiv.org/abs/2611.34416)
 

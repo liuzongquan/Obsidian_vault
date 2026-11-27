@@ -2,15 +2,15 @@
 title: "Luxical: High-Speed Lexical-Dense Text Embeddings"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2512.09015"
 tags: ["Luxical", "文本嵌入", "知识蒸馏"]
 ---
 
 # Luxical: High-Speed Lexical-Dense Text Embeddings
 
-提出Luxical库，用TF-IDF特征加小型ReLU网络与知识蒸馏逼近大Transformer嵌入，在网页语料组织任务上取得3至100倍加速。
+提出Luxical词法稠密文本嵌入库，用TF-IDF与蒸馏近似Transformer嵌入，提速3-100倍。
 
 [阅读原文](https://arxiv.org/abs/2512.09015)
 

@@ -2,15 +2,15 @@
 title: "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34875"
 tags: ["编码Agent", "过度编辑", "SWE-bench"]
 ---
 
 # How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches
 
-提出Delta Residue Attribution分析7660条编码Agent轨迹，量化补丁中非必要编辑来源。
+提出Delta Residue Attribution方法回放7660条编码Agent轨迹，发现冗余编辑多为测试与文档，代码必要性不低于人类。
 
 [阅读原文](https://arxiv.org/abs/2611.34875)
 

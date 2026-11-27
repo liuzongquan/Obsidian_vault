@@ -2,15 +2,15 @@
 title: "Frontier Open-Weight AI Risk Management Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.28082"
-tags: ["开放权重", "风险管理框架", "AI治理"]
+tags: ["开放权重", "风险管理", "AI治理"]
 ---
 
 # Frontier Open-Weight AI Risk Management Framework
 
-Concordia AI与Z AI联合发布前沿开放权重模型风险管理框架，覆盖评估、缓解到治理全流程。
+Concordia AI与Z AI联合发布开放权重前沿模型风险管理框架，覆盖评估、缓解与治理全周期。
 
 [阅读原文](https://arxiv.org/abs/2611.28082)
 

@@ -2,15 +2,15 @@
 title: "Benchmark Everything Everywhere All at Once"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.06462"
-tags: ["BenchHarness", "基准生成", "多Agent"]
+tags: ["BenchHarness", "基准自动构建", "多Agent"]
 ---
 
 # Benchmark Everything Everywhere All at Once
 
-提出BenchHarness多Agent自主构建基准，生成16个基准且分数更低、模型差距更大。
+提出多Agent自动构建基准的BenchHarness，构建16个跨任务基准，质量获人工与LLM评审认可且难度更高。
 
 [阅读原文](https://arxiv.org/abs/2606.06462)
 

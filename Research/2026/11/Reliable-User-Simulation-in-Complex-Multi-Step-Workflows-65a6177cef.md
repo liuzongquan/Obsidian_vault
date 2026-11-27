@@ -2,15 +2,15 @@
 title: "Reliable User Simulation in Complex Multi-Step Workflows"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34044"
-tags: ["用户模拟器", "ReUST", "多步工作流"]
+tags: ["用户模拟", "ReUST", "多步工作流"]
 ---
 
 # Reliable User Simulation in Complex Multi-Step Workflows
 
-提出500条HTN工作流基准并发现模拟器保真度随复杂度急剧下降，ReUST提示策略将目标成功率提升超12点。
+提出500个工作流基准并发布ReUST提示策略，提升LLM用户模拟目标成功率超12点。
 
 [阅读原文](https://arxiv.org/abs/2611.34044)
 

@@ -2,15 +2,15 @@
 title: "Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33772"
-tags: ["TRIAGE", "具身模型", "可行性门控"]
+tags: ["TRIAGE", "具身基础模型", "可行性门控"]
 ---
 
 # Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform
 
-提出TRIAGE按传感、延迟和分布差距门控选择并监控微调具身基础模型，在实车闭环验收中通过5次中的4次。
+提出TRIAGE五阶段流程，在真实车辆上通过传感与延迟门控筛选可部署的具身模型检查点。
 
 [阅读原文](https://arxiv.org/abs/2611.33772)
 

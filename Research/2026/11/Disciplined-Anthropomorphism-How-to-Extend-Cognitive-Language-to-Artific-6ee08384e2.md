@@ -2,15 +2,15 @@
 title: "Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34090"
-tags: ["拟人化", "认知概念", "概念框架"]
+tags: ["拟人化", "认知语言", "AI概念"]
 ---
 
 # Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence
 
-哲学论文主张对AI使用认知词汇需要“有纪律的拟人化”，拆分并重组概念中的推理连接而非简单反对或接受。
+论文主张对AI认知术语采取有纪律的拟人化，分离概念推断连接并依据机制证据校准。
 
 [阅读原文](https://arxiv.org/abs/2611.34090)
 

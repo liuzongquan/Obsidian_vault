@@ -2,15 +2,15 @@
 title: "NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33726"
 tags: ["NORMCRAFT", "文化对齐", "规范生成"]
 ---
 
 # NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment
 
-提出NORMCRAFT框架解耦文化规范推断与回复生成，在SafeWorld上覆盖率与忠实度超SFT基线18.0和14.1个百分点。
+提出NORMCRAFT解耦规范推断与回复生成，在SafeWorld上提升文化对齐。
 
 [阅读原文](https://arxiv.org/abs/2611.33726)
 

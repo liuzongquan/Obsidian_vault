@@ -2,15 +2,15 @@
 title: "The Silent Cost of Conversation History in LLM Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.20071"
-tags: ["对话历史", "多轮推理", "CDR-Stream"]
+tags: ["多轮对话", "推理准确率", "任务状态"]
 ---
 
 # The Silent Cost of Conversation History in LLM Reasoning
 
-实验显示保留对话历史显著降低推理准确率，外部状态摘要可挽回0.52-0.59的准确率。
+实验显示保留对话历史使数学任务成功率下降0.21-0.29，外置任务状态可缓解。
 
 [阅读原文](https://arxiv.org/abs/2611.20071)
 

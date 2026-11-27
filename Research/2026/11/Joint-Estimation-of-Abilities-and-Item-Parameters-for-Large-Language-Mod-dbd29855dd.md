@@ -2,15 +2,15 @@
 title: "Joint Estimation of Abilities and Item Parameters for Large Language Models Using Probability and Binary Responses: A Fractional-Response IRT Framework"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33493"
-tags: ["IRT", "LLM评估", "MMLU"]
+tags: ["IRT", "MMLU", "概率响应"]
 ---
 
 # Joint Estimation of Abilities and Item Parameters for Large Language Models Using Probability and Binary Responses: A Fractional-Response IRT Framework
 
-提出融合概率与二元回答的分式响应IRT框架，在MMLU上联合Open LLM Leaderboard与HELM数据估计模型能力和题目参数。
+提出分数响应IRT框架融合概率与二元作答，在MMLU上整合Open LLM榜单与HELM数据。
 
 [阅读原文](https://arxiv.org/abs/2611.33493)
 

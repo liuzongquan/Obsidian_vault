@@ -2,15 +2,15 @@
 title: "Neural Fidelity Calibration for Informative Sim-to-Real Adaptation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2504.08604"
-tags: ["NFC", "仿真到现实", "扩散模型"]
+tags: ["NFC", "仿真到现实", "扩散模型校准"]
 ---
 
 # Neural Fidelity Calibration for Informative Sim-to-Real Adaptation
 
-提出神经保真度校准，用条件扩散模型在线校准仿真物理系数与残差保真域。
+提出神经保真度校准NFC，用条件扩散模型在线校准仿真物理系数与残差域，实现雪地断轴等极端条件下的鲁棒导航。
 
 [阅读原文](https://arxiv.org/abs/2504.08604)
 

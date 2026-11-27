@@ -2,15 +2,15 @@
 title: "Formalization, Transparency, and Collusion in Open-Source Game Theory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33193"
-tags: ["开源博弈论", "Lean 4", "共谋"]
+tags: ["开源博弈论", "合谋", "Lean 4"]
 ---
 
 # Formalization, Transparency, and Collusion in Open-Source Game Theory
 
-为开源博弈论建立形式化基础并在Lean 4机械化，扩展到部分透明设置，实验显示透明度影响合作与共谋。
+为开源博弈论建立形式化基础并在Lean 4中机械化，实验显示透明度越高越易维持合谋式合作。
 
 [阅读原文](https://arxiv.org/abs/2611.33193)
 

@@ -2,15 +2,15 @@
 title: "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34756"
-tags: ["在线策略蒸馏", "前缀回放", "长程Agent"]
+tags: ["CARE-OPD", "前缀回放", "长程智能体"]
 ---
 
 # Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents
 
-提出CARE-OPD，SWE-bench Verified成功率59.5%，训练时间与环境动作各降约45%。
+论文提出CARE-OPD，通过学生种子教师补全与证据回放改进长程智能体在线策略蒸馏，SWE-bench Verified达59.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.34756)
 

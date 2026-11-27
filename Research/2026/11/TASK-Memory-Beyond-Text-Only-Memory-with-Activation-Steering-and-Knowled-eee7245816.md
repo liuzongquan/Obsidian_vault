@@ -2,15 +2,15 @@
 title: "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34762"
-tags: ["TASK Memory", "记忆幻觉", "激活引导"]
+tags: ["TASK Memory", "激活引导", "记忆幻觉"]
 ---
 
 # TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination
 
-提出TASK Memory结合文本笔记、激活引导和知识编辑，将记忆忽略幻觉降至最多1.5%，并减少邻居误用。
+提出结合文本记忆、激活引导与知识编辑的TASK memory，将记忆忽略幻觉降至1.5%以内。
 
 [阅读原文](https://arxiv.org/abs/2611.34762)
 

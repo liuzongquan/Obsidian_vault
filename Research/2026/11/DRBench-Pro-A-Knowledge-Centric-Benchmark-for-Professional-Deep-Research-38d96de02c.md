@@ -2,15 +2,15 @@
 title: "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34852"
-tags: ["DRBench Pro", "深度研究Agent", "知识覆盖"]
+tags: ["DRBench", "深度研究智能体", "知识覆盖"]
 ---
 
 # DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents
 
-提出DRBench Pro用知识树评估深度研究Agent的覆盖广度与深度，最佳仅57.04%。
+论文发布DRBench Pro，用知识树与关系rubric评测深度研究智能体的覆盖广度与深度，最佳智能体57.04%。
 
 [阅读原文](https://arxiv.org/abs/2611.34852)
 

@@ -2,15 +2,15 @@
 title: "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34675"
-tags: ["机器人自进化", "VLA", "LIBERO-PRO"]
+tags: ["RoboEvo^2", "机器人自进化", "VLA策略"]
 ---
 
 # RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
 
-提出RoboEvo²实现harness与策略递归协同演化，LIBERO-PRO成功率从11.0%升至84.1%。
+论文提出RoboEvo^2递归框架-策略协同进化，LIBERO-PRO独立成功率从11.0%升至84.1%。
 
 [阅读原文](https://arxiv.org/abs/2611.34675)
 

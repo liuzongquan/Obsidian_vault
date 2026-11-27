@@ -2,15 +2,15 @@
 title: "Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.14203"
-tags: ["Instant NuRec", "3D高斯", "自动驾驶仿真"]
+tags: ["NuRec", "3D高斯", "驾驶仿真"]
 ---
 
 # Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation
 
-提出前馈3DGS重建模型，约1.5秒重建多相机驾驶场景，Waymo上PSNR超最强基线2.01dB。
+Instant NuRec单次前向将多视角驾驶日志重建为3DGS可仿真世界，Waymo PSNR超基线2.01dB。
 
 [阅读原文](https://arxiv.org/abs/2607.14203)
 

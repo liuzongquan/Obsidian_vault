@@ -2,15 +2,15 @@
 title: "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33806"
-tags: ["QPAT", "量子机器学习", "QCBM"]
+tags: ["QPAT", "量子先验", "玻恩机"]
 ---
 
 # QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference
 
-提出QPAT用量子电路Born机器作为生成先验辅助经典模型训练，在六类任务提升性能且保持纯经典推理。
+提出QPAT用量子线路玻恩机作可学习生成先验辅助经典模型训练，推理完全经典。
 
 [阅读原文](https://arxiv.org/abs/2611.33806)
 

@@ -2,15 +2,15 @@
 title: "Tokenisation is not in APX"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34938"
-tags: ["分词", "APX复杂性", "近似算法"]
+tags: ["分词", "APX-hard", "复杂度"]
 ---
 
 # Tokenisation is not in APX
 
-证明除非P=NP，分词器目标无法在多项式时间内逼近到任意常数因子，即分词问题不属于APX类。
+证明除非P=NP，分词目标不存在常数因子多项式近似，直接与自底向上分词均APX-hard。
 
 [阅读原文](https://arxiv.org/abs/2611.34938)
 

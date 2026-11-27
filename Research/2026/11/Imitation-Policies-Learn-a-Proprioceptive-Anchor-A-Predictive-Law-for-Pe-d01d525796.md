@@ -2,15 +2,15 @@
 title: "Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed-Loop Cost"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.17658"
-tags: ["模仿学习", "本体感知锚", "噪声敏感度"]
+tags: ["模仿学习", "本体感知", "感知噪声"]
 ---
 
 # Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed-Loop Cost
 
-发现模仿策略把自身状态作为本体感知锚并按方差比折减观测噪声，据此预测闭环敏感性。
+发现模仿策略学得本体感知锚点，给出感知噪声折扣系数预测律并验证闭环代价。
 
 [阅读原文](https://arxiv.org/abs/2611.17658)
 

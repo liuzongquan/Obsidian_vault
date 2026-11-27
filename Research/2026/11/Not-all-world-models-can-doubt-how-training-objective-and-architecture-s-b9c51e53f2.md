@@ -2,15 +2,15 @@
 title: "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34830"
 tags: ["JEPA", "RSSM", "认知不确定性"]
 ---
 
 # Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models
 
-对比JEPA与DreamerV3，发现RSSM的循环更新与重建目标会削弱状态扰动的不确定性信号。
+论文对比JEPA与RSSM世界模型，发现RSSM的循环更新与重建目标会衰减状态扰动，影响认知不确定性信号。
 
 [阅读原文](https://arxiv.org/abs/2611.34830)
 

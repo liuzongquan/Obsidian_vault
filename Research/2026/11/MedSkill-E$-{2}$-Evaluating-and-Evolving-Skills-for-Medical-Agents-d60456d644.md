@@ -2,15 +2,15 @@
 title: "MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34250"
-tags: ["MedSkill-E2", "技能使用", "医疗智能体"]
+tags: ["MedSkill-E²", "技能使用", "EBU-Bench"]
 ---
 
 # MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents
 
-提出MedSkill-E2框架与EBU-Bench，发现医疗智能体自主使用技能准确率平均低43.94个百分点，EBU-Evolve可提升33.33至55.17个百分点。
+论文提出MedSkill-E²与EBU-Bench，量化医疗Agent技能启用但未用问题，并提出EBU-Evolve提升自主技能使用准确率。
 
 [阅读原文](https://arxiv.org/abs/2611.34250)
 

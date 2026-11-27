@@ -2,15 +2,15 @@
 title: "Improving fine-grained expressivity of graph neural networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.20020"
-tags: ["图神经网络", "表达能力", "EGenNet"]
+tags: ["GNN表达力", "等变网络", "FSW-GNN"]
 ---
 
 # Improving fine-grained expressivity of graph neural networks
 
-博士论文研究图神经网络表达能力，提出几何消息传递刻画与EGenNet、MASNet、FSW-GNN等架构。
+博士论文研究GNN与对称架构表达力，提出EGenNet、MASNet与FSW-GNN等结构。
 
 [阅读原文](https://arxiv.org/abs/2611.20020)
 

@@ -2,15 +2,15 @@
 title: "AI for Parameter Selection in Sample-based Quantum Diagonalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.18307"
-tags: ["SQD", "参数选择", "量子化学"]
+tags: ["SQD", "量子对角化", "参数选择"]
 ---
 
 # AI for Parameter Selection in Sample-based Quantum Diagonalization
 
-用机器学习从哈密顿量预测SQD配置的误差与运行时间，并判断分子能否达到化学精度。
+用机器学习从哈密顿量预测量子对角化参数与误差，600次硬件运行分类化学精度。
 
 [阅读原文](https://arxiv.org/abs/2611.18307)
 

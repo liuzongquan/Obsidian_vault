@@ -2,15 +2,15 @@
 title: "A Hierarchy of Risk Certificates for Representation-Based Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33333"
-tags: ["风险证书", "表征预测", "MSE"]
+tags: ["风险证书", "Lipschitz解码器", "置信界"]
 ---
 
 # A Hierarchy of Risk Certificates for Representation-Based Prediction
 
-研究固定表征加Lipschitz解码器的总体MSE风险证书，证明块分数下界收敛并给出同时置信界，用于评估解码器配置。
+为固定表示上的Lipschitz解码器建立风险证书层级，给出最优类风险的同时置信界。
 
 [阅读原文](https://arxiv.org/abs/2611.33333)
 

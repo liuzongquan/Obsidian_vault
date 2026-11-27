@@ -2,15 +2,15 @@
 title: "Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34181"
-tags: ["对抗净化", "扩散净化器", "VLM Agent"]
+tags: ["对抗净化", "扩散净化器", "视觉语言智能体"]
 ---
 
 # Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs
 
-首次在Agent级别研究对抗净化，发现按扩散模型分辨率缩放输入会使干净成本大幅上升。
+论文首次在智能体层面研究扩散净化器，发现按分类器分辨率缩放会显著增加干净输入成本。
 
 [阅读原文](https://arxiv.org/abs/2611.34181)
 

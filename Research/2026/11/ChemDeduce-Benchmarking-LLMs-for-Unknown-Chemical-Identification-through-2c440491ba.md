@@ -2,15 +2,15 @@
 title: "ChemDeduce: Benchmarking LLMs for Unknown Chemical Identification through Interactive Simulated Experiments"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33848"
-tags: ["ChemDeduce", "化学识别", "交互实验"]
+tags: ["ChemDeduce", "化学识别", "实验推理"]
 ---
 
 # ChemDeduce: Benchmarking LLMs for Unknown Chemical Identification through Interactive Simulated Experiments
 
-提出ChemDeduce交互式评测框架，用带状态模拟实验室测试八款前沿LLM识别未知化学品，平均准确率仅23.83%至67.33%。
+提出ChemDeduce交互式模拟实验基准，八款前沿LLM识别准确率23.83%-67.33%。
 
 [阅读原文](https://arxiv.org/abs/2611.33848)
 

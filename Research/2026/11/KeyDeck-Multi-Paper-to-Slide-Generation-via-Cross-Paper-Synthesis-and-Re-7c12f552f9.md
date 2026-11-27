@@ -2,15 +2,15 @@
 title: "KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33715"
-tags: ["KeyDeck", "多论文成稿", "幻灯片生成"]
+tags: ["KeyDeck", "论文转幻灯片", "个性化"]
 ---
 
 # KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization
 
-提出首个多论文转幻灯片框架KeyDeck，结合跨论文综合与参考引导个性化，并发布KeyBench基准。
+论文提出KeyDeck多论文转幻灯片框架，结合跨论文综合与参考引导个性化，并发布KeyBench基准。
 
 [阅读原文](https://arxiv.org/abs/2611.33715)
 

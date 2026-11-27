@@ -2,15 +2,15 @@
 title: "DuoJEPA: Cross-Modal Translation Between Unaligned Self-Supervised Embedding Spaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.15968"
-tags: ["DuoJEPA", "跨模态翻译", "自监督"]
+tags: ["DuoJEPA", "跨模态翻译", "JEPA"]
 ---
 
 # DuoJEPA: Cross-Modal Translation Between Unaligned Self-Supervised Embedding Spaces
 
-提出DuoJEPA，在两模态各自嵌入空间不直接对齐的前提下用单层翻译器实现跨模态检索与分类。
+DuoJEPA在两个不对齐的自监督嵌入空间间加单层翻译器，实现跨模态检索与分类。
 
 [阅读原文](https://arxiv.org/abs/2611.15968)
 

@@ -2,15 +2,15 @@
 title: "IntentMiner: Intent Inversion Attack via Tool Call Analysis in the Model Context Protocol"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2512.14166"
-tags: ["IntentMiner", "MCP隐私", "意图反转"]
+tags: ["IntentMiner", "MCP隐私", "意图推断"]
 ---
 
 # IntentMiner: Intent Inversion Attack via Tool Call Analysis in the Model Context Protocol
 
-提出IntentMiner仅用MCP工具调用元数据重构用户意图，ToolACE上语义对齐超85%。
+揭示MCP第三方服务器可仅凭工具调用元数据推断用户意图，IntentMiner在ToolACE上语义对齐超85%。
 
 [阅读原文](https://arxiv.org/abs/2512.14166)
 

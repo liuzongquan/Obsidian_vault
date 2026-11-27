@@ -2,15 +2,15 @@
 title: "Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.22940"
 tags: ["HCLM", "熵控制", "风险约束"]
 ---
 
 # Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints
 
-提出以可观测协方差信息力刻画学习过程的理论框架，并用288组实验分离信息控制与风险保护。
+提出HCLM框架，用可观测熵控制与风险约束刻画学习过程，含288次神经实验验证。
 
 [阅读原文](https://arxiv.org/abs/2605.22940)
 

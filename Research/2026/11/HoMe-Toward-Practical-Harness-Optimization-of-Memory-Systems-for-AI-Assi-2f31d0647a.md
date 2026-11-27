@@ -2,15 +2,15 @@
 title: "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34624"
 tags: ["HoMe", "记忆系统", "ReMe"]
 ---
 
 # HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants
 
-提出HoMe评估驱动框架，迭代优化AI助手记忆系统harness，在LongMemEval-S和BEAM上提升效果并降低查询token。
+提出评估驱动的记忆系统harness优化框架HoMe，在LongMemEval-S与BEAM上提升效果并减少token。
 
 [阅读原文](https://arxiv.org/abs/2611.34624)
 

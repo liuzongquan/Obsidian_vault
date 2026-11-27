@@ -2,15 +2,15 @@
 title: "Long-Horizon Planning with Latent World Models via Graph Anchors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34509"
-tags: ["潜在世界模型", "Graph Anchors", "长程规划"]
+tags: ["GraphAnchors", "潜世界模型", "长程规划"]
 ---
 
 # Long-Horizon Planning with Latent World Models via Graph Anchors
 
-提出Graph Anchors免训练规划器，PointMaze-Large成功率从8%提升至87%。
+论文提出Graph Anchors，用训练帧稀疏图锚定目标，显著提升冻结潜世界模型的长程规划成功率。
 
 [阅读原文](https://arxiv.org/abs/2611.34509)
 

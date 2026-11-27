@@ -2,15 +2,15 @@
 title: "An Information-Theoretic Analysis of Information Hiding in Semantic Communication"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34550"
-tags: ["语义通信", "信息隐藏", "容量分析"]
+tags: ["语义通信", "信息隐藏", "信息论"]
 ---
 
 # An Information-Theoretic Analysis of Information Hiding in Semantic Communication
 
-建立语义通信下信息隐藏的信息论框架，证明语义隐藏并非无条件优于经典隐藏。
+论文建立语义通信下信息隐藏的信息论框架，给出容量上下界并说明语义隐藏并非无条件优于经典隐藏。
 
 [阅读原文](https://arxiv.org/abs/2611.34550)
 

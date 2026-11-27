@@ -2,15 +2,15 @@
 title: "Strategic and Robust Task Allocation for Combat Objectives in Adversarial Multi-Agent Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34158"
-tags: ["任务分配", "多智能体", "预测后优化"]
+tags: ["任务分配", "多智能体", "战斗目标"]
 ---
 
 # Strategic and Robust Task Allocation for Combat Objectives in Adversarial Multi-Agent Environments
 
-提出预测后优化的混合方法，在对抗多人游戏环境中实时完成受限的目标分配。
+论文提出预测后优化框架，用掩码多头模型与最小费用流求解对抗多智能体环境中的目标分配。
 
 [阅读原文](https://arxiv.org/abs/2611.34158)
 

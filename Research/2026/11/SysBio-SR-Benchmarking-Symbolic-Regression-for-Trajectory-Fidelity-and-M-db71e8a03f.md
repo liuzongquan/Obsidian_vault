@@ -2,15 +2,15 @@
 title: "SysBio-SR: Benchmarking Symbolic Regression for Trajectory Fidelity and Mechanism Recovery in Systems Biology"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34106"
-tags: ["符号回归", "系统生物学", "KineSelect"]
+tags: ["SysBio-SR", "符号回归", "机制恢复"]
 ---
 
 # SysBio-SR: Benchmarking Symbolic Regression for Trajectory Fidelity and Mechanism Recovery in Systems Biology
 
-发布SysBio-SR基准，指出现有评价高估机制恢复程度，KineSelect使OOD外推R²提升19.2%。
+论文发布SysBio-SR基准，含198个生物ODE系统，评估轨迹拟合与反应机制恢复的差距。
 
 [阅读原文](https://arxiv.org/abs/2611.34106)
 

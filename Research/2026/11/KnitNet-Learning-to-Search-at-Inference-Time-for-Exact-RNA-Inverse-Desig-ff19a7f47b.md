@@ -2,15 +2,15 @@
 title: "KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33812"
 tags: ["KnitNet", "RNA逆设计", "推理时搜索"]
 ---
 
 # KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design
 
-提出KnitNet推理时搜索框架用于RNA逆设计，五类二级结构基准精确求解率平均提升21个百分点，求解时间少70%。
+提出推理时扩展框架KnitNet结合验证器反馈搜索RNA序列，精确求解率平均提升21个百分点。
 
 [阅读原文](https://arxiv.org/abs/2611.33812)
 

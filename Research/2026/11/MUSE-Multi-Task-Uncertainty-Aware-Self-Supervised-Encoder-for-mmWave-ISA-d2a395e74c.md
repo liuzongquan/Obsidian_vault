@@ -2,15 +2,15 @@
 title: "MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34122"
-tags: ["mmWave", "ISAC", "不确定性估计"]
+tags: ["MUSE", "毫米波ISAC", "不确定性估计"]
 ---
 
 # MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC
 
-提出MUSE自监督编码器统一多任务毫米波感知，分类性能提升9.7个百分点并支持选择性预测。
+论文提出MUSE自监督编码器统一毫米波感知任务，减少骨干参数并提升分类与不确定性估计。
 
 [阅读原文](https://arxiv.org/abs/2611.34122)
 

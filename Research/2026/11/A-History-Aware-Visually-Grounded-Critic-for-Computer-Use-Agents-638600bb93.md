@@ -2,15 +2,15 @@
 title: "A History-Aware Visually Grounded Critic for Computer Use Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.11078"
-tags: ["HiViG", "CUA评论器", "GUI定位"]
+tags: ["HiViG", "Computer Use Agent", "视觉定位批评器"]
 ---
 
 # A History-Aware Visually Grounded Critic for Computer Use Agents
 
-提出HiViG历史感知视觉落地评论器，web/移动/桌面基准成功率提升5.8%至9.0%。
+提出面向计算机操作Agent的历史感知视觉定位评论器HiViG，平均成功率较最强基线提升5.8%与9.0%。
 
 [阅读原文](https://arxiv.org/abs/2606.11078)
 

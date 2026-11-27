@@ -2,15 +2,15 @@
 title: "Out of Sight, Not Out of Clues: Can Video LLMs Guess from Partial Evidence?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34126"
-tags: ["视频LLM", "ClueProbe", "证据充分性"]
+tags: ["ClueProbe", "视频LLM", "部分证据"]
 ---
 
 # Out of Sight, Not Out of Clues: Can Video LLMs Guess from Partial Evidence?
 
-提出ClueProbe基准，发现视频LLM失败源于充分性判断而非感知，定向微调后猜测率升至40.4%。
+论文提出ClueProbe基准，区分视频LLM的感知与充分性判断，发现失败主要源于判断而非感知。
 
 [阅读原文](https://arxiv.org/abs/2611.34126)
 

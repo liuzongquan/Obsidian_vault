@@ -2,15 +2,15 @@
 title: "Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33182"
-tags: ["稀疏自编码器", "邻居拥挤", "特征稳定性"]
+tags: ["稀疏自编码器", "特征稳定性", "邻居拥挤"]
 ---
 
 # Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders
 
-研究TopK稀疏自编码器跨种子特征稳定性，发现邻居拥挤是最强的单一预测统计量，可免多种子训练识别稳定特征。
+发现TopK稀疏自编码器中邻居拥挤度可低成本预测跨种子特征稳定性。
 
 [阅读原文](https://arxiv.org/abs/2611.33182)
 

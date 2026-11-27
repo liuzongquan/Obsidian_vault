@@ -2,15 +2,15 @@
 title: "SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34414"
-tags: ["3D建模", "SemProxy", "编码Agent"]
+tags: ["SemProxy", "智能体3D建模", "3D包围盒"]
 ---
 
 # SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling
 
-提出SemProxy用带标签3D包围盒作中间表示，让用户直接控制编码Agent完成3D建模。
+论文提出SemProxy，用语义3D包围盒作为人与编码智能体协作3D建模的中间表示，并开发ProxyStudio界面。
 
 [阅读原文](https://arxiv.org/abs/2611.34414)
 

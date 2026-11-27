@@ -2,15 +2,15 @@
 title: "Learning from Natural Images Untangles Number Sense"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33615"
-tags: ["数感", "视觉预训练", "表征几何"]
+tags: ["数感", "视觉预训练", "表示几何"]
 ---
 
 # Learning from Natural Images Untangles Number Sense
 
-用几何框架追踪数量与比例表征变化，发现自然图像预训练增大两子空间夹角，使冲突情境下的读数更稳健。
+论文发现自然图像预训练可分离数量与比例子空间，提升冲突条件下的数值判断鲁棒性。
 
 [阅读原文](https://arxiv.org/abs/2611.33615)
 

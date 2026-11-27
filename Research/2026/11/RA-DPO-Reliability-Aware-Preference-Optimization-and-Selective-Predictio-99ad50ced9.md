@@ -2,15 +2,15 @@
 title: "RA-DPO: Reliability-Aware Preference Optimization and Selective Prediction for Sexism Detection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.12330"
 tags: ["RA-DPO", "性别歧视检测", "选择性预测"]
 ---
 
 # RA-DPO: Reliability-Aware Preference Optimization and Selective Prediction for Sexism Detection
 
-提出RA-DPO，融合标注者一致性与token不确定性构建可靠性分数，用于偏好对筛选与选择性预测，gpt-4o上50%覆盖率准确率达96.2%。
+提出RA-DPO融合标注一致性与不确定性，在gpt-4o上50%覆盖率达96.2%准确率。
 
 [阅读原文](https://arxiv.org/abs/2608.12330)
 

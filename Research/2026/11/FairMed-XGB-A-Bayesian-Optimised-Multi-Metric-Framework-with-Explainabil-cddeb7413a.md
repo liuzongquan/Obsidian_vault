@@ -2,15 +2,15 @@
 title: "FairMed-XGB: A Bayesian-Optimised Multi-Metric Framework with Explainability for Demographic Equity in Critical Healthcare Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.14947"
-tags: ["FairMed-XGB", "医疗公平", "贝叶斯优化"]
+tags: ["FairMed-XGB", "公平性", "MIMIC-IV"]
 ---
 
 # FairMed-XGB: A Bayesian-Optimised Multi-Metric Framework with Explainability for Demographic Equity in Critical Healthcare Data
 
-提出FairMed-XGB，用贝叶斯优化在XGBoost中联合优化多项公平指标，统计平价差下降40-51%。
+提出贝叶斯优化的多指标公平性框架FairMed-XGB，在MIMIC-IV-ED与eICU上显著降低性别差异且AUC下降小于0.02。
 
 [阅读原文](https://arxiv.org/abs/2603.14947)
 

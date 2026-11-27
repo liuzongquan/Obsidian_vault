@@ -2,15 +2,15 @@
 title: "Residual Cross-Model Narrative Convergence under Shared Prompts: Auditing Prompt Controls and Narrative Measurement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34015"
-tags: ["LLM叙事", "StoryScope", "跨模型收敛"]
+tags: ["叙事收敛", "StoryScope", "提示控制"]
 ---
 
 # Residual Cross-Model Narrative Convergence under Shared Prompts: Auditing Prompt Controls and Narrative Measurement
 
-分析5个模型基于1万余共同提示生成的5.1万篇故事，发现可测量的跨模型叙事收敛。
+基于StoryScope五模型5.1万故事测量跨模型叙事收敛，语义相关性掩码前后RCI约0.41。
 
 [阅读原文](https://arxiv.org/abs/2611.34015)
 

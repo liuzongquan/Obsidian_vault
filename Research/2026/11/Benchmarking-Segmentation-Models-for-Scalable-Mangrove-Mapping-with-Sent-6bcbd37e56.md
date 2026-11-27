@@ -2,15 +2,15 @@
 title: "Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 66
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33369"
 tags: ["红树林制图", "Sentinel-1/2", "CROMA"]
 ---
 
 # Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery
 
-基准测试Sentinel-1/2红树林分割模型，CROMA+UPerNet取得F1 0.9218、IoU 0.8549的最佳结果。
+用Sentinel-1/2影像基准评测分割模型做红树林制图，CROMA+UPerNet取得F1 0.9218。
 
 [阅读原文](https://arxiv.org/abs/2611.33369)
 

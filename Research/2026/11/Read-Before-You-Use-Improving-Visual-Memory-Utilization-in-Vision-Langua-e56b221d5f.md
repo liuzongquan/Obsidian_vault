@@ -2,15 +2,15 @@
 title: "Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33687"
 tags: ["MemRU", "视觉记忆", "VLM"]
 ---
 
 # Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models
 
-提出MemRU两阶段训练提升VLM读取和使用多模态记忆，8B模型在三个未见记忆系统上优于Qwen3-VL-32B。
+发现VLM即使提供多模态证据仍难作答，提出两阶段MemRU训练，8B模型泛化超过Qwen3-VL-32B。
 
 [阅读原文](https://arxiv.org/abs/2611.33687)
 

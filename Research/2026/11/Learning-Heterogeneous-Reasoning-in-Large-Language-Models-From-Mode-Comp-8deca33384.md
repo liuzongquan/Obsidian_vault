@@ -2,15 +2,15 @@
 title: "Learning Heterogeneous Reasoning in Large Language Models: From Mode Compatibility to Local Bottlenecks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30281"
-tags: ["异构推理", "SFT", "关键推理节点"]
+tags: ["异构推理", "混合SFT", "关键推理节点"]
 ---
 
 # Learning Heterogeneous Reasoning in Large Language Models: From Mode Compatibility to Local Bottlenecks
 
-研究混合推理轨迹SFT的可学习性，发现瓶颈在局部状态转移而非全局模式混淆。
+研究混合异构推理轨迹SFT的可学习性，发现规模扩大后瓶颈从全局模式混淆转为局部状态跟踪，关键节点修复可救回失败轨迹。
 
 [阅读原文](https://arxiv.org/abs/2611.30281)
 

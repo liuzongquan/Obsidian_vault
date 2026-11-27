@@ -2,15 +2,15 @@
 title: "Towards Faithful Agentic XAI: A Verification Method and an Open-World Benchmark for Better Model Faithfulness"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.27879"
-tags: ["FAX", "Agentic XAI", "解释忠实性"]
+tags: ["FAX", "可解释AI", "忠实性验证"]
 ---
 
 # Towards Faithful Agentic XAI: A Verification Method and an Open-World Benchmark for Better Model Faithfulness
 
-提出FAX将解释拆为断言并用忠实工具验证，CRAFTER-XAI-Bench忠实度从0.20升至0.46。
+提出FAX将解释拆分为论断并用忠实工具核验，在CRAFTER-XAI-Bench上把仿真忠实度从0.20提升至0.46。
 
 [阅读原文](https://arxiv.org/abs/2605.27879)
 

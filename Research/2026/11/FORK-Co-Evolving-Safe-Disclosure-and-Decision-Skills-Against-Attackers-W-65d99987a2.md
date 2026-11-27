@@ -2,15 +2,15 @@
 title: "FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33879"
 tags: ["FORK", "安全披露", "自适应攻击"]
 ---
 
 # FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal
 
-提出FORK协同演化护栏的决策与披露技能，在FORK-World上将自适应攻击成功率从78.4%降至14.1%且效用保持85%以上。
+论文提出FORK，与阅读所有拒绝消息的攻击者共同进化护栏决策与披露技能，将自适应攻击成功率从78.4%降至14.1%。
 
 [阅读原文](https://arxiv.org/abs/2611.33879)
 

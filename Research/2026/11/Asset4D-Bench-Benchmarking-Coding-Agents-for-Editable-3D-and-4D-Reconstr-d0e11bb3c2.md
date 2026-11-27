@@ -2,15 +2,15 @@
 title: "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33728"
-tags: ["Asset4D-Bench", "3D重建", "编码智能体"]
+tags: ["Asset4D", "3D重建", "Coding Agent"]
 ---
 
 # Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction
 
-发布Asset4D-Bench评测编码智能体从视觉参考恢复可编辑Blender场景，发现GPT-6.1-Sol在关系得分上多有缺失。
+论文发布Asset4D-Bench，含114个条件，评估编码Agent从视觉参考恢复可编辑Blender场景的能力。
 
 [阅读原文](https://arxiv.org/abs/2611.33728)
 

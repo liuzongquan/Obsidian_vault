@@ -2,15 +2,15 @@
 title: "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34841"
-tags: ["KB梯度下降", "知识库结构", "问答"]
+tags: ["知识库梯度下降", "图模式", "问答"]
 ---
 
 # Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering
 
-提出知识库梯度下降，通过问答反馈迭代编辑图模式或链接文档结构，在留出问题上提升Answer F1。
+提出知识库梯度下降方法，通过问答诊断自动编辑图模式与知识卡片结构，提升留出问题F1。
 
 [阅读原文](https://arxiv.org/abs/2611.34841)
 

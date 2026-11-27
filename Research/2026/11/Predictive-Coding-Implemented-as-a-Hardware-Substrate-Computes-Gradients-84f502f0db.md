@@ -2,15 +2,15 @@
 title: "Predictive Coding Implemented as a Hardware Substrate Computes Gradients faster than Backpropagation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.18066"
 tags: ["预测编码", "硬件基底", "梯度计算"]
 ---
 
 # Predictive Coding Implemented as a Hardware Substrate Computes Gradients faster than Backpropagation
 
-将预测编码实现为数字硬件基底，每神经元一核并行更新，网络更新复杂度由O(n²)降为O(n)。
+论文将预测编码实现为数字硬件基底，每神经元一核并行更新，网络更新复杂度降至O(n)。
 
 [阅读原文](https://arxiv.org/abs/2603.18066)
 

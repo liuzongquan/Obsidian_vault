@@ -3,14 +3,14 @@ title: "Large-scale factor analysis shows machine intelligence is only partially
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36515"
-tags: ["因子分析", "基准评测", "智力因子"]
+tags: ["因子分析", "基准评估", "g因子"]
 ---
 
 # Large-scale factor analysis shows machine intelligence is only partially interpretable
 
-对1618个模型、456个基准的13230个评分做因子分析，发现通用智能因子解释力有限且难以识别。
+对1618个模型、456个基准的13230个分数做因子分析，通用智能因子解释力有限。
 
 [阅读原文](https://arxiv.org/abs/2609.36515)
 

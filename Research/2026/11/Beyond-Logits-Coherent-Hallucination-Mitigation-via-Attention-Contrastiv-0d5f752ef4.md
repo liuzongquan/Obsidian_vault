@@ -2,15 +2,15 @@
 title: "Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34207"
-tags: ["幻觉抑制", "注意力对比解码", "LVLM"]
+tags: ["ACD", "注意力对比解码", "幻觉缓解"]
 ---
 
 # Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding
 
-提出ACD把部分对比操作移到注意力层，与VCD等结合可减少幻觉并消除生成连贯性惩罚。
+论文提出Attention Contrastive Decoding，在注意力层做对比干预，减少LVLM幻觉并提升生成连贯性。
 
 [阅读原文](https://arxiv.org/abs/2611.34207)
 

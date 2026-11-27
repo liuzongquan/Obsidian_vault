@@ -2,15 +2,15 @@
 title: "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.27510"
-tags: ["激活补丁", "中介效应", "可解释性"]
+tags: ["激活修补", "中介效应", "可解释性"]
 ---
 
 # The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching
 
-从因果中介分析重新推导激活补丁估计量，指出其中包含交互效应，并在GPT-2 IOI电路上展示由此导致的成分重要性错判。
+重新推导激活修补估计量，发现其包含成分间交互效应，并在GPT-2 IOI电路展示失效模式。
 
 [阅读原文](https://arxiv.org/abs/2606.27510)
 

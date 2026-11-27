@@ -2,15 +2,15 @@
 title: "Spectral Optimal Transport for Dynamics-Aware Sign Language Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33818"
-tags: ["手语生成", "最优传输", "SOT"]
+tags: ["Spectral OT", "手语生成", "流模型"]
 ---
 
 # Spectral Optimal Transport for Dynamics-Aware Sign Language Generation
 
-提出谱最优传输SOT，在姿态空间代价中加入谱特征距离，改善使用无分类器引导时的手语生成质量。
+论文提出谱最优传输SOT，在姿态空间成本中加入频谱特征距离，改善无分类器引导下的手语生成质量。
 
 [阅读原文](https://arxiv.org/abs/2611.33818)
 

@@ -2,15 +2,15 @@
 title: "Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.02826"
 tags: ["量子强化学习", "MDP", "查询复杂度"]
 ---
 
 # Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model
 
-结合值迭代与量子均值估计、量子最大值查找，改进有限期与无限期折扣MDP的量子策略求解复杂度。
+提出有限期与无限期MDP的量子强化学习算法，改进查询复杂度并逼近已知下界。
 
 [阅读原文](https://arxiv.org/abs/2608.02826)
 

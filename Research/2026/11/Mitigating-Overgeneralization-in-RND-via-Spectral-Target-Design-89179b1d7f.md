@@ -2,15 +2,15 @@
 title: "Mitigating Overgeneralization in RND via Spectral Target Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33850"
-tags: ["RND", "谱目标设计", "强化学习"]
+tags: ["RND", "谱目标设计", "探索奖励"]
 ---
 
 # Mitigating Overgeneralization in RND via Spectral Target Design
 
-从核理论分析RND新颖性过泛化，提出谱目标设计并用RFF目标改善离线D4RL、在线Atari和机械臂操作表现。
+从核理论分析RND新颖性分数过度泛化问题，提出带宽可控随机傅里叶特征目标设计。
 
 [阅读原文](https://arxiv.org/abs/2611.33850)
 

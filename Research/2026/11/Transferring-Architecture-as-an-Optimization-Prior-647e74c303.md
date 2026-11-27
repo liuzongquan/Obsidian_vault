@@ -2,15 +2,15 @@
 title: "Transferring Architecture as an Optimization Prior"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34816"
-tags: ["初始化", "优化先验", "架构迁移"]
+tags: ["初始化对齐", "优化先验", "跨架构迁移"]
 ---
 
 # Transferring Architecture as an Optimization Prior
 
-把随机初始化网络对齐到另一架构的表示几何，实现跨架构优化先验迁移并提升下游性能。
+论文将网络初始几何视为优化先验，通过对齐随机引导网络表示几何实现跨架构性能迁移。
 
 [阅读原文](https://arxiv.org/abs/2611.34816)
 

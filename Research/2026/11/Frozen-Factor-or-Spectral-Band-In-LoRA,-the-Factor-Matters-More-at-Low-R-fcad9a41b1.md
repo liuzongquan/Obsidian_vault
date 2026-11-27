@@ -2,15 +2,15 @@
 title: "Frozen Factor or Spectral Band? In LoRA, the Factor Matters More at Low Rank"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06621"
-tags: ["LoRA", "冻结因子", "低秩"]
+tags: ["LoRA", "冻结因子", "低秩适配"]
 ---
 
 # Frozen Factor or Spectral Band? In LoRA, the Factor Matters More at Low Rank
 
-2x2设计交叉因子与频段，发现在低秩小步数下LoRA冻结输入因子优于冻结输出因子。
+在1B-8B模型上交叉冻结因子与奇异带，发现低秩下冻结输入因子A优于冻结B。
 
 [阅读原文](https://arxiv.org/abs/2610.06621)
 

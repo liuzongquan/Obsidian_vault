@@ -2,15 +2,15 @@
 title: "On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34563"
-tags: ["Edge-AI", "预测性维护", "乳品加工"]
+tags: ["Edge-AI", "预测维护", "乳品加工"]
 ---
 
 # On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI
 
-构建Edge-AI状态监测框架，用低功耗IIoT振动数据在边缘设备上支持乳品旋转阀预测性维护。
+论文开发基于边缘AI的旋转阀状态监测框架，用低功耗IIoT振动数据迈向预测性维护。
 
 [阅读原文](https://arxiv.org/abs/2611.34563)
 

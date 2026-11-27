@@ -2,15 +2,15 @@
 title: "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.22138"
-tags: ["RoboTeam", "多机械臂", "实时控制"]
+tags: ["RoboTeam", "多机械臂", "基准测试"]
 ---
 
 # RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time
 
-发布RoboTeam基准，仅凭相机图像实时控制4-16台机械臂完成36项长程协作任务。
+RoboTeam基准让智能体仅凭相机图像实时控制4-16台机械臂完成36个长时协作任务。
 
 [阅读原文](https://arxiv.org/abs/2611.22138)
 

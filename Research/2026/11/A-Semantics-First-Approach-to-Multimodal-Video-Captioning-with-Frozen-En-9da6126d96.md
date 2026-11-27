@@ -2,15 +2,15 @@
 title: "A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33409"
-tags: ["AVQFormer", "视频字幕", "ASCST"]
+tags: ["AVQFormer", "视频描述", "ASCST"]
 ---
 
 # A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning
 
-提出AVQFormer，基于2.7B LLM加固定长度语义对齐与熵正则自批判训练，视频字幕在视觉导向指标上取得子3B模型较强基线。
+提出AVQFormer用冻结编码器与强化学习稳定多模态视频描述，视频单模态消融CIDEr 63.0。
 
 [阅读原文](https://arxiv.org/abs/2611.33409)
 

@@ -3,14 +3,14 @@ title: "PeerReveal: Learning to Generalize in AI Peer Review Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33555"
 tags: ["PeerReveal", "AI审稿检测", "对抗训练"]
 ---
 
 # PeerReveal: Learning to Generalize in AI Peer Review Detection
 
-提出PeerReveal检测AI生成审稿，在PeerShift上宏观F1达70.52%，加入对抗训练后提升至82.40%。
+论文提出PeerReveal检测AI生成审稿，在PeerShift上Macro-F1达70.52%，对抗训练后提升至82.40%。
 
 [阅读原文](https://arxiv.org/abs/2611.33555)
 

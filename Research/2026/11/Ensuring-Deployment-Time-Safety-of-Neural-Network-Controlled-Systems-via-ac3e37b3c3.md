@@ -2,15 +2,15 @@
 title: "Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33813"
-tags: ["障碍证书", "部署时安全", "局部修复"]
+tags: ["障碍证书", "局部修复", "部署时安全"]
 ---
 
 # Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair
 
-将部署时安全适配建模为局部证书修复优化问题，在五个新障碍的四个基准上全部成功，平均比从头重训练快17.3倍。
+论文提出自适应分段障碍证书，在部署时局部修复新出现不安全区域，平均数十秒完成且比重训快17.3倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33813)
 

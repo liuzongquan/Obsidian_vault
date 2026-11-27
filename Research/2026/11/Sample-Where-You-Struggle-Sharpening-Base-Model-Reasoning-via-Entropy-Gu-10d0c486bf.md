@@ -3,14 +3,14 @@ title: "Sample Where You Struggle: Sharpening Base Model Reasoning via Entropy-G
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.09926"
-tags: ["EGPS", "幂采样", "推理增强"]
+tags: ["EGPS", "熵引导采样", "推理加速"]
 ---
 
 # Sample Where You Struggle: Sharpening Base Model Reasoning via Entropy-Guided Power Sampling
 
-提出熵引导幂采样EGPS，无训练无验证器，Qwen2.5-Math-7B上三项基准最优，墙钟加速最高12.6倍。
+EGPS按token熵定位高熵决策点做MCMC采样，Qwen2.5-Math上快至12.6倍。
 
 [阅读原文](https://arxiv.org/abs/2606.09926)
 

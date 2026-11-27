@@ -2,15 +2,15 @@
 title: "DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33952"
-tags: ["DuoMI", "专家复用", "循环MoE"]
+tags: ["DuoMI", "循环MoE", "专家复用"]
 ---
 
 # DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers
 
-提出DuoMI双互信息正则调节循环MoE专家路由，不增参数，在15个下游任务上将平均分从50.08%提升至51.82%。
+提出DuoMI互信息正则调节循环MoE跨轮专家路由，15个下游任务均分提升1.74个百分点。
 
 [阅读原文](https://arxiv.org/abs/2611.33952)
 

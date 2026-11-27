@@ -2,15 +2,15 @@
 title: "Agent Calibration under Deployment Change: Acceptance Contracts, Trajectory Repair, and Adaptation Costs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.35149"
-tags: ["Agent校准", "验收契约", "部署变更"]
+tags: ["Agent校准", "验收合约", "部署变更"]
 ---
 
 # Agent Calibration under Deployment Change: Acceptance Contracts, Trajectory Repair, and Adaptation Costs
 
-提出以版本化部署契约定量Agent校准，并用三项诊断说明聚合分数的局限。
+提出以版本化部署合约定义Agent校准，通过专家基准与轨迹标注评估模型或工具变更后的能力保持情况。
 
 [阅读原文](https://arxiv.org/abs/2609.35149)
 

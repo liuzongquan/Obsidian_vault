@@ -2,15 +2,15 @@
 title: "Diagnostically Meaningful, Privacy-aware Synthetic Chest CT via Class-Conditional Latent Sampling in Diffusion Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33234"
-tags: ["合成CT", "扩散自编码器", "隐私保护"]
+tags: ["扩散自编码器", "合成胸部CT", "隐私"]
 ---
 
 # Diagnostically Meaningful, Privacy-aware Synthetic Chest CT via Class-Conditional Latent Sampling in Diffusion Autoencoders
 
-用扩散自编码器生成类别条件合成胸部CT，合成数据训练分类器AUC 0.862，接近真实数据的0.872，并加入隐私过滤。
+用扩散自编码器生成类条件合成胸部CT，合成数据训练模型AUC 0.862，接近真实数据0.872。
 
 [阅读原文](https://arxiv.org/abs/2611.33234)
 

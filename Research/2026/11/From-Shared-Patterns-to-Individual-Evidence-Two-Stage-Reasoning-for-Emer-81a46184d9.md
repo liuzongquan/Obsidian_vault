@@ -2,15 +2,15 @@
 title: "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34708"
 tags: ["INSPIRE", "时序知识图谱", "新兴实体"]
 ---
 
 # From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs
 
-提出INSPIRE两阶段推理框架，融合共享模式与个体证据，在ICEWS和GDELT基准上Emerging MRR提升16.73%-88.83%。
+提出两阶段INSPIRE框架预测时序知识图谱新兴实体，Emerging MRR提升16.7%-88.8%。
 
 [阅读原文](https://arxiv.org/abs/2611.34708)
 

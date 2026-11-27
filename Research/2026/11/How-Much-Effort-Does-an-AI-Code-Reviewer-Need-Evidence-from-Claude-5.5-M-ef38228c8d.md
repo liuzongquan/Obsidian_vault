@@ -2,15 +2,15 @@
 title: "How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33639"
-tags: ["AI代码审查", "Claude 5.5", "effort设置"]
+tags: ["Claude 5.5", "AI代码评审", "推理努力"]
 ---
 
 # How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches
 
-让Claude Opus/Sonnet/Haiku 5.5以低中高努力审阅90个Django补丁，高努力误接受率显著下降，但各设置均接受至少45%错误补丁。
+论文测试Claude 5.5系列在低/中/高努力下评审90个Django补丁，高努力减少错误补丁通过但仍有至少45%漏放。
 
 [阅读原文](https://arxiv.org/abs/2611.33639)
 

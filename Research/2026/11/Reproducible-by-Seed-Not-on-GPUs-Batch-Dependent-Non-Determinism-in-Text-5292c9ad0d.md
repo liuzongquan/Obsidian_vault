@@ -2,15 +2,15 @@
 title: "Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30545"
-tags: ["批次非确定性", "T2I复现", "GPU差异"]
+tags: ["文本生图", "批次非确定性", "可复现性"]
 ---
 
 # Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models
 
-发现固定提示与种子下T2I输出仍随批次组成和GPU变化，相似度最低降至0.229。
+实验表明固定提示与随机种子在GPU上仍不能复现图像，批组成与GPU型号显著改变输出，结构相似度最低降至0.229。
 
 [阅读原文](https://arxiv.org/abs/2611.30545)
 

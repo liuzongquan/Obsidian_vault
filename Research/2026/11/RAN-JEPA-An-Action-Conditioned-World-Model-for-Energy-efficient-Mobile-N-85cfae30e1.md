@@ -2,15 +2,15 @@
 title: "RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.17584"
-tags: ["RAN-JEPA", "世界模型", "节能控制"]
+tags: ["RAN-JEPA", "世界模型", "5G节能"]
 ---
 
 # RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control
 
-提出RAN-JEPA动作条件世界模型，用被动遥测预训练，5G测试台上支持更高睡眠比。
+提出动作条件世界模型RAN-JEPA，先学观测表征再学动作动力学，在真实5G测试台上支持更高休眠比例。
 
 [阅读原文](https://arxiv.org/abs/2610.17584)
 

@@ -2,15 +2,15 @@
 title: "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33263"
-tags: ["MindGuard2", "心理健康安全", "guard模型"]
+tags: ["MindGuard2", "心理健康安全", "危害评估"]
 ---
 
 # What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning
 
-提出按what/who/when三维刻画心理支持场景伤害的分类法，训练35B-A3B的MindGuard2，精度接近GLM-5.3而延迟约低10倍。
+论文提出三维危害分类并训练35B-A3B的MindGuard2守护模型，在低延迟下达到与更大模型相当的平衡准确率。
 
 [阅读原文](https://arxiv.org/abs/2611.33263)
 

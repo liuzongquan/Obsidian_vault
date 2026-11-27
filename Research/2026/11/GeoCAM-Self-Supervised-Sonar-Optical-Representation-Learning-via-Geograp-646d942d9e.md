@@ -2,15 +2,15 @@
 title: "GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34218"
-tags: ["声呐光学", "跨模态自监督", "地理重叠"]
+tags: ["GeoCAM", "声呐图像", "跨模态检索"]
 ---
 
 # GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision
 
-提出GeoCAM，用GPS足迹重叠作为软正样本监督学习声呐与光学图像共享嵌入。
+论文提出GeoCAM，用地理重叠监督学习声呐与光学图像共享表示，提升跨模态检索与对齐。
 
 [阅读原文](https://arxiv.org/abs/2611.34218)
 

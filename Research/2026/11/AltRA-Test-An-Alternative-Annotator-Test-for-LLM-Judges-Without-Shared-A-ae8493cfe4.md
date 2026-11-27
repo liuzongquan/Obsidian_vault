@@ -2,15 +2,15 @@
 title: "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.26073"
-tags: ["AltRA-Test", "LLM评审", "标注一致性"]
+tags: ["AltRA-Test", "LLM评委", "标注一致性"]
 ---
 
 # AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators
 
-提出无需共享标注者的AltRA-Test统计检验，判断LLM能否替代人类标注者，并证明其渐近一致性。
+提出AltRA-Test，用重采样自助法检验LLM评委能否替代人类标注者，约100条样本常足够。
 
 [阅读原文](https://arxiv.org/abs/2611.26073)
 

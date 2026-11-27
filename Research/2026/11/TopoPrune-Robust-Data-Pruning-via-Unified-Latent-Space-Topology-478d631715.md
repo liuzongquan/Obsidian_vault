@@ -3,14 +3,14 @@ title: "TopoPrune: Robust Data Pruning via Unified Latent Space Topology"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2602.02739"
 tags: ["TopoPrune", "数据剪枝", "拓扑"]
 ---
 
 # TopoPrune: Robust Data Pruning via Unified Latent Space Topology
 
-提出TopoPrune用双尺度拓扑结构复杂度排序样本，90%剪枝率下保持精度且抗噪。
+提出双尺度拓扑数据剪枝框架TopoPrune，在90%剪枝率下保持高精度，并对特征噪声与跨架构迁移更稳健。
 
 [阅读原文](https://arxiv.org/abs/2602.02739)
 

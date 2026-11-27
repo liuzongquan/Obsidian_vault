@@ -2,15 +2,15 @@
 title: "Unified CT and MRI Pancreas Segmentation for Label-Efficient Cross-Modality Subregion Transfer"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.13043"
 tags: ["胰腺分割", "跨模态", "域对抗"]
 ---
 
 # Unified CT and MRI Pancreas Segmentation for Label-Efficient Cross-Modality Subregion Transfer
 
-用域对抗训练统一CT与MRI胰腺分割，全局Dice达87.31%，并可少标注迁移到亚区分割。
+用域对抗训练统一CT与MRI胰腺分割，仅用MRI子区标注即实现跨模态迁移。
 
 [阅读原文](https://arxiv.org/abs/2609.13043)
 

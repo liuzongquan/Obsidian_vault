@@ -2,15 +2,15 @@
 title: "GlitchPatch: Repairing Glitch Tokens in Frozen Language Models via Local Retokenization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04399"
 tags: ["GlitchPatch", "glitch token", "重分词"]
 ---
 
 # GlitchPatch: Repairing Glitch Tokens in Frozen Language Models via Local Retokenization
 
-提出GlitchPatch，通过局部重分词修复冻结模型中的glitch token，平均修复率85.10%。
+GlitchPatch在冻结模型外做局部重分词修复glitch token，十模型平均修复率85.1%。
 
 [阅读原文](https://arxiv.org/abs/2610.04399)
 

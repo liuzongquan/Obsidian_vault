@@ -2,15 +2,15 @@
 title: "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33497"
-tags: ["CA-RAG", "检索增强", "约束对齐"]
+tags: ["CA-RAG", "约束对齐检索", "长文生成"]
 ---
 
 # CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation
 
-提出CA-RAG用本体约束与政策知识图谱增强检索，k=6时Precision从0.5268升至0.5692，提升合规敏感长文生成可靠性。
+论文提出约束对齐RAG，在检索查询中加入结构约束，k=6时F1从0.5389提升至0.5672。
 
 [阅读原文](https://arxiv.org/abs/2611.33497)
 

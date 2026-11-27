@@ -2,15 +2,15 @@
 title: "RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33821"
-tags: ["RadOncGym", "放疗优化", "LLM智能体"]
+tags: ["RadOncGym", "放疗计划", "LLM Agent"]
 ---
 
 # RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization
 
-提出LLM智能体迭代调节放疗计划目标权重的框架，16轮设置下临床准则违规平均减少0.6131Gy，运行时间减少75%以上。
+论文提出RadOncGym，让LLM Agent迭代调节12个计划目标权重，在OpenKBP上减少临床标准违反并降低运行时间。
 
 [阅读原文](https://arxiv.org/abs/2611.33821)
 

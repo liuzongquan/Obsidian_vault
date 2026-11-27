@@ -2,15 +2,15 @@
 title: "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33563"
-tags: ["FIG-MAC", "假设生成", "多智能体"]
+tags: ["FIG-MAC", "科学假设生成", "多Agent"]
 ---
 
 # FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation
 
-提出细粒度灵感图加角色分工多智能体的科学假设生成框架，在来源多样性、出处校正新颖度上优于现有方法。
+论文提出FIG-MAC，用细粒度灵感图与角色化多Agent协作生成可追溯科学假设，在多样性/新颖性上优于SOTA。
 
 [阅读原文](https://arxiv.org/abs/2611.33563)
 

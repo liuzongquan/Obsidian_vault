@@ -2,15 +2,15 @@
 title: "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34400"
-tags: ["EvoLink-Bench", "自演化智能体", "长时任务"]
+tags: ["EvoLink", "自进化Agent", "长程任务"]
 ---
 
 # EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams
 
-发布面向长时相互依赖任务流的自演化智能体基准，覆盖19635个评分任务槽，发现无框架在两个层级均稳定最优，重试仅恢复有限失败任务。
+论文发布EvoLink-Bench，评估Agent在长程相互依赖任务流中的知识获取、能力发展与经验复用。
 
 [阅读原文](https://arxiv.org/abs/2611.34400)
 

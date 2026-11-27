@@ -2,15 +2,15 @@
 title: "FluidPD: In-Place Elasticity for SLO-Aware Prefill-Decode Disaggregated LLM Serving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.06917"
-tags: ["FluidPD", "P/D分离", "SLO"]
+tags: ["FluidPD", "P/D分离", "SLO达成"]
 ---
 
 # FluidPD: In-Place Elasticity for SLO-Aware Prefill-Decode Disaggregated LLM Serving
 
-提出FluidPD在P/D分离服务中做原地弹性调度，SLO达成率最高提升47.9个百分点。
+提出支持SLO感知原地弹性的P/D分离服务系统FluidPD，无需额外worker即可将SLO达成率最多提升47.9个百分点。
 
 [阅读原文](https://arxiv.org/abs/2610.06917)
 

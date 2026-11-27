@@ -2,15 +2,15 @@
 title: "LogToPersona: New Benchmark and Efficient Persona Prediction through Semantic Log Filtering"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33510"
 tags: ["LogToPersona", "人格推断", "日志过滤"]
 ---
 
 # LogToPersona: New Benchmark and Efficient Persona Prediction through Semantic Log Filtering
 
-发布1600对人格-日志合成基准，提出语义日志过滤使端侧人格推断显存降39%且质量不降。
+LogToPersona发布1600对日志-人格基准，用语义日志过滤降低端侧推理内存最高39%。
 
 [阅读原文](https://arxiv.org/abs/2611.33510)
 

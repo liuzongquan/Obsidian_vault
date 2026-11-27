@@ -2,15 +2,15 @@
 title: "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34169"
-tags: ["fNIRS", "卒中后失语", "聚类分型"]
+tags: ["fNIRS", "卒中后失语", "无监督聚类"]
 ---
 
 # Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia
 
-用多视图fNIRS特征聚类79名卒中后失语患者，识别出3个与临床分型不对应的神经生理亚型。
+论文用多视图fNIRS对79名卒中后失语患者聚类，识别出三个神经生理亚型且与传统分型不一致。
 
 [阅读原文](https://arxiv.org/abs/2611.34169)
 

@@ -2,15 +2,15 @@
 title: "DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33962"
 tags: ["DLaR", "潜在推理", "GRPO"]
 ---
 
 # DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models
 
-提出DLaR框架，在token级与训练级双层调控潜在推理的随机性，在数学推理基准上取得各模型规模下最高平均表现。
+提出DLaR动态随机性控制，在token与训练层调节扰动，数学推理Pass@1提升。
 
 [阅读原文](https://arxiv.org/abs/2611.33962)
 

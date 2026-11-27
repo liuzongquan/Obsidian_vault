@@ -2,15 +2,15 @@
 title: "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33926"
-tags: ["MCP", "离散元仿真", "AI智能体"]
+tags: ["MCP", "离散元仿真", "YADE"]
 ---
 
 # Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol
 
-实现MCP服务器让通用AI智能体运行中操作离散元仿真，并在PFC与YADE上完成砂土三轴模型校准案例。
+实现MCP服务器让通用AI智能体在仿真运行中操作离散元引擎，并完成砂土三轴标定案例。
 
 [阅读原文](https://arxiv.org/abs/2611.33926)
 

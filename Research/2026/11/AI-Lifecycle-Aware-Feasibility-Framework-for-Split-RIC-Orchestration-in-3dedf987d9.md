@@ -2,15 +2,15 @@
 title: "AI Lifecycle-Aware Feasibility Framework for Split-RIC Orchestration in NTN O-RAN"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.23252"
-tags: ["NTN O-RAN", "AI生命周期", "Split-RIC"]
+tags: ["NTN O-RAN", "AI生命周期", "星地网络"]
 ---
 
 # AI Lifecycle-Aware Feasibility Framework for Split-RIC Orchestration in NTN O-RAN
 
-推导星地Split-RIC三种部署的生命周期能耗与控制时延闭式表达，给出AI放置可行域。
+分析NTN O-RAN中AI在星地间分布式部署的寿命能耗与控制时延可行性边界。
 
 [阅读原文](https://arxiv.org/abs/2603.23252)
 

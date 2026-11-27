@@ -2,15 +2,15 @@
 title: "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33257"
-tags: ["SWGDN", "线性注意力", "DeltaNet"]
+tags: ["SWGDN", "滑动窗口注意力", "DeltaNet"]
 ---
 
 # One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks
 
-提出SWGDN用滑动窗口注意力构造键值学习对，可植入GDN2和KDA等Delta-Rule线性注意力，多基准优于原基线。
+提出SWGDN用滑动窗口注意力构造键值学习对，可嵌入GDN2与KDA并提升多项基准表现。
 
 [阅读原文](https://arxiv.org/abs/2611.33257)
 

@@ -2,15 +2,15 @@
 title: "ProxyGenBench: Benchmarking Proxy-Guided Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34457"
-tags: ["视频生成", "代理控制", "ProxyGenBench"]
+tags: ["ProxyGen", "视频生成", "结构代理"]
 ---
 
 # ProxyGenBench: Benchmarking Proxy-Guided Video Generation
 
-发布ProxyGenBench，用312个案例评测代理引导视频生成的结构保持与多模态绑定能力。
+论文发布ProxyGenBench，用312个案例评测结构代理引导视频生成的结构保持、补全与多模态绑定。
 
 [阅读原文](https://arxiv.org/abs/2611.34457)
 

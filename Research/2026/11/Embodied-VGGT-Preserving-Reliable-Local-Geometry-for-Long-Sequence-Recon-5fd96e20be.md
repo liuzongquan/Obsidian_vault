@@ -2,15 +2,15 @@
 title: "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33964"
-tags: ["VGGT", "长序列重建", "KITTI"]
+tags: ["长序列重建", "KITTI", "局部几何"]
 ---
 
 # Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction
 
-提出Embodied-VGGT利用具身地面几何与跨块一致性进行长序列重建，KITTI上绝对轨迹误差降46.8%、Chamfer距离降23.3%。
+提出Embodied-VGGT利用具身采集线索保持局部几何，KITTI上轨迹误差降低46.8%。
 
 [阅读原文](https://arxiv.org/abs/2611.33964)
 

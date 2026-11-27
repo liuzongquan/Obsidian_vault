@@ -2,15 +2,15 @@
 title: "Measuring and Predicting Image-Token Repair Boundaries in Vision-Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33388"
-tags: ["图像token修复", "视觉语言模型", "鲁棒性"]
+tags: ["图像token", "修复边界", "VLM"]
 ---
 
 # Measuring and Predicting Image-Token Repair Boundaries in Vision-Language Models
 
-研究退化图像下视觉语言模型的修复边界，发现排序前12至23个token即可恢复约一半全patch修复效果，并可用灰度消融预测。
+研究VLM退化图像答案修复边界，排名token与全patch效果及层级交叉点可预测修复。
 
 [阅读原文](https://arxiv.org/abs/2611.33388)
 

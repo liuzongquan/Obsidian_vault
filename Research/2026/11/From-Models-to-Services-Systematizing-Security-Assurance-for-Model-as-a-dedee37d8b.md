@@ -2,15 +2,15 @@
 title: "From Models to Services: Systematizing Security Assurance for Model-as-a-Service"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34623"
-tags: ["MaaS", "安全体系", "信任边界"]
+tags: ["MaaS安全", "信任边界", "防御评估"]
 ---
 
 # From Models to Services: Systematizing Security Assurance for Model-as-a-Service
 
-把Model-as-a-Service拆为五层五信任边界，编码120项研究并统一标准评估50种防御。
+论文系统化Model-as-a-Service安全研究，编码120项研究并评估50种防御，指出服务完整性与问责研究不足。
 
 [阅读原文](https://arxiv.org/abs/2611.34623)
 

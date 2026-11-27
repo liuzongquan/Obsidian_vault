@@ -2,15 +2,15 @@
 title: "Neural Isomorphic Fields: A Transformer-based Algebraic Numerical Embedding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2601.12095"
 tags: ["NIF", "数值嵌入", "代数性质"]
 ---
 
 # Neural Isomorphic Fields: A Transformer-based Algebraic Numerical Embedding
 
-提出数字序列Transformer自编码器NIF，使嵌入保持有序整环代数性质并提升长数字运算。
+提出数字序列Transformer自编码器NIF，学得两个交换算子与反对称比较器，在20位以上数字运算上精确匹配超99.7%。
 
 [阅读原文](https://arxiv.org/abs/2601.12095)
 

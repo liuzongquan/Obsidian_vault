@@ -2,15 +2,15 @@
 title: "Evaluating Ukrainian Grammatical Competence in Language Models: Probability Versus Prompting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34016"
-tags: ["乌克兰语", "语法评测", "指令微调"]
+tags: ["乌克兰语", "最小对", "指令微调"]
 ---
 
 # Evaluating Ukrainian Grammatical Competence in Language Models: Probability Versus Prompting
 
-构建1444组乌克兰语最小对立对评测19个模型，区分可用模型的是指令微调而非参数规模。
+论文构建1444组乌克兰语最小对，用概率与提示两种方式评测19个模型，发现词格错误显著。
 
 [阅读原文](https://arxiv.org/abs/2611.34016)
 

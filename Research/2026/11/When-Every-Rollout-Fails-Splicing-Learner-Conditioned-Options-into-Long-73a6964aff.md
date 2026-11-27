@@ -2,15 +2,15 @@
 title: "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34777"
-tags: ["全失败组", "SPLICE", "长程AgentRL"]
+tags: ["SPLICE", "全失败组", "长程智能体RL"]
 ---
 
 # When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL
 
-提出SPLICE从失败轨迹拼接局部训练目标，较GRPO提升2.8-9.8个百分点。
+论文提出SPLICE，在长程智能体RL全失败组中拼接并评估局部选项，四个设置均优于GRPO基线。
 
 [阅读原文](https://arxiv.org/abs/2611.34777)
 

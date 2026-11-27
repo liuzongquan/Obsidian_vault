@@ -2,15 +2,15 @@
 title: "REI: Learning Ideation from Repository Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33183"
-tags: ["REI", "科研创意", "SPOD"]
+tags: ["REI", "构想生成", "语义多样性坍缩"]
 ---
 
 # REI: Learning Ideation from Repository Evolution
 
-提出REI从代码库演化学习可复用创意策略，并用SPOD缓解语义多样性坍塌，提升创意质量与跨任务泛化。
+提出从代码仓库演化学习构想策略的REI框架，并用SPOD缓解语义多样性坍缩。
 
 [阅读原文](https://arxiv.org/abs/2611.33183)
 

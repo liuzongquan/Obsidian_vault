@@ -3,14 +3,14 @@ title: "interwhen: A Generalizable Framework for Steering Reasoning Models with 
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2602.11202"
-tags: ["interwhen", "测试时验证", "验证器合成"]
+tags: ["interwhen", "测试时验证", "tau2-bench"]
 ---
 
 # interwhen: A Generalizable Framework for Steering Reasoning Models with Test-time Verification
 
-提出interwhen单轨迹验证框架，异步轮询并介入，tau2-bench任务完成率从32%升至87%。
+提出单轨迹测试时验证框架interwhen，可从策略文档自动合成验证器，使Qwen3-30B在tau2-bench电信域完成率从32%升至87%。
 
 [阅读原文](https://arxiv.org/abs/2602.11202)
 

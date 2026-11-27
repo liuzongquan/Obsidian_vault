@@ -2,15 +2,15 @@
 title: "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34858"
-tags: ["决策微调", "表格Transformer", "成本敏感"]
+tags: ["决策聚焦微调", "表格Transformer", "成本敏感学习"]
 ---
 
 # From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events
 
-提出面向决策目标的微调方法，使表格Transformer按机构成本矩阵最大化期望效用。
+提出对预训练表格Transformer做决策目标微调，使受限softmax直接最大化机构指定成本矩阵下的期望效用。
 
 [阅读原文](https://arxiv.org/abs/2611.34858)
 

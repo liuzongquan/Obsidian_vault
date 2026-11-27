@@ -2,15 +2,15 @@
 title: "RankCast: Phase-Aware Rank Balancing in MoE Serving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33542"
-tags: ["RankCast", "MoE推理", "负载均衡"]
+tags: ["RankCast", "MoE推理", "专家并行"]
 ---
 
 # RankCast: Phase-Aware Rank Balancing in MoE Serving
 
-提出RankCast在MoE服务中按prefill与decode阶段平衡rank负载，在Qwen3大模型上提升prefill吞吐19%、降低decode时间10%。
+提出RankCast按Prefill/Decode阶段分别均衡EP秩负载，Qwen3-235B上预填吞吐提升最高19%。
 
 [阅读原文](https://arxiv.org/abs/2611.33542)
 

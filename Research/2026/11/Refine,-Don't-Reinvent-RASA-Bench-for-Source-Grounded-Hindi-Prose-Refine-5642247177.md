@@ -2,15 +2,15 @@
 title: "Refine, Don't Reinvent: RASA-Bench for Source-Grounded Hindi Prose Refinement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.29750"
-tags: ["RASA-Bench", "印地语改写", "基准"]
+tags: ["RASA-Bench", "印地语", "文本精修"]
 ---
 
 # Refine, Don't Reinvent: RASA-Bench for Source-Grounded Hindi Prose Refinement
 
-发布RASA-Bench，用四层协议评测模型对印地语AI草稿的润色改写，并给出忠实性门控结果。
+RASA-Bench用2050篇印地语草稿评测模型精修，含忠实性门控与编辑偏好排序。
 
 [阅读原文](https://arxiv.org/abs/2611.29750)
 

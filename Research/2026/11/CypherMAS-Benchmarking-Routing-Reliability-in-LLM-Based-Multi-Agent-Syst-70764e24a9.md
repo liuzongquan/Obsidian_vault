@@ -2,15 +2,15 @@
 title: "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33242"
-tags: ["CypherMAS", "多智能体路由", "可靠性"]
+tags: ["CypherMAS", "多智能体路由", "路由可靠性"]
 ---
 
 # CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems
 
-提出CypherMAS合成基准隔离多智能体通信路由，评估4B-753B模型，发现通信可靠性是独立扩展瓶颈。
+提出CypherMAS基准隔离多智能体通信路由，测试11个开源模型发现通信可靠性是独立瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2611.33242)
 

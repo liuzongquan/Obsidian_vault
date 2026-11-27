@@ -2,15 +2,15 @@
 title: "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33303"
-tags: ["证明深度", "逻辑推理数据", "证书校验"]
+tags: ["逻辑推理数据", "证明深度", "证书"]
 ---
 
 # Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data
 
-度量程序生成逻辑题的实际证明深度并导出可校验证书，发现多个数据集标注深度虚高，混合认证题型训练迁移效果更好。
+论文审计程序生成逻辑题的证明深度，构造带证书且无捷径的问题，混合深度数据提升Qwen3推理训练迁移。
 
 [阅读原文](https://arxiv.org/abs/2611.33303)
 

@@ -2,15 +2,15 @@
 title: "A Geometric View for Understanding Concept Learning and Neuron Interpretation in Sparse Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.07007"
-tags: ["稀疏自编码器", "概念学习", "几何分析"]
+tags: ["稀疏自编码器", "概念学习", "可解释性"]
 ---
 
 # A Geometric View for Understanding Concept Learning and Neuron Interpretation in Sparse Autoencoders
 
-给出SAE概念学习的几何框架，区分检测、分离、逼近三级学习并解释特征分裂与吸收。
+给出稀疏自编码器中概念学习与神经元解释的几何框架，区分检测、分离与近似三级学习。
 
 [阅读原文](https://arxiv.org/abs/2606.07007)
 

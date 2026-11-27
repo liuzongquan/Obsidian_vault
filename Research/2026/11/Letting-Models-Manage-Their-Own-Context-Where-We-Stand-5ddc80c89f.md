@@ -2,15 +2,15 @@
 title: "Letting Models Manage Their Own Context: Where We Stand"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34147"
-tags: ["上下文管理", "KV cache", "nooa"]
+tags: ["模型驱动上下文", "KV缓存", "压缩"]
 ---
 
 # Letting Models Manage Their Own Context: Where We Stand
 
-在NVIDIA开源harness nooa中让模型自行管理上下文，GPT 6.1在32K预算下OfficeQA Pro v2分数从21%升至56%，并通过复用KV缓存降低最多15%预填充算力。
+论文让模型通过context API自主管理上下文，GPT 6.1在32K预算下OfficeQA Pro v2分数从21%升至56%。
 
 [阅读原文](https://arxiv.org/abs/2611.34147)
 

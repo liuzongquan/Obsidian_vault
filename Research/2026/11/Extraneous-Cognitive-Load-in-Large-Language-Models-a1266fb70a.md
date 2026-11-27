@@ -2,15 +2,15 @@
 title: "Extraneous Cognitive Load in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33197"
-tags: ["认知负荷", "CogLoadBench", "ELS"]
+tags: ["CogLoadBench", "认知负荷", "ELS"]
 ---
 
 # Extraneous Cognitive Load in Large Language Models
 
-提出CogLoadBench系统变化提示呈现因素，发现外在认知负荷常降低LLM准确率，并提出激活层外在负荷评分ELS。
+提出CogLoadBench与无关负荷评分ELS，系统隔离呈现方式对大模型推理准确率的影响。
 
 [阅读原文](https://arxiv.org/abs/2611.33197)
 

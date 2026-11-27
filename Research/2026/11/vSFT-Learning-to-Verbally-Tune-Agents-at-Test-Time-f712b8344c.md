@@ -2,15 +2,15 @@
 title: "vSFT: Learning to Verbally Tune Agents at Test Time"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34440"
-tags: ["vSFT", "测试时微调", "超网络"]
+tags: ["vSFT", "测试时调优", "语言监督"]
 ---
 
 # vSFT: Learning to Verbally Tune Agents at Test Time
 
-提出vSFT框架，由监督者生成语言反馈、超网络转为低秩权重更新，Qwen3-4B在ALFWorld成功率超GRPO 8.7%、超Reflexion 13.9%。
+论文提出vSFT，用自然语言监督经超网络生成低秩权重更新，在ALFWorld和WebShop上优于GRPO与Reflexion。
 
 [阅读原文](https://arxiv.org/abs/2611.34440)
 

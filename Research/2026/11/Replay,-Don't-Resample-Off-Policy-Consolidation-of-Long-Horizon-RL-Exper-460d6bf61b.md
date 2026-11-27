@@ -2,15 +2,15 @@
 title: "Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.24059"
-tags: ["MRPD", "策略蒸馏", "长程RL"]
+tags: ["MRPD", "专家蒸馏", "强化学习"]
 ---
 
 # Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts
 
-提出多专家回放策略蒸馏MRPD，直接重放专家训练日志，整合成本约为训练专家的七分之一。
+MRPD回放专家RL训练日志做多专家策略蒸馏，以约七分之一算力超过在线RL与MOPD。
 
 [阅读原文](https://arxiv.org/abs/2611.24059)
 

@@ -2,15 +2,15 @@
 title: "Do Language Models Need a Trainable Input Embedding Table? Fixed Minimal Token Codes at 1.7B-Class Scale"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.04002"
-tags: ["固定token编码", "输入嵌入", "HellaSwag"]
+tags: ["固定token编码", "输入嵌入", "1.7B"]
 ---
 
 # Do Language Models Need a Trainable Input Embedding Table? Fixed Minimal Token Codes at 1.7B-Class Scale
 
-用固定16位标识符替代可训练输入嵌入表，在1.7B级规模训练至100B token，固定编码模型性能略低于可学习对照但仍可学习。
+用固定16位token编码替代可训练输入表，1.7B级模型性能下降但可训练。
 
 [阅读原文](https://arxiv.org/abs/2610.04002)
 

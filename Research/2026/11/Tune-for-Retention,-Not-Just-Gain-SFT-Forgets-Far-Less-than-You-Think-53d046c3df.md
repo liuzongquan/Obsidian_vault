@@ -2,15 +2,15 @@
 title: "Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34579"
-tags: ["SFT", "灾难性遗忘", "超参数选择"]
+tags: ["SFT", "灾难性遗忘", "学习率"]
 ---
 
 # Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think
 
-发现联合调学习率与批大小后，普通SFT的遗忘远低于既有认知，可与在线策略方法竞争。
+论文发现联合调节学习率与批大小的普通SFT可显著减少灾难性遗忘，挑战on-policy训练必要性观点。
 
 [阅读原文](https://arxiv.org/abs/2611.34579)
 

@@ -2,15 +2,15 @@
 title: "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2505.12707"
-tags: ["PLAICraft", "Minecraft数据集", "多模态对齐"]
+tags: ["PLAICraft", "多模态数据集", "Minecraft"]
 ---
 
 # PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI
 
-发布PLAICraft含5525小时、232名玩家毫秒级对齐的Minecraft多模态交互数据集。
+发布PLAICraft数据集，采集5525小时Minecraft多人游玩、五模态毫秒对齐数据，并提供四项能力评测套件。
 
 [阅读原文](https://arxiv.org/abs/2505.12707)
 

@@ -2,15 +2,15 @@
 title: "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34188"
-tags: ["间接提示注入", "RAG", "MINE"]
+tags: ["MINE", "间接提示注入", "RAG防御"]
 ---
 
 # MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance
 
-提出免训练防御MINE，以最大化相关性替代攻击检测，在四个数据集取得最佳准确率-安全权衡。
+论文提出免训练MINE，通过最大化相关性和嵌入方差防御RAG间接提示注入，并发布长上下文基准。
 
 [阅读原文](https://arxiv.org/abs/2611.34188)
 

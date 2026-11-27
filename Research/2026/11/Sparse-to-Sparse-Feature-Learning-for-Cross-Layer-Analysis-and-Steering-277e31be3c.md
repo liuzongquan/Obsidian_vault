@@ -3,14 +3,14 @@ title: "Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 77
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33640"
-tags: ["S2S", "稀疏特征", "跨层分析"]
+tags: ["S2S", "稀疏自编码器", "跨层特征"]
 ---
 
 # Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering
 
-提出稀疏到稀疏特征学习S2S，让各层SAE稀疏码预测下一层，并区分引导效应与重建效应。
+提出稀疏到稀疏特征学习S2S，让每层稀疏特征预测下一层稀疏码，八个模型相邻层对应更强。
 
 [阅读原文](https://arxiv.org/abs/2611.33640)
 

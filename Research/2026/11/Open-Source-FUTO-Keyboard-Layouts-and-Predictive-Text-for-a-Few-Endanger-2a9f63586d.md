@@ -2,15 +2,15 @@
 title: "Open-Source FUTO Keyboard Layouts and Predictive Text for a Few Endangered Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 65
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33432"
 tags: ["FUTO键盘", "濒危语言", "预测输入"]
 ---
 
 # Open-Source FUTO Keyboard Layouts and Predictive Text for a Few Endangered Languages
 
-为五种濒危乌拉尔语系语言发布开源FUTO键盘布局与预测词典，用芬兰语词频迁移排序屈折词形。
+为五种濒危乌拉尔语系语言发布开源FUTO键盘布局与预测词典，用小语料加芬兰语词频排序。
 
 [阅读原文](https://arxiv.org/abs/2611.33432)
 

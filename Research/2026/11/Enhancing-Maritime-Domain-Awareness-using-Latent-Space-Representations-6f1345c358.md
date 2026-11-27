@@ -2,15 +2,15 @@
 title: "Enhancing Maritime Domain Awareness using Latent Space Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34899"
-tags: ["TerraMind", "SAR检测", "潜空间"]
+tags: ["TerraMind", "SAR船舶检测", "潜空间嵌入"]
 ---
 
 # Enhancing Maritime Domain Awareness using Latent Space Representations
 
-基于TerraMind压缩潜表示做SAR舰船检测与分类，检测ROC-AUC达0.95并发布数据集。
+利用TerraMind地球观测嵌入在压缩潜空间做船舶检测定位，检测ROC-AUC达0.95并发布约2000幅Sentinel-1数据集。
 
 [阅读原文](https://arxiv.org/abs/2611.34899)
 

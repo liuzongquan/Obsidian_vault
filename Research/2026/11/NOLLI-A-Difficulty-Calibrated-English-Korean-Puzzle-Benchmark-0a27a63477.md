@@ -2,15 +2,15 @@
 title: "NOLLI: A Difficulty-Calibrated English-Korean Puzzle Benchmark"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.04397"
-tags: ["NOLLI", "韩语基准", "谜题"]
+tags: ["NOLLI", "英韩谜题", "难度校准"]
 ---
 
 # NOLLI: A Difficulty-Calibrated English-Korean Puzzle Benchmark
 
-发布NOLLI英韩双语谜题基准，含15类谜题7500题，发现韩文标记改编类任务存在最高68.7个百分点的准确率差距。
+发布程序生成英韩谜题基准NOLLI，含15类25任务7500题并按参考模型校准难度。
 
 [阅读原文](https://arxiv.org/abs/2608.04397)
 

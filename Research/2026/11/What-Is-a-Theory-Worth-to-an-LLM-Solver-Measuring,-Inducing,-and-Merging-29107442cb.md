@@ -2,15 +2,15 @@
 title: "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34751"
-tags: ["理论提示", "Qwen3-14B", "pass@1"]
+tags: ["理论上下文", "Qwen3-14B", "pass@1"]
 ---
 
 # What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context
 
-研究理论提示对LLM解题的价值，Qwen3-14B加入正确理论后pass@1从0.37升至0.83，并分析理论归纳与合并。
+测量上下文理论对LLM解题的价值，Qwen3-14B pass@1从0.37升至0.83，并测试模型自写理论。
 
 [阅读原文](https://arxiv.org/abs/2611.34751)
 

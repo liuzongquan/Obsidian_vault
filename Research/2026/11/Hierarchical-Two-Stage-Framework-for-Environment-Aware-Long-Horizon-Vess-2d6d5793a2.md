@@ -2,15 +2,15 @@
 title: "Hierarchical Two-Stage Framework for Environment-Aware Long-Horizon Vessel Trajectory Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16442"
-tags: ["船舶轨迹预测", "长时预测", "环境感知"]
+tags: ["轨迹预测", "图Transformer", "海洋环境"]
 ---
 
 # Hierarchical Two-Stage Framework for Environment-Aware Long-Horizon Vessel Trajectory Prediction
 
-提出分层两阶段框架融合长短时预测与海况环境模块，10小时预测ADE较SOTA优25%。
+提出分层两阶段船舶轨迹预测框架，融合洋流风浪环境模块，ADE较SOTA降25%。
 
 [阅读原文](https://arxiv.org/abs/2605.16442)
 

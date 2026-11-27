@@ -2,15 +2,15 @@
 title: "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34505"
 tags: ["KeyedLex", "文本水印", "改写攻击"]
 ---
 
 # Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs
 
-研究攻击者依据公开水印设计择机擦除或伪造，提出从上一句语法派生密钥的KeyedLex水印，在改写攻击下信号损失更小。
+提出基于前句语法的KeyedLex水印，在擦除与伪造攻击下优于现有方案。
 
 [阅读原文](https://arxiv.org/abs/2611.34505)
 

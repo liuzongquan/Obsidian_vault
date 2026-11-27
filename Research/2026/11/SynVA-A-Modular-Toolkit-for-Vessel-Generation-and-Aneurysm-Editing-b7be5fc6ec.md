@@ -2,15 +2,15 @@
 title: "SynVA: A Modular Toolkit for Vessel Generation and Aneurysm Editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.17620"
-tags: ["SynVA", "血管网格生成", "动脉瘤合成"]
+tags: ["SynVA", "血管生成", "动脉瘤"]
 ---
 
 # SynVA: A Modular Toolkit for Vessel Generation and Aneurysm Editing
 
-发布SynVA工具包，用流匹配生成血管网格并合成解剖合理的动脉瘤，开源5万样本数据集。
+发布SynVA工具包，用流匹配生成血管网格并合成动脉瘤，公开5万标注样本数据集。
 
 [阅读原文](https://arxiv.org/abs/2605.17620)
 

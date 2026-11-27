@@ -2,15 +2,15 @@
 title: "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34492"
-tags: ["FlyingStart", "循环深度模型", "解码加速"]
+tags: ["FlyingStart", "循环深度", "解码加速"]
 ---
 
 # FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models
 
-提出FlyingStart线性热启动，复用上一token收敛状态，在Huginn-0125上减少14%至19%解码层数，批处理吞吐提升16%至18%。
+提出FlyingStart跨token热启动，减少14-19%解码层并提升吞吐16-18%。
 
 [阅读原文](https://arxiv.org/abs/2611.34492)
 

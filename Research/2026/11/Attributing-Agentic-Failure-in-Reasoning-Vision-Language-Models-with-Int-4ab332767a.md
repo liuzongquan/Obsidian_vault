@@ -2,15 +2,15 @@
 title: "Attributing Agentic Failure in Reasoning Vision-Language Models with Interactive 2D Environments"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33162"
-tags: ["MultiNet", "VLM失败归因", "Gridworld"]
+tags: ["MultiNet", "VLM", "迷宫环境"]
 ---
 
 # Attributing Agentic Failure in Reasoning Vision-Language Models with Interactive 2D Environments
 
-提出可归因的交互式2D网格环境MultiNet v2.0，区分VLM智能体失败原因；三个VLM在150个回合中仅解6个。
+构建可归因的2D迷宫交互环境MultiNet v2.0，三个视觉语言模型在150个回合中仅解出6个。
 
 [阅读原文](https://arxiv.org/abs/2611.33162)
 

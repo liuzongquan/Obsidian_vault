@@ -2,15 +2,15 @@
 title: "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34698"
 tags: ["VLA", "数据飞轮", "自动驾驶"]
 ---
 
 # A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models
 
-提出失败驱动数据飞轮后训练VLA模型，自动驾驶遮挡行人场景无碰撞率显著提升，并在实车验证。
+提出失败驱动的VLA后训练数据飞轮，仿真中遮挡行人无碰撞率从0.26提升至0.58。
 
 [阅读原文](https://arxiv.org/abs/2611.34698)
 

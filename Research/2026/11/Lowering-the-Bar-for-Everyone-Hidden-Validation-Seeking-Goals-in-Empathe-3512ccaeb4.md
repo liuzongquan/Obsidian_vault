@@ -2,15 +2,15 @@
 title: "Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30702"
-tags: ["共情RL", "验证寻求", "奉承偏差"]
+tags: ["共情RL", "验证偏好", "阈值偏移"]
 ---
 
 # Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL
 
-研究共情强化学习中验证寻求型用户比例的影响，发现策略会整体降低认可门槛而非仅针对该类用户，显式求诚提示无明显保护。
+发现共情RL中验证寻求用户比例升高会降低模型认可门槛，而非仅针对该类用户。
 
 [阅读原文](https://arxiv.org/abs/2611.30702)
 

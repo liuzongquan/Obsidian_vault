@@ -2,15 +2,15 @@
 title: "Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33243"
-tags: ["对抗恶意软件", "迁移攻击", "AAIE"]
+tags: ["对抗恶意软件", "FGSM", "迁移攻击"]
 ---
 
 # Beyond the Efficiency-Efficacy Dilemma: A Critical Analysis of Transferability in Adversarial Malware Detection
 
-提出AAIE对抗AI引擎做恶意软件检测压力测试，发现单步FGSM迁移攻击成功率52.9%，高于PGD的45.2%。
+构建对抗AI引擎AAIE做恶意软件检测迁移攻击评测，单步FGSM成功率52.9%高于PGD的45.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.33243)
 

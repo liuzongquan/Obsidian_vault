@@ -2,15 +2,15 @@
 title: "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34278"
-tags: ["KV缓存传输", "跨模型潜通信", "安全对齐"]
+tags: ["KV缓存迁移", "多智能体安全", "Chasm"]
 ---
 
 # Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems
 
-提出Chasm框架，发现跨模型KV缓存移交使目标模型提示注入跟从率从0.4%升至44.2%。
+论文提出Chasm框架，揭示跨模型KV缓存潜空间传递会显著削弱目标模型的安全对齐与注入防御。
 
 [阅读原文](https://arxiv.org/abs/2611.34278)
 

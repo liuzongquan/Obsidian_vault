@@ -2,15 +2,15 @@
 title: "Multimodal Safety Evaluation of Vision-Language Models in Japanese"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33789"
-tags: ["视觉语言模型", "多模态安全", "日语评测"]
+tags: ["日语VLM", "多模态安全", "MSTS"]
 ---
 
 # Multimodal Safety Evaluation of Vision-Language Models in Japanese
 
-将多模态安全测试套件扩展至日语，新增320条案例与82张本地化图片，评测五款日语VLM显示安全准备度差异显著。
+将多模态安全测试套件扩展至日语，评估五款VLM发现安全准备度差异显著。
 
 [阅读原文](https://arxiv.org/abs/2611.33789)
 

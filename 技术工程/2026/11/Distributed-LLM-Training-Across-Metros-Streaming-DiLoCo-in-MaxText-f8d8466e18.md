@@ -2,15 +2,15 @@
 title: "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 80
+score: 84
 published: ""
 link: "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/"
-tags: ["DiLoCo", "MaxText", "TPU"]
+tags: ["DiLoCo", "MaxText", "分布式训练"]
 ---
 
 # Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText
 
-MaxText 引入 Streaming DiLoCo，流式传输参数分片，使跨数据中心 TPU 训练通信量降低60倍以上。
+Google MaxText实现流式DiLoCo跨地域TPU训练，通信量降低60倍以上。
 
 [阅读原文](https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/)
 

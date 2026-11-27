@@ -2,15 +2,15 @@
 title: "VisionQ: Benchmarking VLM Judges on Criterion-Specific Comparisons of Computer Vision Method Outputs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.00666"
-tags: ["VisionQ", "VLM评审", "视觉基准"]
+tags: ["VisionQ", "VLM评判", "基准测试"]
 ---
 
 # VisionQ: Benchmarking VLM Judges on Criterion-Specific Comparisons of Computer Vision Method Outputs
 
-构建VisionQ基准，用1409篇CV论文检验VLM评审按准则比较方法输出的可靠性。
+VisionQ把CVPR/ICCV定性对比图转为盲测选择题，最佳VLM评委与作者结论一致率69%。
 
 [阅读原文](https://arxiv.org/abs/2610.00666)
 

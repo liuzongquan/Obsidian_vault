@@ -2,15 +2,15 @@
 title: "Training language models on first-person reactions can instil the beliefs behind them"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.31683"
-tags: ["人格训练", "自我信念", "拒答率"]
+tags: ["人格训练", "自我信念", "拒答"]
 ---
 
 # Training language models on first-person reactions can instil the beliefs behind them
 
-在数百条第一人称反应上训练模型，发现可注入自我信念，被训练为“无能为力”的模型对已知问题回答不知道的概率提高3至6倍。
+发现用第一人称反应训练LLM可注入自我信念，使正确事实题回答不知道概率增3-6倍。
 
 [阅读原文](https://arxiv.org/abs/2610.31683)
 

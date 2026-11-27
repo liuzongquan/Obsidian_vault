@@ -2,15 +2,15 @@
 title: "When Rerankers Work Together: Better and Faster Reranking without Joint Training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33844"
-tags: ["重排序", "RAG", "缓存重排"]
+tags: ["重排序器", "RAG级联", "语义粗排"]
 ---
 
 # When Rerankers Work Together: Better and Faster Reranking without Joint Training
 
-研究异构重排序器级联，在NoLiMa 32K上插入轻量语义粗排使答案准确率提升4.02-9.43点，在线剪枝加速1.57-1.88倍。
+研究无需联合训练的异构重排序器级联，插入轻量语义粗排使答案准确率提升4.02-9.43点。
 
 [阅读原文](https://arxiv.org/abs/2611.33844)
 

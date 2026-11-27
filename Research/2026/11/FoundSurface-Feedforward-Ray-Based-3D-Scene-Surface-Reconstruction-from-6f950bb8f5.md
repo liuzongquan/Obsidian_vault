@@ -2,15 +2,15 @@
 title: "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34128"
-tags: ["3D重建", "无位姿图像", "Surface"]
+tags: ["FoundSurface", "无位姿重建", "3D表面"]
 ---
 
 # FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images
 
-提出FoundSurface，融合点图与光线表示，从无位姿图像重建连续高保真3D表面。
+论文提出FoundSurface，融合点图与射线表示，从无位姿图像前馈重建连续高保真3D表面。
 
 [阅读原文](https://arxiv.org/abs/2611.34128)
 

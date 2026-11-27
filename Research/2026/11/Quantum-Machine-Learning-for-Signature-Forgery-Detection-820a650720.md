@@ -2,15 +2,15 @@
 title: "Quantum Machine Learning for Signature Forgery Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33163"
-tags: ["量子机器学习", "签名伪造", "EfficientNet"]
+tags: ["量子核", "伪造检测", "混合量子"]
 ---
 
 # Quantum Machine Learning for Signature Forgery Detection
 
-研究量子机器学习离线签名伪造检测，混合EfficientNetB0与量子投影流程五折平均准确率91.26%。
+研究量子机器学习离线签名伪造检测，混合EfficientNetB0流程五折交叉验证平均准确率91.26%。
 
 [阅读原文](https://arxiv.org/abs/2611.33163)
 

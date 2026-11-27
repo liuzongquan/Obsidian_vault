@@ -2,15 +2,15 @@
 title: "RepSelect: Robust LLM Unlearning via Representation Selectivity"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.17168"
-tags: ["RepSelect", "机器遗忘", "表征选择性"]
+tags: ["RepSelect", "机器遗忘", "鲁棒性"]
 ---
 
 # RepSelect: Robust LLM Unlearning via Representation Selectivity
 
-提出RepSelect遗忘方法，在每次更新前塌缩权重梯度主成分以隔离遗忘集表征，重学后答案概率下降幅度为基线4至40倍。
+提出RepSelect选择性编辑遗忘表征，再学习后答案概率降幅比五种基线大4-40倍。
 
 [阅读原文](https://arxiv.org/abs/2606.17168)
 

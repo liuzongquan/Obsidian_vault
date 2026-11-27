@@ -2,15 +2,15 @@
 title: "Confidence scores for gated automation of large language models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33394"
-tags: ["置信度评分", "门控自动化", "人工复核"]
+tags: ["置信度分数", "LLM自动化", "人工复核"]
 ---
 
 # Confidence scores for gated automation of large language models
 
-在冻结LLM最终层隐状态上拟合线性置信度头预测答案正确性，优于提示式置信度与元模型，可最大化高精度下的自动化比例。
+论文在冻结2B模型上训练线性置信度头，预测答案正确性以门控自动回复并将不确定项转人工。
 
 [阅读原文](https://arxiv.org/abs/2611.33394)
 

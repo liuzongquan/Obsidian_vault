@@ -2,15 +2,15 @@
 title: "Mechanistic Interpretability of Cognitive Complexity in LLMs via Linear Probing using Bloom's Taxonomy"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2602.17229"
-tags: ["Bloom分类法", "线性探针", "可解释性"]
+tags: ["Bloom分类", "线性探针", "可解释性"]
 ---
 
 # Mechanistic Interpretability of Cognitive Complexity in LLMs via Linear Probing using Bloom's Taxonomy
 
-用Bloom分类法线性探针分析LLM残差流，发现认知层级信息线性可分且逐层更可分。
+用Bloom分类学作为层级视角对LLM残差流做线性探针，发现各认知层级信息线性可分且随层数更易分离。
 
 [阅读原文](https://arxiv.org/abs/2602.17229)
 

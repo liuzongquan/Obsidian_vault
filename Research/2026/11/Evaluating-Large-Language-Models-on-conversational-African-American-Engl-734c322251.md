@@ -2,15 +2,15 @@
 title: "Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33499"
-tags: ["非裔美国人英语", "方言评测", "CORAAL"]
+tags: ["非裔美国人英语", "方言评估", "LLM偏见"]
 ---
 
 # Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation
 
-在真实会话AAE语料上评测三个LLM配置，特征识别强但生成时AAE特征明显不足且同质化。
+在CORAAL真实非裔美国人英语对话上评测三个LLM，检测能力强但生成中AAE特征明显不足。
 
 [阅读原文](https://arxiv.org/abs/2611.33499)
 

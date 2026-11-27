@@ -2,15 +2,15 @@
 title: "ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33761"
-tags: ["ScanAR", "并行解码", "自回归图像"]
+tags: ["ScanAR", "并行解码", "Emu3.5"]
 ---
 
 # ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models
 
-提出ScanAR行扫描并行解码，将视觉解码深度由HW降至H+W，在Emu3.5-34B上生成512图像快13.8倍且GenEval 82.36。
+提出行扫描并行解码ScanAR，视觉解码深度由HW降至H+W，512图像生成快13.8倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33761)
 

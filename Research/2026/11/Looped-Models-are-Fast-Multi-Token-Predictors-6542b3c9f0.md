@@ -2,15 +2,15 @@
 title: "Looped Models are Fast Multi-Token Predictors"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33896"
-tags: ["Floodgates", "循环模型", "多token预测"]
+tags: ["Floodgates", "多token预测", "自投机解码"]
 ---
 
 # Looped Models are Fast Multi-Token Predictors
 
-提出Floodgates自投机解码，用循环模型浅层并行草拟多个未来token，在七个模型与五个基准上最高加速7.5倍。
+提出Floodgates让循环浅层并行草拟多未来token，无损解码最高加速7.5倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33896)
 

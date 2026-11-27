@@ -2,15 +2,15 @@
 title: "TryOnReward: Learning Foveated Consistency for Reinforcement Fine-Tuning of Virtual Try-On"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.13259"
-tags: ["TryOnReward", "虚拟试衣", "奖励模型"]
+tags: ["TryOnReward", "虚拟试穿", "奖励模型"]
 ---
 
 # TryOnReward: Learning Foveated Consistency for Reinforcement Fine-Tuning of Virtual Try-On
 
-提出细粒度虚拟试衣奖励模型，配合10万条人工标注数据，提升强化微调的人类偏好对齐。
+TryOnReward用注视校准奖励模型对齐人类偏好，构建10万级逐维度评分数据集用于虚拟试穿微调。
 
 [阅读原文](https://arxiv.org/abs/2609.13259)
 

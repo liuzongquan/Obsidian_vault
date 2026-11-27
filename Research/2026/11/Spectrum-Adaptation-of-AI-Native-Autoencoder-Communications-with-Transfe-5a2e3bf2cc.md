@@ -2,15 +2,15 @@
 title: "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34942"
 tags: ["自编码器通信", "迁移学习", "信道适配"]
 ---
 
 # Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning
 
-提出冻结部分层的低延迟迁移学习，使AWGN预训练自编码器适配衰落信道并降低BER。
+研究AI原生自编码器通信的频谱适配，提出仅微调少量收发层即可消除信道失配引起的误码平台。
 
 [阅读原文](https://arxiv.org/abs/2611.34942)
 

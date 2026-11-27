@@ -2,15 +2,15 @@
 title: "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33579"
-tags: ["DexEngine", "机器人数据", "物理校正"]
+tags: ["DexEngine", "机器人数据", "残差RL"]
 ---
 
 # DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data
 
-提出DexEngine将人手物体演示转为可物理执行的手臂-手轨迹，生成6.5万条轨迹，策略在仿真和真机上优于未物理校正数据。
+提出DexEngine仿真流水线，将人手操作数据转成可物理执行的臂手轨迹，生成65万条轨迹数据。
 
 [阅读原文](https://arxiv.org/abs/2611.33579)
 

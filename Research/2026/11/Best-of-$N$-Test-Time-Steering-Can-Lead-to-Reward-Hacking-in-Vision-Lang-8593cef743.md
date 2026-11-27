@@ -2,15 +2,15 @@
 title: "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33398"
-tags: ["VLA", "奖励黑客", "Best-of-N"]
+tags: ["Best-of-N", "奖励破解", "VLA"]
 ---
 
 # Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models
 
-研究VLA模型best-of-N测试时引导，发现验证器不准时增大N会诱发奖励黑客，校准与softmax选择可部分缓解。
+发现VLA模型best-of-N测试时引导在验证器不准确时会奖励破解，N增大反而偏离真实奖励。
 
 [阅读原文](https://arxiv.org/abs/2611.33398)
 

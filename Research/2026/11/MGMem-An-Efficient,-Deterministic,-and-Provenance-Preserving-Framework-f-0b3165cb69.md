@@ -2,15 +2,15 @@
 title: "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33174"
-tags: ["MGMem", "Agent记忆", "确定性检索"]
+tags: ["MGMem", "智能体记忆", "确定性索引"]
 ---
 
 # MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory
 
-提出MGMem，用确定性判别式解析器替代生成式索引，为长程Agent提供可复现、保留原文的记忆。
+MGMem用确定性判别式解析器构建长期智能体记忆，无生成式索引调用，保留原始对话溯源。
 
 [阅读原文](https://arxiv.org/abs/2611.33174)
 

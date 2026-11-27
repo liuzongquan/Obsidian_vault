@@ -2,15 +2,15 @@
 title: "Technical Report MEG2text: Beyond Alignment in Non-Invasive Brain-to-Text"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34686"
-tags: ["MEG2text", "脑机解码", "脑电到文本"]
+tags: ["MEG2text", "脑机接口", "词解码"]
 ---
 
 # Technical Report MEG2text: Beyond Alignment in Non-Invasive Brain-to-Text
 
-提出MEG2text脑磁图到文本解码系统，结合脑文对齐与类别均衡词读出，在LibriBrain100词排序任务Top-10准确率达64.12%。
+提出MEG2text非侵入脑到文本解码系统，LibriBrain100词排序Top-10准确率64.12%。
 
 [阅读原文](https://arxiv.org/abs/2611.34686)
 

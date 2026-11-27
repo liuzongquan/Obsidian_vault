@@ -2,15 +2,15 @@
 title: "EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33706"
-tags: ["EVA", "视觉智能体", "幻觉抑制"]
+tags: ["EVA", "视觉Agent", "证据验证"]
 ---
 
 # EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning
 
-提出EVA证据寻求视觉智能体，含迭代工具重规划与证据一致性校验，在保持效率的同时显著提升多模态推理可靠性。
+论文提出EVA视觉证据寻求Agent，通过迭代工具重规划与证据一致性验证提升多模态推理可靠性。
 
 [阅读原文](https://arxiv.org/abs/2611.33706)
 

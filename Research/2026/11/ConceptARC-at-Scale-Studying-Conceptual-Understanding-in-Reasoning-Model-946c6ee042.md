@@ -2,15 +2,15 @@
 title: "ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.06732"
-tags: ["ConceptARC", "抽象推理", "ARC生成器"]
+tags: ["ConceptARC-100", "抽象推理", "推理模型"]
 ---
 
 # ConceptARC at Scale: Studying Conceptual Understanding in Reasoning Models
 
-构建ConceptARC-100含1600个任务，评测推理模型的抽象概念理解与内部表示。
+提出可批量生成ARC风格任务的生成器，构建1600题ConceptARC-100，并发现模型表征按操作语义聚类。
 
 [阅读原文](https://arxiv.org/abs/2611.06732)
 

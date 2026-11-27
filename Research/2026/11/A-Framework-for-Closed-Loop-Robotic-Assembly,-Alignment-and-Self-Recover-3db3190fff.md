@@ -2,15 +2,15 @@
 title: "A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.21496"
-tags: ["光学系统装配", "闭环自主", "机器人"]
+tags: ["机器人装配", "光学对准", "自恢复"]
 ---
 
 # A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems
 
-提出机器人框架，用分层视觉与优化实现光学腔自主搭建、对准及失准自恢复。
+提出机器人框架，用分层视觉与优化实现精密光学系统自主搭建、对准与自恢复。
 
 [阅读原文](https://arxiv.org/abs/2603.21496)
 

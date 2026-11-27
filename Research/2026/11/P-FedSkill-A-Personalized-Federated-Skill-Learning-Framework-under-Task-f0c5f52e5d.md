@@ -2,15 +2,15 @@
 title: "P-FedSkill: A Personalized Federated Skill Learning Framework under Task Heterogeneity"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33707"
-tags: ["P-FedSkill", "联邦学习", "技能学习"]
+tags: ["P-FedSkill", "联邦技能学习", "任务异构"]
 ---
 
 # P-FedSkill: A Personalized Federated Skill Learning Framework under Task Heterogeneity
 
-提出个性化联邦技能学习框架，通过技能补丁提取、个性化选择与任务感知路由应对客户端任务异构。
+论文提出个性化联邦技能学习框架P-FedSkill，通过技能提取、选择与路由应对客户端任务异构。
 
 [阅读原文](https://arxiv.org/abs/2611.33707)
 

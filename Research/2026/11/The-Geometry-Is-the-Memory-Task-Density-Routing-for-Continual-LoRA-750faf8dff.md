@@ -2,15 +2,15 @@
 title: "The Geometry Is the Memory: Task-Density Routing for Continual LoRA"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33487"
-tags: ["CONTLORA", "持续学习", "LoRA路由"]
+tags: ["CONTLORA", "持续LoRA", "任务密度路由"]
 ---
 
 # The Geometry Is the Memory: Task-Density Routing for Continual LoRA
 
-提出CONTLORA用类统计与冻结表征选择LoRA适配器，在CIFAR-100和CUB-200达88.55%与86.99%，无需保留样本。
+提出CONTLORA用类统计量替代样例留存做适配器路由，20任务CIFAR-100准确率88.55%。
 
 [阅读原文](https://arxiv.org/abs/2611.33487)
 

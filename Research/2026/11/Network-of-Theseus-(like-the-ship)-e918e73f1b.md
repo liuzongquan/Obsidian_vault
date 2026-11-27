@@ -3,14 +3,14 @@ title: "Network of Theseus (like the ship)"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 79
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2512.04198"
-tags: ["NoT", "架构转换", "表示对齐"]
+tags: ["NoT", "架构转换", "表征对齐"]
 ---
 
 # Network of Theseus (like the ship)
 
-提出Network of Theseus逐步把训练好的网络转为不同目标架构并保持性能，如GPT-2转RNN。
+提出Network of Theseus将已训练网络逐步转化为目标架构并通过表征相似度对齐，实现如GPT-2转RNN的功能保持。
 
 [阅读原文](https://arxiv.org/abs/2512.04198)
 

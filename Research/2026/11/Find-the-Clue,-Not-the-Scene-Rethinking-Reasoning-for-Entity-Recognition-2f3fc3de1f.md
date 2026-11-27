@@ -2,15 +2,15 @@
 title: "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34681"
-tags: ["实体识别", "ClueRL", "GRPO"]
+tags: ["ClueRL", "实体识别", "GRPO"]
 ---
 
 # Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models
 
-提出ClueRL把优势定位到实体回忆线索，提升VLM实体识别并迁移到多模态推理。
+论文提出ClueRL，将GRPO优势定位到实体回忆线索，提升VLM实体识别并迁移到知识型VQA。
 
 [阅读原文](https://arxiv.org/abs/2611.34681)
 

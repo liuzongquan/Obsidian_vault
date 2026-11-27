@@ -2,15 +2,15 @@
 title: "RAP: Radial-Angular Random Projection for Hyperbolic Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34298"
-tags: ["双曲表示", "随机投影", "降维"]
+tags: ["RAP", "双曲表示", "随机投影"]
 ---
 
 # RAP: Radial-Angular Random Projection for Hyperbolic Representations
 
-提出RAP双曲随机投影，径向坐标精确保留、仅对角向投影，相对失真较最强基线低约48%。
+论文提出径向-角向随机投影RAP，为双曲表示提供保持径向坐标的降维方法并给出理论保证。
 
 [阅读原文](https://arxiv.org/abs/2611.34298)
 

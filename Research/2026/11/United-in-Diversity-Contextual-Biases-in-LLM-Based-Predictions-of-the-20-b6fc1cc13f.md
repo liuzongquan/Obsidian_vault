@@ -2,15 +2,15 @@
 title: "United in Diversity? Contextual Biases in LLM-Based Predictions of the 2024 European Parliament Elections"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2409.09045"
-tags: ["硅样本", "选举预测", "语境偏差"]
+tags: ["硅样本", "选举预测", "上下文偏差"]
 ---
 
 # United in Diversity? Contextual Biases in LLM-Based Predictions of the 2024 European Parliament Elections
 
-用三个LLM预测2.6万欧洲选民投票行为，与实际结果差距大且准确率在国别间不均。
+用三个LLM预测2.6万欧洲选民投票行为，发现预测整体失败且准确率在国家与语言间分布不均。
 
 [阅读原文](https://arxiv.org/abs/2409.09045)
 

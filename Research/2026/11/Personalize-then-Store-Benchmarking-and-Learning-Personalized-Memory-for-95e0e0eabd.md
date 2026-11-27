@@ -2,15 +2,15 @@
 title: "Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25535"
 tags: ["PerMemBench", "个性化记忆", "长程Agent"]
 ---
 
 # Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents
 
-提出PerMemBench基准与会话级存储门控，评估长程Agent的个性化记忆策略。
+提出首个建模跨用户异质性的个性化记忆基准PerMemBench，并验证会话级存储门控可显著提升记忆保留。
 
 [阅读原文](https://arxiv.org/abs/2605.25535)
 

@@ -2,15 +2,15 @@
 title: "Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.22305"
-tags: ["CN-Buzz2Portfolio", "ETF配置", "LLM Agent"]
+tags: ["LLM投资代理", "中文ETF", "基准测试"]
 ---
 
 # Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4
 
-发布NLPCC 2026共享任务4中文ETF配置基准，26队报名，发现原生LLM推理不直接转化为收益。
+NLPCC 2026共享任务发布中文ETF资产配置LLM代理基准，含两个赛道与14个参赛系统。
 
 [阅读原文](https://arxiv.org/abs/2603.22305)
 

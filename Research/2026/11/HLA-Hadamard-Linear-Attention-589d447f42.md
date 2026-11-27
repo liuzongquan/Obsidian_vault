@@ -2,15 +2,15 @@
 title: "HLA: Hadamard Linear Attention"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2602.12128"
-tags: ["HLA", "线性注意力", "视频生成"]
+tags: ["HLA", "线性注意力", "扩散Transformer"]
 ---
 
 # HLA: Hadamard Linear Attention
 
-提出Hadamard线性注意力，在相似度后施加非线性以更高阶有理函数逼近softmax。
+提出Hadamard线性注意力，在相似度计算后再施加非线性以更高阶有理函数逼近softmax，并在视频扩散模型上验证。
 
 [阅读原文](https://arxiv.org/abs/2602.12128)
 

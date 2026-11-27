@@ -2,15 +2,15 @@
 title: "Explaining Chess and Go with Discovered Motifs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23166"
-tags: ["BinProp", "棋类解释", "motif"]
+tags: ["BinProp", "棋类解释", "概念发现"]
 ---
 
 # Explaining Chess and Go with Discovered Motifs
 
-提出免训练方法BinProp，让语言模型发现可复用的棋类概念来解释走子，motif泛化分近三倍。
+提出BinProp无训练方法让语言模型发现可复用棋类概念解释走法，国际象棋外也适用围棋等。
 
 [阅读原文](https://arxiv.org/abs/2610.23166)
 

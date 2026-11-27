@@ -2,15 +2,15 @@
 title: "PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34521"
-tags: ["视频token剪枝", "PURA", "冗余评估"]
+tags: ["PURA", "视频token剪枝", "时空冗余"]
 ---
 
 # PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment
 
-提出PURA统一时空冗余评估做免训练视频token剪枝，兼顾任务性能与推理效率。
+论文提出免训练PURA，统一评估视频token时空冗余并结合协调剪枝，在五个视频理解基准取得性能效率折中。
 
 [阅读原文](https://arxiv.org/abs/2611.34521)
 

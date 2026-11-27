@@ -2,15 +2,15 @@
 title: "Fixed Points and Envelope Dynamics on Credal Hyperspaces"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 66
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2510.04769"
 tags: ["可信集", "不动点", "包络动力学"]
 ---
 
 # Fixed Points and Envelope Dynamics on Credal Hyperspaces
 
-研究可信集超空间上的单调映射不动点与包络动力学，给出收敛与扰动界。
+证明可信集序区间上包含单调连续映射存在最小最大不动点，并构造上下包络界定时变更新轨迹的收敛性。
 
 [阅读原文](https://arxiv.org/abs/2510.04769)
 

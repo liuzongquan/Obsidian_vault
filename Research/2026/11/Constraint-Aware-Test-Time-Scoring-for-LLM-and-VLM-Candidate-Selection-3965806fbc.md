@@ -3,14 +3,14 @@ title: "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33161"
-tags: ["候选选择", "约束感知", "测试时评分"]
+tags: ["测试时评分", "约束检查", "候选选择"]
 ---
 
 # Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection
 
-提出结合硬性检查与软性评分的候选答案评分框架，在CWEval代码安全上提升0.28，检索问答联合正确与安全提升0.21。
+论文提出约束感知测试时评分框架，结合硬检查与候选比较，提升代码安全与检索问答正确性。
 
 [阅读原文](https://arxiv.org/abs/2611.33161)
 

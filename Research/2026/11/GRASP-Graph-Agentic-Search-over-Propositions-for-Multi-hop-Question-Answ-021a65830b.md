@@ -3,14 +3,14 @@ title: "GRASP: Graph Agentic Search over Propositions for Multi-hop Question Ans
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.16598"
-tags: ["GRASP", "多跳QA", "Agent检索"]
+tags: ["GRASP", "多跳问答", "智能体检索"]
 ---
 
 # GRASP: Graph Agentic Search over Propositions for Multi-hop Question Answering
 
-提出GRASP，将多跳问题分解为依赖感知计划并遍历三层图，准确率领先且省40-50%token。
+GRASP将多跳查询分解为依赖计划，在实体-命题-段落三层图检索，token少40-50%。
 
 [阅读原文](https://arxiv.org/abs/2605.16598)
 

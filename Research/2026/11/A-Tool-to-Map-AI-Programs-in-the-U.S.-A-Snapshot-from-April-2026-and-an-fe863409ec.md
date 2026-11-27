@@ -2,15 +2,15 @@
 title: "A Tool to Map AI Programs in the U.S.: A Snapshot from April 2026 and an Analysis of Requirements for AI Majors and Minors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.12428"
-tags: ["AI本科专业", "美国高校", "课程分析"]
+tags: ["AI本科项目", "美国高校", "课程分析"]
 ---
 
 # A Tool to Map AI Programs in the U.S.: A Snapshot from April 2026 and an Analysis of Requirements for AI Majors and Minors
 
-构建工具抓取美国361个本科AI项目，并分析66个主修与87个辅修的课程要求差异。
+构建工具抓取美国361个本科AI项目，分析66个主修与87个辅修的课程要求。
 
 [阅读原文](https://arxiv.org/abs/2606.12428)
 

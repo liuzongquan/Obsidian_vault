@@ -2,15 +2,15 @@
 title: "Architecture-Agnostic Feature Synergy for Universal Defense Against Heterogeneous Generative Threats"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.14860"
 tags: ["ATFS", "生成内容防护", "特征协同"]
 ---
 
 # Architecture-Agnostic Feature Synergy for Universal Defense Against Heterogeneous Generative Threats
 
-提出ATFS在统一特征空间对齐异构生成模型做防御，40次迭代内达90%以上性能。
+提出架构无关目标特征协同框架ATFS，统一异构生成模型的特征空间对齐，40次迭代内达到90%以上防护效果。
 
 [阅读原文](https://arxiv.org/abs/2603.14860)
 

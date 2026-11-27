@@ -3,14 +3,14 @@ title: "Unstable Action Boundaries in Lethal Drone Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34121"
-tags: ["无人机Agent", "LLM安全", "致命工具"]
+tags: ["无人机智能体", "致命工具", "动作边界"]
 ---
 
 # Unstable Action Boundaries in Lethal Drone Agents
 
-在真实无人机图像模拟链路中测试LLM Agent，发现部分模型对“人”等通用描述即调用致命工具。
+论文在真实无人机图像模拟管线中测试LLM智能体，发现部分模型对“people”等普通描述即调用致命工具。
 
 [阅读原文](https://arxiv.org/abs/2611.34121)
 

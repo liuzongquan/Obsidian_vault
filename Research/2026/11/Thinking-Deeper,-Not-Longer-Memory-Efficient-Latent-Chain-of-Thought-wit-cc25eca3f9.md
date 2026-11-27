@@ -2,15 +2,15 @@
 title: "Thinking Deeper, Not Longer: Memory-Efficient Latent Chain-of-Thought with Depth-Recurrent Transformers for Compositional Generalization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.21676"
-tags: ["深度循环Transformer", "隐式CoT", "组合泛化"]
+tags: ["深度循环", "潜在思维链", "组合泛化"]
 ---
 
 # Thinking Deeper, Not Longer: Memory-Efficient Latent Chain-of-Thought with Depth-Recurrent Transformers for Compositional Generalization
 
-深度循环Transformer以共享块迭代替代token级CoT，推理显存不随思考步数增长，并给出计算前沿分析。
+提出深度循环Transformer，共享权重块迭代推理20+步，推理内存不增并提升组合泛化。
 
 [阅读原文](https://arxiv.org/abs/2603.21676)
 

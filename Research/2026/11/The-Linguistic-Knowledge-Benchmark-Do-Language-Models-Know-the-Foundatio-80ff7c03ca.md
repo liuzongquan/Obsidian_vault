@@ -2,15 +2,15 @@
 title: "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34823"
-tags: ["斯瓦希里语", "识字基准", "语言知识"]
+tags: ["语言知识基准", "早期读写", "Kiswahili"]
 ---
 
 # The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?
 
-发布语言知识基准，覆盖斯瓦希里语与英语各约135题，发现小参数量与移动端可部署模型在斯瓦希里语上准确率显著更低。
+构建早期读写语言知识基准，发现小模型在斯瓦希里语上准确率显著低于英语。
 
 [阅读原文](https://arxiv.org/abs/2611.34823)
 

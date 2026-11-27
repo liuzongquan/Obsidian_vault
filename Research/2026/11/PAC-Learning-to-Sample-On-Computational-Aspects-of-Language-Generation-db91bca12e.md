@@ -2,15 +2,15 @@
 title: "PAC Learning to Sample: On Computational Aspects of Language Generation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33464"
-tags: ["PAC学习", "语言生成", "计算复杂性"]
+tags: ["PAC学习", "语言生成", "采样复杂度"]
 ---
 
 # PAC Learning to Sample: On Computational Aspects of Language Generation
 
-在PAC语言生成模型下研究采样学习的计算复杂度，构造在线学习困难但可高效PAC学习采样的概念类，并给出基于离线ERM的新算法。
+研究语言生成PAC模型的计算复杂度，构造在线学习困难但采样可高效学习的布尔类。
 
 [阅读原文](https://arxiv.org/abs/2611.33464)
 

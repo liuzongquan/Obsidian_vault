@@ -2,15 +2,15 @@
 title: "Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34545"
-tags: ["流式视频问答", "StreamRecall", "视觉记忆"]
+tags: ["StreamRecall", "流式视频问答", "证据检索"]
 ---
 
 # Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering
 
-发布StreamRecall流式视频问答基准，并提出免训练因果视觉记忆机制EviStream。
+论文发布StreamRecall基准，含4983个流式视频问题，并提出来免训练因果视觉记忆EviStream。
 
 [阅读原文](https://arxiv.org/abs/2611.34545)
 

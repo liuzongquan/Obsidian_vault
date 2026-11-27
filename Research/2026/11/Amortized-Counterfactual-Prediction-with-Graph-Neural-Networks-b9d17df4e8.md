@@ -2,15 +2,15 @@
 title: "Amortized Counterfactual Prediction with Graph Neural Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.13724"
 tags: ["CFGNP", "反事实推断", "图神经网络"]
 ---
 
 # Amortized Counterfactual Prediction with Graph Neural Networks
 
-提出CFGNP端到端从观测数据直接回答反事实查询，无需估计因果图，MSE较基线低1.6-7倍。
+提出CFGNP端到端从观测数据回答反事实查询，无需先估因果图，MSE低1.6-7倍。
 
 [阅读原文](https://arxiv.org/abs/2610.13724)
 

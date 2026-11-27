@@ -2,15 +2,15 @@
 title: "Engram: Multi-Stage Memory for Agentic Tuning of Heterogeneous Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.28356"
 tags: ["Engram", "跨会话记忆", "模型调优"]
 ---
 
 # Engram: Multi-Stage Memory for Agentic Tuning of Heterogeneous Models
 
-提出Engram多阶段记忆系统复用调优经验，两个广告模型上减少47%试验达同等效果。
+提出跨会话记忆系统Engram为Agent调优异构模型，在两个广告模型上以少47%试验次数达到对照效果。
 
 [阅读原文](https://arxiv.org/abs/2611.28356)
 

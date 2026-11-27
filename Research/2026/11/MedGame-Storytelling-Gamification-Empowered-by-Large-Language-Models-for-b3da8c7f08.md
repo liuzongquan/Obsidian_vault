@@ -2,15 +2,15 @@
 title: "MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.21570"
-tags: ["MedGame", "医学教育", "游戏化"]
+tags: ["MedGame", "医学教育", "故事化学习"]
 ---
 
 # MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education
 
-提出MedGame框架，用医学叙事设计器与故事导演把静态病例转为可执行故事化游戏，并发布5000例基准与教学试点结果。
+提出MedGame将临床病例转为故事化游戏，构建5000例基准并发现微调提升开源LLM。
 
 [阅读原文](https://arxiv.org/abs/2607.21570)
 

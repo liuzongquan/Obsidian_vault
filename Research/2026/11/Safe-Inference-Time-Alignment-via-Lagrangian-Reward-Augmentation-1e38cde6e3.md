@@ -3,14 +3,14 @@ title: "Safe Inference-Time Alignment via Lagrangian Reward Augmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 81
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.02781"
 tags: ["LARA", "推理时对齐", "安全约束"]
 ---
 
 # Safe Inference-Time Alignment via Lagrangian Reward Augmentation
 
-提出拉格朗日奖励增强LARA，将安全约束对偶化为标量校准变量，改善有用性-无害性权衡。
+提出LARA，用拉格朗日对偶把安全约束化为奖励增广，改善推理时对齐的有用性-无害性权衡。
 
 [阅读原文](https://arxiv.org/abs/2607.02781)
 

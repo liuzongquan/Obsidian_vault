@@ -2,15 +2,15 @@
 title: "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34870"
-tags: ["RDF合并", "SHACL", "知识图谱"]
+tags: ["RDF三方合并", "SHACL", "知识图谱"]
 ---
 
 # Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation
 
-提出以SHACL形状界定冲突的RDF三路合并实现，在合成与生产回放中评估冲突检出。
+提出以SHACL形状定义冲突的RDF三方合并实现，在五组合成数据上产生33个真冲突且无三元组丢失。
 
 [阅读原文](https://arxiv.org/abs/2611.34870)
 

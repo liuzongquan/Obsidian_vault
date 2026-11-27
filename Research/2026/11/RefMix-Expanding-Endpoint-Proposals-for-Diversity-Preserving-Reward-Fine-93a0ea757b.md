@@ -2,15 +2,15 @@
 title: "RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 71
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33957"
-tags: ["RefMix", "多样性", "奖励微调"]
+tags: ["RefMix", "奖励微调", "视觉多样性"]
 ---
 
 # RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning
 
-提出RefMix参考辅助端点提议，缓解在线前向匹配奖励微调的多样性坍塌，在保持奖励下最高提升44%多样性。
+提出RefMix参考辅助端点提议，在保持奖励水平下将流匹配奖励微调的多样性提升最多44%。
 
 [阅读原文](https://arxiv.org/abs/2611.33957)
 

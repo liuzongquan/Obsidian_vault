@@ -2,15 +2,15 @@
 title: "SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.04511"
-tags: ["SparDA", "稀疏注意力", "长上下文推理"]
+tags: ["SparDA", "稀疏注意力", "长上下文"]
 ---
 
 # SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference
 
-提出SparDA解耦稀疏注意力，新增Forecast投影预测下一层所需KV块，8B模型上预填充加速1.25倍、解码加速1.7倍。
+提出SparDA解耦Forecast投影预取KV块，8B模型预填与解码提速最高1.25与1.7倍。
 
 [阅读原文](https://arxiv.org/abs/2606.04511)
 

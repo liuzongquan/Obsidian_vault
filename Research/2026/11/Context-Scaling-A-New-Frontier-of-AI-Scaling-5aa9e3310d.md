@@ -3,14 +3,14 @@ title: "Context Scaling: A New Frontier of AI Scaling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33160"
-tags: ["上下文扩展", "Scaling", "上下文基础设施"]
+tags: ["上下文缩放", "上下文预算", "AI Scaling"]
 ---
 
 # Context Scaling: A New Frontier of AI Scaling
 
-论文提出context scaling框架，将模型与上下文基础设施视为分析单元，并给出可用性、保真度、选择与利用四类失效。
+论文提出上下文缩放概念，将模型与上下文基础设施视为分析单元，并定义有效上下文价值与五操作生命周期。
 
 [阅读原文](https://arxiv.org/abs/2611.33160)
 

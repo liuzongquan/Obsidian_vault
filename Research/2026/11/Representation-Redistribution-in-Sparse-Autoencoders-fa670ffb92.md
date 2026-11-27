@@ -2,15 +2,15 @@
 title: "Representation Redistribution in Sparse Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21240"
-tags: ["稀疏自编码器", "特征重分布", "RSS"]
+tags: ["SAE", "特征重分布", "可解释性"]
 ---
 
 # Representation Redistribution in Sparse Autoencoders
 
-提出重分布敏感度评分RSS，识别跨输入变体稳定复现的SAE特征变化并提升失败预警AUROC。
+提出重分布敏感度分数RSS，识别SAE中跨输入复现的特征变化并预测下游贡献。
 
 [阅读原文](https://arxiv.org/abs/2610.21240)
 

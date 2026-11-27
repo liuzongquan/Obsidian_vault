@@ -2,15 +2,15 @@
 title: "Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34092"
-tags: ["HSM", "EAGLE-3", "投机解码"]
+tags: ["HSM", "HSGD", "投机解码"]
 ---
 
 # Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach
 
-提出训练期隐状态混合与梯度截断两种方法缓解投机草稿器训练推理不匹配，冻结骨干下平均接受长度最高提升52.2%。
+提出训练期隐藏状态混合与梯度分离，提高投机解码接受长度最高52.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.34092)
 

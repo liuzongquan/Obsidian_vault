@@ -2,15 +2,15 @@
 title: "Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34035"
-tags: ["多智能体RL", "策略复制", "团队规模迁移"]
+tags: ["策略复制", "多智能体RL", "团队规模"]
 ---
 
 # Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes
 
-提出与团队规模无关的观测架构与策略复制，4智能体训练的策略可迁移至3-8智能体团队。
+论文提出与团队规模无关的观测架构，通过复制单一策略实现多智能体策略迁移并减少训练。
 
 [阅读原文](https://arxiv.org/abs/2611.34035)
 

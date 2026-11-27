@@ -2,15 +2,15 @@
 title: "AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33459"
-tags: ["人机混合讨论", "AI代理", "话语质量"]
+tags: ["人机混合对话", "AI代理", "话语质量"]
 ---
 
 # AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?
 
-通过模拟与221人预注册实验发现，AI代理参与可提升响应率并拓宽人类讨论观点范围。
+通过模拟与221人实验发现AI代理参与讨论提升回应率并拓宽人类观点范围。
 
 [阅读原文](https://arxiv.org/abs/2611.33459)
 

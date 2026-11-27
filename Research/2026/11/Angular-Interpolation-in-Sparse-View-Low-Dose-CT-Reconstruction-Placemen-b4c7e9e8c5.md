@@ -2,15 +2,15 @@
 title: "Angular Interpolation in Sparse-View Low-Dose CT Reconstruction: Placement Effects and Data-Consistency Step-Size Scaling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 66
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34508"
-tags: ["稀疏视图CT", "角度插值", "数据一致性"]
+tags: ["稀疏视角CT", "角度插值", "数据一致性"]
 ---
 
 # Angular Interpolation in Sparse-View Low-Dose CT Reconstruction: Placement Effects and Data-Consistency Step-Size Scaling
 
-量化角度插值在双域CT重建中的位置影响，正弦图初始化较插值图像基底带来+1.98dB PSNR。
+论文量化角度插值在稀疏视角低剂量CT中的放置效应，并给出数据一致性步长缩放建议。
 
 [阅读原文](https://arxiv.org/abs/2611.34508)
 

@@ -2,15 +2,15 @@
 title: "Sage-Med: Scaling Medical Multimodal Intelligence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34575"
 tags: ["Sage-Med", "医疗多模态", "35B模型"]
 ---
 
 # Sage-Med: Scaling Medical Multimodal Intelligence
 
-发布35B医疗多模态模型Sage-Med-Preview，31个公开基准平均58.26%超开源医疗SOTA。
+论文发布35B医疗多模态模型Sage-Med-Preview，在31个公开多模态基准平均58.26%，超过多个开源医疗模型。
 
 [阅读原文](https://arxiv.org/abs/2611.34575)
 

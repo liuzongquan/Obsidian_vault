@@ -2,15 +2,15 @@
 title: "Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34331"
-tags: ["Puzzling-Bench", "谜题推理", "基准评测"]
+tags: ["Puzzling", "谜题基准", "GPT-6.1"]
 ---
 
 # Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers
 
-发布23777道人类谜题基准，最佳模型GPT-6.1得分74.8%，17道难题击败全部9个模型。
+论文发布Puzzling-Bench，含23777道社区验证谜题，最佳模型GPT-6.1在255题集上达74.8%。
 
 [阅读原文](https://arxiv.org/abs/2611.34331)
 

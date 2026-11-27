@@ -2,15 +2,15 @@
 title: "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34864"
 tags: ["RePace", "VLA策略", "演示加速"]
 ---
 
 # RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
 
-提出RePace离线推理框架，按片段选择演示加速倍率以训练更快的VLA策略。
+提出离线推理框架RePace按片段决定演示加速倍率，使VLA策略执行更快，在LIBERO与RoboCasa-Kitchen上表现更优。
 
 [阅读原文](https://arxiv.org/abs/2611.34864)
 

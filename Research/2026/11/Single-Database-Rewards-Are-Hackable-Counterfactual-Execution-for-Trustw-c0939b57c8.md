@@ -2,15 +2,15 @@
 title: "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34363"
-tags: ["text-to-SQL", "反事实奖励", "奖励作弊"]
+tags: ["text-to-SQL", "反事实奖励", "GRPO"]
 ---
 
 # Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL
 
-研究文本到SQL强化学习中的奖励可作弊问题，提出反事实数据库奖励，将获全额奖励的错查询从29.5%降至16.8%。
+提出反事实数据库奖励运行隐藏副本，将text-to-SQL奖励黑客从54.1%降至1.9%。
 
 [阅读原文](https://arxiv.org/abs/2611.34363)
 

@@ -2,15 +2,15 @@
 title: "Localized Dynamics-Aware Domain Adaptation for Off-Dynamics Offline Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2602.21072"
-tags: ["LoDADA", "离线强化学习", "域适应"]
+tags: ["LoDADA", "离线强化学习", "域自适应"]
 ---
 
 # Localized Dynamics-Aware Domain Adaptation for Off-Dynamics Offline Reinforcement Learning
 
-提出LoDADA按簇估计动力学差异以选择性复用源域数据，多种动力学偏移下优于SOTA。
+提出局部动力学感知域自适应LoDADA，通过簇级动力学差异估计选择性保留源域转移，优于现有离线RL方法。
 
 [阅读原文](https://arxiv.org/abs/2602.21072)
 

@@ -2,15 +2,15 @@
 title: "Behavioral Compositionality of Sparse Autoencoder Representations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.21261"
-tags: ["SAE", "特征组合性", "MMLU-Pro"]
+tags: ["SAE", "行为组合性", "特征交互"]
 ---
 
 # Behavioral Compositionality of Sparse Autoencoder Representations
 
-提出SAE可加性残差SAR量化特征交互，成对建模在18种设置中改善特征组合排序与引导效果。
+提出SAE加性残差SAR量化特征交互，成对建模提升特征组合排序与引导保真度。
 
 [阅读原文](https://arxiv.org/abs/2610.21261)
 

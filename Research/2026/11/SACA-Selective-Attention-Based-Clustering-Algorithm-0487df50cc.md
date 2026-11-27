@@ -2,15 +2,15 @@
 title: "SACA: Selective Attention-Based Clustering Algorithm"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2508.17150"
 tags: ["SACA", "密度聚类", "自适应阈值"]
 ---
 
 # SACA: Selective Attention-Based Clustering Algorithm
 
-提出受选择性注意启发的密度聚类算法，用自适应阈值过滤稀疏点以减少参数调优。
+提出受选择性注意启发的密度聚类算法SACA，通过自适应阈值过滤稀疏点并重建簇结构，减少参数调优依赖。
 
 [阅读原文](https://arxiv.org/abs/2508.17150)
 

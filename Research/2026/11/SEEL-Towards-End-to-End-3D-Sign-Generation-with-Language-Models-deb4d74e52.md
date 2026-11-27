@@ -2,15 +2,15 @@
 title: "SEEL: Towards End-to-End 3D Sign Generation with Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33588"
-tags: ["SEEL", "手语生成", "端到端"]
+tags: ["SEEL", "3D手语", "端到端"]
 ---
 
 # SEEL: Towards End-to-End 3D Sign Generation with Language Models
 
-提出SEEL端到端3D手语生成框架，用重建感知生成与生成感知分词化让分词器与生成器协同进化，在三个数据集取得SOTA。
+提出SEEL端到端3D手语生成，以重建感知软目标与生成感知分词协同优化。
 
 [阅读原文](https://arxiv.org/abs/2611.33588)
 

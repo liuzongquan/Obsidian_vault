@@ -3,14 +3,14 @@ title: "REE: A Scientific Research Entrance Exam for AI Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 85
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34646"
-tags: ["REE", "科研基准", "智能体评测"]
+tags: ["REE", "科研智能体", "Opus 5.5"]
 ---
 
 # REE: A Scientific Research Entrance Exam for AI Agents
 
-发布REE科研入学考试基准，含100个开放研究问题，Claude Opus 5.5与GPT-6.1 Sol在86%和81%问题上超过专家方案。
+发布100题科研基准REE，Claude Opus 5.5与GPT-6.1 Sol分别在86%和81%问题上超越专家解。
 
 [阅读原文](https://arxiv.org/abs/2611.34646)
 

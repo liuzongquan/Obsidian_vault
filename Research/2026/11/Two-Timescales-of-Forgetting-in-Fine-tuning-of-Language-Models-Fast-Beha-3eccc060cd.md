@@ -2,15 +2,15 @@
 title: "Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33302"
 tags: ["微调遗忘", "表征漂移", "RHM"]
 ---
 
 # Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift
 
-在受控文法模型上研究监督微调，发现被删规则的行为抑制发生快，而对应潜在表征遗忘慢，呈两个时间尺度。
+发现微调中行为抑制快于表征遗忘，删除规则的表征在更长时间尺度漂移。
 
 [阅读原文](https://arxiv.org/abs/2611.33302)
 

@@ -2,15 +2,15 @@
 title: "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34290"
-tags: ["长视频生成", "StateWeaver", "多智能体"]
+tags: ["StateWeaver", "长视频生成", "状态继承"]
 ---
 
 # StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation
 
-提出StateWeaver，用活跃状态与分层协作维持长视频跨镜头的状态一致性。
+论文提出StateWeaver，用活动状态与分层协作管理故事状态转换，提升长视频跨镜头一致性。
 
 [阅读原文](https://arxiv.org/abs/2611.34290)
 

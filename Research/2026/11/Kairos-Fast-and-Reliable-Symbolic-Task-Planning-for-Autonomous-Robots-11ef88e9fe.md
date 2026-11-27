@@ -3,14 +3,14 @@ title: "Kairos: Fast and Reliable Symbolic Task Planning for Autonomous Robots"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.39454"
 tags: ["Kairos", "PDDL规划", "机器人"]
 ---
 
 # Kairos: Fast and Reliable Symbolic Task Planning for Autonomous Robots
 
-提出覆盖完整PDDL语言的规划器Kairos，1756个公开任务上100毫秒内解出更多任务。
+发布覆盖完整PDDL语言的开源规划器Kairos，在1756个公开任务上于多个时限内解出更多任务并证明不可解性。
 
 [阅读原文](https://arxiv.org/abs/2610.39454)
 

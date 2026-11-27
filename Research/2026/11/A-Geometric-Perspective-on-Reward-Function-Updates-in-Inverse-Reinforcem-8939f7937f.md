@@ -3,14 +3,14 @@ title: "A Geometric Perspective on Reward Function Updates in Inverse Reinforcem
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14041"
-tags: ["逆强化学习", "占用空间", "自然梯度"]
+tags: ["逆强化学习", "镜像下降", "奖励更新"]
 ---
 
 # A Geometric Perspective on Reward Function Updates in Inverse Reinforcement Learning
 
-从占用空间几何视角重述逆强化学习奖励更新，导出以Fisher信息预条件的自然梯度式更新与收敛性。
+从占用空间几何视角重看逆强化学习奖励更新，给出Fisher预条件的自然梯度式更新与收敛结果。
 
 [阅读原文](https://arxiv.org/abs/2610.14041)
 

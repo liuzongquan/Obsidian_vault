@@ -2,15 +2,15 @@
 title: "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34420"
 tags: ["DocSEAM", "多页文档", "跨页编码"]
 ---
 
 # DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding
 
-提出DocSEAM模块，在视觉编码器与语言模型间用中心锚定掩码注意力融合相邻页信息，10B以下开源模型多页文档VQA达SOTA。
+提出DocSEAM在视觉编码器与LLM间注入跨页上下文，9B模型在多页文档VQA达SOTA。
 
 [阅读原文](https://arxiv.org/abs/2611.34420)
 

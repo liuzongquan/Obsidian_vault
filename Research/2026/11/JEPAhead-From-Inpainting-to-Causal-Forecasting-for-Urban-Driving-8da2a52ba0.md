@@ -2,15 +2,15 @@
 title: "JEPAhead: From Inpainting to Causal Forecasting for Urban Driving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.08657"
-tags: ["JEPAhead", "V-JEPA", "驾驶预测"]
+tags: ["JEPA", "因果预测", "驾驶感知"]
 ---
 
 # JEPAhead: From Inpainting to Causal Forecasting for Urban Driving
 
-冻结V-JEPA编码器并微调为因果预测器，CARLA上未来检索准确率69.0%，高于持续性基线55.3%。
+将V-JEPA预测器微调为动作无关因果预测，CARLA上591候选中检索正确未来达69%。
 
 [阅读原文](https://arxiv.org/abs/2611.08657)
 

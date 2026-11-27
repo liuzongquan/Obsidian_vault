@@ -2,15 +2,15 @@
 title: "Repairing the Trustworthiness of Distilled Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34831"
-tags: ["知识蒸馏", "可信性修复", "PBRF"]
+tags: ["蒸馏模型", "可信修复", "PBRF"]
 ---
 
 # Repairing the Trustworthiness of Distilled Language Models
 
-用PBRF与代理数据集对蒸馏模型做定向修复，可信性行为最多提升8%，困惑度降幅小于1%。
+论文提出基于PBRF的定向修复框架，在无需原始蒸馏语料下将蒸馏模型可信行为最多提升8%。
 
 [阅读原文](https://arxiv.org/abs/2611.34831)
 

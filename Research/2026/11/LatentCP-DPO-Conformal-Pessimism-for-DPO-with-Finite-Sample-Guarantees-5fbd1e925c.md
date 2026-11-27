@@ -2,15 +2,15 @@
 title: "LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34275"
-tags: ["DPO", "保形预测", "有限样本保证"]
+tags: ["LatentCP-DPO", "共形预测", "偏好优化"]
 ---
 
 # LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees
 
-提出LatentCP-DPO用保形预测构建不确定性集做悲观偏好优化，并给出有限样本上下界。
+论文提出LatentCP-DPO，将共形预测不确定性集引入DPO，并给出有限样本策略次优上界。
 
 [阅读原文](https://arxiv.org/abs/2611.34275)
 

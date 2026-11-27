@@ -2,15 +2,15 @@
 title: "Where Does the Asymmetry Enter? Staging a Fairness Audit Across a Fused Multimodal Moderation Pipeline"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34491"
-tags: ["公平性审计", "多模态审核", "语言差异"]
+tags: ["TikTok分类器", "公平审计", "多模态审核"]
 ---
 
 # Where Does the Asymmetry Enter? Staging a Fairness Audit Across a Fused Multimodal Moderation Pipeline
 
-对已公开的TikTok多模态审核分类器做分阶段公平性审计，发现语言差异在输入筛选与文本分支编码阶段显著，在决策阶段不可检出。
+对TikTok多模态审核管线做公平审计，发现语言不对称在输入与文本编码阶段显著。
 
 [阅读原文](https://arxiv.org/abs/2611.34491)
 

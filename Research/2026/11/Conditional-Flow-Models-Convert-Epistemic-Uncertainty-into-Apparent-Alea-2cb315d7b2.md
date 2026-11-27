@@ -3,14 +3,14 @@ title: "Conditional Flow Models Convert Epistemic Uncertainty into Apparent Alea
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.29172"
-tags: ["条件流模型", "认知不确定性", "方差"]
+tags: ["条件流模型", "不确定性", "回归"]
 ---
 
 # Conditional Flow Models Convert Epistemic Uncertainty into Apparent Aleatoric Variance
 
-发现条件流模型常把拟合的认知不确定性转化为表观偶然方差，并给出简化理论解释与预测集用法。
+发现条件流模型会把认知不确定性转成表观偶然方差，并给出理论与预测集应用。
 
 [阅读原文](https://arxiv.org/abs/2610.29172)
 

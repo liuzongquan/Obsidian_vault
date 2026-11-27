@@ -2,15 +2,15 @@
 title: "Inverse Reinforcement Learning with State-Dependent Foresight for Human Decision-Making"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34351"
-tags: ["逆强化学习", "SC-AIRL", "人类决策"]
+tags: ["SC-AIRL", "逆强化学习", "状态依赖前瞻"]
 ---
 
 # Inverse Reinforcement Learning with State-Dependent Foresight for Human Decision-Making
 
-提出SC-AIRL把有界且依赖状态的前瞻纳入规划，行人过街任务top-1准确率从0.549升至0.647。
+论文提出SC-AIRL，将状态依赖的有限前瞻纳入逆强化学习，在行人过街与高速超车任务提升模仿精度。
 
 [阅读原文](https://arxiv.org/abs/2611.34351)
 

@@ -2,15 +2,15 @@
 title: "DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33919"
-tags: ["DiCALM", "扩散语言模型", "LFM2"]
+tags: ["DiCALM", "LFM2", "离散扩散"]
 ---
 
 # DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models
 
-提出DiCALM将LFM2卷积-注意力自回归模型转为掩码扩散生成，350M和1.2B规模平均加速超1.4倍、最高1.79倍。
+提出DiCALM将LFM2卷积-注意力混合架构转为掩码扩散生成，350M与1.2B上平均提速超1.4倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33919)
 

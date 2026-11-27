@@ -2,15 +2,15 @@
 title: "Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33668"
-tags: ["句子嵌入", "命题分解", "NLI验证"]
+tags: ["句子嵌入", "命题分解", "长度混杂"]
 ---
 
 # Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition
 
-研究命题分解的质量控制：NLI判定命题归属达92.8%准确率，句子嵌入线性探针是唯一保留真实命题数量信号的预测器。
+研究发现句向量可高精度验证命题归属但难以预测命题数量，长度混杂使符号指标失效。
 
 [阅读原文](https://arxiv.org/abs/2611.33668)
 

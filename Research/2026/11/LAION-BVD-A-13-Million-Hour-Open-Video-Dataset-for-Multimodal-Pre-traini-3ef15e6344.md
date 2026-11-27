@@ -2,15 +2,15 @@
 title: "LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.24845"
 tags: ["LAION-BVD", "视频数据集", "多模态预训练"]
 ---
 
 # LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training
 
-发布LAION-BVD开放视频数据集，含8000万视频共1350万小时，并提供合成音视频字幕。
+发布LAION-BVD，含13亿视频URL、8000万视频共1350万小时，用于多模态预训练。
 
 [阅读原文](https://arxiv.org/abs/2608.24845)
 

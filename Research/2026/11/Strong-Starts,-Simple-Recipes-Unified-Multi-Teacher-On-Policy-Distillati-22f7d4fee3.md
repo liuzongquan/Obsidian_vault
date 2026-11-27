@@ -2,15 +2,15 @@
 title: "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34397"
 tags: ["Uni-MOPD", "多教师蒸馏", "多模态"]
 ---
 
 # Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists
 
-提出Uni-MOPD，用同源专家均匀合并初始化学生再做短程多教师on-policy蒸馏，在19个多模态基准上优于Open-MOPD且快3.3倍。
+提出Uni-MOPD以专家均匀合并初始化再短程多教师策略蒸馏，19基准提升整合能力。
 
 [阅读原文](https://arxiv.org/abs/2611.34397)
 

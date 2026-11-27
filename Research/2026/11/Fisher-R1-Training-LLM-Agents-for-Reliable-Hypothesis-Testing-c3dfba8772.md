@@ -2,15 +2,15 @@
 title: "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.07437"
-tags: ["Fisher-R1", "P-Bench", "假设检验"]
+tags: ["Fisher-R1", "假设检验", "P-Bench"]
 ---
 
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
-构建P-Bench与RL训练的Fisher-R1-14B，假设检验成功率较DeepSeek-V4-Pro提升21%。
+发布425个开放式假设检验任务基准P-Bench，并用强化学习训练Fisher-R1-14B，单次成功率较DeepSeek-V4-Pro提升21%。
 
 [阅读原文](https://arxiv.org/abs/2608.07437)
 

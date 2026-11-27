@@ -2,15 +2,15 @@
 title: "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.28732"
-tags: ["Entangle", "人类视频ICL", "世界动作模型"]
+tags: ["Entangle", "人类视频", "世界动作模型"]
 ---
 
 # Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts
 
-提出Entangle，以单段人类视频为上下文驱动世界动作模型，七个未见RoboTwin任务成功率69.5%。
+Entangle用人类视频作上下文的世界动作模型，六项未见任务均分83.5。
 
 [阅读原文](https://arxiv.org/abs/2611.28732)
 

@@ -3,14 +3,14 @@ title: "Diverse Alternative Reasoning Traces for Hard Math Problems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34928"
-tags: ["DART", "推理轨迹挖掘", "DeepMath"]
+tags: ["DART", "推理轨迹挖掘", "数学推理"]
 ---
 
 # Diverse Alternative Reasoning Traces for Hard Math Problems
 
-提出DART从被拒推理轨迹挖掘替代解法，DeepMath上多恢复37%问题且单条成本低30%。
+提出DART从被拒推理轨迹中定位高不确定步骤并生成多样化替代候选，同等生成量下多找回37%难题。
 
 [阅读原文](https://arxiv.org/abs/2611.34928)
 

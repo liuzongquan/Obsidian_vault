@@ -2,15 +2,15 @@
 title: "MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33822"
 tags: ["MetaDecomp", "任务分解", "程序记忆"]
 ---
 
 # MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory
 
-提出上下文元学习任务分解框架，联合学习任务相对状态空间与可复用过程，ALFWorld上用Qwen3-4B达86.3%成功率且推理token更少。
+论文提出MetaDecomp，用上下文元学习联合学习任务状态空间与可复用过程，在ALFWorld达86.3%成功率。
 
 [阅读原文](https://arxiv.org/abs/2611.33822)
 

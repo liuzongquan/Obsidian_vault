@@ -2,15 +2,15 @@
 title: "Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33612"
-tags: ["DualPM", "程序性记忆", "工具调用Agent"]
+tags: ["DualPM", "工具使用智能体", "程序性记忆"]
 ---
 
 # Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory
 
-提出成功/失败双极性记忆加周期维护的工具调用智能体记忆方案，兼顾覆盖广度与执行精简。
+DualPM从成功与失败轨迹分别生成程序性记忆并周期整合，提升多域工具使用智能体持续适应。
 
 [阅读原文](https://arxiv.org/abs/2611.33612)
 

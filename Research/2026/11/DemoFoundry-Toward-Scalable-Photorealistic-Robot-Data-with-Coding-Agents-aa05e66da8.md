@@ -2,15 +2,15 @@
 title: "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34671"
-tags: ["机器人数据", "编码Agent", "生成渲染"]
+tags: ["DemoFoundry", "机器人数据", "生成式渲染"]
 ---
 
 # DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering
 
-提出DemoFoundry用编码Agent与生成渲染合成照片级真实且动作对齐的机器人示教数据。
+论文提出DemoFoundry，用编码智能体与生成式渲染合成逼真机器人演示，策略性能接近等量真实数据。
 
 [阅读原文](https://arxiv.org/abs/2611.34671)
 

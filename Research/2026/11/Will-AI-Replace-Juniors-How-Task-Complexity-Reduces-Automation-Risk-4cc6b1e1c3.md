@@ -2,15 +2,15 @@
 title: "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34099"
-tags: ["任务复杂度", "AI替代", "招聘实验"]
+tags: ["任务复杂度", "AI替代", "德国企业调查"]
 ---
 
 # Will AI Replace Juniors? How Task Complexity Reduces Automation Risk
 
-对1435名德国企业管理者做调查实验，任务越复杂企业越不愿用AI替代初级员工。
+论文对1435名德国企业管理者做调查实验，发现复杂任务显著降低用AI替代初级员工的意愿。
 
 [阅读原文](https://arxiv.org/abs/2611.34099)
 

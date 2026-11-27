@@ -2,15 +2,15 @@
 title: "Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.15380"
-tags: ["HydraGNN", "原子图基础模型", "Exascale"]
+tags: ["HydraGNN", "图基础模型", "原子模拟"]
 ---
 
 # Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data
 
-用HydraGNN在Frontier等超算上训练覆盖4.67亿结构的原子图基础模型，50秒筛选11亿结构。
+HydraGNN构建亿级原子结构多任务图基础模型，Frontier上50秒筛选11亿结构。
 
 [阅读原文](https://arxiv.org/abs/2604.15380)
 

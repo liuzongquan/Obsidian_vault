@@ -2,15 +2,15 @@
 title: "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34247"
-tags: ["药物靶点", "时间知识图谱", "预测评估"]
+tags: ["药物靶点", "时序知识图谱", "LLM评估"]
 ---
 
 # Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle
 
-将靶点-疾病假说重构为带日期的首次临床试验事件，发现无检索时LLM排序仅与试验历史基线相当，最新图谱优势主要来自包含答案的路径。
+论文用带日期的知识图谱评估LLM预测新药靶点，发现无检索时接近试验历史基线，最新图谱常含答案泄漏。
 
 [阅读原文](https://arxiv.org/abs/2611.34247)
 

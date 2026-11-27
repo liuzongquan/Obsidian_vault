@@ -2,15 +2,15 @@
 title: "The Bundesrat corpus: A dataset of political discourse in the German Federal Council"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 73
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33173"
-tags: ["Bundesrat语料", "议会演讲", "数据集"]
+tags: ["Bundesrat", "议会语料", "德语"]
 ---
 
 # The Bundesrat corpus: A dataset of political discourse in the German Federal Council
 
-发布德国联邦参议院语料，含1949至2026年1067场会议、53362篇带说话人属性的演讲文本。
+发布1949-2026年德国联邦参议院1067场会议、53362篇发言的说话人标注语料。
 
 [阅读原文](https://arxiv.org/abs/2611.33173)
 

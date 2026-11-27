@@ -3,14 +3,14 @@ title: "Task-Dependent Linguistic Measures in Aphasia Discourse: A Comparative A
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 66
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30826"
-tags: ["失语症", "语篇任务", "语言指标"]
+tags: ["失语症", "语篇任务", "语言测量"]
 ---
 
 # Task-Dependent Linguistic Measures in Aphasia Discourse: A Comparative Analysis of Narrative, Descriptive, and Procedural Speech
 
-分析61名失语症成人的程序性、描述性与叙事三种语篇任务，发现多数语言指标随任务变化，跨任务数值不可直接比较。
+比较61名失语症者叙事描述程序语篇，发现任务改变词汇与不流畅度测量且不可互换。
 
 [阅读原文](https://arxiv.org/abs/2611.30826)
 

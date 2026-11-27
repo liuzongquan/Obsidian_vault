@@ -2,15 +2,15 @@
 title: "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33452"
-tags: ["HumblePRM", "VLM弃答", "过程奖励"]
+tags: ["HumblePRM", "过程奖励", "弃答校准"]
 ---
 
 # HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling
 
-提出HumblePRM过程奖励模型，分感知与校准两阶段评分，提升VLM在模糊输入上的弃答率且保持清晰图像准确率。
+提出轻量过程奖励模型HumblePRM，分别监督感知与校准阶段，使VLM在歧义图像上更多弃答。
 
 [阅读原文](https://arxiv.org/abs/2611.33452)
 

@@ -2,15 +2,15 @@
 title: "First-Class Relationships as a Representation Threshold: Identity, Time, Confidence, and Causation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.13603"
-tags: ["一等关系", "ATCH", "数据表示"]
+tags: ["关系表示", "时序有效性", "超图"]
 ---
 
 # First-Class Relationships as a Representation Threshold: Identity, Time, Confidence, and Causation
 
-论证n元关系、时态、置信与因果要求关系有身份，提出ATCH超图满足四项存储要求。
+论证n元关系、时序有效、证据置信与因果链接四项需求均要求一等关系，并提出满足全部要求的ATCH超图模型。
 
 [阅读原文](https://arxiv.org/abs/2603.13603)
 

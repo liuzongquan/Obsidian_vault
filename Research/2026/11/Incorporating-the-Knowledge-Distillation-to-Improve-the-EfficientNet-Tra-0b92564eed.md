@@ -2,15 +2,15 @@
 title: "Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34025"
-tags: ["知识蒸馏", "EfficientNet", "迁移学习"]
+tags: ["EfficientNet", "知识蒸馏", "迁移学习"]
 ---
 
 # Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability
 
-用知识蒸馏把大EfficientNet知识迁移到小模型，部分小模型性能反超标准迁移的大模型。
+论文提出用知识蒸馏把大EfficientNet知识迁移到小模型，提升各规模架构性能。
 
 [阅读原文](https://arxiv.org/abs/2611.34025)
 

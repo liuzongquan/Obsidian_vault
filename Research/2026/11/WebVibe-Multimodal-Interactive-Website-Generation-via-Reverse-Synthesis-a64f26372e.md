@@ -2,15 +2,15 @@
 title: "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34292"
-tags: ["网站生成", "InteractiveCoder", "反向合成"]
+tags: ["WebVibe", "交互网站", "SDPO"]
 ---
 
 # WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation
 
-提出WebVibe反向合成与Interactive-SDPO，9B模型功能分从20.2升至55.2。
+论文提出WebVibe与Interactive-SDPO训练InteractiveCoder，9B模型在Vision2Web L2功能分提升近3倍。
 
 [阅读原文](https://arxiv.org/abs/2611.34292)
 

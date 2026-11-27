@@ -2,15 +2,15 @@
 title: "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33937"
-tags: ["InstructTTS", "在线蒸馏", "TTS"]
+tags: ["Instruct-TTS", "在线蒸馏", "GRPO"]
 ---
 
 # InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS
 
-提出InstructTTS-OPD用在线策略蒸馏融合指令遵循、WER与MOS教师，并设计冲突感知速度融合，三目标同时优于标量奖励GRPO。
+提出面向指令TTS的在线蒸馏，用冲突感知速度融合缓解指令遵循与音质间的取舍。
 
 [阅读原文](https://arxiv.org/abs/2611.33937)
 

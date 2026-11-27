@@ -2,15 +2,15 @@
 title: "Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33764"
-tags: ["室内气候控制", "世界模型", "能耗优化"]
+tags: ["室内环境世界模型", "HVAC", "反事实学习"]
 ---
 
 # Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning
 
-提出以人为中心的室内气候控制框架，结合环境世界模型与反事实优势学习，实测能耗降11.2%、不适度降44.2%。
+论文提出室内环境世界模型与反事实自适应学习，在仿真中能耗降11.2%、不适感降44.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.33764)
 

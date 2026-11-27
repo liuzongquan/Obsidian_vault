@@ -2,15 +2,15 @@
 title: "Recurrent In-Context Learning for Tabular Foundation Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.14998"
 tags: ["Tab-Loop", "表格基础模型", "循环深度"]
 ---
 
 # Recurrent In-Context Learning for Tabular Foundation Models
 
-提出循环式表格基础模型Tab-Loop，共享块重复应用，以约少60%参数匹配三倍块数的模型。
+Tab-Loop在表格基础模型ICL阶段循环共享块，参数少约60%仍匹配三倍块数的精度。
 
 [阅读原文](https://arxiv.org/abs/2610.14998)
 

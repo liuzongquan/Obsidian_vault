@@ -2,15 +2,15 @@
 title: "How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34745"
-tags: ["具身问答", "场景图", "可答性"]
+tags: ["场景图记忆", "具身问答", "可答性"]
 ---
 
 # How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?
 
-提出可答性指标评估VLM场景图作为具身问答记忆，修复后从27.2%升至37.4%。
+论文定义场景图可答性指标，发现视觉语言场景图记忆在模拟多房间与真实视频测试中仍存在证据保留问题。
 
 [阅读原文](https://arxiv.org/abs/2611.34745)
 

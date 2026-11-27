@@ -2,15 +2,15 @@
 title: "Knowledge-Preserving LLM Architecture Standardization: Analytic Normalizer Mapping with Equal-Size Distillation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.25676"
-tags: ["架构标准化", "RMSNorm", "等规模蒸馏"]
+tags: ["KEPT", "架构标准化", "知识蒸馏"]
 ---
 
 # Knowledge-Preserving LLM Architecture Standardization: Analytic Normalizer Mapping with Equal-Size Distillation
 
-提出KEPT流程把异构模型标准化为Llama模板，含免训练LayerNorm到RMSNorm初始化与等规模蒸馏，转换后性能与源模型相差1分内。
+提出KEPT将非Llama架构标准化并保留知识，用约123M token四天A100转换Orion-14B。
 
 [阅读原文](https://arxiv.org/abs/2605.25676)
 

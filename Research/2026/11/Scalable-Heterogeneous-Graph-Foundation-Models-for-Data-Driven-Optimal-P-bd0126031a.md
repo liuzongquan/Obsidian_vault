@@ -2,15 +2,15 @@
 title: "Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.23194"
 tags: ["HydraGNN", "异构图", "最优潮流"]
 ---
 
 # Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids
 
-基于HydraGNN构建异构图最优潮流代理模型，用约300万异构图在Frontier上比选六类GNN。
+基于HydraGNN构建异构图基础模型做潮流回归，用约300万图对比六类GNN。
 
 [阅读原文](https://arxiv.org/abs/2605.23194)
 

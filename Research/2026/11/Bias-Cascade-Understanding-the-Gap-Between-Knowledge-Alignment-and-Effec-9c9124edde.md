@@ -2,15 +2,15 @@
 title: "Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.28854"
-tags: ["REFLEX", "社会模拟", "偏差级联"]
+tags: ["REFLEX", "社会模拟", "偏见级联"]
 ---
 
 # Bias Cascade: Understanding the Gap Between Knowledge Alignment and Effect Replication in LLM-based Social Simulation
 
-构建REFLEX基准含30个经典社会实验，发现LLM知识判断方向得分0.847而效应模拟仅0.453，因果链越长复现越差。
+发布30个经典社会实验基准REFLEX，发现LLM知识判断强于效应复现且因果链越长越差。
 
 [阅读原文](https://arxiv.org/abs/2611.28854)
 

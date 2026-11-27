@@ -2,15 +2,15 @@
 title: "The Detour Is the Danger: Preserving Security During LLM Agent Recovery"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33605"
-tags: ["ARGUS", "智能体恢复", "工作流降级"]
+tags: ["ARGUS", "智能体恢复", "安全降级"]
 ---
 
 # The Detour Is the Danger: Preserving Security During LLM Agent Recovery
 
-研究LLM智能体故障恢复中的安全降级，提出ARGUS义务保持恢复框架，在864次运行中阻止观察到的保护丢失事件。
+揭示智能体故障恢复导致工作流安全降级，提出义务保持的恢复框架ARGUS消除保护丢失事件。
 
 [阅读原文](https://arxiv.org/abs/2611.33605)
 

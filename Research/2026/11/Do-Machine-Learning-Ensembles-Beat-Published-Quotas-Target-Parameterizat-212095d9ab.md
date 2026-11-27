@@ -2,15 +2,15 @@
 title: "Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34104"
-tags: ["招生配额", "集成学习", "保形区间"]
+tags: ["招生配额", "机器学习集成", "越南高校"]
 ---
 
 # Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform
 
-用越南高校招生面板数据比较机器学习与已发布配额基线，发现目标参数化方式显著影响误差。
+论文用越南高校招生面板比较ML、多层模型与删失计量模型，发现无锚定集成会降低配额预测精度。
 
 [阅读原文](https://arxiv.org/abs/2611.34104)
 

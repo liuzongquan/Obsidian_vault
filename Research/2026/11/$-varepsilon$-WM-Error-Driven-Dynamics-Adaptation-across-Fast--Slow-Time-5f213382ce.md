@@ -2,15 +2,15 @@
 title: "$\\varepsilon$-WM: Error-Driven Dynamics Adaptation across Fast--Slow Timescales for World Modeling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.15215"
 tags: ["ε-WM", "世界模型", "快慢时间尺度"]
 ---
 
 # $\varepsilon$-WM: Error-Driven Dynamics Adaptation across Fast--Slow Timescales for World Modeling
 
-提出ε-WM以快慢时间尺度误差驱动动力学突变适应，六个数据集多步误差优于十个基线。
+提出受预测编码启发的世界模型ε-WM，用快慢双时间尺度误差驱动校正，在六个数据集上多步误差低于十个基线。
 
 [阅读原文](https://arxiv.org/abs/2611.15215)
 

@@ -2,15 +2,15 @@
 title: "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33322"
-tags: ["品牌召回", "Gemma 4", "类别准确率"]
+tags: ["品牌召回", "品类准确率", "B2B SaaS"]
 ---
 
 # Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands
 
-对1000个B2B SaaS品牌审计Gemma 4 12B，召回率51.0%、分离排序错误率19.8%，主张分别报告召回与类别准确率。
+论文审计1000个B2B SaaS品牌在Gemma 4 12B上的召回与品类准确率，发现二者需分开报告。
 
 [阅读原文](https://arxiv.org/abs/2611.33322)
 

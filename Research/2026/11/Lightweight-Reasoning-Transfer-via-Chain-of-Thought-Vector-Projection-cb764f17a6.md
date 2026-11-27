@@ -2,15 +2,15 @@
 title: "Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34183"
 tags: ["CoT向量", "推理迁移", "线性投影"]
 ---
 
 # Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection
 
-提出两阶段CoT向量投影迁移法，保持师生模型冻结，仅训练线性投影器，在GSM8K与MATH上为学生模型提升10.37至21.98个准确率点。
+提出冻结师生模型的CoT向量投影迁移，GSM8K与MATH准确率提升10.37-21.98点。
 
 [阅读原文](https://arxiv.org/abs/2611.34183)
 

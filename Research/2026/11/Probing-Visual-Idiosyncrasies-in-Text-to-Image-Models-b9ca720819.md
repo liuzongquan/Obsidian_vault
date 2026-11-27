@@ -2,15 +2,15 @@
 title: "Probing Visual Idiosyncrasies in Text-to-Image Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34843"
-tags: ["T2I溯源", "ResNet-50", "视觉特质"]
+tags: ["T2I溯源", "视觉特征", "ResNet-50"]
 ---
 
 # Probing Visual Idiosyncrasies in Text-to-Image Models
 
-研究发现ResNet-50可100%识别四款开源T2I模型出图来源，人类仅62.61%。
+论文发现ResNet-50能以100%准确率识别四个前沿开源T2I模型来源，人类成对判断仅62.61%。
 
 [阅读原文](https://arxiv.org/abs/2611.34843)
 

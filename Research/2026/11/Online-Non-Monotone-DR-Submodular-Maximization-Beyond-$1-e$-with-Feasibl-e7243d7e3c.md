@@ -2,15 +2,15 @@
 title: "Online Non-Monotone DR-Submodular Maximization Beyond $1/e$ with Feasible Gradient Queries"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.02145"
-tags: ["DR-次模", "在线优化", "遗憾界"]
+tags: ["DR-次模", "在线算法", "近似比"]
 ---
 
 # Online Non-Monotone DR-Submodular Maximization Beyond $1/e$ with Feasible Gradient Queries
 
-在仅可查询可行点梯度的约束下给出非单调DR-次模在线最大化算法，近似系数0.4013。
+研究仅在可行点查询梯度时的在线非单调DR-次模最大化，给出0.4013近似系数算法。
 
 [阅读原文](https://arxiv.org/abs/2609.02145)
 

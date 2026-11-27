@@ -2,15 +2,15 @@
 title: "SlicePlanner: Logic-Guided Agentic AI for Online QoS-Aware Network Slicing in Open RAN"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33664"
-tags: ["SlicePlanner", "网络切片", "O-RAN"]
+tags: ["SlicePlanner", "O-RAN", "网络切片"]
 ---
 
 # SlicePlanner: Logic-Guided Agentic AI for Online QoS-Aware Network Slicing in Open RAN
 
-提出逻辑引导的闭环切片框架，实测较静态切片降低86%、较DRL切片降低50%的SLA时延违规，且无需在线重训练。
+论文提出逻辑引导的SlicePlanner闭环框架，在O-RAN实测中将SLA延迟违规最多降低86%。
 
 [阅读原文](https://arxiv.org/abs/2611.33664)
 

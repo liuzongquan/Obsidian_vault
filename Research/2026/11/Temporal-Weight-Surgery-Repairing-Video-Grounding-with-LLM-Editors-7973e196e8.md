@@ -2,15 +2,15 @@
 title: "Temporal Weight Surgery: Repairing Video Grounding with LLM Editors"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33339"
 tags: ["TWS", "视频定位", "权重编辑"]
 ---
 
 # Temporal Weight Surgery: Repairing Video Grounding with LLM Editors
 
-提出Temporal Weight Surgery，用通用LLM无梯度地定位并修复视频定位模型的时间错误，最大编辑在1215个新问题上提升7.9 mIoU。
+提出Temporal Weight Surgery用LLM定位并修复视频定位权重，30分钟视频mIoU提升18.3。
 
 [阅读原文](https://arxiv.org/abs/2611.33339)
 

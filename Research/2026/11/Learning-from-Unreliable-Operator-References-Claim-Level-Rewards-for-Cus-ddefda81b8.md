@@ -2,15 +2,15 @@
 title: "Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34341"
-tags: ["GRPO", "客服智能体", "幻觉检测"]
+tags: ["GRPO", "客服智能体", "幻觉率"]
 ---
 
 # Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents
 
-将客服运营回复当作待验证主张，用声明级GRPO奖励训练，离线幻觉率由13.6%降至8.6%，线上了结率由63.3%升至80.8%。
+用声明级GRPO奖励验证客服回复，离线幻觉率8.6%，A/B无人工关闭率升至80.8%。
 
 [阅读原文](https://arxiv.org/abs/2611.34341)
 

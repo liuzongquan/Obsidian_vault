@@ -2,15 +2,15 @@
 title: "Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33250"
-tags: ["FOF-Bench", "文本嵌入", "事实敏感"]
+tags: ["FOF-80M", "文本嵌入", "事实敏感"]
 ---
 
 # Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings
 
-构建FOF-Bench三元组基准，微调80M嵌入模型使事实改写优先于表面近似的事实篡改。
+构建8.3万三元组FOF-Bench并微调80M嵌入模型，使其偏好事实保留改写。
 
 [阅读原文](https://arxiv.org/abs/2611.33250)
 

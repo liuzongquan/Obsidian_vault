@@ -2,15 +2,15 @@
 title: "Auditable Clinical Support with Decision Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.23700"
-tags: ["Decision2Care", "急诊分诊", "可审计"]
+tags: ["Decision2Care", "急诊分诊", "可审计决策"]
 ---
 
 # Auditable Clinical Support with Decision Agents
 
-提出每步输出选项概率的决策Agent Decision2Care，546例急诊诊断准确率86.5%、中位2.2秒。
+提出每步输出各选项概率的决策Agent Decision2Care，546例急诊诊断准确率86.5%，中位耗时2.2秒。
 
 [阅读原文](https://arxiv.org/abs/2611.23700)
 

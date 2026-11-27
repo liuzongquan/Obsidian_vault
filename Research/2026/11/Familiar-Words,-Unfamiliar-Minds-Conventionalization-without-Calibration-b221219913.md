@@ -2,15 +2,15 @@
 title: "Familiar Words, Unfamiliar Minds: Conventionalization without Calibration in the Vocabulary of Mind"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34179"
-tags: ["幻觉一词", "语义演变", "语料研究"]
+tags: ["心智词汇", "校准", "语言模型"]
 ---
 
 # Familiar Words, Unfamiliar Minds: Conventionalization without Calibration in the Vocabulary of Mind
 
-基于8568篇摘要与31866条论坛评论考察“幻觉”一词的语义演变，指出词语常规化速度快于其含义校准。
+研究把心智词汇用于语言模型时常规化与校准脱节，主张有针对性的限定表述。
 
 [阅读原文](https://arxiv.org/abs/2611.34179)
 

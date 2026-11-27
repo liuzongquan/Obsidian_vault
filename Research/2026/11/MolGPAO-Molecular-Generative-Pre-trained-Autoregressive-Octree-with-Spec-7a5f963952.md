@@ -2,15 +2,15 @@
 title: "MolGPAO: Molecular Generative Pre-trained Autoregressive Octree with Speculative Decoding and Sub-Millisecond Seam Healing for 3D Molecules"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33985"
-tags: ["MolGPAO", "3D分子生成", "八叉树"]
+tags: ["MolGPAO", "八叉树生成", "分子设计"]
 ---
 
 # MolGPAO: Molecular Generative Pre-trained Autoregressive Octree with Speculative Decoding and Sub-Millisecond Seam Healing for 3D Molecules
 
-提出MolGPAO自回归八叉树3D分子生成与推测解码，药物尺度有效连接产率提升6.78倍，并显著降低计算量。
+提出3D分子八叉树自回归生成模型MolGPAO，药物规模有效连通产率从12.7%升至86.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.33985)
 

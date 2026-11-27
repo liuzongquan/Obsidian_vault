@@ -2,15 +2,15 @@
 title: "CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34012"
-tags: ["CARROT", "半松弛最优传输", "图聚类"]
+tags: ["CARROT", "图聚类", "最优传输"]
 ---
 
 # CARROT: Competitive Adaptive Graph Clustering via Semi-Relaxed Optimal Transport
 
-提出CARROT框架，用半松弛最优传输在未知簇数、簇规模不平衡下做深度图聚类。
+提出CARROT半松弛最优传输图聚类框架，无监督恢复簇数并保留规模不均衡社区结构。
 
 [阅读原文](https://arxiv.org/abs/2611.34012)
 

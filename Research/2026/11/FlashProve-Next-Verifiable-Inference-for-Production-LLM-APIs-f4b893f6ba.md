@@ -2,15 +2,15 @@
 title: "FlashProve-Next: Verifiable Inference for Production LLM APIs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33741"
-tags: ["FlashProve", "可验证推理", "零知识证明"]
+tags: ["可验证推理", "零知识证明", "Qwen3-0.6B"]
 ---
 
 # FlashProve-Next: Verifiable Inference for Production LLM APIs
 
-提出FlashProve-Next为生产LLM API响应生成可验证零知识掩码证明，不改原生serving，并在多模型与vLLM上验证。
+提出面向生产LLM API的可验证推理，零知识掩码证明Qwen3-0.6B响应，不泄露权重与隐藏提示。
 
 [阅读原文](https://arxiv.org/abs/2611.33741)
 

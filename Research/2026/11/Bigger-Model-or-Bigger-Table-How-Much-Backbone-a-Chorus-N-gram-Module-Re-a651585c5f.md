@@ -2,15 +2,15 @@
 title: "Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34725"
-tags: ["Chorus", "N-gram表", "参数替代"]
+tags: ["Chorus", "N-gram", "模型缩放"]
 ---
 
 # Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces
 
-在波兰语语料上训练16M至349M参数模型，测算Chorus N-gram模块可替代多少骨干参数，表大小约等于骨干时约替代1.16至1.34倍。
+研究Chorus N-gram模块可替代多少Transformer骨干，参数替代比最高0.31。
 
 [阅读原文](https://arxiv.org/abs/2611.34725)
 

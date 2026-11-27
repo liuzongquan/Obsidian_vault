@@ -2,15 +2,15 @@
 title: "AliceAI-Foundation-80B-A3B-Base"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 85
-published: "2026-11-26T13:00:00+08:00"
+score: 88
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34529"
-tags: ["AliceAI-80B", "MoE", "Yandex"]
+tags: ["AliceAI-80B", "MoE", "Apache2.0"]
 ---
 
 # AliceAI-Foundation-80B-A3B-Base
 
-Yandex以Apache 2.0发布AliceAI-Foundation-80B-A3B-Base MoE模型，总参80B激活约3B，IMO-AnswerBench pass@8达88.7%。
+Yandex发布80B总参3B激活MoE基础模型，17.5万亿token训练并以Apache 2.0开源。
 
 [阅读原文](https://arxiv.org/abs/2611.34529)
 

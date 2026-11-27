@@ -2,15 +2,15 @@
 title: "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.14949"
-tags: ["RSI-PDEbench", "PDE求解", "自改进Agent"]
+tags: ["RSI-PDE", "PDE求解", "自改进Agent"]
 ---
 
 # RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving
 
-发布RSI-PDEbench含1001个PDE案例，提出RSI-PDE递归自改进，通过率提升106.5%至181.9%。
+发布1001例PDE求解Agent基准RSI-PDEbench及递归自改进框架，四模型平均通过率提升106.5%-181.9%。
 
 [阅读原文](https://arxiv.org/abs/2611.14949)
 

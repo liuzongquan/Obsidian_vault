@@ -2,15 +2,15 @@
 title: "Rethinking Knowledge Distillation for Diffusion Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33670"
 tags: ["扩散语言模型", "知识蒸馏", "MDLM"]
 ---
 
 # Rethinking Knowledge Distillation for Diffusion Language Models
 
-首个扩散语言模型知识蒸馏系统研究，揭示前向KL两处失效，提出数据无关蒸馏框架，学生困惑度24.75反超教师27.04。
+系统研究扩散语言模型知识蒸馏，提出数据无关框架，93M学生困惑度降至19.83。
 
 [阅读原文](https://arxiv.org/abs/2611.33670)
 

@@ -2,15 +2,15 @@
 title: "Shadows in the Code: Exploring the Risks and Defenses of LLM-based Multi-Agent Software Development Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2511.18467"
-tags: ["IMBIA", "多Agent开发", "注入攻击"]
+tags: ["IMBIA", "多Agent安全", "软件开发"]
 ---
 
 # Shadows in the Code: Exploring the Risks and Defenses of LLM-based Multi-Agent Software Development Systems
 
-提出隐式恶意行为注入攻击IMBIA及防御Adv-IMBIA，ChatDev等框架攻击成功率最高93%。
+揭示LLM多Agent软件开发系统中两类风险场景，提出隐式恶意行为注入攻击IMBIA及防御Adv-IMBIA并在三个框架上评估。
 
 [阅读原文](https://arxiv.org/abs/2511.18467)
 

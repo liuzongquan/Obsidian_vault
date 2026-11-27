@@ -3,14 +3,14 @@ title: "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 82
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34813"
-tags: ["编码Agent", "视觉推理", "VBVR-Pro"]
+tags: ["编码智能体", "视觉推理", "VBVR"]
 ---
 
 # Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models
 
-同任务对比发现编码Agent写程序渲染视频得分0.92，比最强视频模型高0.22以上。
+论文在VBVR-Pro-Bench上比较编码智能体与视频模型，Codex等智能体得分0.923，高于最强视频模型0.22以上。
 
 [阅读原文](https://arxiv.org/abs/2611.34813)
 

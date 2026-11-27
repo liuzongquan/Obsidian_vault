@@ -2,15 +2,15 @@
 title: "Under the Influence -- of What? A Controlled Evaluation of Influence Functions"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34373"
-tags: ["影响函数", "GradSim", "训练数据归因"]
+tags: ["影响函数", "GradSim", "K-FAC"]
 ---
 
 # Under the Influence -- of What? A Controlled Evaluation of Influence Functions
 
-首次用受控数据重训系统评估三种Hessian近似的influence function，发现“有影响”样本确实相关但不总具备目标属性。
+系统评估三种影响函数近似，发现影响样本相关但不总直接具备目标属性。
 
 [阅读原文](https://arxiv.org/abs/2611.34373)
 

@@ -2,15 +2,15 @@
 title: "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34366"
-tags: ["上下文检索", "ConTra", "前缀生成"]
+tags: ["ConTra", "上下文检索", "前缀生成"]
 ---
 
 # ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation
 
-提出ConTra用强化学习训练前缀生成器，2B模型超过9B基线且索引速度提升7.74倍。
+论文提出ConTra强化学习框架训练轻量前缀生成器，提升上下文检索并加快索引构建。
 
 [阅读原文](https://arxiv.org/abs/2611.34366)
 

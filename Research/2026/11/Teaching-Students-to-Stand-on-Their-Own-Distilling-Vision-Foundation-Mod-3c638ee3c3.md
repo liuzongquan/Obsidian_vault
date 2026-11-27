@@ -2,15 +2,15 @@
 title: "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33749"
-tags: ["STAND", "小样本增量", "知识蒸馏"]
+tags: ["STAND", "视觉基础模型", "小样本增量"]
 ---
 
 # Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning
 
-提出STAND视觉基础模型到学生模型蒸馏框架，用于细粒度小样本类增量学习，在低计算成本下取得SOTA。
+提出STAND蒸馏方案，将视觉基础模型能力迁移到学生网络，用于细粒度小样本类增量学习。
 
 [阅读原文](https://arxiv.org/abs/2611.33749)
 

@@ -2,15 +2,15 @@
 title: "FinAutoRubric: Expert-Guided Automatic Rubric Generation for Evaluating Financial Research Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.35744"
-tags: ["金融评分标准", "专家引导", "金融Agent"]
+tags: ["FinAutoRubric", "评分标准生成", "金融Agent"]
 ---
 
 # FinAutoRubric: Expert-Guided Automatic Rubric Generation for Evaluating Financial Research Agents
 
-提出专家引导的金融研究Agent评分标准自动生成流程，并发布100查询基准。
+提出专家指导的自动评分标准生成框架FinAutoRubric，并发布覆盖78类任务、8类资产的100查询基准。
 
 [阅读原文](https://arxiv.org/abs/2609.35744)
 

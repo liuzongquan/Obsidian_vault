@@ -2,15 +2,15 @@
 title: "PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34690"
-tags: ["PoVi", "诗转视频", "智能体"]
+tags: ["PoVi", "诗生视频", "多模态生成"]
 ---
 
 # PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding
 
-提出PoVi基准与智能体框架，将诗歌语义重建为有据表示并逐级转化为分镜视频，在隐喻与背景知识场景提升明显。
+提出PoVi基准与智能体框架，将诗歌语义 grounding 后生成叙事对齐视频。
 
 [阅读原文](https://arxiv.org/abs/2611.34690)
 

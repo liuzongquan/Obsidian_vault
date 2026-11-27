@@ -2,15 +2,15 @@
 title: "Building a Unified Inline Code Editing Model for GitHub Copilot"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 86
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33314"
-tags: ["GitHub Copilot", "内联代码编辑", "diff补丁"]
+tags: ["Copilot", "内联编辑", "A/B测试"]
 ---
 
 # Building a Unified Inline Code Editing Model for GitHub Copilot
 
-GitHub Copilot构建统一内联编辑模型，用锚定diff补丁表示三类编辑，线上A/B中显示时间降6.77%、输出token降58.93%。
+GitHub Copilot统一完成与邻近、远距编辑模型，A/B显示展示时间降6.77%、输出token降58.93%。
 
 [阅读原文](https://arxiv.org/abs/2611.33314)
 

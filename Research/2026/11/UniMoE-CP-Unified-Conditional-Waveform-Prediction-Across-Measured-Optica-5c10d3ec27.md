@@ -2,15 +2,15 @@
 title: "UniMoE-CP: Unified Conditional Waveform Prediction Across Measured Optical Wireless Links"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33198"
 tags: ["UniMoE-CP", "光无线链路", "波形预测"]
 ---
 
 # UniMoE-CP: Unified Conditional Waveform Prediction Across Measured Optical Wireless Links
 
-提出UniMoE-CP统一条件波形预测，在水下光通信、可见光通信和自由空间光链路聚合NMSE由0.1645降至0.1178。
+提出UniMoE-CP统一条件波形预测模型，跨水下光、可见光与自由空间光链路降低NMSE。
 
 [阅读原文](https://arxiv.org/abs/2611.33198)
 

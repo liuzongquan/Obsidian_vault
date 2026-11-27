@@ -2,15 +2,15 @@
 title: "Mixture-of-Loops Transformer"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34923"
-tags: ["MoLT", "循环Transformer", "OLMo3"]
+tags: ["MoLT", "循环模型", "U-MoLT"]
 ---
 
 # Mixture-of-Loops Transformer
 
-提出Mixture-of-Loops Transformer，用KV内存跨循环选择性复用，400B token预训练下优于OLMo3，700M上CE token效率提升1.7倍。
+提出Mixture-of-Loops Transformer以KV选择性复用，700M模型验证CE token效率1.7倍。
 
 [阅读原文](https://arxiv.org/abs/2611.34923)
 

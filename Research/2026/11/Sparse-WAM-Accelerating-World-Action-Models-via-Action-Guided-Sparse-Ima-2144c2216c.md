@@ -2,15 +2,15 @@
 title: "Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.38984"
-tags: ["Sparse-WAM", "世界动作模型", "Token剪枝"]
+tags: ["Sparse-WAM", "世界动作模型", "推理加速"]
 ---
 
 # Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination
 
-提出动作引导稀疏想象框架Sparse-WAM，免训练剪枝未来帧token，推理加速约1.8-2.0倍。
+Sparse-WAM用动作引导的token选择加速世界动作模型推理，RTX 4090上约2倍提速。
 
 [阅读原文](https://arxiv.org/abs/2609.38984)
 

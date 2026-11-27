@@ -2,15 +2,15 @@
 title: "Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33262"
-tags: ["Onnx2TEE", "TEE", "边缘AI"]
+tags: ["Onnx2TEE", "模型分区", "TrustZone"]
 ---
 
 # Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection
 
-提出Onnx2TEE自动图感知划分ONNX模型到TEE，在Jetson与Arm TrustZone上保护参数密集层并降低推理延迟。
+提出Onnx2TEE自动图感知划分ONNX模型到TEE，降低推理延迟并保护参数密集组件。
 
 [阅读原文](https://arxiv.org/abs/2611.33262)
 

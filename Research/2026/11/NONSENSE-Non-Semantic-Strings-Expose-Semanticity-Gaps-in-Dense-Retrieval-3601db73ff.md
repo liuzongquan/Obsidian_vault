@@ -2,15 +2,15 @@
 title: "NONSENSE: Non-Semantic Strings Expose Semanticity Gaps in Dense Retrieval"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.22353"
-tags: ["稠密检索", "语义鸿沟", "对抗字符串"]
+tags: ["稠密检索", "非语义字符串", "语义性差距"]
 ---
 
 # NONSENSE: Non-Semantic Strings Expose Semanticity Gaps in Dense Retrieval
 
-提出NONSENSE黑盒优化框架生成无语义字符串，在七个数据集与五个稠密检索器上常排第一，揭示相似度与语义证据的鸿沟。
+提出NONSENSE优化非语义字符串的稠密相似度，在七数据集五检索器上常超过相关段落。
 
 [阅读原文](https://arxiv.org/abs/2611.22353)
 

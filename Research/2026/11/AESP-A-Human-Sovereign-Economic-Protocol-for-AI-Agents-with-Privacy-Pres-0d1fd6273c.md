@@ -2,15 +2,15 @@
 title: "AESP: A Human-Sovereign Economic Protocol for AI Agents with Privacy-Preserving Settlement"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.00318"
 tags: ["AESP", "Agent支付", "隐私结算"]
 ---
 
 # AESP: A Human-Sovereign Economic Protocol for AI Agents with Privacy-Preserving Settlement
 
-提出AESP分层协议让Agent在人类治理边界内自主交易，并开源TypeScript SDK。
+提出Agent经济主权协议AESP，通过策略引擎、双签托管与上下文隔离隐私使Agent可自主交易但不具经济主权。
 
 [阅读原文](https://arxiv.org/abs/2603.00318)
 

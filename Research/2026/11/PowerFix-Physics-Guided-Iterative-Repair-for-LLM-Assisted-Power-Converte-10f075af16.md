@@ -2,15 +2,15 @@
 title: "PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33712"
 tags: ["PowerFix", "电源设计", "物理引导修复"]
 ---
 
 # PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design
 
-提出物理引导的迭代修复框架修复未通过验证的电源变换器设计，在96个flyback任务上验证修复成功率78.7%，优于最强基线30.1%。
+论文提出PowerFix，将验证失败转为结构化诊断与可执行补丁，在96个反激修复任务上验证成功率78.7%。
 
 [阅读原文](https://arxiv.org/abs/2611.33712)
 

@@ -2,15 +2,15 @@
 title: "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34068"
-tags: ["推理模型", "拍卖竞价", "LLM评估"]
+tags: ["拍卖出价", "小推理模型", "读出头"]
 ---
 
 # Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding
 
-用eBay与AuctionNet出价曲线评测6个4B-14B推理模型竞价，发现其忽略自身轨迹中排名第一的选项且偏向最高出价，代价达计算器剩余7%-17%。
+论文分析4B-14B推理模型在拍卖出价中的价值损失来源，发现模型忽略自身轨迹最优项且偏好最高出价。
 
 [阅读原文](https://arxiv.org/abs/2611.34068)
 

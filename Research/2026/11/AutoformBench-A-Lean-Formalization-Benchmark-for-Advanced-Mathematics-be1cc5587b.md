@@ -2,15 +2,15 @@
 title: "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33165"
-tags: ["AutoformBench", "Lean 4", "形式化数学"]
+tags: ["Autoform", "Lean 4", "形式化数学"]
 ---
 
 # AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics
 
-发布341个Lean 4形式化任务的AutoformBench，要求智能体补全定义与中间引理，发现难点在于构建缺失形式化基础设施。
+论文发布AutoformBench，含341个Lean 4形式化任务，评估模型补全定义与引理等基础设施的能力。
 
 [阅读原文](https://arxiv.org/abs/2611.33165)
 

@@ -2,15 +2,15 @@
 title: "LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34634"
-tags: ["量子架构搜索", "强化学习", "潜空间迁移"]
+tags: ["LatentRL-QAS", "量子架构搜索", "潜空间迁移"]
 ---
 
 # LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search
 
-提出LatentRL-QAS在潜空间实现跨量子比特数迁移，找到5与6比特AME态，准备成功率89-99%。
+论文提出LatentRL-QAS，用电路VAE统一不同量子比特数的潜空间，实现RL量子架构搜索跨规模迁移。
 
 [阅读原文](https://arxiv.org/abs/2611.34634)
 

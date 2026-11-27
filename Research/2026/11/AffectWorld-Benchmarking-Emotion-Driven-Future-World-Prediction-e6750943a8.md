@@ -2,15 +2,15 @@
 title: "AffectWorld: Benchmarking Emotion-Driven Future World Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.18305"
-tags: ["AffectWorld", "世界模型", "情绪预测"]
+tags: ["AffectWorld", "世界模型", "情绪驱动"]
 ---
 
 # AffectWorld: Benchmarking Emotion-Driven Future World Prediction
 
-发布AffectWorld基准，从情绪-行动-世界状态链条评测世界模型，八个SOTA模型均表现明显不足。
+AffectWorld基准用1498段视频评估情绪-动作-世界状态链条，八个世界模型暴露明显差距。
 
 [阅读原文](https://arxiv.org/abs/2610.18305)
 

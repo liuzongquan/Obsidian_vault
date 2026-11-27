@@ -2,15 +2,15 @@
 title: "Where Can a Decision Model Diagnose HVAC Faults? Reasoning Demand, Physical Representation, and Robustness Under Shift"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09937"
-tags: ["HVAC诊断", "决策模型", "概率校准"]
+tags: ["HVAC故障诊断", "决策模型", "分布偏移"]
 ---
 
 # Where Can a Decision Model Diagnose HVAC Faults? Reasoning Demand, Physical Representation, and Robustness Under Shift
 
-评估决策模型Jev在HVAC故障诊断中的适用边界与分布偏移下的概率校准表现。
+研究决策模型Jev在暖通空调故障诊断中的适用边界，发现在分布偏移下仍保持精度与校准，但概率仍需校正。
 
 [阅读原文](https://arxiv.org/abs/2610.09937)
 

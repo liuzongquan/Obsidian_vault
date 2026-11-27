@@ -3,14 +3,14 @@ title: "The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Tra
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.13487"
-tags: ["WoW语料", "教育知识图谱", "中文数据"]
+tags: ["WoW数据集", "教育知识图谱", "预训练语料"]
 ---
 
 # The WoW: A Large-Scale World Knowledge Corpus for Full-Lifecycle LLM Training
 
-发布以教育知识图谱为骨架的大规模教育语料WoW，用于基础模型全周期训练。
+提出由教育知识图谱驱动的全周期训练数据集WoW，覆盖各级教育模块并支持多模态与全阶段模型训练。
 
 [阅读原文](https://arxiv.org/abs/2611.13487)
 

@@ -2,15 +2,15 @@
 title: "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33993"
-tags: ["Aegis-VLA", "动态物体操作", "世界模型"]
+tags: ["Aegis-VLA", "世界模型", "动态物体操作"]
 ---
 
 # Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation
 
-提出Aegis-VLA用轨迹世界模型与可靠性门控修正动作，在动态物体操作基准1800次试验成功率达56.72%，超基线11.28点。
+提出Aegis-VLA用轨迹世界模型与可靠性门控修正动作，动态操作基准成功率56.72%，超基线11.28点。
 
 [阅读原文](https://arxiv.org/abs/2611.33993)
 

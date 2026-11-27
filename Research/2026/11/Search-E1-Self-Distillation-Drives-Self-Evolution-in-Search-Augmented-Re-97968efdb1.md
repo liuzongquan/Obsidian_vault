@@ -2,15 +2,15 @@
 title: "Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.22511"
 tags: ["Search-E1", "自蒸馏", "搜索增强推理"]
 ---
 
 # Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning
 
-提出Search-E1交替GRPO与在线自蒸馏，七个QA基准平均EM达0.482（Qwen2.5-7B）。
+提出GRPO与在线自蒸馏交替的Search-E1框架，在七个单跳多跳QA基准上取得0.440与0.482的平均精确匹配。
 
 [阅读原文](https://arxiv.org/abs/2605.22511)
 

@@ -2,15 +2,15 @@
 title: "Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33823"
 tags: ["掩码扩散", "依赖就绪解码", "最大边际"]
 ---
 
 # Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models
 
-分析掩码扩散语言模型的依赖就绪解码，发现其优势常退化为从左到右，并从信息论界定依赖就绪解码的有限适用区间。
+从理论与实践检验掩码扩散模型依赖就绪解码，证明最大边际解码在该区间已覆盖依赖token。
 
 [阅读原文](https://arxiv.org/abs/2611.33823)
 

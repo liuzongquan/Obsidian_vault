@@ -2,15 +2,15 @@
 title: "Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.23586"
-tags: ["授权连续性", "Agent权限", "效果上限"]
+tags: ["授权连续性", "Agent安全", "效果上限"]
 ---
 
 # Are You Still the Agent I Authorized? Earned Authority under a Fixed Ceiling for Evolving Agents
 
-提出状态绑定授权模型，证明完全中介下Agent演化不能放大超出用户设定的效果上限。
+提出Agent授权连续性模型，在授权时固定不可变效果上限，证明完全中介下演化变异无法放大受保护效果。
 
 [阅读原文](https://arxiv.org/abs/2607.23586)
 

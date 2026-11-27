@@ -2,15 +2,15 @@
 title: "Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33175"
-tags: ["作文评分", "可解释性", "SHAP"]
+tags: ["自动写作评分", "可解释性", "DeBERTa"]
 ---
 
 # Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment
 
-以保真度优先框架用61个语言学特征代理DeBERTa写作评分模型，随机森林代理R²达0.81-0.95。
+以保真度优先框架解释Transformer写作评分模型，随机森林代理R²达0.81-0.95。
 
 [阅读原文](https://arxiv.org/abs/2611.33175)
 

@@ -2,15 +2,15 @@
 title: "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34811"
-tags: ["HOG监督", "视觉鲁棒性", "机器人策略"]
+tags: ["HOG-WAM", "视觉鲁棒性", "世界动作模型"]
 ---
 
 # HOG-WAM: Improving Visual Robustness through Future Gradient Prediction
 
-提出HOG-WAM用未来HOG梯度作辅助监督，混合噪声成功率从78.86%升至82.86%。
+论文提出HOG-WAM，用未来HOG梯度预测作辅助监督，提升世界动作模型在观测损坏下的控制成功率。
 
 [阅读原文](https://arxiv.org/abs/2611.34811)
 

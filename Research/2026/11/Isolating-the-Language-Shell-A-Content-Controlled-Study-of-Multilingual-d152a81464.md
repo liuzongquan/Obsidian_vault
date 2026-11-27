@@ -2,15 +2,15 @@
 title: "Isolating the Language Shell: A Content-Controlled Study of Multilingual Reasoning"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.27053"
-tags: ["多语言推理", "语言外壳", "蒸馏"]
+tags: ["推理蒸馏", "语言外壳", "多语言"]
 ---
 
 # Isolating the Language Shell: A Content-Controlled Study of Multilingual Reasoning
 
-在内容受控条件下把同一英文推理轨迹渲染为不同语言外壳做蒸馏，发现外壳选择本身会改变下游准确率与输出语言行为。
+控制推理内容仅改变监督语言外壳，发现可影响多语言数学推理准确率与输出语言。
 
 [阅读原文](https://arxiv.org/abs/2611.27053)
 

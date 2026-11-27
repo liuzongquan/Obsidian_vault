@@ -2,15 +2,15 @@
 title: "RoboThink: Let the Agent Think, Let the Policy Act"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30111"
-tags: ["RoboThink", "VLA策略", "指令通道"]
+tags: ["RoboThink", "智能体引导", "机器人策略"]
 ---
 
 # RoboThink: Let the Agent Think, Let the Policy Act
 
-提出RoboThink，让智能体思考、策略执行，通过指令与反馈通道显著提升漂移下的操作成功率。
+RoboThink让智能体思考、策略执行，双通道使漂移下LIBERO成功率从0.09升至0.87。
 
 [阅读原文](https://arxiv.org/abs/2611.30111)
 

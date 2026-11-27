@@ -2,15 +2,15 @@
 title: "IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34303"
-tags: ["IRTIQA", "乌尔都语", "智能体自进化"]
+tags: ["IRTIQA", "乌尔都语", "智能体进化"]
 ---
 
 # IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?
 
-发布IRTIQA基准，含英语、乌尔都语翻译与代码混合版本，发现智能体自进化提升能力但难以缩小语言差距。
+发布英语、乌尔都语与语码转换基准IRTIQA，发现智能体自进化难缩小语言差距。
 
 [阅读原文](https://arxiv.org/abs/2611.34303)
 

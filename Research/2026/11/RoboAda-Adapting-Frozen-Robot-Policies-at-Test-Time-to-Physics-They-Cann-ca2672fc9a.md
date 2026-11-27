@@ -2,15 +2,15 @@
 title: "RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30209"
 tags: ["RoboAda", "测试时适应", "机器人策略"]
 ---
 
 # RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See
 
-提出RoboAda在测试时推断机器人执行物理特性并修正指令，11种物理变化下成功率由27.8%升至62.9%。
+RoboAda测试时推断指令到运动的映射，11种物理偏移下平均成功率27.8%升至62.9%。
 
 [阅读原文](https://arxiv.org/abs/2611.30209)
 

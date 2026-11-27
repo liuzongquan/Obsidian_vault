@@ -2,15 +2,15 @@
 title: "Semantic Density Does Not Predict Agent-Memory Collapse"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33184"
-tags: ["智能体记忆", "语义密度", "记忆崩溃"]
+tags: ["智能体记忆", "语义密度", "ALFWorld"]
 ---
 
 # Semantic Density Does Not Predict Agent-Memory Collapse
 
-分析13种智能体记忆方法的805个快照，发现全局语义密度不能可靠预警任务准确率下降，局部拥挤也难跨设计迁移。
+在805个记忆快照上检验，发现语义密度等统计量无法可靠预警智能体记忆导致的性能下降。
 
 [阅读原文](https://arxiv.org/abs/2611.33184)
 

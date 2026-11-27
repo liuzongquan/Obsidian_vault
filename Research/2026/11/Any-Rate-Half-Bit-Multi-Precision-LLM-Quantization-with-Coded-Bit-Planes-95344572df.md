@@ -2,15 +2,15 @@
 title: "Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34402"
-tags: ["Any-Rate", "多精度量化", "2比特"]
+tags: ["Any-Rate", "多精度量化", "2-bit"]
 ---
 
 # Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes
 
-提出Any-Rate嵌套多精度量化，用编码位平面在2至4比特间以半比特步长服务，2比特下保留69%的FP16精度并降低能耗。
+提出Any-Rate嵌套多精度量化，2-8bit单检查点，2bit保留69% FP16精度。
 
 [阅读原文](https://arxiv.org/abs/2611.34402)
 

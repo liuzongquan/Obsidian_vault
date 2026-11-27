@@ -2,15 +2,15 @@
 title: "State Space Attention: Learning Context-Dependent Memory Retention"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 84
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33625"
-tags: ["状态空间注意力", "长上下文", "KV缓存"]
+tags: ["SSA", "有界记忆", "长上下文"]
 ---
 
 # State Space Attention: Learning Context-Dependent Memory Retention
 
-提出状态空间注意力SSA，学习保留有界历史表示并用标准注意力读取，在长上下文检索任务上以常数推理内存接近全注意力。
+提出State Space Attention学习保留有界历史表示，在检索推理任务接近全注意力且常数内存。
 
 [阅读原文](https://arxiv.org/abs/2611.33625)
 

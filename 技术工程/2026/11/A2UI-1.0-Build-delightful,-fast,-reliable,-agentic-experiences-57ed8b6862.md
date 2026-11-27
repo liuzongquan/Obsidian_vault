@@ -5,12 +5,12 @@ category: "技术工程"
 score: 82
 published: ""
 link: "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/"
-tags: ["A2UI 1.0", "生成式UI", "开放协议"]
+tags: ["A2UI 1.0", "生成式UI", "Agent"]
 ---
 
 # A2UI 1.0: Build delightful, fast, reliable, agentic experiences
 
-Google 发布 A2UI 1.0 开放协议，让 AI Agent 跨端渲染原生交互界面，并提供多语言渲染器 SDK。
+Google发布A2UI 1.0开放协议，让AI Agent在Web、移动和桌面渲染原生交互界面。
 
 [阅读原文](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/)
 

@@ -2,15 +2,15 @@
 title: "Manifold-Matching Autoencoders"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.16568"
 tags: ["MMAE", "流形匹配", "自编码器"]
 ---
 
 # Manifold-Matching Autoencoders
 
-提出流形匹配正则，用参考表示的成对距离约束隐空间，15个数据集上与拓扑正则方法相当。
+提出流形匹配正则，通过批内参考表征距离对齐潜空间，15个数据集上以普通自编码器成本获得可控几何结构。
 
 [阅读原文](https://arxiv.org/abs/2603.16568)
 

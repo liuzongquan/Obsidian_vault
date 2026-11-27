@@ -2,15 +2,15 @@
 title: "AiFlow: Construction-to-Retirement Conformance for Versioned LLM Services"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.00558"
-tags: ["AiFlow", "LLM服务版本", "发布退役"]
+tags: ["AiFlow", "LLM服务", "版本退役"]
 ---
 
 # AiFlow: Construction-to-Retirement Conformance for Versioned LLM Services
 
-提出以可执行契约串联LLM服务构建、调用与退役，注入故障场景下全部故障被隔离。
+AiFlow用可执行契约贯穿LLM服务版本的构建、调用与退役，双重检查拦截全部9类故障。
 
 [阅读原文](https://arxiv.org/abs/2608.00558)
 

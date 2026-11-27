@@ -2,15 +2,15 @@
 title: "SpecRead: A Benchmark for Measuring Whether Language Models Understand Hardware Specifications"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.33699"
-tags: ["SpecRead", "硬件规格理解", "OpenTitan"]
+tags: ["SpecRead", "硬件规格理解", "基准测试"]
 ---
 
 # SpecRead: A Benchmark for Measuring Whether Language Models Understand Hardware Specifications
 
-提出SpecRead基准隔离规格理解与生成能力，被测Ministral-3B总体仅33.7%。
+发布将硬件规格理解与代码生成分离的基准SpecRead，含383题，最小模型MiniStral-3B总体得分33.7%。
 
 [阅读原文](https://arxiv.org/abs/2609.33699)
 

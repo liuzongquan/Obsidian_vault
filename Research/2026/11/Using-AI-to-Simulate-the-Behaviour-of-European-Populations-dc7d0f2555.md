@@ -2,15 +2,15 @@
 title: "Using AI to Simulate the Behaviour of European Populations"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33503"
-tags: ["人群模拟", "调查预测", "群体统计"]
+tags: ["人群模拟", "调查预测", "欧洲人口"]
 ---
 
 # Using AI to Simulate the Behaviour of European Populations
 
-用约1200万条公开群体答案分布微调开源模型模拟欧洲人群作答，方向判断正确率84%。
+用1200万组群级答案分布微调开源模型模拟欧洲人群应答，方向判断准确率84%。
 
 [阅读原文](https://arxiv.org/abs/2611.33503)
 

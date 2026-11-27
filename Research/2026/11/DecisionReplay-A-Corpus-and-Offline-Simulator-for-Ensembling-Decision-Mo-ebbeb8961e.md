@@ -2,15 +2,15 @@
 title: "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34627"
-tags: ["模型路由", "级联集成", "DecisionReplay"]
+tags: ["决策回放", "模型集成", "路由仿真"]
 ---
 
 # DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models
 
-发布DecisionReplay数据集与离线模拟器，可重放17个商业模型在35个基准的概率与成本。
+论文发布DecisionReplay数据集与离线模拟器，记录17个决策模型在35个基准上的概率、成本与延迟。
 
 [阅读原文](https://arxiv.org/abs/2611.34627)
 

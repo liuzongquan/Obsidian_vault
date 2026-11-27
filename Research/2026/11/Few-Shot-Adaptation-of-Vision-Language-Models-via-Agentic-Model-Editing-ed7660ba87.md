@@ -2,15 +2,15 @@
 title: "Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34036"
 tags: ["AME", "少样本适配", "VLM"]
 ---
 
 # Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing
 
-提出Agentic Model Editing让LLM智能体自行设计适配程序，在11个数据集与CLIP ViT-B/16上平均准确率达81.2%（不反向传播）。
+论文提出Agentic Model Editing，让LLM Agent设计领域定制适配程序，在11个数据集上CLIP ViT-B/16平均准确率达81.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.34036)
 

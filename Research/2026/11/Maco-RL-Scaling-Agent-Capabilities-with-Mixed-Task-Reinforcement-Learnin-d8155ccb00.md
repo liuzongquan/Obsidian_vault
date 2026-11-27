@@ -2,15 +2,15 @@
 title: "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34703"
-tags: ["混合任务RL", "Maco-RL", "Agent能力"]
+tags: ["Maco-RL", "混合任务RL", "智能体训练"]
 ---
 
 # Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning
 
-提出Maco-RL配额调度与Tri-Buffer采样，Qwen3.5-27B总分从43.6升至60.1。
+论文提出Maco-RL，用配额调度与Tri-Buffer Sampling扩展混合任务强化学习，将Qwen3.5-27B总分从43.6提至60.1。
 
 [阅读原文](https://arxiv.org/abs/2611.34703)
 

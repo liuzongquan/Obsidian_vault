@@ -2,15 +2,15 @@
 title: "Calibration of Neuromusculoskeletal Models Using Differentiable Physics: Recommendations for Improving Model Accuracy"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34428"
-tags: ["神经肌骨模型", "可微物理", "标定"]
+tags: ["神经肌肉骨骼模型", "可微物理", "标定"]
 ---
 
 # Calibration of Neuromusculoskeletal Models Using Differentiable Physics: Recommendations for Improving Model Accuracy
 
-比较可微上肢模型的16种标定配置，肌肉协同外推使力矩损失平均降23.6%。
+论文系统比较可微上肢NMS模型标定模块，发现肌肉协同外推与骨骼参数优化分别降低23.6%和10.9%力矩损失。
 
 [阅读原文](https://arxiv.org/abs/2611.34428)
 

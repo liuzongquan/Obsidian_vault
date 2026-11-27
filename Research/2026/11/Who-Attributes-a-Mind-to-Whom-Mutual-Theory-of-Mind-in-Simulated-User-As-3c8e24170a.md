@@ -2,15 +2,15 @@
 title: "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33327"
 tags: ["心智归因", "人机对话", "用户模拟"]
 ---
 
 # Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation
 
-用模拟用户-助手对话研究心智归因，提出消息级四方向度量，发现用户特质影响远大于助手社交风格。
+用模拟用户-助手对话研究心智归因，发现十三项用户特征中九项提升对助手的心智归因。
 
 [阅读原文](https://arxiv.org/abs/2611.33327)
 

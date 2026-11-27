@@ -2,15 +2,15 @@
 title: "Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33417"
-tags: ["流匹配", "分子设计", "RL引导"]
+tags: ["流匹配", "强化学习", "分子设计"]
 ---
 
 # Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design
 
-提出RL引导的连续-离散流匹配与时间选择性探索，用于3D分子设计，并针对EGFR与Pin1生成候选抑制剂。
+提出RL引导的连续-离散流匹配框架并做时间步选择性探索，用于3D分子从头设计抑制剂。
 
 [阅读原文](https://arxiv.org/abs/2611.33417)
 

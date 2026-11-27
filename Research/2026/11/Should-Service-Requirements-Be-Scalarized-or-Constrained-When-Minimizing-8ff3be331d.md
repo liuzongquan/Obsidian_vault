@@ -2,15 +2,15 @@
 title: "Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33946"
-tags: ["HVAC控制", "约束优化", "服务要求"]
+tags: ["HVAC控制", "标量化", "约束"]
 ---
 
 # Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control
 
-在Smart Buildings Challenge上比较服务要求的标量化与约束化处理，发现软约束权重需超过影子价格，训练集调优权重在未见建筑上差3.9%。
+论文比较服务要求标量化与约束化在HVAC控制中的效果，发现软约束权重超过影子价格后可复现硬约束。
 
 [阅读原文](https://arxiv.org/abs/2611.33946)
 

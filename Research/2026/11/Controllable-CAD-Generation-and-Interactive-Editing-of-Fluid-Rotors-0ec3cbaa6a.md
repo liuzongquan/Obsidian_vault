@@ -3,14 +3,14 @@ title: "Controllable CAD Generation and Interactive Editing of Fluid Rotors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 76
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33617"
-tags: ["VaneCraft", "CAD生成", "转子设计"]
+tags: ["VaneCraft", "CAD生成", "流体转子"]
 ---
 
 # Controllable CAD Generation and Interactive Editing of Fluid Rotors
 
-提出智能体驱动的VaneCraft框架，通过子午几何与边界角律加各向异性PDE实现转子CAD生成、逆向恢复与编辑。
+论文提出VaneCraft智能体框架，用统一解析表示生成、反演和编辑流体转子CAD模型。
 
 [阅读原文](https://arxiv.org/abs/2611.33617)
 

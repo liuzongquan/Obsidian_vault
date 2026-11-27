@@ -3,14 +3,14 @@ title: "Procedure Inference as Memory: Learning Recruiter Decision Procedures fr
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 83
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34576"
-tags: ["OKF", "招聘助手", "过程记忆"]
+tags: ["OKF", "情节记忆", "招聘助手"]
 ---
 
 # Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants
 
-提出OKF索引情景记忆与Procedure Memory，在招聘助手评测中检索F1达0.93-0.95并减少69%上下文。
+提出OKF索引情节记忆与Procedure Memory，招聘助手检索F1达0.93，省69%上下文token。
 
 [阅读原文](https://arxiv.org/abs/2611.34576)
 

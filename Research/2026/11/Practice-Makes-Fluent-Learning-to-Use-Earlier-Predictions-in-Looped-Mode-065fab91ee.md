@@ -2,15 +2,15 @@
 title: "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33722"
-tags: ["FLUENT", "循环模型", "早退"]
+tags: ["FLUENT", "循环模型", "提前退出"]
 ---
 
 # Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models
 
-提出FLUENT训练循环模型通过练习使用早期预测，减少迭代计算；真机成功率由62.3%升至74.6%，成功回合耗时缩短。
+提出无需额外标注的FLUENT训练循环模型用更少迭代，真机成功率从62.3%升至74.6%。
 
 [阅读原文](https://arxiv.org/abs/2611.33722)
 

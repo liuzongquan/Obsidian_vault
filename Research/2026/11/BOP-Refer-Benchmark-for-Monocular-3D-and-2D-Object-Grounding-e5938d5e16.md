@@ -2,15 +2,15 @@
 title: "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34862"
-tags: ["BOP-Refer", "单目3D定位", "VLM评测"]
+tags: ["BOP-Refer", "单目3D定位", "Gemini 4 Carbon"]
 ---
 
 # BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding
 
-发布BOP-Refer基准评测17个前沿VLM单目定位，最佳2D AP 72.6%、3D仅12.4%。
+发布覆盖9个BOP数据集的单目2D/3D指代定位基准，评测17个VLM，最好模型2D达72.6% AP而3D仅12.4%。
 
 [阅读原文](https://arxiv.org/abs/2611.34862)
 

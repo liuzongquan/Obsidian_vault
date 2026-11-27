@@ -2,15 +2,15 @@
 title: "General-Purpose Decision Models for AI Configuration Tuning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33190"
 tags: ["AI配置调优", "决策模型", "Jev"]
 ---
 
 # General-Purpose Decision Models for AI Configuration Tuning
 
-在八个AI调优任务上对比通用决策模型Jev与传统方法，发现常规优化器在六项中排名第一，Jev仅在区域引导上有收益。
+论文评估通用决策模型Jev在AI配置调优中的优化、预测与区域引导作用，传统优化器仍多数领先。
 
 [阅读原文](https://arxiv.org/abs/2611.33190)
 

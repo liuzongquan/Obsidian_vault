@@ -2,15 +2,15 @@
 title: "WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33745"
 tags: ["WhatIf", "反事实世界模型", "机器人操作"]
 ---
 
 # WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation
 
-提出反事实世界模型WhatIf，通过共享潜在物理耦合候选未来，并给出反事实优势规划以约束有害动作概率。
+论文提出WhatIf反事实世界模型，通过共享潜在物理耦合候选未来，并用于反事实优势规划。
 
 [阅读原文](https://arxiv.org/abs/2611.33745)
 

@@ -2,15 +2,15 @@
 title: "ML-Tool-Bench: Tool-Augmented Planning for ML Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2512.00672"
-tags: ["工具增强规划", "Kaggle", "ML基准"]
+tags: ["ML-Tool-Bench", "工具调用", "Kaggle"]
 ---
 
 # ML-Tool-Bench: Tool-Augmented Planning for ML Tasks
 
-发布ML-Tool-Bench含61个工具与15个Kaggle任务，子任务分解使GPT-4o较ReAct提升16.52百分位。
+发布含61个专用工具与15项Kaggle表格任务的工具增强ML Agent基准，并提出确定性奖励与子任务分解改进规划。
 
 [阅读原文](https://arxiv.org/abs/2512.00672)
 

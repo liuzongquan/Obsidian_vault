@@ -2,15 +2,15 @@
 title: "Beyond Relevance-Centric Retrieval: Rubric-Oriented Document Set Selection and Ranking"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19747"
-tags: ["文档集选择", "重排序", "评分准则"]
+tags: ["SetwiseEval", "文档集排序", "RAG"]
 ---
 
 # Beyond Relevance-Centric Retrieval: Rubric-Oriented Document Set Selection and Ranking
 
-构建SetwiseEvalKit文档集评测基准，含约2.8万条评分准则，评测12个重排器最高覆盖率不足45%，并提出Rubric4Setwise。
+提出文档集评估与Rubric4Setwise，12个重排器最高覆盖不足45%，新方法提升下游生成。
 
 [阅读原文](https://arxiv.org/abs/2607.19747)
 

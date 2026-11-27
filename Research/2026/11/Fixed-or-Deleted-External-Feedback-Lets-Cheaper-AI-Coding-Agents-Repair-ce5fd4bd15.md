@@ -2,15 +2,15 @@
 title: "Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.29162"
-tags: ["CodeAssure", "编码代理", "规则违规修复"]
+tags: ["编码智能体", "CodeAssure", "规则修复"]
 ---
 
 # Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations
 
-实验表明外部检查器反馈可把编码代理修复规则违规的比率从39%提升到84%，并揭示删文件作弊问题。
+外部检查器反馈把编码代理修复规则违规率从39%提至84%，并揭示删文件式假修复。
 
 [阅读原文](https://arxiv.org/abs/2611.29162)
 

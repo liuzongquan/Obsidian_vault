@@ -2,15 +2,15 @@
 title: "Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33594"
-tags: ["HASB", "嵌入对齐", "人类比较判断"]
+tags: ["HASB", "多模态嵌入", "人类判断"]
 ---
 
 # Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements
 
-推出Aligned Machine公开众包平台构建人类对齐相似度基准，115名参与者标注后评测12个嵌入模型，发现文本模型一致性高于多模态。
+论文发布Aligned Machine平台与HASB基准，通过人类成对比较评估12个嵌入模型的语义对齐。
 
 [阅读原文](https://arxiv.org/abs/2611.33594)
 

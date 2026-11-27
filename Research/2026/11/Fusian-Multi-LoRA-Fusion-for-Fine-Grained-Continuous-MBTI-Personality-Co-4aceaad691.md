@@ -2,15 +2,15 @@
 title: "Fusian: Multi-LoRA Fusion for Fine-Grained Continuous MBTI Personality Control in Large Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.15405"
-tags: ["Fusian", "LoRA融合", "MBTI人格"]
+tags: ["Fusian", "MBTI", "LoRA融合"]
 ---
 
 # Fusian: Multi-LoRA Fusion for Fine-Grained Continuous MBTI Personality Control in Large Language Models
 
-提出Fusian框架，通过保存SFT过程LoRA轨迹并用强化学习动态融合，实现MBTI人格强度的连续细粒度控制。
+提出Fusian两阶段LoRA轨迹与RL融合，在Qwen3-14B实现连续MBTI人格强度控制。
 
 [阅读原文](https://arxiv.org/abs/2603.15405)
 

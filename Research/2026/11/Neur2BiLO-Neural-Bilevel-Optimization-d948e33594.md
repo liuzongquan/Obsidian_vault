@@ -2,15 +2,15 @@
 title: "Neur2BiLO: Neural Bilevel Optimization"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2402.02552"
-tags: ["Neur2BiLO", "双层优化", "混合整数规划"]
+tags: ["Neur2BiLO", "双层优化", "神经网络近似"]
 ---
 
 # Neur2BiLO: Neural Bilevel Optimization
 
-提出Neur2BiLO用神经网络近似价值函数嵌入MIP，快速求解整数双层优化问题。
+提出将神经网络近似领导者或跟随者价值函数嵌入混合整数规划的框架，可快速求解四类整数双层优化应用。
 
 [阅读原文](https://arxiv.org/abs/2402.02552)
 

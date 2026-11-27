@@ -2,15 +2,15 @@
 title: "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 66
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34687"
-tags: ["疏散交通预测", "图神经网络", "飓风"]
+tags: ["飓风疏散", "交通预测", "GCN-LSTM"]
 ---
 
 # Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach
 
-用12场飓风数据训练动态GCN-LSTM，对未见飓风1小时预测RMSE 280.6、R² 0.96。
+论文用12场历史飓风数据训练动态GCN-LSTM，提前6小时预测疏散交通，在未见的Milton 2024上R2达0.89。
 
 [阅读原文](https://arxiv.org/abs/2611.34687)
 

@@ -2,15 +2,15 @@
 title: "K12Vista: Exploring the Boundaries of MLLMs in K-12 Education"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2506.01676"
 tags: ["K12Vista", "多模态基准", "过程评测"]
 ---
 
 # K12Vista: Exploring the Boundaries of MLLMs in K-12 Education
 
-发布K12Vista中文K12多模态基准，含3.3万题及过程评测数据集与模型K12-PEM。
+发布覆盖5学科3.3万题的中文K12多模态基准，并构建80万条步骤级过程评分数据与过程评估模型K12-PEM。
 
 [阅读原文](https://arxiv.org/abs/2506.01676)
 

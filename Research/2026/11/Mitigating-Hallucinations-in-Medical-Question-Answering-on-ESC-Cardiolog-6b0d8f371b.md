@@ -2,15 +2,15 @@
 title: "Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34427"
-tags: ["ESC指南", "幻觉验证", "医学问答"]
+tags: ["ESC指南", "幻觉缓解", "声明验证"]
 ---
 
 # Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization
 
-构建160道ESC心脏病指南问答数据集，人工审计发现被标记主张中仅44.7%至50.6%为真实幻觉，验证器可靠性是瓶颈。
+在ESC心脏病指南问答中审计声明验证流程，最终真实错误率1.7%但验证器可靠性受限。
 
 [阅读原文](https://arxiv.org/abs/2611.34427)
 

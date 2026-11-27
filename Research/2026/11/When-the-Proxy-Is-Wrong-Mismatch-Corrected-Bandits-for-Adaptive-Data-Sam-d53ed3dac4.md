@@ -2,15 +2,15 @@
 title: "When the Proxy Is Wrong: Mismatch-Corrected Bandits for Adaptive Data Sampling"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34707"
-tags: ["数据采样", "多保真老虎机", "代理失配"]
+tags: ["多保真赌博机", "代理模型偏差", "数据采样"]
 ---
 
 # When the Proxy Is Wrong: Mismatch-Corrected Bandits for Adaptive Data Sampling
 
-把代理模型失配建模为多保真老虎机，CivilComments-WILDS最差组准确率提升6.3-10.5点。
+论文把代理模型与目标模型不匹配建模为多保真赌博机，用配对审计校正数据分配并提升最差组精度。
 
 [阅读原文](https://arxiv.org/abs/2611.34707)
 

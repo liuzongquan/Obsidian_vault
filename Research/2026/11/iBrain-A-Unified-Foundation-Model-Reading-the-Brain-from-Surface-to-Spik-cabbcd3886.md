@@ -2,15 +2,15 @@
 title: "iBrain: A Unified Foundation Model Reading the Brain from Surface to Spikes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.06960"
-tags: ["iBrain", "神经基础模型", "脉冲信号"]
+tags: ["iBrain", "神经基础模型", "iEEG"]
 ---
 
 # iBrain: A Unified Foundation Model Reading the Brain from Surface to Spikes
 
-提出统一神经基础模型iBrain，联合预训练iEEG与脉冲信号，7000小时数据上达SOTA。
+提出联合建模iEEG与脉冲信号的统一神经基础模型iBrain，在7000余小时数据上预训练并取得多项SOTA。
 
 [阅读原文](https://arxiv.org/abs/2609.06960)
 

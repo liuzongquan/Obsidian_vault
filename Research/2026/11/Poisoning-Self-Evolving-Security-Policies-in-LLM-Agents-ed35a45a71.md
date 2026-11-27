@@ -2,15 +2,15 @@
 title: "Poisoning Self-Evolving Security Policies in LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33385"
-tags: ["LLM智能体", "策略投毒", "AgentDojo"]
+tags: ["自演化防御", "提示注入", "过拒答"]
 ---
 
 # Poisoning Self-Evolving Security Policies in LLM Agents
 
-展示自演化防御可被投毒学习过宽策略，导致LLM智能体过度拒绝合法请求，并测试对比策略合成等缓解措施。
+在AgentDojo上证明自演化防御可被单次提示注入污染，学到过宽策略导致过度拒答合法请求。
 
 [阅读原文](https://arxiv.org/abs/2611.33385)
 

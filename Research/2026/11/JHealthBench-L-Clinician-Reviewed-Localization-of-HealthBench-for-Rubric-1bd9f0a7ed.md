@@ -2,15 +2,15 @@
 title: "JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34024"
-tags: ["JHealthBench", "日语医疗", "评分准则"]
+tags: ["JHealthBench", "医疗基准", "日语本地化"]
 ---
 
 # JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan
 
-构建JHealthBench-L日语医疗评测集，含79例问诊与1022条医师审校评分标准，发现仅机器翻译会翻转17.7%的判定。
+构建日语医疗LLM评测基准JHealthBench-L，含79例咨询与1022条医生审核标准。
 
 [阅读原文](https://arxiv.org/abs/2611.34024)
 

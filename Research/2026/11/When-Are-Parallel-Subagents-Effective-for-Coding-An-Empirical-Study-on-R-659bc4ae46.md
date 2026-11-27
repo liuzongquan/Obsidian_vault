@@ -2,15 +2,15 @@
 title: "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33893"
-tags: ["并行子智能体", "编码智能体", "成本分析"]
+tags: ["并行子智能体", "Codex", "仓库构建"]
 ---
 
 # When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction
 
-实证比较单智能体与并行子智能体构建代码库，发现子智能体仅提升1-5个百分点但成本最高3.8倍，困难任务收益更大。
+实证研究编码智能体并行子代理，隐藏测试通过率仅提升1-5个百分点，成本最高达3.8倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33893)
 

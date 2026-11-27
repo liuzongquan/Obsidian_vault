@@ -2,15 +2,15 @@
 title: "Teaching a Multilingual Translation Model Regional Varieties: Castilian and Latin American Spanish, Asturian, Aragonese and Aranese with MADLAD-400-3B-MT"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33831"
-tags: ["MADLAD-400", "LoRA微调", "方言变体"]
+tags: ["MADLAD-400", "区域变体", "LoRA"]
 ---
 
 # Teaching a Multilingual Translation Model Regional Varieties: Castilian and Latin American Spanish, Asturian, Aragonese and Aranese with MADLAD-400-3B-MT
 
-基于MADLAD-400-3B-MT用LoRA三次微调，新增西班牙分区变体与阿斯图里亚斯等三种语言标签，并发现标签塌缩现象。
+用LoRA微调MADLAD-400-3B-MT支持西班牙语区域变体及三种伊比利亚语言。
 
 [阅读原文](https://arxiv.org/abs/2611.33831)
 

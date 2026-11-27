@@ -2,15 +2,15 @@
 title: "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 62
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34662"
-tags: ["Hyperledger", "维护处方", "多方授权"]
+tags: ["许可链", "维护处方", "多方可授权"]
 ---
 
 # Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain
 
-要求Fabric背书节点验证维护处方计算证明，拦截全部9例争议或误操作处方。
+论文在Hyperledger Fabric测试床上要求背书节点验证维护处方计算证明，阻止全部9个争议处方。
 
 [阅读原文](https://arxiv.org/abs/2611.34662)
 

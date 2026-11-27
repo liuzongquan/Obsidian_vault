@@ -2,15 +2,15 @@
 title: "Show Your Work: Can Small Open Models Read SEC Filings with Evidence a Machine Can Check?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.24990"
-tags: ["SEC文件", "证据抽取", "Qwen3.5-9B"]
+tags: ["SEC文件", "证据核查", "Qwen3.5-9B"]
 ---
 
 # Show Your Work: Can Small Open Models Read SEC Filings with Evidence a Machine Can Check?
 
-发布Filing-Evidence基准，评估小开源模型从SEC文件抽取可机器核验数字，最佳Qwen3.5-9B达84.5%。
+发布Filing-Evidence基准，测试小模型从SEC文件抽取带可核查证据的数字，最佳84.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.24990)
 

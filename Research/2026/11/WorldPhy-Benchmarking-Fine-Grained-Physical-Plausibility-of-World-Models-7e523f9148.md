@@ -2,15 +2,15 @@
 title: "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34130"
-tags: ["世界模型", "机器人", "物理合理性"]
+tags: ["WorldPhy", "机器人世界模型", "物理合理性"]
 ---
 
 # WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics
 
-发布WorldPhy基准与奖励模型，用1.2万条人工标注评测13个世界模型的细粒度物理合理性。
+论文发布WorldPhy基准与奖励模型，从六个细粒度物理维度评测13个机器人世界模型。
 
 [阅读原文](https://arxiv.org/abs/2611.34130)
 

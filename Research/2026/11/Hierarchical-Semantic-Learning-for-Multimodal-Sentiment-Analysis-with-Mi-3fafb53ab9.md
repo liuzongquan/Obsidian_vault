@@ -2,15 +2,15 @@
 title: "Hierarchical Semantic Learning for Multimodal Sentiment Analysis with Missing Modalities"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34184"
-tags: ["多模态情感分析", "缺失模态", "语义层次"]
+tags: ["多模态情感分析", "缺失模态", "层级语义"]
 ---
 
 # Hierarchical Semantic Learning for Multimodal Sentiment Analysis with Missing Modalities
 
-提出HSL框架，利用编码器语义层次做跨模态跨层重建，提升缺失模态下的情感分析。
+论文提出层级语义学习框架，通过跨模态跨层重建与对比正则提升缺失模态下的情感分析。
 
 [阅读原文](https://arxiv.org/abs/2611.34184)
 

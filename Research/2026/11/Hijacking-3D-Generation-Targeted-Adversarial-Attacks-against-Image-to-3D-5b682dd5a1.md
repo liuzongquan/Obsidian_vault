@@ -2,15 +2,15 @@
 title: "Hijacking 3D Generation: Targeted Adversarial Attacks against Image-to-3D Models via Prefix Trajectory Alignment"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34075"
-tags: ["图像到3D", "对抗攻击", "前缀轨迹对齐"]
+tags: ["PTA3D", "图像到3D", "对抗攻击"]
 ---
 
 # Hijacking 3D Generation: Targeted Adversarial Attacks against Image-to-3D Models via Prefix Trajectory Alignment
 
-提出PTA3D黑盒攻击，对三个线上图生3D服务攻击成功率41.5%-88.5%。
+论文提出PTA3D，通过前缀轨迹对齐和预处理感知优化攻击图像到3D模型，在线服务攻击成功率达41.5%-88.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.34075)
 

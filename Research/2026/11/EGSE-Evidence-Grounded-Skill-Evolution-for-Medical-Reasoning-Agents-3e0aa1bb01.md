@@ -2,15 +2,15 @@
 title: "EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33909"
-tags: ["EGSE", "医疗智能体", "技能演化"]
+tags: ["EGSE", "技能演化", "医疗Agent"]
 ---
 
 # EGSE: Evidence-Grounded Skill Evolution for Medical Reasoning Agents
 
-提出证据锚定的技能演化框架，将相似病例对话蒸馏为带适用条件的工作流，在四个胸片基准上提升准确率并减少工具调用。
+论文提出EGSE，将历史对话蒸馏为可复用条件工作流并迭代技能库，在四个胸片基准上提升准确率并减少工具调用。
 
 [阅读原文](https://arxiv.org/abs/2611.33909)
 

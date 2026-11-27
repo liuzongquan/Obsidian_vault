@@ -2,15 +2,15 @@
 title: "Can image generation help visual reasoning? An empirical study"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34935"
-tags: ["图像生成", "视觉推理", "负结果"]
+tags: ["图像生成", "视觉推理", "VLM"]
 ---
 
 # Can image generation help visual reasoning? An empirical study
 
-实证研究13组视觉语言模型与生成器，发现生成辅助图像平均使准确率下降3.7个百分点，十个任务中九个下降。
+实证13组VLM与生成器发现辅助图像平均降低视觉问答准确率3.7个百分点。
 
 [阅读原文](https://arxiv.org/abs/2611.34935)
 

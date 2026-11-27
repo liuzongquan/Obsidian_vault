@@ -2,15 +2,15 @@
 title: "Sports Agent: A Self-Evolving System for Conversational Data Analytics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33700"
-tags: ["Sports Agent", "数据分析", "自进化"]
+tags: ["Sports Agent", "自演化", "Agentic SQL"]
 ---
 
 # Sports Agent: A Self-Evolving System for Conversational Data Analytics
 
-提出Sports Agent自演化对话体育分析系统，模型在体育问答上超Qwen3.8-Max且推理效率约3倍，线上事实正确率提升10.5点。
+提出自演化体育数据分析系统，Qwen3.6-35B模型体育问答超越Qwen3.8-Max且推理效率约3倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33700)
 

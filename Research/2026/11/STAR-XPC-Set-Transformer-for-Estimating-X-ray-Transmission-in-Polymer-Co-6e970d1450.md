@@ -2,15 +2,15 @@
 title: "STAR-XPC: Set Transformer for Estimating X-ray Transmission in Polymer Composites"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.28709"
-tags: ["STAR-XPC", "ChemBERTa", "X射线透射"]
+tags: ["STAR-XPC", "透射率预测", "ChemBERTa"]
 ---
 
 # STAR-XPC: Set Transformer for Estimating X-ray Transmission in Polymer Composites
 
-用Set Transformer从组分与体描述符直接预测复合材料X射线透射率，R²达0.9988且毫秒级推理。
+STAR-XPC用集合Transformer直接由配方预测X射线透射率，R²达0.9988，毫秒级推理。
 
 [阅读原文](https://arxiv.org/abs/2610.28709)
 

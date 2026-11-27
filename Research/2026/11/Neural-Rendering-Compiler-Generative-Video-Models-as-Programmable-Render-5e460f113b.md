@@ -2,15 +2,15 @@
 title: "Neural Rendering Compiler: Generative Video Models as Programmable Renderers"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34680"
 tags: ["NeurCo", "视频生成", "VComBench"]
 ---
 
 # Neural Rendering Compiler: Generative Video Models as Programmable Renderers
 
-提出Neural Rendering Compiler，先探测冻结视频模型能力再编译执行策略，VComBench上需求满足率由46.8%升至52.3%（Wan）。
+提出NeurCo探测冻结视频模型能力并编译执行策略，VComBench需求满足率提升。
 
 [阅读原文](https://arxiv.org/abs/2611.34680)
 

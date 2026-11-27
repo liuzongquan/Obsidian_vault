@@ -2,15 +2,15 @@
 title: "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33925"
-tags: ["WorldReforge", "机器人世界模型", "失败数据"]
+tags: ["WorldReforge", "世界模型", "机器人"]
 ---
 
 # Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures
 
-提出WorldReforge用6.2万条模拟失败轨迹训练机器人世界模型，Cosmos3 Nano上物体轨迹误差降28.2%，未见物体降35.0%。
+构建6.2万条扰动失败轨迹数据集WorldReforge训练机器人世界模型，物体轨迹误差降低28.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.33925)
 

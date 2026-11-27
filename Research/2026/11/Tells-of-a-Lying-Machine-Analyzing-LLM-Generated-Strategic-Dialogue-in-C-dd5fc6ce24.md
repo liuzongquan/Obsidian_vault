@@ -2,15 +2,15 @@
 title: "Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33747"
-tags: ["狼人杀", "欺骗检测", "中文对话"]
+tags: ["狼人杀", "欺骗评估", "对话分析"]
 ---
 
 # Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf
 
-分析12个模型参与的150局中文狼人杀5404条发言，发现狼人发言确定性与情绪强化更高，属角色关联语言而非可验证说谎。
+分析150局中文狼人杀5404条发言，发现狼人角色语言确定性与情绪强化更高。
 
 [阅读原文](https://arxiv.org/abs/2611.33747)
 

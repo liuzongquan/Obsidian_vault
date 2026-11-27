@@ -2,15 +2,15 @@
 title: "Proverbs As A Window On Collective Prescriptions"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34832"
 tags: ["谚语", "集体规范", "LLM分析"]
 ---
 
 # Proverbs As A Window On Collective Prescriptions
 
-用LLM分析近5万条英语谚语，量化其规训性与在人类判断维度上的取向，发现多数谚语在可控领域给予审慎建议。
+用LLM分析近5万条英语谚语，量化其主题与规范性，发现多倾向谨慎诚实长期。
 
 [阅读原文](https://arxiv.org/abs/2611.34832)
 

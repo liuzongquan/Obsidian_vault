@@ -2,15 +2,15 @@
 title: "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34328"
-tags: ["社交智能", "LUDIUS", "人机交互"]
+tags: ["LUDIUS", "社交智能", "机器人交互"]
 ---
 
 # LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions
 
-发布LUDIUS基准，围绕15项社交智能技能评测VLM在家庭人机交互中的判断与行动。
+论文发布LUDIUS基准，围绕15项社交智能技能评测视觉语言模型在家庭人机交互中的判断与行动。
 
 [阅读原文](https://arxiv.org/abs/2611.34328)
 

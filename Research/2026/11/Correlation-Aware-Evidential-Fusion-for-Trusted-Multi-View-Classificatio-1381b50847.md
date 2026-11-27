@@ -2,15 +2,15 @@
 title: "Correlation-Aware Evidential Fusion for Trusted Multi-View Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 68
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33900"
 tags: ["CAFE", "多视图分类", "证据融合"]
 ---
 
 # Correlation-Aware Evidential Fusion for Trusted Multi-View Classification
 
-提出CAFE相关性感知证据融合，对视图私有证据做互补性信任折扣并学习样本权重，在六个数据集提升分类与校准。
+提出相关感知证据融合框架CAFE，对视图私有证据做信任折扣，改善多视图分类与校准。
 
 [阅读原文](https://arxiv.org/abs/2611.33900)
 

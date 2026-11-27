@@ -2,15 +2,15 @@
 title: "CONCOR: Benchmarking Contrastive Decoding for Visual Hallucination Mitigation Beyond Final-Output Performance"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30460"
-tags: ["CONCOR", "对比解码", "幻觉缓解"]
+tags: ["CONCOR", "对比解码", "视觉幻觉"]
 ---
 
 # CONCOR: Benchmarking Contrastive Decoding for Visual Hallucination Mitigation Beyond Final-Output Performance
 
-提出CONCOR受控基准，用对比grounding margin直接评估对比解码对幻觉候选的纠正方向与可靠性，而非只看最终输出分数。
+提出CONCOR基准用对比grounding margin评估视觉幻觉缓解中的对比修正方向与可靠性。
 
 [阅读原文](https://arxiv.org/abs/2611.30460)
 

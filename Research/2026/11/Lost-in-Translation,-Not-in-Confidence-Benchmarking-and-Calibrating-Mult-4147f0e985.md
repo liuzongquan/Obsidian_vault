@@ -2,15 +2,15 @@
 title: "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33307"
 tags: ["多语言校准", "决策模型", "置信度"]
 ---
 
 # Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models
 
-评测25个开源决策模型在14种语言17项任务上的表现，发现准确率下降远大于置信度下降导致阈值失效。
+评测25个多语言决策模型在14种语言17项任务上的表现，发现准确率下降而置信度下降不足。
 
 [阅读原文](https://arxiv.org/abs/2611.33307)
 

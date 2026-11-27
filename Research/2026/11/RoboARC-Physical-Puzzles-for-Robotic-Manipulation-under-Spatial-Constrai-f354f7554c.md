@@ -2,15 +2,15 @@
 title: "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33390"
-tags: ["RoboARC", "机器人操作", "空间约束"]
+tags: ["RoboARC", "GPT-6 Astra", "空间约束"]
 ---
 
 # RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints
 
-发布RoboARC空间约束操作基准，GPT-6 Astra在特权模式解86%任务，标准传感模式解43%，VLA零样本未解一臂谜题。
+发布90项空间约束操作基准RoboARC，GPT-6 Astra特权设定解86%、真实传感器设定仅43%。
 
 [阅读原文](https://arxiv.org/abs/2611.33390)
 

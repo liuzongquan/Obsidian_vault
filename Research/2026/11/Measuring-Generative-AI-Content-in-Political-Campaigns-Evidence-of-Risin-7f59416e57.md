@@ -2,15 +2,15 @@
 title: "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.11658"
-tags: ["AIGC披露", "政治竞选", "州法律"]
+tags: ["政治竞选", "生成式AI", "披露合规"]
 ---
 
 # Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure
 
-测量12977名美国候选人竞选内容，AIGC使用上升且多未披露，披露法州未见减少。
+基于12977名美国候选人数据测量竞选AIGC使用，发现可检测AIGC显著增长且常不披露，在位者使用更少。
 
 [阅读原文](https://arxiv.org/abs/2611.11658)
 

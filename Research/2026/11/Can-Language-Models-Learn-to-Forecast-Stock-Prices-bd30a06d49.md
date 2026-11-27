@@ -3,14 +3,14 @@ title: "Can Language Models Learn to Forecast Stock Prices?"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
 score: 80
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.36914"
-tags: ["BETA沙盒", "股票预测", "强化学习"]
+tags: ["AURA", "股票预测", "BETA沙盒"]
 ---
 
 # Can Language Models Learn to Forecast Stock Prices?
 
-构建BETA沙盒让模型调用工具预测标普500收益，发现前沿模型三类系统性缺陷，训练后AURA将30B模型得分从27.4提升至54.7。
+构建BETA股票预测沙盒并训练AURA，30B模型分数从27.4升至54.7并超前沿模型。
 
 [阅读原文](https://arxiv.org/abs/2609.36914)
 

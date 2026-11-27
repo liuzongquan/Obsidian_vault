@@ -3,14 +3,14 @@ title: "A Survey of Security, Privacy, and Ethics of Large Language Models in Te
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34868"
 tags: ["电信LLM", "隐私安全", "综述"]
 ---
 
 # A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom
 
-综述电信场景LLM的隐私、安全与伦理风险，提出电信专用分类体系与研究挑战。
+综述大模型在电信客服、网络分析等场景中的隐私、安全与伦理风险，并提出电信专属分类体系与开放挑战。
 
 [阅读原文](https://arxiv.org/abs/2611.34868)
 

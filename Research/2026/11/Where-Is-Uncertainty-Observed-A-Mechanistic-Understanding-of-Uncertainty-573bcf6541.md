@@ -2,15 +2,15 @@
 title: "Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.15735"
-tags: ["不确定性量化", "机制可解释性", "观察视角"]
+tags: ["不确定性量化", "机制可解释性", "LLM"]
 ---
 
 # Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs
 
-提出结构、表征、分布、语义四种机制观察视角，统一梳理LLM不确定性量化方法与评估协议。
+从机制可解释性提出四种不确定性观测视角，按信息量排序以指导LLM不确定性量化方法选择。
 
 [阅读原文](https://arxiv.org/abs/2611.15735)
 

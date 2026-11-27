@@ -2,15 +2,15 @@
 title: "AI-Mediated Communication Can Reduce Opinion-Based Network Segregation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 77
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2510.21984"
-tags: ["AI中介沟通", "网络分隔", "在线实验"]
+tags: ["AI中介沟通", "网络隔离", "LLM建议"]
 ---
 
 # AI-Mediated Communication Can Reduce Opinion-Based Network Segregation
 
-预注册在线实验（711人）显示，融入他人视角的关系型AI写作辅助可显著降低观点分化的网络隔离，而个人型辅助无此效果。
+预注册实验N=711发现关系型AI建议降低观点网络隔离，个体型AI建议无显著变化。
 
 [阅读原文](https://arxiv.org/abs/2510.21984)
 

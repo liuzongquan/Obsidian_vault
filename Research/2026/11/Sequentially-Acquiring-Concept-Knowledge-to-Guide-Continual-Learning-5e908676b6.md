@@ -2,15 +2,15 @@
 title: "Sequentially Acquiring Concept Knowledge to Guide Continual Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33399"
 tags: ["SACK", "持续学习", "概念知识"]
 ---
 
 # Sequentially Acquiring Concept Knowledge to Guide Continual Learning
 
-提出SACK将类别知识分解为细粒度概念并按语义关系排序样本，作为即插即用方法提升持续学习准确率并减少遗忘。
+提出即插即用的SACK方法，按与已有概念关系给新样本排序，减少持续学习遗忘。
 
 [阅读原文](https://arxiv.org/abs/2611.33399)
 

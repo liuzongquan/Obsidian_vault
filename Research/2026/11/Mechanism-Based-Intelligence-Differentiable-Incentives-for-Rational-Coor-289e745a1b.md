@@ -3,14 +3,14 @@ title: "Mechanism-Based Intelligence: Differentiable Incentives for Rational Coo
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2512.20688"
-tags: ["MBI", "可微价格机制", "多Agent协调"]
+tags: ["可微定价机制", "多Agent协调", "均衡对齐"]
 ---
 
 # Mechanism-Based Intelligence: Differentiable Incentives for Rational Coordination and Equilibrium Alignment in Multi-Agent Systems
 
-提出机制智能MBI，用可微价格机制为Agent提供全局损失梯度激励，收敛到全局最优均衡。
+提出机制驱动智能MBI，用可微价格机制给出各Agent激励信号，使博弈均衡落在全局最优并具线性扩展性。
 
 [阅读原文](https://arxiv.org/abs/2512.20688)
 

@@ -2,15 +2,15 @@
 title: "Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33238"
-tags: ["序贯检验", "变化点检测", "无监督误差"]
+tags: ["序贯检验", "变点检测", "无监督误差"]
 ---
 
 # Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors
 
-提出基于无监督模型误差的分布无序贯检验与变化点检测统计量，在目标跟踪、混沌系统和网络安全数据上控制误报与延迟。
+提出基于无监督模型误差的无分布序贯检验与变点检测统计量，并给出误报与延迟界。
 
 [阅读原文](https://arxiv.org/abs/2611.33238)
 

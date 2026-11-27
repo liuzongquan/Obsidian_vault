@@ -2,15 +2,15 @@
 title: "Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34435"
-tags: ["世界模型", "动作条件", "视频先验"]
+tags: ["Dianjing", "动作条件世界模型", "视频先验"]
 ---
 
 # Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model
 
-基于MiniMax H3仅训练0.34%参数，将视频先验转为机器人动作条件世界模型。
+论文提出Dianjing，仅训练33B视频模型0.34%参数实现动作条件世界模型，WorldOracle五项中四项最佳。
 
 [阅读原文](https://arxiv.org/abs/2611.34435)
 

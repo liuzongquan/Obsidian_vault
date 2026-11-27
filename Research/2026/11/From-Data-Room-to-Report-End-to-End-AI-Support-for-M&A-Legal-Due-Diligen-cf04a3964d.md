@@ -2,15 +2,15 @@
 title: "From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34120"
 tags: ["LEXI", "法律尽调", "文档抽取"]
 ---
 
 # From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence
 
-提出LEXI系统支持并购法律尽职调查，从文档分类、信息抽取到报告起草全流程，由律师复核保留法律判断责任。
+展示LEXI系统用LLM支持并购法律尽调，从文档分类抽取到报告准备并保留律师审核。
 
 [阅读原文](https://arxiv.org/abs/2611.34120)
 

@@ -2,15 +2,15 @@
 title: "Attack Policy Selection can Mislead Monitor Evaluators"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34934"
-tags: ["AI监控器", "攻击策略", "漏报率"]
+tags: ["AI监控器", "攻击策略", "失报率敏感"]
 ---
 
 # Attack Policy Selection can Mislead Monitor Evaluators
 
-发现AI监控器漏报率随攻击策略生成方法在0.5%至23.0%间大幅波动，评估易误导。
+以OpenAI监控器为案例发现其漏报率随攻击策略与优化程度在0.5%至23%间波动，警示监控评估易被误导。
 
 [阅读原文](https://arxiv.org/abs/2611.34934)
 

@@ -3,14 +3,14 @@ title: "AutoE2E: Don't speak - Language free end-to-end autonomy for L2++ ADAS a
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.22374"
 tags: ["AutoE2E", "端到端驾驶", "BEV"]
 ---
 
 # AutoE2E: Don't speak - Language free end-to-end autonomy for L2++ ADAS and L4 Robotaxis
 
-Autoware发布开源端到端驾驶模型AutoE2E v1.0，KITScenes上ADE 0.745米、FDE 2.020米。
+开源端到端驾驶模型AutoE2E，采用时序BEV架构，在KITScenes验证集上3秒预测ADE 0.745米、FDE 2.020米。
 
 [阅读原文](https://arxiv.org/abs/2611.22374)
 

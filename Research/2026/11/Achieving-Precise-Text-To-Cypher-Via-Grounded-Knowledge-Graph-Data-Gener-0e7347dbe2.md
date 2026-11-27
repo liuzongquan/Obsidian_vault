@@ -2,15 +2,15 @@
 title: "Achieving Precise Text-To-Cypher Via Grounded Knowledge Graph Data Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2606.14325"
 tags: ["Text2Cypher", "合成数据", "知识图谱"]
 ---
 
 # Achieving Precise Text-To-Cypher Via Grounded Knowledge Graph Data Generation
 
-提出自动合成数据生成方法微调小模型，使其在Text2Cypher基准上可比大型闭源模型。
+用自动合成数据微调小模型做Text-to-Cypher，在主要基准上接近大型专有模型。
 
 [阅读原文](https://arxiv.org/abs/2606.14325)
 

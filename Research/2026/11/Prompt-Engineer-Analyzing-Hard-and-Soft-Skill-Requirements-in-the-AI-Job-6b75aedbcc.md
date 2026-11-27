@@ -3,14 +3,14 @@ title: "Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Jo
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 72
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2506.00058"
-tags: ["提示工程师", "招聘数据", "技能画像"]
+tags: ["提示工程师", "招聘分析", "技能需求"]
 ---
 
 # Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Job Market
 
-分析LinkedIn 20662条AI岗位，提示工程师职位占比不足0.5%，技能画像区别于传统数据岗。
+分析2025年4月LinkedIn 20662条数据与AI岗位，提示工程师岗位占比不足0.5%，技能画像偏重AI知识与沟通。
 
 [阅读原文](https://arxiv.org/abs/2506.00058)
 

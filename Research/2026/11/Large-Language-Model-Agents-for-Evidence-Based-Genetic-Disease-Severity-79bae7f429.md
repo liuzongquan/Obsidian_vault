@@ -2,15 +2,15 @@
 title: "Large Language Model Agents for Evidence Based Genetic Disease Severity Classification"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.19569"
-tags: ["ReAct", "遗传病分级", "RAG"]
+tags: ["ReAct", "RAG", "遗传病分级"]
 ---
 
 # Large Language Model Agents for Evidence Based Genetic Disease Severity Classification
 
-构建ReAct+RAG智能体对10211个HPO表型分级，表型级准确率93.55%，外部验证一致率95.2%。
+ReAct+RAG智能体为10211个HPO表型分级遗传病严重度，表型级准确率93.55%。
 
 [阅读原文](https://arxiv.org/abs/2609.19569)
 

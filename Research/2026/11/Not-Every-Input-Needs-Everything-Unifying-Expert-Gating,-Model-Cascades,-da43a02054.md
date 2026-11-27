@@ -2,15 +2,15 @@
 title: "Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34112"
-tags: ["条件计算", "模型级联", "智能体编排"]
+tags: ["条件计算", "模型级联", "Agent编排"]
 ---
 
 # Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration
 
-系统综述2017至2026年2289项研究，统一门控、模型级联与智能体编排为两阶段检查-分配框架，指出各层开销与防护不对称。
+论文系统综述2289项研究，用“检查-分配”框架统一专家门控、模型级联与多Agent编排。
 
 [阅读原文](https://arxiv.org/abs/2611.34112)
 

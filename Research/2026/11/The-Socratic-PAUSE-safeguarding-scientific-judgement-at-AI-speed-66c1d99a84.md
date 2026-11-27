@@ -2,15 +2,15 @@
 title: "The Socratic PAUSE: safeguarding scientific judgement at AI speed"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34222"
-tags: ["Socratic Pause", "验证债务", "科研判断"]
+tags: ["Socratic PAUSE", "科学判断", "人机协作"]
 ---
 
 # The Socratic PAUSE: safeguarding scientific judgement at AI speed
 
-提出PAUSE协议，在关键决策点强制研究者审视AI贡献的依据、假设与证据。
+论文提出Socratic Pause与PAUSE协议，在关键决策点审查AI贡献的证据与假设，避免验证债务。
 
 [阅读原文](https://arxiv.org/abs/2611.34222)
 

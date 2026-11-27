@@ -2,15 +2,15 @@
 title: "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34407"
-tags: ["Agentic Waterfall", "信息发现", "个性化推荐"]
+tags: ["Waterfall", "意图驱动", "信息发现"]
 ---
 
 # Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy
 
-形式化用户主动引导的个性化信息发现问题，提出语言模型控制器维护持久用户状态的Agentic Waterfall框架，自建数据集上相对提升最高16.1%。
+论文形式化意图驱动信息发现任务，提出Agentic Waterfall框架与数据集，在自建数据上相对提升最高16.1%。
 
 [阅读原文](https://arxiv.org/abs/2611.34407)
 

@@ -2,15 +2,15 @@
 title: "AdaTutoRank: Learning to Rerank Document Sets via Adaptive Tutoring Optimization for RAG and Deep Research"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.32472"
 tags: ["AdaTutoRank", "文档重排", "RAG"]
 ---
 
 # AdaTutoRank: Learning to Rerank Document Sets via Adaptive Tutoring Optimization for RAG and Deep Research
 
-提出AdaTutoRank集合式重排器，用自适应辅导优化按rollout质量给出不同粒度提示，在十个RAG与深度研究基准上整体最优。
+提出AdaTutoRank用自适应辅导优化训练集合重排器，在十个RAG与深度研究基准最佳。
 
 [阅读原文](https://arxiv.org/abs/2609.32472)
 

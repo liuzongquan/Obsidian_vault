@@ -2,15 +2,15 @@
 title: "EATS: Scaling Tool-Use Experience for Medical Reasoning Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33897"
-tags: ["EATS", "医疗智能体", "工具选择"]
+tags: ["EATS", "工具使用经验", "医疗Agent"]
 ---
 
 # EATS: Scaling Tool-Use Experience for Medical Reasoning Agents
 
-提出经验增强的医疗工具选择策略，从历史轨迹构建记忆并检索指导新查询，在四个公开数据集、三个多模态LLM上一致提升。
+论文提出EATS，利用历史工具调用轨迹构建记忆，提升医疗推理Agent的工具选择与下游表现。
 
 [阅读原文](https://arxiv.org/abs/2611.33897)
 

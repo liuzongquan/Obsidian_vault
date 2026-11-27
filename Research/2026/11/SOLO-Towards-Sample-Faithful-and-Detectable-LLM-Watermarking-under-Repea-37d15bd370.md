@@ -2,15 +2,15 @@
 title: "SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34190"
 tags: ["SOLO", "LLM水印", "重复采样"]
 ---
 
 # SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts
 
-提出SOLO水印方案，用min-hash选取内容锚定请求级键上下文，在五个模型三个基准上于1%误报率下检出更多响应。
+论文提出SOLO水印，用内容锚定单所有者上下文，在重复采样下保持独立可检测并减少响应耦合。
 
 [阅读原文](https://arxiv.org/abs/2611.34190)
 

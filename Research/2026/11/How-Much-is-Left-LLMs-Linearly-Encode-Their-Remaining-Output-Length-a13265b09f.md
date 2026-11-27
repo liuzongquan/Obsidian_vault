@@ -2,15 +2,15 @@
 title: "How Much is Left? LLMs Linearly Encode Their Remaining Output Length"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.05316"
-tags: ["输出长度", "线性探针", "长度控制"]
+tags: ["输出长度", "线性探针", "Llama-3.1"]
 ---
 
 # How Much is Left? LLMs Linearly Encode Their Remaining Output Length
 
-用线性探针在7至8B指令模型冻结隐状态上估计剩余输出token数，误差低于统计基线，并可沿该方向调节生成长度。
+用线性探针从7-8B模型隐藏状态估计剩余输出token数，并可沿方向调控生成长度。
 
 [阅读原文](https://arxiv.org/abs/2607.05316)
 

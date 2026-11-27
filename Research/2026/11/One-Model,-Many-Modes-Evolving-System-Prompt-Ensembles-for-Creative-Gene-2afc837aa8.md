@@ -2,15 +2,15 @@
 title: "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34760"
-tags: ["创意生成", "系统提示集成", "SEPO"]
+tags: ["SEPO", "系统提示集成", "创意生成"]
 ---
 
 # One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation
 
-提出SEPO免训练系统提示集成优化，12个设定中8个质量-多样性-新颖性调和均值第一。
+论文提出免训练SEPO，进化系统提示集成并在推理时采样，在12个创意生成设置中8个综合排名第一。
 
 [阅读原文](https://arxiv.org/abs/2611.34760)
 

@@ -2,15 +2,15 @@
 title: "LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 66
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33793"
-tags: ["LSRP*-LA", "多智能体路径规划", "大智能体"]
+tags: ["MAPF", "LSRP*-LA", "异步动作"]
 ---
 
 # LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions
 
-提出LSRP*-LA求解大智能体异步MAPF，可扩展且随时改进解，实验支持最多800智能体，解成本约为近期同步规划器一半。
+提出LSRP*-LA解决大体积智能体异步动作的多智能体路径规划，可处理两倍数量的智能体。
 
 [阅读原文](https://arxiv.org/abs/2611.33793)
 

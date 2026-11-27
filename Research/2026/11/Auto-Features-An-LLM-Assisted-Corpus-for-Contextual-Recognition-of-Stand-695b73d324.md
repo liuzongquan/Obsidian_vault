@@ -2,15 +2,15 @@
 title: "Auto-Features: An LLM-Assisted Corpus for Contextual Recognition of Standard and Optional Car Features"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33974"
-tags: ["Auto-Features", "命名实体识别", "汽车配置"]
+tags: ["AutoFeatures", "汽车配置", "实体识别"]
 ---
 
 # Auto-Features: An LLM-Assisted Corpus for Contextual Recognition of Standard and Optional Car Features
 
-构建Auto-Features语料，将汽车配置识别建模为特征条件命名实体识别，含430条人工金标与925条LLM银标广告。
+构建汽车配置标准与选配识别语料，结合人工金标与LLM银标，LoRA模型达63.9% span F1。
 
 [阅读原文](https://arxiv.org/abs/2611.33974)
 

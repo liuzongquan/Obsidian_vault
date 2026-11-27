@@ -2,15 +2,15 @@
 title: "VITA: Vision-to-Action Flow Matching Policy"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2507.13231"
 tags: ["VITA", "流匹配策略", "机器人操作"]
 ---
 
 # VITA: Vision-to-Action Flow Matching Policy
 
-提出VITA从视觉表示直接流匹配到潜动作，推理比带条件模块的流匹配快1.9倍。
+提出无噪声无条件的视到动作流匹配策略VITA，在ALOHA与Robomimic共14项任务上推理快1.9倍且性能不降。
 
 [阅读原文](https://arxiv.org/abs/2507.13231)
 

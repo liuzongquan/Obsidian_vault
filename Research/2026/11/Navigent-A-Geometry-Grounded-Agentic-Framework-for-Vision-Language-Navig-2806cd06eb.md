@@ -2,15 +2,15 @@
 title: "Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34249"
-tags: ["Navigent", "视觉语言导航", "几何验证"]
+tags: ["Navigent", "视觉语言导航", "几何校验"]
 ---
 
 # Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation
 
-提出以冻结MLLM加几何接地执行评判器的导航框架，在R2R-CE与RxR-CE未见验证集上SR分别达84.0%与86.0%。
+论文提出Navigent，用冻结MLLM与几何执行批评器检查动作一致性和地标一致性，R2R-CE成功率84.0%。
 
 [阅读原文](https://arxiv.org/abs/2611.34249)
 

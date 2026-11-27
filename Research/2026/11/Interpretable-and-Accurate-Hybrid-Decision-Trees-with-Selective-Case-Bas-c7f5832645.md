@@ -2,15 +2,15 @@
 title: "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34887"
-tags: ["决策树", "混合分裂", "可解释性"]
+tags: ["混合决策树", "示例型分裂", "可解释性"]
 ---
 
 # Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits
 
-提出融合特征分裂与案例分裂的混合决策树，性能接近集成方法且树更浅。
+提出融合特征分裂与选择性示例分裂的混合决策树结构，在表格数据集上接近集成方法精度且树更浅。
 
 [阅读原文](https://arxiv.org/abs/2611.34887)
 

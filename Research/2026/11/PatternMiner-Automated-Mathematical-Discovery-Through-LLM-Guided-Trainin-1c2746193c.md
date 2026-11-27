@@ -2,15 +2,15 @@
 title: "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33966"
-tags: ["PatternMiner", "数学发现", "LLM智能体"]
+tags: ["PatternMiner", "数学发现", "LLM Agent"]
 ---
 
 # PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models
 
-提出结合LLM智能体与小模型可解释性的数学发现系统，在五个代数组合正性问题上证明若干新定理。
+论文提出PatternMiner，结合LLM生成数据、窄模型训练与可解释性提取模式，在五个正性问题上证明多个新定理。
 
 [阅读原文](https://arxiv.org/abs/2611.33966)
 

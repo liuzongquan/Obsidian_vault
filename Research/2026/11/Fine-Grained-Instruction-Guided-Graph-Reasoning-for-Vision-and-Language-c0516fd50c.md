@@ -2,15 +2,15 @@
 title: "Fine-Grained Instruction-Guided Graph Reasoning for Vision-and-Language Navigation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2503.11006"
 tags: ["FIGR", "视觉语言导航", "图推理"]
 ---
 
 # Fine-Grained Instruction-Guided Graph Reasoning for Vision-and-Language Navigation
 
-提出FIGR图推理框架提升VLN空间表示与指令理解，R2R验证未见集SPL达67。
+提出细粒度指令引导图推理框架FIGR，在R2R验证未见集达67 SPL、RxR达64.8 sDTW。
 
 [阅读原文](https://arxiv.org/abs/2503.11006)
 

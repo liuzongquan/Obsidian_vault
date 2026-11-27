@@ -2,15 +2,15 @@
 title: "Semantic Gravity Wells: Why Negative Constraints Backfire"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2601.08070"
-tags: ["负面约束", "语义压力", "Qwen2.5-7B"]
+tags: ["负向约束", "语义压力", "机制可解释性"]
 ---
 
 # Semantic Gravity Wells: Why Negative Constraints Backfire
 
-机制分析Qwen2.5-7B负面指令失效，提出语义压力指标，违规率从5%升至44%。
+在Qwen2.5-7B上量化"不要用某词"类约束的失效，发现违规率随语义压力从5%升至44%，定位到22-27层。
 
 [阅读原文](https://arxiv.org/abs/2601.08070)
 

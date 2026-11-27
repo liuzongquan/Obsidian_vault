@@ -2,15 +2,15 @@
 title: "Contextual language representations link narrative processing to language and literacy in children"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33871"
-tags: ["fMRI", "语境嵌入", "儿童阅读"]
+tags: ["fMRI", "叙事处理", "语言表征"]
 ---
 
 # Contextual language representations link narrative processing to language and literacy in children
 
-用LLM语境嵌入结合fMRI研究粤语故事聆听，发现语境表征可预测儿童叙事脑区响应，并与识字成绩相关。
+用LLM上下文表征分析儿童粤语故事fMRI，关联语言读写能力与神经编码。
 
 [阅读原文](https://arxiv.org/abs/2611.33871)
 

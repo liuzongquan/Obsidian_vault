@@ -2,15 +2,15 @@
 title: "Reproducer Synthesis for AI-Reported Bugs in the Linux Kernel"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34142"
-tags: ["Linux内核", "PoC生成", "内核评审"]
+tags: ["ReproCue", "Linux内核", "PoC生成"]
 ---
 
 # Reproducer Synthesis for AI-Reported Bugs in the Linux Kernel
 
-提出ReproCue为AI生成的内核评审报告合成PoC，100条中成功49条，维护者确认率69.4%。
+论文提出ReproCue为AI生成的Linux内核审查报告合成可运行PoC，100条报告中生成49条。
 
 [阅读原文](https://arxiv.org/abs/2611.34142)
 

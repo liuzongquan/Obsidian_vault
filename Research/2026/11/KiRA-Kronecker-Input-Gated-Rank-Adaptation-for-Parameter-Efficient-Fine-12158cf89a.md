@@ -2,15 +2,15 @@
 title: "KiRA: Kronecker Input-Gated Rank Adaptation for Parameter-Efficient Fine-Tuning of Pretrained Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33236"
-tags: ["KiRA", "参数高效微调", "Kronecker"]
+tags: ["KiRA", "Kronecker积", "PEFT"]
 ---
 
 # KiRA: Kronecker Input-Gated Rank Adaptation for Parameter-Efficient Fine-Tuning of Pretrained Models
 
-提出KiRA用Kronecker积与输入门控突破低秩上限，在六个基准上优于五个PEFT基线且可训练参数少8.7-9.7倍。
+提出KiRA以Kronecker积突破低秩上限，可训练参数比LoRA少8.7-9.7倍且均分最高。
 
 [阅读原文](https://arxiv.org/abs/2611.33236)
 

@@ -2,15 +2,15 @@
 title: "Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34758"
-tags: ["后门检测", "模型差分", "微调安全"]
+tags: ["模型差分", "后门检测", "J++透镜"]
 ---
 
 # Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection
 
-提出统一评分系统比较权重/激活/输出模型差分检测后门，ΔW J++在12个设定中11个进前十。
+论文提出统一token读数评分，比较权重/激活/输出模型差分，ΔW J++在12个设置中11个将后门词排进前十。
 
 [阅读原文](https://arxiv.org/abs/2611.34758)
 

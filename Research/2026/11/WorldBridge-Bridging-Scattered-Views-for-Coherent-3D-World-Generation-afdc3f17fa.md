@@ -2,15 +2,15 @@
 title: "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34079"
-tags: ["3D世界生成", "WorldBridge", "稀疏视图"]
+tags: ["WorldBridge", "3D世界生成", "稀疏视图"]
 ---
 
 # WorldBridge: Bridging Scattered Views for Coherent 3D World Generation
 
-提出WorldBridge，用全局场景上下文与参考注意力从低重叠散图生成连贯可控3D世界，并发布新基准。
+论文提出WorldBridge，从低重叠散乱图像生成连贯可控3D世界，并发布对应基准。
 
 [阅读原文](https://arxiv.org/abs/2611.34079)
 

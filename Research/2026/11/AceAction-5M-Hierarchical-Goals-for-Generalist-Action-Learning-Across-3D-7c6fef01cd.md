@@ -2,15 +2,15 @@
 title: "AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.04241"
-tags: ["AceAction", "VLA数据集", "子目标"]
+tags: ["AceAction", "VLA数据集", "游戏世界"]
 ---
 
 # AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds
 
-发布AceAction多款3D游戏玩法数据集，含分层子目标与毫秒级对齐的动作标注。
+发布跨多个3D游戏的人类游玩VLA数据集AceAction，用层级目标标注，500条轨迹人工审计通过率95.8%。
 
 [阅读原文](https://arxiv.org/abs/2611.04241)
 

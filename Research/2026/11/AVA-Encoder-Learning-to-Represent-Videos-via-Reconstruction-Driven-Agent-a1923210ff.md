@@ -2,15 +2,15 @@
 title: "AVA-Encoder: Learning to Represent Videos via Reconstruction-Driven Agentic Self-Evolution"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.12313"
-tags: ["AVA-Encoder", "电影知识图谱", "视频生成"]
+tags: ["AVA-Encoder", "视频知识图谱", "自进化"]
 ---
 
 # AVA-Encoder: Learning to Represent Videos via Reconstruction-Driven Agentic Self-Evolution
 
-提出AVA-Encoder把成片反向编码为电影知识图谱并以重建为唯一监督，重建保真度提升20.9个百分点，微调后创作质量提升38.7%。
+提出AVA-Encoder从人类电影反向构建视频知识图谱，重建保真度提升20.9个百分点。
 
 [阅读原文](https://arxiv.org/abs/2608.12313)
 

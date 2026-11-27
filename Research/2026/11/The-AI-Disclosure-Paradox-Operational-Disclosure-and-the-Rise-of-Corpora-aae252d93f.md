@@ -2,15 +2,15 @@
 title: "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33201"
 tags: ["AI披露", "SEC文件", "企业叙事"]
 ---
 
 # The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives
 
-分析2017-2025美国SEC文件，AI相关段落强度增6.3倍，但操作性披露占比由25.76%降至13.45%。
+分析2017-2025年SEC文件，AI段落强度增至6.3倍，但运营性披露占比从25.8%降至13.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.33201)
 

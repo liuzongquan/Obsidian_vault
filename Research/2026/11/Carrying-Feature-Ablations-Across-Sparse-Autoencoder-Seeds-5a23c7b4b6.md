@@ -2,15 +2,15 @@
 title: "Carrying Feature Ablations Across Sparse Autoencoder Seeds"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34637"
 tags: ["稀疏自编码器", "特征消融", "DINOv2"]
 ---
 
 # Carrying Feature Ablations Across Sparse Autoencoder Seeds
 
-研究SAE特征消融能否跨随机种子迁移，三个设置中12%-70%的匹配特征对可迁移。
+论文研究稀疏自编码器特征消融能否跨随机种子迁移，发现12%-70%匹配对可复现且层贡献更利于预测。
 
 [阅读原文](https://arxiv.org/abs/2611.34637)
 

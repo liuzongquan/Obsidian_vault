@@ -2,15 +2,15 @@
 title: "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33411"
-tags: ["零样本HAR", "IoT语义", "多模型协作"]
+tags: ["协同语言模型", "IoT语义", "零样本活动识别"]
 ---
 
 # Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition
 
-提出五阶段协作语言模型流程做IoT语义抽象，在CASAS Aruba上宏观F1为0.643，发现专家分工比增加模型数量更重要。
+论文用协同语言模型将IoT传感器观测转为语义事件，在CASAS Aruba上验证零样本人类活动识别。
 
 [阅读原文](https://arxiv.org/abs/2611.33411)
 

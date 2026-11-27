@@ -2,15 +2,15 @@
 title: "Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34032"
-tags: ["深伪检测", "反事实解释", "矫正流反演"]
+tags: ["DECEIVR", "反事实解释", "深度伪造检测"]
 ---
 
 # Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion
 
-提出免训练的Counter-DECEIVR，用检测器梯度引导矫正流反演生成局部反事实样本。
+论文提出免训练Counter-DECEIVR，用检测器梯度引导修正流反演生成深度伪造反事实样本。
 
 [阅读原文](https://arxiv.org/abs/2611.34032)
 

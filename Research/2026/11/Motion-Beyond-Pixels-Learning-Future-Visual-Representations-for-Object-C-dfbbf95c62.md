@@ -2,15 +2,15 @@
 title: "Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34644"
-tags: ["DINO表示", "3D物体流", "世界模型"]
+tags: ["MotionRep", "DINO特征", "3D物体流"]
 ---
 
 # Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics
 
-提出MotionRep联合预测未来DINO表示与3D物体流，3D流精度优于像素基线且仅需3步去噪。
+论文提出MotionRep，联合预测未来DINO表示与3D物体流，提升物体中心动力学的流精度与场景泛化。
 
 [阅读原文](https://arxiv.org/abs/2611.34644)
 

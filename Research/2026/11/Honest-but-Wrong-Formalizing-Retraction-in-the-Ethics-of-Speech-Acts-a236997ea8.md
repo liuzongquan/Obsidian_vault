@@ -2,15 +2,15 @@
 title: "Honest but Wrong: Formalizing Retraction in the Ethics of Speech Acts"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 66
-published: "2026-11-26T13:00:00+08:00"
+score: 65
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34011"
-tags: ["言语行为", "撤回义务", "形式化伦理"]
+tags: ["撤回", "言语行为", "伦理"]
 ---
 
 # Honest but Wrong: Formalizing Retraction in the Ethics of Speech Acts
 
-用FIPA-ACL的disconfirm扩展言语行为伦理框架，证明义务论诚实义务本身不要求撤回错误真陈述，并用回答集编程验证法律咨询案例。
+论文在道义论与后果论框架下形式化错误真话的撤回义务，并用Answer Set Programming实现法律建议案例。
 
 [阅读原文](https://arxiv.org/abs/2611.34011)
 

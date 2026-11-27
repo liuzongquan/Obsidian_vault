@@ -2,15 +2,15 @@
 title: "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34770"
-tags: ["蜜罐", "LLM诱骗", "成本交换"]
+tags: ["网络欺骗", "LLM蜜罐", "成本交换"]
 ---
 
 # Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense
 
-提出欺骗交换率DER，用有状态LLM蜜罐把每会话防御成本较全LLM诱饵降低约63%。
+论文提出以对手专属持久状态构建有状态欺骗，并用Deception Exchange Rate评估防御成本交换。
 
 [阅读原文](https://arxiv.org/abs/2611.34770)
 

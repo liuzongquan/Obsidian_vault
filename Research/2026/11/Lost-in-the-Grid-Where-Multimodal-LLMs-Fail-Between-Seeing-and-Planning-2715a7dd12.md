@@ -2,15 +2,15 @@
 title: "Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34152"
-tags: ["GridProbe", "多模态LLM", "Sokoban"]
+tags: ["GridProbe", "多模态LLM", "空间规划"]
 ---
 
 # Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning
 
-提出GridProbe诊断基准，分离多模态LLM在视觉感知与多步规划上的失败环节，并用微调验证。
+论文提出GridProbe诊断多模态LLM在网格游戏中的感知与规划瓶颈，并通过微调验证归因。
 
 [阅读原文](https://arxiv.org/abs/2611.34152)
 

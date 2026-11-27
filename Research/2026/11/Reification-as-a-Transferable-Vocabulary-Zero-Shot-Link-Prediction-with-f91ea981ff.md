@@ -2,15 +2,15 @@
 title: "Reification as a Transferable Vocabulary: Zero-Shot Link Prediction with Vanilla GNNs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.11347"
-tags: ["物化表示", "零样本链接预测", "GNN"]
+tags: ["零样本链接预测", "GNN", "知识图谱"]
 ---
 
 # Reification as a Transferable Vocabulary: Zero-Shot Link Prediction with Vanilla GNNs
 
-将知识图谱物化为固定元关系词表，普通GAT单图训练即可在40个归纳基准上匹配ULTRA。
+提出将知识图谱事实具体化为节点，普通GNN零样本链接预测在40个基准上比肩ULTRA。
 
 [阅读原文](https://arxiv.org/abs/2609.11347)
 

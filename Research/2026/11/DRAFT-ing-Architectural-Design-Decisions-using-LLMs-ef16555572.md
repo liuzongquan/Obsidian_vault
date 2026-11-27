@@ -2,15 +2,15 @@
 title: "DRAFT-ing Architectural Design Decisions using LLMs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 73
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2504.08207"
-tags: ["DRAFT", "架构决策记录", "检索增强"]
+tags: ["DRAFT", "架构决策记录", "检索微调"]
 ---
 
 # DRAFT-ing Architectural Design Decisions using LLMs
 
-提出DRAFT结合检索增强少样本与微调生成架构决策记录，人工评估未显示统一偏好。
+提出结合检索增强少样本生成与微调的DRAFT方法生成架构决策记录，在4344条记录上更贴近真实ADR。
 
 [阅读原文](https://arxiv.org/abs/2504.08207)
 

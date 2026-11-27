@@ -2,15 +2,15 @@
 title: "AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 75
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34101"
-tags: ["降水临近预报", "流匹配", "技能对齐"]
+tags: ["AlignPre", "降水临近预报", "流匹配"]
 ---
 
 # AlignPre: Skill-Aligned Post-Training for Latent-Free Generative Precipitation Nowcasting
 
-提出AlignPre与技能对齐后训练，把预报检验指标转成可微目标直接训练像素空间生成模型。
+论文提出AlignPre，用技能对齐后训练把预报检验指标转为可微目标，提升多个降水临近预报基准。
 
 [阅读原文](https://arxiv.org/abs/2611.34101)
 

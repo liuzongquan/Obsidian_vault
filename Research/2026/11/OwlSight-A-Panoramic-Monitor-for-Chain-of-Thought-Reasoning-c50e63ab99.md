@@ -2,15 +2,15 @@
 title: "OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.23670"
-tags: ["OwlSight", "CoT监控", "推理轨迹"]
+tags: ["OwlSight", "CoT监控", "因素定制"]
 ---
 
 # OwlSight: A Panoramic Monitor for Chain-of-Thought Reasoning
 
-提出OwlSight用可定制factor监控思维链，15971条轨迹上优于通用LLM并达SOTA。
+提出通过提示自定义监控因素的单体CoT监控器OwlSight，在15971条推理轨迹上大幅超越通用LLM。
 
 [阅读原文](https://arxiv.org/abs/2610.23670)
 

@@ -2,15 +2,15 @@
 title: "A Cardiorespiratory Foundation Model Pretrained on Ten Physiological Signals for Perioperative and Critical Care"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.15004"
 tags: ["CARMEN", "生理信号", "基础模型"]
 ---
 
 # A Cardiorespiratory Foundation Model Pretrained on Ten Physiological Signals for Perioperative and Critical Care
 
-发布CARMEN编码器，在十种心肺波形227万模态小时上无标签预训练，19项任务中多数超越专用模型。
+CARMEN在十种心肺波形227万模态小时上预训练，19项任务中14-17项超越现有基础模型。
 
 [阅读原文](https://arxiv.org/abs/2611.15004)
 

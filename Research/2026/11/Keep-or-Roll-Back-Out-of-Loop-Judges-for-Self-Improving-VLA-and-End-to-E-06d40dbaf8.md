@@ -2,15 +2,15 @@
 title: "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33794"
-tags: ["SealedLoop", "具身策略", "自改进评估"]
+tags: ["SealedLoop", "VLA", "密封评审"]
 ---
 
 # Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
 
-提出带封闭评判器的评估框架SealedLoop，区分评判误差与迁移差距，在LIBERO、NAVSIM与实车实验中验证环内证据不足。
+论文提出SealedLoop密封评审框架，用循环外评审决定具身策略保留或回滚，在LIBERO、NAVSIM和真实车辆上验证。
 
 [阅读原文](https://arxiv.org/abs/2611.33794)
 

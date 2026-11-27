@@ -2,15 +2,15 @@
 title: "Verified experience improves materials prediction with large language models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33195"
-tags: ["MatRecall", "材料预测", "MatMemBench"]
+tags: ["MatRecall", "MatMemBench", "材料预测"]
 ---
 
 # Verified experience improves materials prediction with large language models
 
-构建MatMemBench并提出MatRecall，将已验证预测作为情景记忆，无需重训练即比无记忆模型中位性能提升62%。
+提出MatRecall让LLM把已验证预测存为情节记忆，MatMemBench上中位性能提升62%。
 
 [阅读原文](https://arxiv.org/abs/2611.33195)
 

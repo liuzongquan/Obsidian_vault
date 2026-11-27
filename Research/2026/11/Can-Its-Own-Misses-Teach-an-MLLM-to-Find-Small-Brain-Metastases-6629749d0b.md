@@ -2,15 +2,15 @@
 title: "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33836"
-tags: ["LANTERN", "脑转移检测", "MLLM"]
+tags: ["LANTERN", "脑转移瘤", "MLLM"]
 ---
 
 # Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?
 
-提出LANTERN让MLLM从自身漏检中递归改进，15轮后4B模型在BraTS-MET上单次误报下检出率从75%升至94%。
+论文提出LANTERN，让MLLM从自身漏诊中递归改进，4B模型在BraTS-MET上1假阳性/扫描下病灶发现率从75%升至94%。
 
 [阅读原文](https://arxiv.org/abs/2611.33836)
 

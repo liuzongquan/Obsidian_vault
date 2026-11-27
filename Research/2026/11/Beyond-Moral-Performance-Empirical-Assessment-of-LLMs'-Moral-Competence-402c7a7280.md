@@ -2,15 +2,15 @@
 title: "Beyond Moral Performance: Empirical Assessment of LLMs' Moral Competence Through Judgment Stability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2509.10297"
-tags: ["道德能力", "判断稳定性", "伦理框架"]
+tags: ["道德能力", "判断稳定性", "LLM评测"]
 ---
 
 # Beyond Moral Performance: Empirical Assessment of LLMs' Moral Competence Through Judgment Stability
 
-扰动无关特征检验16种LLM配置道德判断稳定性，框架偏好一致但受提示长度影响。
+通过改变道德困境中无关特征测试16种LLM配置的框架偏好稳定性，发现偏好顺序高度可靠但对提示长度敏感。
 
 [阅读原文](https://arxiv.org/abs/2509.10297)
 

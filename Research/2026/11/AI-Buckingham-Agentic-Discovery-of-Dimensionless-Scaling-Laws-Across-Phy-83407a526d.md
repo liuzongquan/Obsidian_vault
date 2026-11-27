@@ -2,15 +2,15 @@
 title: "AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33961"
-tags: ["Buckingham", "量纲分析", "智能体发现"]
+tags: ["量纲分析", "无量纲群", "智能体发现"]
 ---
 
 # AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes
 
-提出AI Buckingham智能体框架，从自然语言与观测数据自主发现无量纲标度律，在十个物理系统中恢复相似表示与分区分标度。
+提出AI Buckingham智能体框架，从自然语言与观测数据自主发现无量纲标度律并辨识物理分区。
 
 [阅读原文](https://arxiv.org/abs/2611.33961)
 

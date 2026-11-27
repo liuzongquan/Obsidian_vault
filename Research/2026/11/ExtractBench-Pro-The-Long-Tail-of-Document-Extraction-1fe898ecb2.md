@@ -2,15 +2,15 @@
 title: "ExtractBench Pro: The Long Tail of Document Extraction"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33791"
-tags: ["ExtractBench Pro", "文档抽取", "编码智能体"]
+tags: ["ExtractBench", "文档抽取", "Coding Agent"]
 ---
 
 # ExtractBench Pro: The Long Tail of Document Extraction
 
-发布覆盖六类难抽取模式的文档抽取基准，10个编码智能体与8种抽取API均无超过61%的无错文档率，Claude Code Opus 5.5与Codex GPT-6 Astra领先但成本更高。
+论文发布ExtractBench Pro，评估10个编码Agent与8种抽取API，无系统能无错抽取超过61%的文档。
 
 [阅读原文](https://arxiv.org/abs/2611.33791)
 

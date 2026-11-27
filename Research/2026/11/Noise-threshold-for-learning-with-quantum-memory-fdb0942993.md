@@ -2,15 +2,15 @@
 title: "Noise threshold for learning with quantum memory"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34474"
-tags: ["量子记忆", "噪声阈值", "学习优势"]
+tags: ["量子记忆", "噪声阈值", "Pauli噪声"]
 ---
 
 # Noise threshold for learning with quantum memory
 
-证明泡利噪声特征值平方和≤1时量子记忆无指数级学习优势，并在超导处理器上验证。
+论文证明Pauli记忆噪声下量子学习优势由特征值平方和决定，并在超导处理器上验证阈值附近行为。
 
 [阅读原文](https://arxiv.org/abs/2611.34474)
 

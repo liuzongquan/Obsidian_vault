@@ -2,15 +2,15 @@
 title: "InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33788"
 tags: ["InterGenEHR+", "合成EHR", "纵向轨迹"]
 ---
 
 # InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories
 
-提出自然语言条件驱动的合成EHR与纵向病程生成框架，在874例VV-ECMO队列上验证统计保真与下游预测效用。
+论文提出InterGenEHR+，可用自然语言条件生成合成表格EHR与纵向患者轨迹，并验证统计保真与预测效用。
 
 [阅读原文](https://arxiv.org/abs/2611.33788)
 

@@ -2,15 +2,15 @@
 title: "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33748"
 tags: ["REFORGE", "RTL修复", "验证反馈"]
 ---
 
 # REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback
 
-提出累积结构化修复证据的RTL缺陷修复框架，在CirFix上交付通过检查的修复数从32/63提升至51/63，并揭示仅用测试台的评估高估近4倍。
+论文提出REFORGE，用结构化上下文与验证反馈进行RTL缺陷修复，在288次运行中提升通过检查的修复数。
 
 [阅读原文](https://arxiv.org/abs/2611.33748)
 

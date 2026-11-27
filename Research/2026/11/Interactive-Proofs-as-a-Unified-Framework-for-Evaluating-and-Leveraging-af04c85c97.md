@@ -2,15 +2,15 @@
 title: "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33676"
-tags: ["Merlin-Bench", "交互式证明", "可验证证明"]
+tags: ["Merlin-Bench", "交互式证明", "LLM Agent"]
 ---
 
 # Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents
 
-基于交互式证明系统构建Merlin-Bench，含15个问题族100个案例，评测10个前沿LLM，发现按协议产出可验证证明仍是重大挑战。
+论文提出Merlin-Bench，将LLM Agent作为证明者与形式验证器交互，评估100个可验证证明生成任务。
 
 [阅读原文](https://arxiv.org/abs/2611.33676)
 

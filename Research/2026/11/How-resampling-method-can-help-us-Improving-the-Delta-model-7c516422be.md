@@ -2,15 +2,15 @@
 title: "How resampling method can help us: Improving the Delta model"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 67
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34137"
-tags: ["Delta方法", "重采样", "作者归属"]
+tags: ["Delta模型", "重采样", "作者归属"]
 ---
 
 # How resampling method can help us: Improving the Delta model
 
-提出对所选文体特征做重采样以改进Delta作者归属模型，在保持可解释性的同时提升准确率，代价是计算时间增加。
+对Delta作者归属模型的最频繁词特征重采样，提高准确率并保留可解释性。
 
 [阅读原文](https://arxiv.org/abs/2611.34137)
 

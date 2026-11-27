@@ -2,15 +2,15 @@
 title: "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34327"
-tags: ["MeterRouter", "多智能体路由", "预算感知"]
+tags: ["MeterRouter", "预算感知", "多Agent"]
 ---
 
 # MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems
 
-提出预算感知的多智能体动态路由，按查询与货币预算逐歩合成协作图，达到最强MAS精度且成本低82%。
+论文提出MeterRouter，按查询和预算逐步合成多Agent协作图，在五个基准上以低82%成本达到最强MAS准确率。
 
 [阅读原文](https://arxiv.org/abs/2611.34327)
 

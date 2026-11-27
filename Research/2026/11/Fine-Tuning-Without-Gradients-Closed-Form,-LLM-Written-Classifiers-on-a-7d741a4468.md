@@ -2,15 +2,15 @@
 title: "Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33972"
-tags: ["闭式WSP", "冻结编码器", "RoBERTa"]
+tags: ["闭式权重编程", "冻结编码器", "小样本"]
 ---
 
 # Fine-Tuning Without Gradients? Closed-Form, LLM-Written Classifiers on a Frozen Encoder
 
-提出闭式权重空间编程，由LLM写程序在冻结RoBERTa上拟合闭式分类头，无梯度更新，在多个标签预算下不逊于微调。
+提出闭式权重空间编程，让LLM写程序在冻结编码器上拟合闭式分类头，少样本优于微调与LoRA。
 
 [阅读原文](https://arxiv.org/abs/2611.33972)
 

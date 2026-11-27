@@ -2,15 +2,15 @@
 title: "HAS: Hierarchical Adaptive Frame Sampling for Video Understanding"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34544"
-tags: ["视频理解", "帧采样", "MLLM"]
+tags: ["HAS", "视频帧采样", "MLLM"]
 ---
 
 # HAS: Hierarchical Adaptive Frame Sampling for Video Understanding
 
-提出HAS两阶段层次化帧采样，在Video-MME、LongVideoBench、MLVU上稳定提升。
+论文提出分层自适应帧采样HAS，结合DPP骨干帧与局部/全局上下文分配，提升多个视频理解基准。
 
 [阅读原文](https://arxiv.org/abs/2611.34544)
 

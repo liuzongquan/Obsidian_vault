@@ -2,15 +2,15 @@
 title: "The Transformer as a Polar State Estimator"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2605.11007"
-tags: ["Polar Transformer", "状态估计", "旋转编码"]
+tags: ["极坐标估计", "注意力机制", "Transformer"]
 ---
 
 # The Transformer as a Polar State Estimator
 
-把注意力、残差、归一化与旋转编码统一为球面方向的状态估计问题，并提出Polar Transformer。
+将Transformer各组件统一为球面方向状态估计问题，提出Polar Transformer恢复三项要素。
 
 [阅读原文](https://arxiv.org/abs/2605.11007)
 

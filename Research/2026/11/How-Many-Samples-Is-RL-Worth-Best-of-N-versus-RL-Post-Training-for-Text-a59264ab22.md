@@ -2,15 +2,15 @@
 title: "How Many Samples Is RL Worth? Best-of-N versus RL Post-Training for Text-to-Image Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33232"
 tags: ["Best-of-N", "RL后训练", "文生图"]
 ---
 
 # How Many Samples Is RL Worth? Best-of-N versus RL Post-Training for Text-to-Image Models
 
-比较文生图RL后训练与Best-of-N采样，发现无位置要求时best-of-16接近一张RL图，有位置要求时RL明显领先。
+量化文生图RL与best-of-N的兑换率，非位置类提示best-of-16约等于一张RL图，位置类差距大。
 
 [阅读原文](https://arxiv.org/abs/2611.33232)
 

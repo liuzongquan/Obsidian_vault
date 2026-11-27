@@ -2,15 +2,15 @@
 title: "FrId\\'eo: French News Outlet Ideology Scoring via Multi-Source Evidence Fusion and Distancing-Aware Lexical Scoring"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33266"
 tags: ["FrIdéo", "媒体意识形态", "法语新闻"]
 ---
 
 # FrId\'eo: French News Outlet Ideology Scoring via Multi-Source Evidence Fusion and Distancing-Aware Lexical Scoring
 
-发布FrIdéo，融合九类证据为30家法国媒体给出连续意识形态评分，并识别所有权变更后的转向。
+FrIdéo融合九类证据为30家法国媒体给出连续意识形态评分，可捕捉编辑立场变化。
 
 [阅读原文](https://arxiv.org/abs/2611.33266)
 

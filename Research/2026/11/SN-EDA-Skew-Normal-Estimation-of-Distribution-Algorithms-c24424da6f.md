@@ -2,15 +2,15 @@
 title: "SN-EDA: Skew-Normal Estimation of Distribution Algorithms"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.26938"
 tags: ["SN-EDA", "分布估计算法", "偏正态"]
 ---
 
 # SN-EDA: Skew-Normal Estimation of Distribution Algorithms
 
-提出偏正态分布估计算法SN-EDA，用偏度修正选择导致的方差损失，24个基准上多数设置显著提升。
+提出偏正态分布估计算法SN-EDA，通过校正三阶矩缓解斜率上的早熟收敛。
 
 [阅读原文](https://arxiv.org/abs/2611.26938)
 

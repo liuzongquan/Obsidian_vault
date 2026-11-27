@@ -2,15 +2,15 @@
 title: "Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33690"
-tags: ["偏见评估", "拒答过滤", "覆盖限制"]
+tags: ["偏见审计", "拒答过滤", "覆盖限制"]
 ---
 
 # Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation
 
-研究发现偏见审计预先过滤拒答会移除人口统计偏斜样本，七种评测工具均无法识别拒答层面的差异。
+研究偏见审计过滤拒答造成的覆盖限制，七种评估工具均难识别拒答差异。
 
 [阅读原文](https://arxiv.org/abs/2611.33690)
 

@@ -2,15 +2,15 @@
 title: "Towards 360$^\\circ$ Embodied UAV Tracking Without Turning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 73
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33934"
-tags: ["360UAV", "无人机跟踪", "全景VLA"]
+tags: ["全景VLA", "无人机跟踪", "360UAV"]
 ---
 
 # Towards 360$^\circ$ Embodied UAV Tracking Without Turning
 
-提出360UAV-ETrack基准与360UAV-TVLA全景VLA框架，不做朝向调整跟踪目标，两个VLA骨干跟踪帧数显著提升。
+构建360度全景无人机跟踪基准与360UAV-TVLA框架，π0有效跟踪帧占比从22.56%升至35.28%。
 
 [阅读原文](https://arxiv.org/abs/2611.33934)
 

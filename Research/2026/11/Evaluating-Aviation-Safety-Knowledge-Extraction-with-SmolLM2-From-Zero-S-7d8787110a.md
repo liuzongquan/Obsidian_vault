@@ -2,15 +2,15 @@
 title: "Evaluating Aviation Safety Knowledge Extraction with SmolLM2: From Zero-Shot to Retrieval-Grounded Prompting"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34432"
 tags: ["SmolLM2", "航空安全", "知识抽取"]
 ---
 
 # Evaluating Aviation Safety Knowledge Extraction with SmolLM2: From Zero-Shot to Retrieval-Grounded Prompting
 
-用300份NTSB事故叙述评测SmolLM2-1.7B在不同提示策略下的知识抽取，检索接地概念micro-F1最高32.27%，有向关系抽取是主要瓶颈。
+论文评估SmolLM2-1.7B在航空事故叙述上的知识抽取，检索增强概念micro-F1最高32.27%，关系抽取仍是瓶颈。
 
 [阅读原文](https://arxiv.org/abs/2611.34432)
 

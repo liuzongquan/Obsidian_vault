@@ -3,14 +3,14 @@ title: "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Polit
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 80
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34098"
-tags: ["政治立场", "WorldPOLL", "LLM评测"]
+tags: ["WorldPOLL", "政治立场", "LLM评测"]
 ---
 
 # Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts
 
-构建WorldPOLL基准，用4600条23国政客推文测评LLM政治立场及不同提示下的一致性。
+论文构建WorldPOLL，用23国约200名政客的4600条帖文评测LLM政治立场及提示一致性。
 
 [阅读原文](https://arxiv.org/abs/2611.34098)
 

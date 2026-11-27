@@ -2,15 +2,15 @@
 title: "Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2409.00696"
-tags: ["Polyrating", "LLM评测", "偏差检测"]
+tags: ["Polyrating", "评分系统", "偏好偏差"]
 ---
 
 # Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation
 
-提出Polyrating基于MAP估计的评分系统，可检测偏好偏差并降低人工评测成本59%至77%。
+提出基于最大后验估计的LLM评分系统Polyrating，可检测评分偏差并将新模型评测成本最多降低59%。
 
 [阅读原文](https://arxiv.org/abs/2409.00696)
 

@@ -2,15 +2,15 @@
 title: "Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34612"
-tags: ["FWSP", "权重空间编程", "DeepSeek-R1"]
+tags: ["FWSP", "权重空间编程", "HumanEval"]
 ---
 
 # Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries
 
-提出确定性FWSP权重空间编程，盲路由达83.3%，并在DeepSeek-R1-8B上取得84.2% HumanEval pass@1。
+提出确定性前向权重空间编程FWSP，无需LLM优化器，DeepSeek-R1-8B HumanEval达84.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.34612)
 

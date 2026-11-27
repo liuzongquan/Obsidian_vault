@@ -2,15 +2,15 @@
 title: "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33636"
-tags: ["HiGLR", "图像修复", "高效注意力"]
+tags: ["HiGLR", "图像复原", "稀疏注意力"]
 ---
 
 # What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration
 
-提出HiGLR多尺度全能图像修复网络，针对自注意力与ConvFFN空间冗余设计，取得SOTA并最高4.24倍推理加速。
+提出面向一体化图像复原的HiGLR多尺度网络，分析注意力与ConvFFN冗余，推理提速4.24倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33636)
 

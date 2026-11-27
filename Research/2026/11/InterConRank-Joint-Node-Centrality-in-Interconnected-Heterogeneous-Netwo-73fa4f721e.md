@@ -2,15 +2,15 @@
 title: "InterConRank: Joint Node Centrality in Interconnected Heterogeneous Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 62
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34763"
-tags: ["节点中心性", "互连网络", "InterConRank"]
+tags: ["InterConRank", "异质网络", "节点中心性"]
 ---
 
 # InterConRank: Joint Node Centrality in Interconnected Heterogeneous Networks
 
-提出InterConRank在互连异构网络中分层计算中心性，四个学术网络上与h指数相关性最高。
+论文提出InterConRank，在互联异质网络各层联合计算节点中心性，并在四个学术网络验证收敛与相关性。
 
 [阅读原文](https://arxiv.org/abs/2611.34763)
 

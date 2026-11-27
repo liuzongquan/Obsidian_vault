@@ -2,15 +2,15 @@
 title: "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34785"
-tags: ["用户画像", "提示增强", "多语言对话"]
+tags: ["Persona", "用户画像", "多语言对话"]
 ---
 
 # PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank
 
-提出PersonaFactory生成74万结构化用户画像与124万条85语言风格化对话用于训练评测。
+论文提出PersonaFactory，构建74万结构化用户画像与124万条85语种合成对话，提升风格控制与意图保持。
 
 [阅读原文](https://arxiv.org/abs/2611.34785)
 

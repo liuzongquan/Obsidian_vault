@@ -2,15 +2,15 @@
 title: "GDS Agent for Graph Algorithmic Reasoning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2508.20637"
 tags: ["GDS Agent", "图算法", "MCP"]
 ---
 
 # GDS Agent for Graph Algorithmic Reasoning
 
-提出GDS Agent将图算法作为MCP工具并提供技能指引，配套基准评测工具调用与回答。
+提出以MCP服务器封装图算法工具与前后处理的GDS Agent，可让任意LLM对图结构数据做算法推理，并给出新基准。
 
 [阅读原文](https://arxiv.org/abs/2508.20637)
 

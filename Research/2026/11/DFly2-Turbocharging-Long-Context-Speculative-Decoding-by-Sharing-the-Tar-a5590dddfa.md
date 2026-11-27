@@ -2,15 +2,15 @@
 title: "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 85
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34776"
-tags: ["DFly2", "投机解码", "稀疏注意力"]
+tags: ["DFly2", "稀疏注意力", "投机解码"]
 ---
 
 # DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity
 
-提出DFly2草稿器共享目标模型缓存与索引选择，长上下文与智能体任务领先基线10.0%至31.5%，高并发吞吐提升62%至81%。
+提出DFly2共享目标模型稀疏选择与KV，长上下文与智能体负载吞吐提升10%-31.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.34776)
 

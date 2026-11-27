@@ -2,15 +2,15 @@
 title: "VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34603"
-tags: ["VLM Agent", "视觉认知攻击", "图文编排"]
+tags: ["Montage", "视觉认知攻击", "VLM智能体"]
 ---
 
 # VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences
 
-提出VisualMontage框架，用真实图片与忠实说明诱导VLM Agent接受目标论断，成功率61.9%-68.7%。
+论文提出VisualMontage，用真实图像序列诱导VLM智能体接受目标claim，跨模型平均攻击成功率61.93%-68.71%。
 
 [阅读原文](https://arxiv.org/abs/2611.34603)
 

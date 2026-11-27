@@ -2,15 +2,15 @@
 title: "Fast and Scalable Abstract Interpretation for Deep Neural Networks"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33259"
 tags: ["Scepter", "抽象解释", "DNN验证"]
 ---
 
 # Fast and Scalable Abstract Interpretation for Deep Neural Networks
 
-提出Scepter框架，通过结构化语义特化DNN抽象解释器并生成可复用张量程序，GPU几何平均加速11.9至44.4倍。
+提出Scepter特化DNN抽象解释器，GPU几何平均加速11.9-44.4倍并降峰值内存2.60倍。
 
 [阅读原文](https://arxiv.org/abs/2611.33259)
 

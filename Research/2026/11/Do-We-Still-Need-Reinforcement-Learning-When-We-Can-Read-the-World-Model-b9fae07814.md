@@ -2,15 +2,15 @@
 title: "Do We Still Need Reinforcement Learning When We Can Read the World Model?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34656"
-tags: ["代码Agent", "策略合成", "可读世界模型"]
+tags: ["可读世界模型", "编码智能体", "策略合成"]
 ---
 
 # Do We Still Need Reinforcement Learning When We Can Read the World Model?
 
-让编码Agent读取环境源码直接合成控制策略，匹配或超过常规强化学习且所需经验更少。
+论文让LLM编码智能体直接阅读环境源码合成控制策略，在多个决策基准匹配或超过传统RL且经验更少。
 
 [阅读原文](https://arxiv.org/abs/2611.34656)
 

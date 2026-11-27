@@ -2,15 +2,15 @@
 title: "Anti-AI in the Wild: From Toxic Discourse to Action"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33254"
 tags: ["反AI行动", "数据投毒", "Reddit"]
 ---
 
 # Anti-AI in the Wild: From Toxic Discourse to Action
 
-测量25个Reddit社区93万帖子，识别3312次反AI行动，发现投毒与爬虫陷阱输出已进入Common Crawl和FineWeb。
+测量25个Reddit社区93万条帖子，发现66.5%投毒代码含伪事实但93.6%通过公开代码筛选。
 
 [阅读原文](https://arxiv.org/abs/2611.33254)
 

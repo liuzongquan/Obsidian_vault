@@ -3,14 +3,14 @@ title: "Envisioning Agentic Robotics: A New Era of Robotic Systems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.18359"
-tags: ["智能体机器人", "评测框架", "研究路线图"]
+tags: ["具身智能体", "机器人", "评测框架"]
 ---
 
 # Envisioning Agentic Robotics: A New Era of Robotic Systems
 
-提出以具身System 2为核心的智能体机器人范式，给出兼顾模型能力与闭环系统性能的评测框架。
+提出具身System 2加harness为智能体机器人决策核心，并给出评测框架与路线图。
 
 [阅读原文](https://arxiv.org/abs/2611.18359)
 

@@ -2,15 +2,15 @@
 title: "Psychophysics of Duration Perception in Multimodal Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33176"
 tags: ["时长感知", "多模态LLM", "旋律识别"]
 ---
 
 # Psychophysics of Duration Perception in Multimodal Large Language Models
 
-用旋律识别任务测量多模态LLM的时长感知，发现多数模型依赖上下文示例，识别窗口主要随提示变化。
+以旋律识别测量多模态大模型对时长的感知，发现其识别窗口主要由提示而非模型决定。
 
 [阅读原文](https://arxiv.org/abs/2611.33176)
 

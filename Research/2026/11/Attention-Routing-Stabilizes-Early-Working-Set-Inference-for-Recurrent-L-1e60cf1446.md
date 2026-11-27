@@ -2,15 +2,15 @@
 title: "Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2609.27373"
 tags: ["WISE", "循环语言模型", "KV缓存"]
 ---
 
 # Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models
 
-研究循环深度模型的注意力路由收敛规律，提出免训练WISE方法复用早步工作集，64K上下文下解码吞吐最高提升6.46倍。
+提出WISE利用循环早期发现工作集并复用，64K上下文解码吞吐最高提升6.46倍。
 
 [阅读原文](https://arxiv.org/abs/2609.27373)
 

@@ -2,15 +2,15 @@
 title: "EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 74
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34248"
-tags: ["EXPOSURE", "Shapley值", "不确定性解释"]
+tags: ["EXPOSURE", "Shapley值", "不确定性"]
 ---
 
 # EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning
 
-提出单一掩码感知信念网络同时做动作选择与Shapley解释，可将回报方差拆为观测部分与环境固有部分，并解释信念熵。
+论文提出EXPOSURE，用掩码感知信念网络同时做动作选择与Shapley解释，分解回报方差与信念熵。
 
 [阅读原文](https://arxiv.org/abs/2611.34248)
 

@@ -2,15 +2,15 @@
 title: "A Threshold Model of Fault Propagation in AI-Native Software Ecosystems"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.19827"
-tags: ["故障传播", "AI编码代理", "阈值模型"]
+tags: ["编码智能体", "故障传播", "分支过程"]
 ---
 
 # A Threshold Model of Fault Propagation in AI-Native Software Ecosystems
 
-以分支过程建模编码代理并发PR间的故障传播，分析33105个代理提交PR的争用结构。
+用分支过程建模编码代理并发提交的故障传播，13个仓库阈值低于5%。
 
 [阅读原文](https://arxiv.org/abs/2604.19827)
 

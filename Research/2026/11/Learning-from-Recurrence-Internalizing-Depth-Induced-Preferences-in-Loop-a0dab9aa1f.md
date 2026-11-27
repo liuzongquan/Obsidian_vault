@@ -2,15 +2,15 @@
 title: "Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33468"
-tags: ["OLMo-2-1B", "循环深度", "偏好回写"]
+tags: ["循环语言模型", "偏好回写", "OLMo-2"]
 ---
 
 # Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models
 
-提出转移偏好回写，用深层生成结果单遍训练共享循环块，六个数学推理基准平均相对提升最高46.2%。
+在OLMo-2-1B上改造循环块并做偏好回写，六个数学基准平均相对提升最高46.2%。
 
 [阅读原文](https://arxiv.org/abs/2611.33468)
 

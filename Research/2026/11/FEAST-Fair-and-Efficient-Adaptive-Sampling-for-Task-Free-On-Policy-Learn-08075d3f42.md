@@ -2,15 +2,15 @@
 title: "FEAST: Fair and Efficient Adaptive Sampling for Task-Free On-Policy Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33827"
-tags: ["FEAST", "自适应采样", "语言智能体"]
+tags: ["FEAST", "自适应采样", "配额效率律"]
 ---
 
 # FEAST: Fair and Efficient Adaptive Sampling for Task-Free On-Policy Learning
 
-提出FEAST无任务自适应采样，分离机会分配与计算分配，在GURU-18K和SMC同rollout预算下提升平均表现并保护弱能力。
+提出FEAST分离机会与算力分配的任务无关自适应采样框架，缓解弱能力被边缘化的反馈循环。
 
 [阅读原文](https://arxiv.org/abs/2611.33827)
 

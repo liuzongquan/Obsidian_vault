@@ -2,15 +2,15 @@
 title: "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33943"
-tags: ["SkillsBench", "技能增益", "基准审计"]
+tags: ["SkillsBench", "技能增益", "审计"]
 ---
 
 # What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench
 
-对SkillsBench做源码级审计与噪声感知再分析，发现负增益多不显著，基于无技能分数的门控策略在留出集上无显著提升。
+论文源码级审计SkillsBench并重分析7554次试验，发现任务级负增益多不显著，门控策略在留出运行上无显著提升。
 
 [阅读原文](https://arxiv.org/abs/2611.33943)
 

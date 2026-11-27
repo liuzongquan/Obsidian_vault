@@ -2,15 +2,15 @@
 title: "Cross-Lingual Gaps in Visual STEM Reasoning: Auditing VLMs Across Six Indian Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2603.26742"
-tags: ["视觉推理", "印度语言", "跨语言差距"]
+tags: ["VLM", "印度语言", "STEM推理"]
 ---
 
 # Cross-Lingual Gaps in Visual STEM Reasoning: Auditing VLMs Across Six Indian Languages
 
-将980道STEM多模态题译为六种印度语言评测七个开源VLM，准确率平均下降9.8至24.9个百分点，达罗毗荼语系损失更大。
+审计七款VLM在六种印度语言视觉STEM推理，准确率较英语下降9.8-24.9个百分点。
 
 [阅读原文](https://arxiv.org/abs/2603.26742)
 

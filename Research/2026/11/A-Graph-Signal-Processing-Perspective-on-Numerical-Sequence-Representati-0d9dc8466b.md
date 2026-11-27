@@ -2,15 +2,15 @@
 title: "A Graph Signal Processing Perspective on Numerical Sequence Representations in LLM In-Context Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2608.03015"
-tags: ["数值ICL", "图信号处理", "注意力图"]
+tags: ["图信号处理", "上下文学习", "数值推理"]
 ---
 
 # A Graph Signal Processing Perspective on Numerical Sequence Representations in LLM In-Context Learning
 
-用图信号处理把注意力视为词图，发现数值上下文学习表征随输入复杂度呈现可区分的谱特征。
+用图信号处理分析LLM上下文学习中数值序列表示，发现注意力图与隐状态谱随复杂度分化。
 
 [阅读原文](https://arxiv.org/abs/2608.03015)
 

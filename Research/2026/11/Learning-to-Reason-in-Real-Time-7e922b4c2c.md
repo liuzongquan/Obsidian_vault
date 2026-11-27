@@ -2,15 +2,15 @@
 title: "Learning to Reason in Real-Time"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33513"
-tags: ["实时推理", "RRT", "智能体训练"]
+tags: ["实时推理", "RRT", "Frogger"]
 ---
 
 # Learning to Reason in Real-Time
 
-提出实时推理训练RRT，含实时数据、决策观测解耦与时间课程学习，在Frogger和Snake上分布内奖励平均提升33%、分布外提升55%。
+论文提出实时推理训练RRT，通过实时数据、动作观察解耦和时间课程，在Frogger与Snake上平均奖励超强基线33%/55%。
 
 [阅读原文](https://arxiv.org/abs/2611.33513)
 

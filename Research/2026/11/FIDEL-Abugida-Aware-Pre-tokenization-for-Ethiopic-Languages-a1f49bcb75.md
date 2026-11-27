@@ -2,15 +2,15 @@
 title: "FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.20216"
-tags: ["FIDEL", "埃塞俄比亚文字", "分词"]
+tags: ["FIDEL", "埃塞俄比亚语", "分词"]
 ---
 
 # FIDEL: Abugida-Aware Pre-tokenization for Ethiopic Languages
 
-提出FIDEL前缀分词方案，将埃塞俄比亚阿布吉达文字分解为元音阶与辅音结构，在新闻分类与实体识别上稳定提升。
+提出FIDEL阿布吉达感知预分词，在三种埃塞俄比亚语言上改善新闻分类与部分NER。
 
 [阅读原文](https://arxiv.org/abs/2611.20216)
 

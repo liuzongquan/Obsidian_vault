@@ -2,15 +2,15 @@
 title: "ReviewSense: Cluster-Guided Evidence Selection for Actionable Review-to-Advice Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2510.16466"
-tags: ["ReviewSense", "证据选择", "评论建议"]
+tags: ["ReviewSense", "证据选择", "聚类"]
 ---
 
 # ReviewSense: Cluster-Guided Evidence Selection for Actionable Review-to-Advice Generation
 
-提出ReviewSense聚类引导证据选择流程，五个代表点最接近专家建议且上下文更少。
+提出聚类引导的评论证据选择流程，在牙科与医疗评论上五个簇代表生成的建议最接近专家推荐。
 
 [阅读原文](https://arxiv.org/abs/2510.16466)
 

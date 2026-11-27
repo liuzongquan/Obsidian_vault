@@ -2,15 +2,15 @@
 title: "One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34430"
-tags: ["变化检测", "开放词表", "DINOv3"]
+tags: ["OVTSID3", "开放词汇变化检测", "DINOv3"]
 ---
 
 # One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples
 
-提出免训练OVTSID3，统一DINOv3表示空间支持文本或视觉示例驱动的开放词表变化检测。
+论文提出免训练OVTSID3，在DINOv3表示空间统一区域分组、概念识别与时序比较，平均F1提升8.9点。
 
 [阅读原文](https://arxiv.org/abs/2611.34430)
 

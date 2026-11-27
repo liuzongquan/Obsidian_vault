@@ -2,15 +2,15 @@
 title: "On Semiotic-Grounded Interpretive Evaluation of Generative Art"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 76
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2604.08641"
-tags: ["SemJudge", "生成艺术评估", "符号学"]
+tags: ["SemJudge", "生成艺术", "符号学评估"]
 ---
 
 # On Semiotic-Grounded Interpretive Evaluation of Generative Art
 
-提出基于皮尔士符号学的SemJudge评价框架，用层级符号图评估生成艺术的意义传达。
+提出SemJudge，用层级符号图评估生成艺术的意义传达，比现有基线更贴近人类判断。
 
 [阅读原文](https://arxiv.org/abs/2604.08641)
 

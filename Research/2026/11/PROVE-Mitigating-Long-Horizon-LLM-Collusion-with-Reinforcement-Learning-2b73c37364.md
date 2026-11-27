@@ -2,15 +2,15 @@
 title: "PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34215"
-tags: ["PROVE", "多智能体合谋", "强化学习"]
+tags: ["PROVE", "LLM合谋", "强化学习"]
 ---
 
 # PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
 
-提出按证据而非结果奖励裁决的多智能体强化学习方法，Qwen3.6-27B上合谋率从65.0%降至1.0%且任务成功率无明显变化。
+论文提出PROVE，用验证证据强化学习训练多Agent，将Qwen3.6-27B在十轮任务上的合谋率从65%降至1%。
 
 [阅读原文](https://arxiv.org/abs/2611.34215)
 

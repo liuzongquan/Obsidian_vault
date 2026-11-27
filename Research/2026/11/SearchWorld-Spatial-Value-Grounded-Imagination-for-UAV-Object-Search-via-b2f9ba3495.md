@@ -2,15 +2,15 @@
 title: "SearchWorld: Spatial Value-Grounded Imagination for UAV Object Search via World Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.09335"
-tags: ["SearchWorld", "世界模型", "无人机搜索"]
+tags: ["SearchWorld", "世界模型", "UAV搜索"]
 ---
 
 # SearchWorld: Spatial Value-Grounded Imagination for UAV Object Search via World Models
 
-提出SearchWorld状态空间世界模型结合空间价值想象，UAV-ON成功率提升至23.8%。
+提出结合空间记忆与价值引导想象的世界模型SearchWorld，在UAV-ON上把成功率提升至23.8%（此前最强19.5%）。
 
 [阅读原文](https://arxiv.org/abs/2610.09335)
 

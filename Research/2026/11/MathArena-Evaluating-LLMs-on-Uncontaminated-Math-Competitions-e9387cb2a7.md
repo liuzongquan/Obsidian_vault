@@ -2,15 +2,15 @@
 title: "MathArena: Evaluating LLMs on Uncontaminated Math Competitions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 84
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2505.23281"
 tags: ["MathArena", "防污染评测", "IMO 2025"]
 ---
 
 # MathArena: Evaluating LLMs on Uncontaminated Math Competitions
 
-提出MathArena实时评测新发布竞赛题以规避污染，IMO 2025顶尖模型不足40%。
+提出基于新发布竞赛题实时评测的MathArena，发现AIME 2024存在污染迹象，IMO 2025最强模型略低于40%。
 
 [阅读原文](https://arxiv.org/abs/2505.23281)
 

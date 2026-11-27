@@ -2,15 +2,15 @@
 title: "ZeroHero: Training Small Language Agents from Scratch"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34635"
 tags: ["ZeroHero", "小语言智能体", "PPO"]
 ---
 
 # ZeroHero: Training Small Language Agents from Scratch
 
-提出ZeroHero从零训练少于5000万参数的小语言智能体，经专家轨迹预训练和PPO后训练，在多个交互环境接近或超过专家。
+ZeroHero从零训练参数少于5000万的小语言智能体，WebShop接近专家、多环境超越示范专家。
 
 [阅读原文](https://arxiv.org/abs/2611.34635)
 

@@ -3,14 +3,14 @@ title: "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 78
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33470"
-tags: ["LLM triage", "安全检测", "GRPO"]
+tags: ["LLM分诊", "GRPO", "对抗规避"]
 ---
 
 # Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion
 
-基于56组实验研究检测响应中的LLM分流，发现无约束自动关闭消除90%误报却丢弃31%-44%真实攻击，GRPO训练出现奖励黑客。
+论文实证研究LLM分诊、强化微调与对抗规避，发现无约束自动关闭会丢弃31-44%真实攻击。
 
 [阅读原文](https://arxiv.org/abs/2611.33470)
 

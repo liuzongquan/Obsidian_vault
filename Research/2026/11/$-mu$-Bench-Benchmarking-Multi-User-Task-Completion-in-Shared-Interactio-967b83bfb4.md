@@ -2,15 +2,15 @@
 title: "$\\mu$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34920"
-tags: ["μ-Bench", "多用户语音", "联合任务"]
+tags: ["μ-Bench", "多用户语音Agent", "联合任务成功率"]
 ---
 
 # $\mu$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
 
-提出μ-Bench评测共享空间多用户语音Agent，闭源系统联合任务成功率约65%。
+提出闭环全双工多用户语音Agent基准μ-Bench，含800个案例，闭源系统联合任务成功率约62%-65%，开源模型低于20%。
 
 [阅读原文](https://arxiv.org/abs/2611.34920)
 

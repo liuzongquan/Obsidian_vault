@@ -2,15 +2,15 @@
 title: "Search From the Start: Search-Native Pretraining for Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.26809"
-tags: ["QueryLM", "搜索原生预训练", "检索增强"]
+tags: ["QueryLM", "搜索预训练", "检索增强"]
 ---
 
 # Search From the Start: Search-Native Pretraining for Language Models
 
-提出搜索原生预训练，在预训练语料中插入检索调用，1.4B模型在知识密集任务上匹敌3.3B基线。
+提出搜索原生预训练QueryLM，14亿模型在知识密集任务上匹配3.3B基线。
 
 [阅读原文](https://arxiv.org/abs/2611.26809)
 

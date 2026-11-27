@@ -2,15 +2,15 @@
 title: "Information Discernment in Large Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 82
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2607.19355"
-tags: ["信息辨识", "L2D", "来源可信度"]
+tags: ["L2D", "信息甄别", "来源可信度"]
 ---
 
 # Information Discernment in Large Language Models
 
-提出Learn2Discern框架与基准，13个模型在来源与真值辨识上接近随机水平。
+提出信息甄别框架Learn2Discern，发现13个模型在来源可靠性与真实性甄别上接近随机，且更依赖来源热度。
 
 [阅读原文](https://arxiv.org/abs/2607.19355)
 

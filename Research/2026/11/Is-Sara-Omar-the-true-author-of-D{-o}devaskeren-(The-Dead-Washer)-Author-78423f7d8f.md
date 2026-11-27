@@ -2,15 +2,15 @@
 title: "Is Sara Omar the true author of D{\\o}devaskeren (The Dead Washer)? Authorship attribution in Danish literature"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 68
-published: "2026-11-26T13:00:00+08:00"
+score: 70
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34131"
-tags: ["作者归属", "丹麦文学", "NSC"]
+tags: ["作者归属", "丹麦文学", "Delta"]
 ---
 
 # Is Sara Omar the true author of D{\o}devaskeren (The Dead Washer)? Authorship attribution in Danish literature
 
-用Delta、文本间距离、NSC与朴素贝叶斯四种方法对丹麦小说做作者归属分析，多数结果指向Nordbo文风但非定论。
+用四种作者归属方法分析丹麦小说《Dødevaskeren》，一致识别Nordbo写作风格但非定论。
 
 [阅读原文](https://arxiv.org/abs/2611.34131)
 

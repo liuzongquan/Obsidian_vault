@@ -2,15 +2,15 @@
 title: "Random Voronoi Networks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 80
-published: "2026-11-26T13:00:00+08:00"
+score: 71
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33875"
-tags: ["随机Voronoi网络", "k-NN", "表格学习"]
+tags: ["随机Voronoi网络", "k-NN", "表格数据"]
 ---
 
 # Random Voronoi Networks
 
-提出随机Voronoi网络，用采样Voronoi比较表达最近邻几何，可恢复精确k-NN并提供可解释特征，提升表格模型表现。
+提出随机Voronoi网络，用采样Voronoi比较构造三层MLP，近似k-NN并提供可解释特征。
 
 [阅读原文](https://arxiv.org/abs/2611.33875)
 

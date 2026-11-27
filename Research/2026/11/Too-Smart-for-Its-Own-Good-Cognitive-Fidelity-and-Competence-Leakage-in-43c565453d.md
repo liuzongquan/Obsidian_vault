@@ -2,15 +2,15 @@
 title: "Too Smart for Its Own Good? Cognitive Fidelity and Competence Leakage in LLM Simulations of Young Learners"
 source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 76
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34042"
-tags: ["学习者模拟", "能力泄漏", "多轮评测"]
+tags: ["能力泄漏", "学习者模拟", "多轮评测"]
 ---
 
 # Too Smart for Its Own Good? Cognitive Fidelity and Competence Leakage in LLM Simulations of Young Learners
 
-分析130段师生模拟对话3339条发言，发现LLM模拟学习者存在能力泄漏，多轮协议下出现率高于单轮问答。
+分析3339条模拟学习者发言，发现多轮交互中LLM更易出现能力泄漏。
 
 [阅读原文](https://arxiv.org/abs/2611.34042)
 

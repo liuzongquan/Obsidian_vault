@@ -2,15 +2,15 @@
 title: "Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 70
-published: "2026-11-26T13:00:00+08:00"
+score: 77
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34230"
-tags: ["前列腺分割", "扩散增强", "DDPM"]
+tags: ["前列腺分割", "扩散增强", "弱条件生成"]
 ---
 
 # Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation
 
-用掩码条件DDPM生成合成MRI增强nnU-Net训练，MSD队列Dice提升1.59个百分点并减少过分割。
+论文用弱掩码条件DDPM生成合成前列腺MRI，在MSD队列将Dice提升1.59个百分点并减少过分割。
 
 [阅读原文](https://arxiv.org/abs/2611.34230)
 

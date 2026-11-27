@@ -2,15 +2,15 @@
 title: "Can Vision-Language Models Synthesize Executable Game-Playing Programs?"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.27741"
-tags: ["游戏程序合成", "VLM", "脚本控制"]
+tags: ["PlayScriptBench", "游戏控制程序", "VLM"]
 ---
 
 # Can Vision-Language Models Synthesize Executable Game-Playing Programs?
 
-提出PlayScriptBench评估VLM从游戏状态合成可执行玩法程序，16款游戏上强模型仍显不足。
+提出脚本式游戏基准PlayScriptBench，考察VLM能否从游戏状态合成可执行控制程序，强模型仍普遍失败。
 
 [阅读原文](https://arxiv.org/abs/2611.27741)
 

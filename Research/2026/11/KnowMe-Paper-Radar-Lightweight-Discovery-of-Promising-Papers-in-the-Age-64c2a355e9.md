@@ -3,14 +3,14 @@ title: "KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age
 source: "arXiv Papers(cs.AI)"
 category: "Research"
 score: 74
-published: "2026-11-26T13:00:00+08:00"
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.23702"
-tags: ["KnowMe", "论文发现", "作者声誉"]
+tags: ["Paper Radar", "论文发现", "作者声誉"]
 ---
 
 # KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch
 
-推出按作者与机构声誉加权的arXiv论文发现工具，高声誉作者论文进早期引用前10%概率翻倍。
+提出按作者与机构声誉加权主题相关性的轻量arXiv论文发现工具，密封测试中身份绑定作者的论文进入早期引用前十概率翻倍。
 
 [阅读原文](https://arxiv.org/abs/2611.23702)
 

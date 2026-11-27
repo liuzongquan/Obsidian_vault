@@ -2,15 +2,15 @@
 title: "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33304"
-tags: ["Platonic表征", "Jacobian空间", "旋转对齐"]
+tags: ["Platonic表示", "Jacobian空间", "旋转对齐"]
 ---
 
 # The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation
 
-在Jacobian空间中验证视觉与语言模型表征近似旋转对齐，单一旋转可将一词向量迁移到图像生成与分类器中改变输出。
+论文发现视觉与语言模型的J-space表示近似旋转对齐，旋转向量可跨模型改变图像识别与生成结果。
 
 [阅读原文](https://arxiv.org/abs/2611.33304)
 

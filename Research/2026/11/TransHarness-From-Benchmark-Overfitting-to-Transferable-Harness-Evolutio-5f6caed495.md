@@ -2,15 +2,15 @@
 title: "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 83
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33757"
-tags: ["TransHarness", "编码智能体", "harness演化"]
+tags: ["TransHarness", "Harness进化", "编码Agent"]
 ---
 
 # TransHarness: From Benchmark Overfitting to Transferable Harness Evolution
 
-提出从同任务成败对比中演化可迁移的harness干预策略，DeepSWE v1.1达76.4%、Terminal-Bench 2.1达95.5%。
+论文提出TransHarness，从同任务成功-失败对比进化可迁移的harness策略，在DeepSWE v1.1达76.4%、Terminal-Bench 2.1达95.5%。
 
 [阅读原文](https://arxiv.org/abs/2611.33757)
 

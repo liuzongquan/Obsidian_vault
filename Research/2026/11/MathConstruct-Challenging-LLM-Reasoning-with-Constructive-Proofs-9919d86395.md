@@ -2,15 +2,15 @@
 title: "MathConstruct: Challenging LLM Reasoning with Constructive Proofs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 80
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2502.10197"
-tags: ["构造性证明", "数学基准", "自动验证"]
+tags: ["MathConstruct", "构造性证明", "数学基准"]
 ---
 
 # MathConstruct: Challenging LLM Reasoning with Constructive Proofs
 
-发布MathConstruct基准含121道构造性证明题，最强LLM仅解出60%。
+推出121道竞赛级构造性证明基准MathConstruct，可自动验证并生成变体，最强LLM仅解出60%。
 
 [阅读原文](https://arxiv.org/abs/2502.10197)
 

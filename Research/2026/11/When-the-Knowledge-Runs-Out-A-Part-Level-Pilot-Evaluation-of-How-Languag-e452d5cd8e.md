@@ -2,15 +2,15 @@
 title: "When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-26T13:00:00+08:00"
+score: 72
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33428"
-tags: ["部分覆盖问答", "追加声明", "RAGAS"]
+tags: ["部分覆盖问答", "Haiku", "RAGAS"]
 ---
 
 # When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions
 
-小规模评测模型处理部分覆盖问题，发现无约束时易用自有知识补缺，加一句限定材料后无依据声明率显著下降。
+按子问题粒度评估部分覆盖材料问答，加入仅依据材料的指令后无依据补充率从0.71降至0。
 
 [阅读原文](https://arxiv.org/abs/2611.33428)
 

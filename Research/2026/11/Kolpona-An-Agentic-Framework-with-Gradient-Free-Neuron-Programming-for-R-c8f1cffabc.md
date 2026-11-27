@@ -2,15 +2,15 @@
 title: "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 79
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33973"
-tags: ["Kolpona", "RTL生成", "神经元编程"]
+tags: ["Kolpona", "神经元编程", "VerilogEval"]
 ---
 
 # Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation
 
-提出Kolpona无梯度神经元编程智能体框架生成RTL，Qwen3.8-27B在VerilogEval v2 pass@1由73.1%升至94.9%。
+提出免梯度训练框架Kolpona，Qwen3.8-27B在VerilogEval v2 pass@1从73.1%升至94.9%。
 
 [阅读原文](https://arxiv.org/abs/2611.33973)
 

@@ -2,15 +2,15 @@
 title: "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 83
-published: "2026-11-26T13:00:00+08:00"
+score: 78
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33519"
-tags: ["PRECEPT", "编码智能体", "安全自改进"]
+tags: ["PRECEPT", "安全自改进", "编码智能体"]
 ---
 
 # PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles
 
-提出PRECEPT让编码智能体从安全失败中演化原则库，未见任务族上最弱智能体安全可用代码达97.1%。
+提出PRECEPT让编码智能体从自身安全失败中演化原则库，未见任务族上弱模型达97.1%安全可用代码。
 
 [阅读原文](https://arxiv.org/abs/2611.33519)
 

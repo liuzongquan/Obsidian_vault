@@ -2,15 +2,15 @@
 title: "When Skills Fail to Compose: Compatibility and Retention in Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 78
-published: "2026-11-26T13:00:00+08:00"
+score: 81
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34398"
-tags: ["技能组合", "软提示", "自进化Agent"]
+tags: ["技能组合", "软提示", "自进化智能体"]
 ---
 
 # When Skills Fail to Compose: Compatibility and Retention in Language Models
 
-研究发现独立学习的软提示技能单次调用组合准确率最高仅7.6%，需评估兼容性与保留性。
+论文研究冻结语言模型上的独立软提示技能组合，发现单次调用组合准确率最高仅7.6%。
 
 [阅读原文](https://arxiv.org/abs/2611.34398)
 

@@ -2,15 +2,15 @@
 title: "Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 75
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33192"
-tags: ["人机共创", "集体多样性", "创意任务"]
+tags: ["人机共创", "集体多样性", "众包研究"]
 ---
 
 # Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks
 
-大规模众包研究人机共创，发现AI提升作品质量并降低投入，但随采用率上升集体多样性下降，细粒度交互可缓解。
+大规模众包实验显示AI助创提升质量并降低投入，但随采用率上升导致集体多样性下降。
 
 [阅读原文](https://arxiv.org/abs/2611.33192)
 

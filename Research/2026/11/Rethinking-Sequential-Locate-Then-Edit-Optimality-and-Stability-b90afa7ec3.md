@@ -2,15 +2,15 @@
 title: "Rethinking Sequential Locate-Then-Edit: Optimality and Stability"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 81
-published: "2026-11-26T13:00:00+08:00"
+score: 74
+published: "2026-11-27T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.33692"
-tags: ["Locate-Edit", "知识编辑", "序列编辑"]
+tags: ["顺序编辑", "灾难性遗忘", "知识编辑"]
 ---
 
 # Rethinking Sequential Locate-Then-Edit: Optimality and Stability
 
-研究顺序Locate-Then-Edit，提出批等价序列编辑方法，分析权重扰动增长并理论保证大规模编辑稳定性。
+提出批等价顺序编辑方法，使顺序知识编辑具备时不变扰动增长，避免模型崩溃。
 
 [阅读原文](https://arxiv.org/abs/2611.33692)
 
