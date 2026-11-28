@@ -2,15 +2,15 @@
 title: "TPU Model Design Considerations and Optimization Guide"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 75
 published: ""
 link: "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/"
-tags: ["TPU", "LatentMoE", "脉动阵列"]
+tags: ["TPU", "LatentMoE", "模型优化指南"]
 ---
 
 # TPU Model Design Considerations and Optimization Guide
 
-Google发布TPU软硬件协同设计指南，给出LLM与MoE负载下的维度对齐、LatentMoE等优化原则。
+谷歌发布 TPU 模型设计优化指南，给出对齐 256 维度、LatentMoE 压缩路由流量等面向 LLM 与 MoE 的硬件设计规则。
 
 [阅读原文](https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/)
 

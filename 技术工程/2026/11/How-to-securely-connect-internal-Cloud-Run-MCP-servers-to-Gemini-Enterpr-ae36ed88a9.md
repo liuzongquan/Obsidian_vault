@@ -2,15 +2,15 @@
 title: "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 74
+score: 70
 published: ""
 link: "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
-tags: ["Gemini Enterprise", "MCP服务器", "Cloud Run"]
+tags: ["Cloud Run", "MCP服务器", "Gemini Enterprise"]
 ---
 
 # How to securely connect internal Cloud Run MCP servers to Gemini Enterprise
 
-Google发布教程，介绍用Egress Agent Gateway与OAuth 2.0将Gemini Enterprise私密连接至内部Cloud Run MCP服务器。
+介绍如何通过 Egress Agent Gateway、Private Service Connect 与 OAuth 2.0 将 Gemini Enterprise 私有连接至内网 Cloud Run MCP 服务。
 
 [阅读原文](https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/)
 

@@ -2,15 +2,15 @@
 title: "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 73
+score: 69
 published: ""
 link: "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/"
-tags: ["Gemini Enterprise", "3LO认证", "streamAssist"]
+tags: ["Gemini Enterprise", "三层认证", "streamAssist"]
 ---
 
 # How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI
 
-文章讲解在Gemini Enterprise自定义UI中自行实现用户、连接器与智能体三层认证的具体方案。
+讲解在 Gemini Enterprise 的 streamAssist API 上自建 UI 时，如何实现用户、连接器与智能体三层认证。
 
 [阅读原文](https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/)
 

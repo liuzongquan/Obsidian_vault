@@ -2,15 +2,15 @@
 title: "How Agent Anomaly Detection scores on benchmarks we didn't write"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 76
 published: ""
 link: "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/"
-tags: ["Agent Anomaly Detection", "行为劫持", "安全基准"]
+tags: ["Agent异常检测", "目标劫持", "87%检出率"]
 ---
 
 # How Agent Anomaly Detection scores on benchmarks we didn't write
 
-Google在五个公开安全基准上测试Agent异常检测，捕获87%有害指令且不增加运行时延迟。
+谷歌称 Agent Anomaly Detection 在五个公开安全基准中检出 87% 的有害指令执行，且不增加运行时延迟。
 
 [阅读原文](https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/)
 
