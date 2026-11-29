@@ -2,15 +2,15 @@
 title: "Accelerating development for massive Git repositories"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 72
+score: 68
 published: ""
 link: "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/"
-tags: ["ABFS", "Git仓库", "构建缓存"]
+tags: ["ABFS", "构建缓存", "Android 编译"]
 ---
 
 # Accelerating development for massive Git repositories
 
-Google开源ABFS内容寻址文件系统和构建缓存，将Android检出降至8秒内、构建约2分钟。
+Google 开源 ABFS 内容寻址文件系统与构建缓存，将 Android 代码检出降至 8 秒内、构建约 2 分钟。
 
 [阅读原文](https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/)
 

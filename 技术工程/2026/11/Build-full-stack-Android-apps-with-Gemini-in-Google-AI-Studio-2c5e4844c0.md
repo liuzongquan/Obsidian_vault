@@ -2,15 +2,15 @@
 title: "Build full-stack Android apps with Gemini in Google AI Studio"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 78
+score: 75
 published: ""
 link: "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/"
-tags: ["AI Studio", "Gemini", "Android开发"]
+tags: ["Google AI Studio", "Kotlin安卓", "一句话建站"]
 ---
 
 # Build full-stack Android apps with Gemini in Google AI Studio
 
-Google AI Studio支持通过提示构建全栈Kotlin Android应用并直接发布。
+Google AI Studio 支持从单个提示词生成并发布完整 Kotlin 全栈 Android 应用，集成 Firestore 与 Firebase 认证。
 
 [阅读原文](https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/)
 

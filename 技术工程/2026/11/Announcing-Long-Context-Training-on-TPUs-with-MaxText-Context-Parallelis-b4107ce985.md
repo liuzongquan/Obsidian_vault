@@ -2,15 +2,15 @@
 title: "Announcing Long-Context Training on TPUs with MaxText Context Parallelism"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 83
+score: 80
 published: ""
 link: "https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/"
-tags: ["MaxText", "上下文并行", "1400万token"]
+tags: ["MaxText", "上下文并行", "1400万tokens"]
 ---
 
 # Announcing Long-Context Training on TPUs with MaxText Context Parallelism
 
-Google MaxText支持最高1400万token长上下文TPU训练，采用四种上下文并行策略。
+MaxText v0.2.4 在 Cloud TPU 上支持最高 1400 万 tokens 长上下文训练，提供四种上下文并行策略。
 
 [阅读原文](https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/)
 

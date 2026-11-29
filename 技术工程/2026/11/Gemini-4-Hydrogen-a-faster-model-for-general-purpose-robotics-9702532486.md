@@ -2,15 +2,15 @@
 title: "Gemini 4 Hydrogen: a faster model for general purpose robotics"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 86
+score: 85
 published: ""
 link: "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
-tags: ["Gemini 4", "机器人", "具身推理"]
+tags: ["Gemini 4 Hydrogen", "机器人模型", "MuJoCo仿真"]
 ---
 
 # Gemini 4 Hydrogen: a faster model for general purpose robotics
 
-Google发布面向通用机器人的Gemini 4 Hydrogen，强化空间与具身推理，并推出机器人插件。
+Google 发布面向通用机器人的 Gemini 4 Hydrogen 模型，强调空间与具身推理，并配套 Antigravity 机器人插件。
 
 [阅读原文](https://developers.googleblog.com/gemini-hydrogen-for-robotics/)
 

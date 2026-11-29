@@ -2,15 +2,15 @@
 title: "从模仿到自我纠错：Keeta客服模型的RSI实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 87
+score: 85
 published: ""
 link: "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
-tags: ["CARE", "RSI", "客服Agent"]
+tags: ["CARE", "递归自我改进", "客服Agent"]
 ---
 
 # 从模仿到自我纠错：Keeta客服模型的RSI实践
 
-美团Keeta提出CARE递归自我改进闭环，31B客服模型Bad Case率从6.42%降至1.97%，单均成本降70.5%。
+美团公开 Keeta 客服模型 RSI 闭环方法 CARE，五轮迭代后 31B 模型 Bad Case 率从 6.42% 降至 1.97%，单均成本降 70.5%。
 
 [阅读原文](https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html)
 
