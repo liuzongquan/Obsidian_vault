@@ -1,0 +1,20 @@
+---
+title: "Quantitative Motion Memory: Enabling Vision-Language Models to Measure Motion Across Videos and Time"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-11-30T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.37019"
+tags: ["QMM", "VLM", "运动量化"]
+---
+
+# Quantitative Motion Memory: Enabling Vision-Language Models to Measure Motion Across Videos and Time
+
+提出免训练QMM，让VLM基于逐视频时间索引的测量记录作答，峰值区间定位准确率从2-40%升至95-98%。
+
+[阅读原文](https://arxiv.org/abs/2611.37019)
+
+## 内容
+
+arXiv:2611.37019v1 Announce Type: cross
+Abstract: Vision-language models (VLMs) describe what people do in a video, but they do not reliably measure how people move. Asked which video shows the fastest hand movement, or when the hands rise highest in a video of several activities, a VLM judging RGB frames estimates the answer visually. We propose Quantitative Motion Memory (QMM), a general training-free design in which a VLM answers from values measured on an explicit, time-indexed record. The record is estimated once per video from ordinary monocular RGB, without motion capture or other sensors. Operators apply measurement definitions shared by all records, so a value has the same meaning in every video and interval. The VLM chooses what to measure and where, and views frames for visual judgments. We instantiate QMM for human motion with estimated joint coordinates. Against the datasets' 3D references and across seven VLMs, QMM raises accuracy from 2-40% to 95-98% in finding the interval where a quantity peaks in untrimmed videos of several activities, and from 7-49% to 85-95% on the quantitative steps of multi-step questions over videos from different datasets. Without QMM, VLMs find at most 82% of these intervals even with 55 times the input of QMM, and with QMM even the smallest evaluated VLMs outperform the strongest one without it on both tasks. On independent human judgments, QMM agrees with 92-94% of VidDiff annotations and with raters on 90-91% of clip pairs from in-the-wild TED talks. Ablations show that the record allows the VLM to locate intervals, the definitions make cross-video comparisons valid, and the operators make both hold across VLMs.

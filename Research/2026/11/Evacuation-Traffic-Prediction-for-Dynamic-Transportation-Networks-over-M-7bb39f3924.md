@@ -2,19 +2,19 @@
 title: "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 76
-published: "2026-11-27T13:00:00+08:00"
+score: 71
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34687"
-tags: ["飓风疏散", "交通预测", "GCN-LSTM"]
+tags: ["疏散交通预测", "GCN-LSTM", "飓风"]
 ---
 
 # Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach
 
-论文用12场历史飓风数据训练动态GCN-LSTM，提前6小时预测疏散交通，在未见的Milton 2024上R2达0.89。
+基于12次历史飓风数据提出动态图学习框架GCN-LSTM预测最长6小时的疏散交通，在2024年Milton飓风上1小时预测R2达0.96。
 
 [阅读原文](https://arxiv.org/abs/2611.34687)
 
 ## 内容
 
-arXiv:2611.34687v1 Announce Type: cross
+arXiv:2611.34687v2 Announce Type: replace-cross
 Abstract: High traffic demand during hurricane evacuations causes severe congestion on major highways, leading to delays and safety risks for evacuees. Predicting evacuation traffic in real-time can significantly enhance evacuation management efforts. However, evacuation traffic is highly dynamic and uncertain due to evolving hurricane characteristics and diverse population response. Each hurricane has unique characteristics and evacuation contexts, resulting in different spatial-temporal traffic patterns. Moreover, the structure of detector-based transportation networks varies across multiple hurricanes. Hence, a model trained on the data from one hurricane may not generalize well for others. This study proposes a generalized dynamic graph learning framework using traffic detectors and evacuation data from 12 historical hurricanes. Leveraging the dynamic nature of transportation network, we develop a Graph Convolutional Long Short-Term Memory (GCN-LSTM) model that predicts evacuation traffic up to 6 hours in advance. For an unseen hurricane (Milton, 2024), the model shows strong generalizability, achieving an RMSE of 280.6 and R2 of 0.96 for 1-hour prediction, and an RMSE of 459.8 and R2 of 0.89 for overall 6-hours prediction. We also introduce a modular training approach, where we evaluate performance improvements by sequentially incorporating data from multiple hurricanes. The proposed model outperforms state-of-the-art baseline models for overall 6-hour prediction horizons. Ablation experiments show an 8.4% improvement in RMSE for the proposed dynamic GCN-LSTM model compared to its static counterpart. Traffic management officials can use the developed model to understand future traffic conditions during hurricane evacuation in advance and take proactive measures to reduce delays during evacuation.

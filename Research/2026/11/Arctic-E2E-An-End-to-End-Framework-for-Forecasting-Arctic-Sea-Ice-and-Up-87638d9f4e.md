@@ -1,0 +1,20 @@
+---
+title: "Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 81
+published: "2026-11-30T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.35016"
+tags: ["Arctic E2E", "海冰预报", "端到端"]
+---
+
+# Arctic E2E: An End-to-End Framework for Forecasting Arctic Sea Ice and Upper-Ocean States from Heterogeneous Observations
+
+提出Arctic E2E，从异质观测端到端预报海冰与上层海洋，7天SIC RMSE降低32%。
+
+[阅读原文](https://arxiv.org/abs/2611.35016)
+
+## 内容
+
+arXiv:2611.35016v1 Announce Type: cross
+Abstract: Accurate short-term forecasts of Arctic sea ice and upper-ocean conditions are essential for polar navigation and offshore operations. Most data-driven forecasting models are initialized from gridded reanalysis or retrieval products, which constrains initialization timeliness and decouples observation processing from forecast objectives. We propose Arctic E2E, an end-to-end framework that forecasts Arctic sea-ice and upper-ocean states directly from heterogeneous observations. From seven days of gridded AMSR and SSMIS brightness temperatures and sparse in situ temperature-salinity profiles, a density-aware observation encoder reconstructs historical physical states, a Swin Transformer-based processor predicts the following seven days in a single pass, and two parallel decoders perform multiscale grid refinement and coordinate-conditioned point prediction. The model jointly forecasts sea-ice concentration (SIC), sea-ice thickness (SIT), and potential temperature and salinity at ten levels in the upper 0-40m on a 12km grid, and supports coordinate-conditioned temperature and salinity queries within the modeled upper ocean. Staged pretraining followed by joint optimization allows forecast errors to update the observation encoder. Training uses GLORYS12 reanalysis for processor pretraining, gridded supervision, and profile augmentation, whereas inference initializes forecasts solely from historical satellite brightness temperatures and available in situ profiles without a gridded reanalysis initial state. Across 961 validation initializations from 2023 to 2025, Arctic E2E achieves the lowest errors in six of eight metrics against six observation-to-forecast baselines, reducing seven-day window-pooled SIC and SIT root-mean-square error (RMSE) by 32.0% and 22.3%, respectively, relative to the best baseline for each metric.

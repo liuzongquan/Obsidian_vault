@@ -2,19 +2,19 @@
 title: "Understanding and Repairing Cooperative Perception under Adverse Weather"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 80
-published: "2026-11-10T13:00:00+08:00"
+score: 74
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.35110"
-tags: ["AWCR", "协同感知", "恶劣天气"]
+tags: ["协同感知", "恶劣天气", "LiDAR"]
 ---
 
 # Understanding and Repairing Cooperative Perception under Adverse Weather
 
-研究恶劣天气协同感知失效并提出AWCR候选修复与质量选择方法。
+揭示天气诱导上下文干扰机制，并提出AWCR重排序与校正方法提升恶劣天气下协同检测AP。
 
 [阅读原文](https://arxiv.org/abs/2610.35110)
 
 ## 内容
 
-arXiv:2610.35110v2 Announce Type: replace
-Abstract: A cooperative detector can lose a correct vehicle detection when surrounding LiDAR measurements change, even if the returns on the vehicle remain unchanged. We study this failure as Weather-Induced Context Interference. On our CoInfra development set, controlled removal outside annotated object boxes turns 22.1% of V2X-ViT's previously correct detections into misses. Restoring network features around the objects to their values before removal recovers 98.6% of these misses. The same restoration in each of three equally sized regions excluding the objects recovers none. Candidate analysis finds accurate boxes that are not selected, while other targets lack well-localized candidates. With paired reference features unavailable at inference, Adverse-Weather Cooperative Repair (AWCR) repairs candidates from current observations. A lightweight Local Correction head generates bounded alternatives, and Quality Selection ranks them alongside original boxes with a correction weight. In V2X-R simulation, AWCR also filters peer returns before detection using Point Classifier trained on generated-point labels. Candidate repair improves mean car BEV AP@0.7 by 4.22 points across three fits on natural adverse-weather CoInfra development inputs and vehicle AP@0.7 by 5.00 points on a rain-affected public recording. It also improves released HEAL, FadeLead, and V2X-DGW detectors with their pretrained weights fixed. On the full V2X-Radar-C validation benchmark, HEAL with AWCR achieves state-of-the-art LiDAR-only cooperative detection performance of 68.22 vehicle BEV AP@0.7.
+arXiv:2610.35110v3 Announce Type: replace
+Abstract: A cooperative detector can miss a vehicle that it detected in the original scan, even though only the surrounding LiDAR returns have changed. Such misses occur in all 16 V2X-R test scenes in both simulated fog and snow. Based on these observations, we remove exterior points from CoInfra scans and hold the altered inputs fixed. Restoring V2X-ViT's pre-change features around all annotated objects just before fusion recovers 71/72 induced misses. Each of three equal-area exterior restorations recovers 0/72. We trace these misses to changes in pre-fusion object-neighborhood representations, a mechanism we call Weather-Induced Context Interference. Across V2X-R scenes combined, changes confined to vehicle boxes cause more misses than exterior changes alone in fog. In snow, exterior changes cause more misses. Without pre-change features at inference, we examine the current candidates. Some missed targets retain an accurate box, while others have none that meets the overlap threshold. Adverse-Weather Cooperative Repair (AWCR) generates bounded alternatives to the original boxes. Original and corrected boxes compete for the same shortlist. AWCR jointly ranks the admitted boxes using current receiver and peer measurements. Across three fits, AWCR raises V2X-ViT's car BEV AP@0.7 by 4.22 points on CoInfra adverse-weather development recordings and by 3.71 on a held-out heavy-snow recording. On natural adverse-weather inputs, reranking recovers overlooked accurate boxes, and local correction recovers some targets whose best original box narrowly misses the overlap threshold.

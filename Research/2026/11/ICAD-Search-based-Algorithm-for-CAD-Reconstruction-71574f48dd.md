@@ -1,0 +1,20 @@
+---
+title: "ICAD: Search-based Algorithm for CAD Reconstruction"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 76
+published: "2026-11-30T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.37246"
+tags: ["ICAD", "CAD逆向", "遗传算法"]
+---
+
+# ICAD: Search-based Algorithm for CAD Reconstruction
+
+提出基于搜索的CAD逆向方法ICAD，用遗传算法搜索程序空间并结合可微SDF梯度优化参数，可在CPU运行。
+
+[阅读原文](https://arxiv.org/abs/2611.37246)
+
+## 内容
+
+arXiv:2611.37246v1 Announce Type: cross
+Abstract: We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: First, primitive detectors extract candidate extrusions and revolutions from the target mesh to seed an initial population; a genetic algorithm then searches the program space by mutating the discrete structure, while in each generation, gradient descent refines the continuous parameters of the top half of the population using analytic gradients from a differentiable signed distance field (SDF) evaluator; finally, a post-processing pass prunes negligible features, simplifies profiles, and fits arcs. Our pipeline don't rely on any pre-trained data, although it can use such data inside primitive detector module, and this give additional accuracy when the data is available. On the output our optimizer map CAD model to CadQuery code and takes the form of a construction history: a sequence of features, where each feature extrudes or revolves a 2D sketch (composed of line and arc loops), places it in 3D space, and applies a Boolean union, difference, or intersection.

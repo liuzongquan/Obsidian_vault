@@ -2,19 +2,19 @@
 title: "GROME: GROunding Factorized MEmory into Video World Models"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 82
-published: "2026-11-02T13:00:00+08:00"
+score: 78
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2610.39812"
-tags: ["GROME", "视频世界模型", "分解记忆"]
+tags: ["GROME", "视频世界模型", "记忆分解"]
 ---
 
 # GROME: GROunding Factorized MEmory into Video World Models
 
-提出免训练的记忆框架GROME，将历史分解为静态/动态两部分并注入视频世界模型，提升长程场景一致性与动态实体保真度。
+提出静态-动态因式分解记忆框架GROME，免训练注入视频世界模型，提升长程重访场景一致性。
 
 [阅读原文](https://arxiv.org/abs/2610.39812)
 
 ## 内容
 
-arXiv:2610.39812v2 Announce Type: replace
+arXiv:2610.39812v3 Announce Type: replace
 Abstract: Long-horizon consistency is essential for video world models, yet it becomes difficult to maintain once observed content falls outside the context window. Existing memory mechanisms either retrieve history as implicit context, which remains constrained by context capacity and entangles static and dynamic information or consolidate history into explicit global representations, which struggle to model evolving dynamics and accumulate geometric errors. To overcome these limitations, we introduce GROME, a novel factorized memory framework that augments video world models for long-horizon coherence across both static scenes and dynamic entities. GROME operates via three synergistic components: 1) Static-Dynamic Factorization decouples historical evidence into static and dynamic components, preserving static scene geometry and dynamic entity states separately; 2) Local Memory Retrieval selects spatially aligned static history to eliminate geometric drift alongside the latest dynamic entity states to ensure temporal continuity; 3) Training-Free Memory Injection seamlessly grounds the factorized memory into video world models via their native conditioning pathways. Experiments on long-horizon revisit scenarios demonstrate that GROME substantially enhances scene persistence and dynamic entity fidelity over existing methods, all while preserving the visual quality and controllability of the frozen backbone without additional training. Beyond self-rollouts, GROME readily accommodates external observations as plug-and-play memory, unlocking flexible and controllable video continuation and scene exploration.

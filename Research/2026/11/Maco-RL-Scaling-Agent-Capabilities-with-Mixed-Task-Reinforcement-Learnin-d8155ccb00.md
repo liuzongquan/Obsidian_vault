@@ -2,19 +2,19 @@
 title: "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 82
-published: "2026-11-27T13:00:00+08:00"
+score: 80
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.34703"
-tags: ["Maco-RL", "混合任务RL", "智能体训练"]
+tags: ["Maco-RL", "混合任务RL", "Agent能力"]
 ---
 
 # Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning
 
-论文提出Maco-RL，用配额调度与Tri-Buffer Sampling扩展混合任务强化学习，将Qwen3.5-27B总分从43.6提至60.1。
+提出Maco-RL扩展混合任务强化学习，用配额调度器与Tri-Buffer采样稳定异步训练，使Qwen3.5-27B总分从43.6升至54.2并可持续扩展。
 
 [阅读原文](https://arxiv.org/abs/2611.34703)
 
 ## 内容
 
-arXiv:2611.34703v1 Announce Type: cross
+arXiv:2611.34703v2 Announce Type: replace-cross
 Abstract: Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.

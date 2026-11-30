@@ -2,19 +2,19 @@
 title: "Many Solutions, One Answer: Search Order Shapes the Default Solutions of Language Models"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 79
-published: "2026-11-20T13:00:00+08:00"
+score: 78
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.25916"
-tags: ["搜索顺序", "多解谜题", "语言模型"]
+tags: ["答案同质化", "搜索顺序", "默认解"]
 ---
 
 # Many Solutions, One Answer: Search Order Shapes the Default Solutions of Language Models
 
-研究多解约束谜题中搜索顺序对语言模型默认答案的影响，随机化呈现可提升答案多样性。
+研究六个开源模型在有多解任务上的答案坍缩，发现默认解由搜索顺序决定，随机化呈现或搜索顺序可把有效答案多样性提升11-49个百分点。
 
 [阅读原文](https://arxiv.org/abs/2611.25916)
 
 ## 内容
 
-arXiv:2611.25916v1 Announce Type: cross
-Abstract: When a constraint puzzle has several correct answers, language models tend to give the same one.We study four open-weight models from three families on symbolic puzzles and multi-solution ZebraLogic variants with exactly known solution sets.Repeated samples concentrate on one default solution far beyond uniform sampling, and different models often share it.Yet models usually produce even rarely sampled solutions when added clues uniquely identify them.On held-out symbolic puzzles, we compare visiting entities in name order with visiting those with the fewest initial candidates first. Both searches try values in the stated order. Where their pre-specified predictions differ, the latter matches a larger share of responses in all four models, by 26 to 40 percentage points.Reversing the stated value order or specifying a search order shifts responses towards the solution that the new order favours, on both testbeds. Randomising the presentation or supplying a random search order raises breadth (the effective share of solutions in use) by 26 to 42 percentage points on the symbolic task and 11 to 26 on ZebraLogic. The largest observed validity losses are 3 and 4 percentage points, respectively. Randomised presentation broadens answers more than a random-choice instruction in each of the three main models.
+arXiv:2611.25916v2 Announce Type: replace-cross
+Abstract: Language models homogenise their answers: when a problem has several correct ones, they tend to give the same one. Whether the others are lost or merely not preferred decides whether this collapse can be undone. We study six open-weight models on symbolic puzzles, ZebraLogic variants and three public planning tasks, all with known solution sets. On every task a model completed, repeated samples concentrate on one default solution far beyond uniform sampling; all 15 model pairs share defaults on both puzzle tasks, and models usually produce rarely sampled solutions when clues single them out. On held-out symbolic puzzles, with predictions fixed beforehand, a search that fills the entity with fewest candidates first matches more requests than name order in all six models (by 26 to 45 percentage points where the predictions differ), including two added after the explanation was developed; stated orders moved the outputs wherever we stated one. On both puzzle tasks, randomising the presentation or search order broadens valid answers by 11 to 49 percentage points, more than asking for a random choice, and loses no validity beyond pre-set margins in 21 of 22 comparisons. The order behind the default is task-specific: on calendars it is the earliest time, and shuffling does not broaden answers.

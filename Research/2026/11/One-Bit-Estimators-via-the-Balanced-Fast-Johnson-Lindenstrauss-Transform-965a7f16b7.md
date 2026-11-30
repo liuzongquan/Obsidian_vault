@@ -1,0 +1,21 @@
+---
+title: "One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 72
+published: "2026-11-30T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.35730"
+tags: ["FJLT", "单比特估计", "向量检索"]
+---
+
+# One-Bit Estimators via the Balanced Fast Johnson-Lindenstrauss Transform
+
+论文为平衡型快速Johnson-Lindenstrauss变换下的一比特草图给出非渐近界，指出稀疏化行数存在ε^-1的不可约因子。
+
+[阅读原文](https://arxiv.org/abs/2611.35730)
+
+## 内容
+
+arXiv:2611.35730v1 Announce Type: new
+Abstract: Vector databases and near-duplicate detectors compress high-dimensional vectors for rapid query comparison. One-bit sketches retain only the signs of random projections, estimating inner products either by correlating a sign code against a full-precision query (the asymmetric estimator) or by comparing two sign codes directly (SimHash). Existing guarantees rely on dense Gaussian projections, whose cost dominates encoding in high dimensions. The fast Johnson-Lindenstrauss transform (FJLT) offers a fast alternative: after a randomized Hadamard transform spreads coordinate energy, a sparse Gaussian matrix with roughly $r$ nonzeros per row replaces the dense projection. Signing an FJLT output is the natural fast one-bit sketch, yet has lacked theoretical guarantees. We prove nonasymptotic bounds for both the classical FJLT and a balanced variant with exactly $r$ nonzeros per row, equalizing workloads, simplifying vectorization, and reducing variance in captured energy.
+Conditioned on its support, a sparse Gaussian row remains an exact Gaussian projection, viewing data through a randomly distorted metric. Taking signs turns this distortion into a systematic bias that adding rows cannot average away. We bound this bias by an explicit constant times $w/r$, where the cap $w$ measures peak coordinate energy after preconditioning. Thus, $O(\varepsilon^{-2}\log(N/\delta))$ rows with $O(\varepsilon^{-1}\log(nN/\delta))$ nonzeros per row estimate $N$ cosine similarities in $\mathbb{R}^n$ to accuracy $\varepsilon$ with probability $1-\delta$: one-bit quantization increases row density rather than sketch length. Matching lower bounds show the $\varepsilon^{-1}$ sparsity factor is unavoidable for the asymmetric estimator at small $\varepsilon$, while at full precision we recover the optimal sparsity of the linear FJLT with explicit constants.

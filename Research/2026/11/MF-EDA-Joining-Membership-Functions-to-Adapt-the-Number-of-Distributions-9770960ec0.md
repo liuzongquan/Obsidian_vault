@@ -1,20 +1,20 @@
 ---
-title: "MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian Estimation-of-Distribution Algorithms"
+title: "MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 72
-published: "2026-11-24T13:00:00+08:00"
+score: 73
+published: "2026-11-30T13:00:00+08:00"
 link: "https://arxiv.org/abs/2611.30436"
-tags: ["MF-EDA", "分布估计算法", "双漏斗"]
+tags: ["MF-EDA", "分布估计算法", "双漏斗问题"]
 ---
 
-# MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian Estimation-of-Distribution Algorithms
+# MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs
 
-用隶属函数构建EDA搜索分布，双漏斗基准成功运行数从805升至1712。
+提出用高斯隶属函数把选中个体分解为多个分布再复合的MF-EDA，在双漏斗测试中成功次数由852/1800提升至1726/1800。
 
 [阅读原文](https://arxiv.org/abs/2611.30436)
 
 ## 内容
 
-arXiv:2611.30436v1 Announce Type: cross
-Abstract: An estimation-of-distribution algorithm (EDA) usually samples from one Gaussian, whose peak sits where most selected individuals are. On a landscape with two funnels that is not where the best solutions are: the wider funnel supplies most of the selected individuals, and the deeper funnel, which holds the global optimum, is lost early. This paper builds the search distribution as a neuro-fuzzy system builds a model: from Gaussian membership functions joined by membership degrees. In every generation the proposed MF-EDA searches the principal directions of the selected individuals for the direction along which they are bimodal, describes them on that direction by one or two membership functions according to the Bayesian information criterion and a separation test, joins each membership function to a local Gaussian in the other directions, and samples from the normalised union. A membership function has height one whatever the number of individuals under it, so a detected funnel receives samples according to its width. A two-region selection model shows that sampling shares proportional to the head count, as in a Gaussian mixture, compound the early disadvantage of the deeper funnel, and that the union does not. With one membership function the algorithm is its single-Gaussian baseline; the steps cost no fitness evaluations but make a generation 8 to 17 times slower to compute. On 36 double-funnel settings the component raises the successful runs of a rank-weighted Gaussian EDA from 805 to 1712 of 1800. On the Lunacek double funnel in 30 dimensions it raises that EDA from 4 to 49 and AMaLGaM from 0 to 47 successes in 50 runs, while results on single-funnel functions and on ten multimodal BBOB functions do not change. Restarted CMA-ES remains cheaper in evaluations on the standard double funnel, and the component stops helping when the global funnel is much narrower than the other.
+arXiv:2611.30436v2 Announce Type: replace-cross
+Abstract: An estimation-of-distribution algorithm (EDA) estimates one distribution from the selected individuals, usually one Gaussian, peaked where most of them are. On a double funnel the wider funnel supplies most of them, and the deeper one, which holds the global optimum, is lost early. This paper estimates the distribution as a composition of several distributions: the selected individuals are decomposed by Gaussian membership functions, as in a neuro-fuzzy system, each membership function is joined to its own local distribution, and the distributions are composed again when new solutions are generated. In every generation MF-EDA searches the principal and two-means directions for two separated groups, opens one or two membership functions through a calibrated detector, joins each to a local full-covariance Gaussian and samples from the normalised union; the number of distributions, one or two, thus follows the data without fitness evaluations. A membership function has height one, so each funnel receives samples according to its width, not its head count; a two-region model shows how the head-count weights of a mixture compound the deeper funnel's early disadvantage and bounds its survival under the composition, which has a closed-form density. On held-out seeds and paired runs the component raises the successes of a rank-weighted Gaussian EDA from 852 to 1726 of 1800 on 36 double-funnel settings and, on the 50-dimensional Lunacek double funnel, from 0 to 49 of 50 (AMaLGaM: 0 to 49), with no loss on single-funnel functions and the BBOB suite. Composing the same membership functions with head-count weights loses runs; other head-count-free shares do as well as the union. Restarted CMA-ES needs fewer evaluations on smooth double funnels, the method stops helping when the global funnel is much narrower or with more than two funnels, and a generation takes 18 to 23 times longer to compute.
