@@ -2,21 +2,21 @@
 title: "Piramal Finance Scales Its Internal Agentic AI Assistant With MongoDB"
 source: "MongoDB Blog"
 category: "人工智能"
-score: 73
-published: "2026-11-24T08:00:00+08:00"
+score: 64
+published: "2026-11-30T20:20:54+08:00"
 link: "https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant"
-tags: ["MongoDB Atlas", "Agentic AI", "Piramal Finance"]
+tags: ["Piramal Finance", "MongoDB Atlas", "Agentic AI助手"]
 ---
 
 # Piramal Finance Scales Its Internal Agentic AI Assistant With MongoDB
 
-MongoDB官博案例：Piramal Finance基于Atlas向量搜索为1.8万名员工构建内部Agentic AI助手。
+Piramal Finance基于MongoDB Atlas为1.8万名员工构建内部Agentic AI助手以提升生产力。
 
 [阅读原文](https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant)
 
 ## 内容
 
-[Piramal Finance Limited](https://www.piramalfinance.com/) is a retail-led upper-layer NBFC with a pan-India presence. It offers a diverse portfolio of retail lending products spanning affordable housing loans, loan against property, microfinance, personal loans, insurance solutions, and more, as well as wholesale lending, which provides asset-backed, data-driven financing solutions across real estate and select non-real estate sectors.
+[Piramal Finance Limited](https://www.piramalfinance.com/) is a retail-led upper-layer NBFC (Non-Banking Financial Company) with a pan-India presence. It offers a diverse portfolio of retail lending products spanning affordable housing loans, loan against property, microfinance, personal loans, insurance solutions, and more, as well as wholesale lending, which provides asset-backed, data-driven financing solutions across real estate and select non-real estate sectors.
 
 As of June 30, 2026, the company has over ₹ 1,00,000 Cr of assets under management; it operates 780 branches and serves over 6 million customers across 26 states.
 
@@ -74,7 +74,7 @@ Today, over 80% of Piramal Finance's 18,000 employees use the internal agentic A
 
 Teams from all across the organization are benefiting from using the agentic AI assistant. HR teams experience a significant reduction in routine internal support tickets regarding benefits, travel policies, and payroll, as new hires and staff turn to the agentic solution for instant answers, supporting agents. Support agents who previously spent extensive time manually combing lengthy and complex policy manuals during live calls are now able to ingest real-time customer data and policy docs into the agentic assistant. This has drastically reduced handle times, improving first-contact resolution and customer satisfaction. Furthermore, sales representatives using the internal agentic AI assistant have seen a 2x improvement in performance compared to non-users during contest periods.
 
-Piramal Finance’s tech team, including developers, are also greatly benefiting from using MongoDB Atlas. Knowledge graph and document updates that previously took up to 30 minutes in legacy setups now execute in just 15 seconds, eliminating operational downtime.  Working with MongoDB and being able to use MongoDB Atlas’ built-in capabilities such as [MongoDB Search](https://www.mongodb.com/products/platform/atlas-search) and [MongoDB Vector Search](https://www.mongodb.com/products/platform/atlas-vector-search) has also made developers’ jobs much easier.
+Piramal Finance’s tech team, including developers, are also greatly benefiting from using MongoDB Atlas. Knowledge graph and document updates that previously took up to 30 minutes in legacy setups now execute in just 15 seconds, eliminating operational downtime.  Working with MongoDB and being able to use MongoDB Atlas’ built-in capabilities such as [MongoDB Search](https://www.mongodb.com/products/platform/atlas-search) and [MongoDB Vector Search](https://www.mongodb.com/products/platform/atlas-vector-search) has also made developers’ jobs much easier. Piramal Finance's developer team can now dedicate more time to building innovative features that will solve tomorrow's challenges.
 
 With MongoDB, Piramal Finance has been able to turn what was initially a pretty simple AI assistant into a full agentic solution that orchestrates workflows across the entire organization. MongoDB Atlas has become the single source of truth for the internal agentic AI assistant, providing a simpler architecture and a scalable foundation for semantic retrieval, richer metadata, and future AI-powered knowledge discovery.
 
