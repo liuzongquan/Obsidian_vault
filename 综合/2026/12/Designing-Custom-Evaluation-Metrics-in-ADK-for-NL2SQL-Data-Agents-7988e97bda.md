@@ -2,15 +2,13 @@
 title: "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents"
 source: "Google Cloud Blog"
 category: "综合"
-score: 76
+score: 78
 published: "2026-12-01T11:44:00+08:00"
 link: "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/"
-tags: ["ADK", "NL2SQL", "自定义评估指标"]
+tags: ["ADK", "NL2SQL", "自定义评测指标"]
 ---
 
 # Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents
-
-Google Cloud 介绍如何在 ADK 中为 NL2SQL 数据 Agent 设计语义化自定义评估指标，以避免机械的字符串匹配。
 
 [阅读原文](https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/)
 
@@ -47,7 +45,7 @@ An LLM-powered agent often improves output readability by aliasing column names 
 Gold Standard Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT prod\_name, prod\_sale\_rev\_fy25 FROM sales WHERE region = 'NA';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4384f5bd0>)])]>
+:   <ListValue: [StructValue([('code', "SELECT prod\_name, prod\_sale\_rev\_fy25 FROM sales WHERE region = 'NA';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa3783bcd90>)])]>
 
 Gold Result Set:
 
@@ -59,7 +57,7 @@ Gold Result Set:
 LLM Predicted Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'SELECT prod\_name AS "Product Name", prod\_sale\_rev\_fy25 AS "Revenue FY2025" FROM sales WHERE region = \'NA\';'), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff42b142f50>)])]>
+:   <ListValue: [StructValue([('code', 'SELECT prod\_name AS "Product Name", prod\_sale\_rev\_fy25 AS "Revenue FY2025" FROM sales WHERE region = \'NA\';'), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa37836a350>)])]>
 
 LLM Result Set:
 
@@ -77,7 +75,7 @@ The sequence of columns in a `SELECT` clause doesn't change the semantic meaning
 Gold Standard Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT user\_id, email, last\_login FROM users WHERE status = 'active';"), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4384d4d10>)])]>
+:   <ListValue: [StructValue([('code', "SELECT user\_id, email, last\_login FROM users WHERE status = 'active';"), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa37836a9d0>)])]>
 
 Gold Result Set:
 
@@ -89,7 +87,7 @@ Gold Result Set:
 LLM Predicted Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT email, last\_login, user\_id FROM users WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff42b3c6890>)])]>
+:   <ListValue: [StructValue([('code', "SELECT email, last\_login, user\_id FROM users WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa3785c1810>)])]>
 
 LLM Result Set:
 
@@ -107,7 +105,7 @@ Unless a prompt explicitly requires a sorted ranking with an `ORDER BY` clause, 
 Gold Standard Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT ticket\_id, priority FROM support\_tickets WHERE assignee = 'abc';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff439e864d0>)])]>
+:   <ListValue: [StructValue([('code', "SELECT ticket\_id, priority FROM support\_tickets WHERE assignee = 'abc';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379c83950>)])]>
 
 Gold Result Set:
 
@@ -120,7 +118,7 @@ Gold Result Set:
 LLM Predicted Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT ticket\_id, priority FROM support\_tickets WHERE assignee = 'abc';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382deb90>)])]>
+:   <ListValue: [StructValue([('code', "SELECT ticket\_id, priority FROM support\_tickets WHERE assignee = 'abc';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379c9b710>)])]>
 
 LLM Result Set:
 
@@ -139,7 +137,7 @@ An agent's query might return values in a different but mathematically equivalen
 Gold Standard Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'SELECT item, CAST(price AS DECIMAL(10, 2)) as price FROM products;'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382dd510>)])]>
+:   <ListValue: [StructValue([('code', 'SELECT item, CAST(price AS DECIMAL(10, 2)) as price FROM products;'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa378ef1410>)])]>
 
 Gold Result Set:
 
@@ -151,7 +149,7 @@ Gold Result Set:
 LLM Predicted Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'SELECT item, price FROM products;'), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382df850>)])]>
+:   <ListValue: [StructValue([('code', 'SELECT item, price FROM products;'), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa378b6dd50>)])]>
 
 LLM Result Set:
 
@@ -169,7 +167,7 @@ Capable data agents often anticipate follow-up questions by including relevant c
 Gold Standard Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT project\_name FROM projects WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382dd9d0>)])]>
+:   <ListValue: [StructValue([('code', "SELECT project\_name FROM projects WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa378b6f850>)])]>
 
 Gold Result Set:
 
@@ -181,7 +179,7 @@ Gold Result Set:
 LLM Predicted Query:
 
 code\_block
-:   <ListValue: [StructValue([('code', "SELECT project\_name, project\_lead, due\_date FROM projects WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382dd790>)])]>
+:   <ListValue: [StructValue([('code', "SELECT project\_name, project\_lead, due\_date FROM projects WHERE status = 'active';"), ('language', 'lang-sql'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379c9b390>)])]>
 
 LLM Result Set:
 
@@ -218,7 +216,7 @@ Import the required Python standard library modules alongside ADK's evaluation t
 The following code shows a sample implementation to configure imports and a class to normalize standard value in `nl2sql_custom_metric.py`:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'import collections\r\nfrom datetime import date, datetime\r\nfrom decimal import Decimal\r\nimport itertools\r\nfrom typing import Any\r\n\r\nfrom google.adk.evaluation.eval\_case import ConversationScenario, Invocation, get\_all\_tool\_responses\r\nfrom google.adk.evaluation.eval\_metrics import EvalMetric\r\nfrom google.adk.evaluation.evaluator import EvalStatus, EvaluationResult, PerInvocationResult\r\n\r\nclass SemanticSQLEvaluator:\r\n """Evaluates semantic equivalence between gold and predicted SQL result sets."""\r\n\r\n def \_\_init\_\_(self, precision: int = 4):\r\n self.precision = precision\r\n\r\n def \_norm(self, val: Any) -> Any:\r\n if val is None or isinstance(val, bool):\r\n return val\r\n if isinstance(val, (float, Decimal, int)):\r\n return round(float(val), self.precision)\r\n if isinstance(val, (datetime, date)):\r\n return val.isoformat()\r\n if isinstance(val, str):\r\n try:\r\n return round(float(val.strip()), self.precision)\r\n except ValueError:\r\n return val.strip()\r\n return str(val).strip()'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382ddb50>)])]>
+:   <ListValue: [StructValue([('code', 'import collections\r\nfrom datetime import date, datetime\r\nfrom decimal import Decimal\r\nimport itertools\r\nfrom typing import Any\r\n\r\nfrom google.adk.evaluation.eval\_case import ConversationScenario, Invocation, get\_all\_tool\_responses\r\nfrom google.adk.evaluation.eval\_metrics import EvalMetric\r\nfrom google.adk.evaluation.evaluator import EvalStatus, EvaluationResult, PerInvocationResult\r\n\r\nclass SemanticSQLEvaluator:\r\n """Evaluates semantic equivalence between gold and predicted SQL result sets."""\r\n\r\n def \_\_init\_\_(self, precision: int = 4):\r\n self.precision = precision\r\n\r\n def \_norm(self, val: Any) -> Any:\r\n if val is None or isinstance(val, bool):\r\n return val\r\n if isinstance(val, (float, Decimal, int)):\r\n return round(float(val), self.precision)\r\n if isinstance(val, (datetime, date)):\r\n return val.isoformat()\r\n if isinstance(val, str):\r\n try:\r\n return round(float(val.strip()), self.precision)\r\n except ValueError:\r\n return val.strip()\r\n return str(val).strip()'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa378b6fe10>)])]>
 
 ### **2. Shape validation and column alignment by value counts**
 
@@ -234,7 +232,7 @@ When you compute a `collections.Counter`object, this action helps you solve **co
 The following code shows a sample implementation to shape validation and column alignment in `nl2sql_custom_metric.py`:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'def evaluate(\r\n self, gold: list[dict[str, Any]], pred: list[dict[str, Any]], allow\_superset: bool = True\r\n ) -> tuple[bool, str]:\r\n if not gold and not pred:\r\n return True, "Both result sets are empty."\r\n if not gold or not pred or len(gold) != len(pred):\r\n return False, f"Row count mismatch: expected {len(gold)}, got {len(pred)}."\r\n\r\n gold\_cols, pred\_cols = list(gold[0].keys()), list(pred[0].keys())\r\n k, m = len(gold\_cols), len(pred\_cols)\r\n if (not allow\_superset and m != k) or (allow\_superset and m < k):\r\n return False, f"Column count mismatch: required {k}, got {m}."\r\n\r\n g\_mat = [[self.\_norm(row.get(c)) for c in gold\_cols] for row in gold]\r\n p\_mat = [[self.\_norm(row.get(c)) for c in pred\_cols] for row in pred]\r\n g\_cnts = [collections.Counter(r[c] for r in g\_mat) for c in range(k)]\r\n p\_cnts = [collections.Counter(r[c] for r in p\_mat) for c in range(m)]\r\n\r\n candidates = [[p for p, pc in enumerate(p\_cnts) if pc == gc] for gc in g\_cnts]\r\n if not all(candidates):\r\n return False, "Column value distributions do not match."'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382de650>)])]>
+:   <ListValue: [StructValue([('code', 'def evaluate(\r\n self, gold: list[dict[str, Any]], pred: list[dict[str, Any]], allow\_superset: bool = True\r\n ) -> tuple[bool, str]:\r\n if not gold and not pred:\r\n return True, "Both result sets are empty."\r\n if not gold or not pred or len(gold) != len(pred):\r\n return False, f"Row count mismatch: expected {len(gold)}, got {len(pred)}."\r\n\r\n gold\_cols, pred\_cols = list(gold[0].keys()), list(pred[0].keys())\r\n k, m = len(gold\_cols), len(pred\_cols)\r\n if (not allow\_superset and m != k) or (allow\_superset and m < k):\r\n return False, f"Column count mismatch: required {k}, got {m}."\r\n\r\n g\_mat = [[self.\_norm(row.get(c)) for c in gold\_cols] for row in gold]\r\n p\_mat = [[self.\_norm(row.get(c)) for c in pred\_cols] for row in pred]\r\n g\_cnts = [collections.Counter(r[c] for r in g\_mat) for c in range(k)]\r\n p\_cnts = [collections.Counter(r[c] for r in p\_mat) for c in range(m)]\r\n\r\n candidates = [[p for p, pc in enumerate(p\_cnts) if pc == gc] for gc in g\_cnts]\r\n if not all(candidates):\r\n return False, "Column value distributions do not match."'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379af7ad0>)])]>
 
 ### **3. One-to-one column mapping and row hashing**
 
@@ -243,7 +241,7 @@ Matching individual column value counts is necessary but not sufficient, because
 The following code shows a sample implementation to configure one-to-one column mapping and row hashing in `nl2sql_custom_metric.py`:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'gold\_counter = collections.Counter(tuple(r) for r in g\_mat)\r\n for mapping in itertools.product(\*candidates):\r\n if len(set(mapping)) == k:\r\n if collections.Counter(tuple(r[i] for i in mapping) for r in p\_mat) == gold\_counter:\r\n return True, f"Matches via {[pred\_cols[i] for i in mapping]}"\r\n return False, "Row tuples do not align across any column mapping."'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382dff10>)])]>
+:   <ListValue: [StructValue([('code', 'gold\_counter = collections.Counter(tuple(r) for r in g\_mat)\r\n for mapping in itertools.product(\*candidates):\r\n if len(set(mapping)) == k:\r\n if collections.Counter(tuple(r[i] for i in mapping) for r in p\_mat) == gold\_counter:\r\n return True, f"Matches via {[pred\_cols[i] for i in mapping]}"\r\n return False, "Row tuples do not align across any column mapping."'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379af67d0>)])]>
 
 ### **4. Wrap the evaluator as an ADK custom metric**
 
@@ -260,7 +258,7 @@ The `semantic_sql_result_match` function checks the score and sets `EvalStatus`.
 The following code shows a sample implementation to wrap the evaluator as an ADK custom metric in `nl2sql_custom_metric.py`:
 
 code\_block
-:   <ListValue: [StructValue([('code', 'def \_extract\_rows(inv: Invocation) -> list[dict[str, Any]]:\r\n for resp in reversed(get\_all\_tool\_responses(inv.intermediate\_data)):\r\n if resp.name == "execute\_sql\_query" and resp.response:\r\n return resp.response.get("rows", [])\r\n return []\r\n\r\ndef semantic\_sql\_result\_match(\r\n eval\_metric: EvalMetric,\r\n actual\_invocations: list[Invocation],\r\n expected\_invocations: list[Invocation] | None = None,\r\n conversation\_scenario: ConversationScenario | None = None,\r\n) -> EvaluationResult:\r\n """ADK custom metric entry point registered via custom\_metrics in eval\_config.json."""\r\n del eval\_metric, conversation\_scenario\r\n evaluator = SemanticSQLEvaluator(precision=4)\r\n results = []\r\n for actual, expected in zip(actual\_invocations, expected\_invocations or []):\r\n matched, \_ = evaluator.evaluate(\_extract\_rows(expected), \_extract\_rows(actual))\r\n score = 1.0 if matched else 0.0\r\n status = EvalStatus.PASSED if score == 1.0 else EvalStatus.FAILED\r\n results.append(PerInvocationResult(actual\_invocation=actual, expected\_invocation=expected, score=score, eval\_status=status))\r\n if not results:\r\n return EvaluationResult()\r\n overall = sum(r.score for r in results) / len(results)\r\n return EvaluationResult(overall\_score=overall, overall\_eval\_status=EvalStatus.PASSED if overall == 1.0 else EvalStatus.FAILED, per\_invocation\_results=results)'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382dca50>)])]>
+:   <ListValue: [StructValue([('code', 'def \_extract\_rows(inv: Invocation) -> list[dict[str, Any]]:\r\n for resp in reversed(get\_all\_tool\_responses(inv.intermediate\_data)):\r\n if resp.name == "execute\_sql\_query" and resp.response:\r\n return resp.response.get("rows", [])\r\n return []\r\n\r\ndef semantic\_sql\_result\_match(\r\n eval\_metric: EvalMetric,\r\n actual\_invocations: list[Invocation],\r\n expected\_invocations: list[Invocation] | None = None,\r\n conversation\_scenario: ConversationScenario | None = None,\r\n) -> EvaluationResult:\r\n """ADK custom metric entry point registered via custom\_metrics in eval\_config.json."""\r\n del eval\_metric, conversation\_scenario\r\n evaluator = SemanticSQLEvaluator(precision=4)\r\n results = []\r\n for actual, expected in zip(actual\_invocations, expected\_invocations or []):\r\n matched, \_ = evaluator.evaluate(\_extract\_rows(expected), \_extract\_rows(actual))\r\n score = 1.0 if matched else 0.0\r\n status = EvalStatus.PASSED if score == 1.0 else EvalStatus.FAILED\r\n results.append(PerInvocationResult(actual\_invocation=actual, expected\_invocation=expected, score=score, eval\_status=status))\r\n if not results:\r\n return EvaluationResult()\r\n overall = sum(r.score for r in results) / len(results)\r\n return EvaluationResult(overall\_score=overall, overall\_eval\_status=EvalStatus.PASSED if overall == 1.0 else EvalStatus.FAILED, per\_invocation\_results=results)'), ('language', 'lang-py'), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379af52d0>)])]>
 
 ### **5. Register the custom metric**
 
@@ -269,21 +267,21 @@ To register the `semantic_sql_result_match` metric inside your `eval_config.json
 The following code shows a sample implementation to register the custom metric in `eval_config.json`:
 
 code\_block
-:   <ListValue: [StructValue([('code', '{\r\n "criteria": {\r\n "tool\_trajectory\_avg\_score": {\r\n "threshold": 1.0,\r\n "match\_type": "IN\_ORDER",\r\n "ignore\_args": true\r\n },\r\n "semantic\_sql\_result\_match": 1.0,\r\n "rubric\_based\_final\_response\_quality\_v1": {\r\n "threshold": 0.8,\r\n "judge\_model\_options": {\r\n "judge\_model": "gemini-2.5-flash"\r\n },\r\n "rubrics": [\r\n {\r\n "rubric\_id": "accurate\_and\_helpful\_summary",\r\n "rubric\_content": {\r\n "text\_property": "The response accurately summarizes the returned SQL rows, and any extra columns provide relevant user context."\r\n }\r\n }\r\n ]\r\n }\r\n },\r\n "custom\_metrics": {\r\n "semantic\_sql\_result\_match": {\r\n "code\_config": {\r\n "name": "nl2sql\_custom\_metric.semantic\_sql\_result\_match"\r\n },\r\n "description": "Evaluates semantic equivalence between gold and predicted SQL result sets."\r\n }\r\n }\r\n}'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382de8d0>)])]>
+:   <ListValue: [StructValue([('code', '{\r\n "criteria": {\r\n "tool\_trajectory\_avg\_score": {\r\n "threshold": 1.0,\r\n "match\_type": "IN\_ORDER",\r\n "ignore\_args": true\r\n },\r\n "semantic\_sql\_result\_match": 1.0,\r\n "rubric\_based\_final\_response\_quality\_v1": {\r\n "threshold": 0.8,\r\n "judge\_model\_options": {\r\n "judge\_model": "gemini-2.5-flash"\r\n },\r\n "rubrics": [\r\n {\r\n "rubric\_id": "accurate\_and\_helpful\_summary",\r\n "rubric\_content": {\r\n "text\_property": "The response accurately summarizes the returned SQL rows, and any extra columns provide relevant user context."\r\n }\r\n }\r\n ]\r\n }\r\n },\r\n "custom\_metrics": {\r\n "semantic\_sql\_result\_match": {\r\n "code\_config": {\r\n "name": "nl2sql\_custom\_metric.semantic\_sql\_result\_match"\r\n },\r\n "description": "Evaluates semantic equivalence between gold and predicted SQL result sets."\r\n }\r\n }\r\n}'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa379b4e450>)])]>
 
 In your evaluation set file (`nl2sql.evalset.json`), each test case records the user prompt, the expected `execute_sql_query` tool call and its gold-standard `tool_responses` rows, and the reference natural-language answer.
 
 The following code shows a sample implementation to define your evaluation set in `nl2sql.evalset.json`:
 
 code\_block
-:   <ListValue: [StructValue([('code', '{\r\n "eval\_set\_id": "nl2sql\_eval\_suite",\r\n "eval\_cases": [\r\n {\r\n "eval\_id": "sales\_revenue\_na\_alias\_case",\r\n "conversation": [\r\n {\r\n "invocation\_id": "turn-1",\r\n "user\_content": {\r\n "parts": [{"text": "Show product sales revenue for FY25 in the NA region."}],\r\n "role": "user"\r\n },\r\n "final\_response": {\r\n "parts": [{"text": "In NA for FY25, Photon Blaster generated $150,000 and Gravity Boots generated $220,000."}],\r\n "role": "model"\r\n },\r\n "intermediate\_data": {\r\n "tool\_uses": [\r\n {\r\n "id": "call-1",\r\n "name": "execute\_sql\_query",\r\n "args": {"sql": "SELECT prod\_name, prod\_sale\_rev\_fy25 FROM sales WHERE region = \'NA\';"}\r\n }\r\n ],\r\n "tool\_responses": [\r\n {\r\n "id": "call-1",\r\n "name": "execute\_sql\_query",\r\n "response": {\r\n "rows": [\r\n {"prod\_name": "Photon Blaster", "prod\_sale\_rev\_fy25": 150000},\r\n {"prod\_name": "Gravity Boots", "prod\_sale\_rev\_fy25": 220000}\r\n ]\r\n }\r\n }\r\n ]\r\n }\r\n }\r\n ]\r\n }\r\n ]\r\n}'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382df9d0>)])]>
+:   <ListValue: [StructValue([('code', '{\r\n "eval\_set\_id": "nl2sql\_eval\_suite",\r\n "eval\_cases": [\r\n {\r\n "eval\_id": "sales\_revenue\_na\_alias\_case",\r\n "conversation": [\r\n {\r\n "invocation\_id": "turn-1",\r\n "user\_content": {\r\n "parts": [{"text": "Show product sales revenue for FY25 in the NA region."}],\r\n "role": "user"\r\n },\r\n "final\_response": {\r\n "parts": [{"text": "In NA for FY25, Photon Blaster generated $150,000 and Gravity Boots generated $220,000."}],\r\n "role": "model"\r\n },\r\n "intermediate\_data": {\r\n "tool\_uses": [\r\n {\r\n "id": "call-1",\r\n "name": "execute\_sql\_query",\r\n "args": {"sql": "SELECT prod\_name, prod\_sale\_rev\_fy25 FROM sales WHERE region = \'NA\';"}\r\n }\r\n ],\r\n "tool\_responses": [\r\n {\r\n "id": "call-1",\r\n "name": "execute\_sql\_query",\r\n "response": {\r\n "rows": [\r\n {"prod\_name": "Photon Blaster", "prod\_sale\_rev\_fy25": 150000},\r\n {"prod\_name": "Gravity Boots", "prod\_sale\_rev\_fy25": 220000}\r\n ]\r\n }\r\n }\r\n ]\r\n }\r\n }\r\n ]\r\n }\r\n ]\r\n}'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa3785a5950>)])]>
 
 ### **6. Run the custom metric in ADK**
 
 Assuming that your ADK agent module (my\_nl2sql\_agent) exposes an `execute_sql_query(sql: str) -> dict` tool that returns a`{"rows": [...]}`, you can run the complete three-layer evaluation suite from your terminal by using the `adk eval` CLI command.
 
 code\_block
-:   <ListValue: [StructValue([('code', 'PYTHONPATH=. adk eval my\_nl2sql\_agent nl2sql.evalset.json \\\r\n --config\_file\_path eval\_config.json \\\r\n --print\_detailed\_results'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7ff4382ded90>)])]>
+:   <ListValue: [StructValue([('code', 'PYTHONPATH=. adk eval my\_nl2sql\_agent nl2sql.evalset.json \\\r\n --config\_file\_path eval\_config.json \\\r\n --print\_detailed\_results'), ('language', ''), ('caption', <wagtail.rich\_text.RichText object at 0x7fa3784ee890>)])]>
 
 ## **Next steps**
 

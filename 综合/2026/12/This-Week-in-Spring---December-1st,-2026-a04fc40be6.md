@@ -2,15 +2,13 @@
 title: "This Week in Spring - December 1st, 2026"
 source: "Spring Blog"
 category: "综合"
-score: 62
+score: 60
 published: "2026-12-01T08:00:00+08:00"
 link: "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026"
-tags: ["Spring AI 2.1", "ChatClient", "Java"]
+tags: ["Spring AI 2.1", "Java", "周报"]
 ---
 
 # This Week in Spring - December 1st, 2026
-
-Spring周报汇总，提及Spring AI 2.1为Java开发者带来ChatClient、RAG、工具调用与MCP支持。
 
 [阅读原文](https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026)
 
