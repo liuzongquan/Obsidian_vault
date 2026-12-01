@@ -1,0 +1,20 @@
+---
+title: "PeriUn: Enhancing Unlearning by Selectively Forgetting Peripheral Samples"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 75
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.39443"
+tags: ["PeriUn", "机器遗忘", "隐私"]
+---
+
+# PeriUn: Enhancing Unlearning by Selectively Forgetting Peripheral Samples
+
+提出仅遗忘决策边界附近样本的选择性遗忘策略，Tug-of-War分数提升22点。
+
+[阅读原文](https://arxiv.org/abs/2611.39443)
+
+## 内容
+
+arXiv:2611.39443v1 Announce Type: cross
+Abstract: Once trained, neural networks memorize information in diffusely encoded parameters, making it difficult to forget in support of the right to be forgotten. Unlearning aims to remove the influence of data, with performance measured against a retrained model that excludes the data. However, understanding the behavior of gold-standard retraining remains underexplored. We compare original and retrained models and observe that most prediction changes occur in peripheral samples near decision boundaries. Consequently, we propose PeriUn, a selective strategy that unlearns only peripheral samples to mimic retrained model behavior with minimal disruption, unlike prior works that remove the entire request. Combined with the Random Label based method, PeriUn significantly improves both generalization and privacy metrics. Specifically, on TinyImageNet with VGG16, PeriUn increases the Tug-of-War score by 22 points compared to the strongest. Besides, the MIA gap score surpasses the state-of-the-art method, improving by 8.7 points after applying PeriUn. Further analyses confirm that PeriUn better preserves the feature space and aligns closely with the retrained model.

@@ -1,0 +1,20 @@
+---
+title: "Calibrate to the Clock, Not to FLOPs: Token Reduction Schedules for Vision Transformers"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 78
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.41038"
+tags: ["CalToR", "Token缩减", "ViT加速"]
+---
+
+# Calibrate to the Clock, Not to FLOPs: Token Reduction Schedules for Vision Transformers
+
+提出CalToR，按GPU、批大小和吞吐目标搜索ViT token缩减调度，实测吞吐下提升精度。
+
+[阅读原文](https://arxiv.org/abs/2611.41038)
+
+## 内容
+
+arXiv:2611.41038v1 Announce Type: new
+Abstract: Vision Transformers (ViTs) are commonly sped up by removing tokens at inference. Most methods fix the policy in advance, for example by merging a constant number of tokens per block, and ignore what the reduction costs on the target hardware. A reduction that lowers FLOPs can therefore fail to cut wall-clock latency, especially at small batch sizes or in late blocks, where computing statistics, matching, sorting and gathering can take longer than the time saved. We present CalToR, which designs token-reduction schedules for frozen ViTs. Given a model, a GPU, a batch size and a throughput target, CalToR chooses which operator to apply, in which block, and how many tokens to remove. It first measures a latency with the fixed and per-token cost of each operator, then measures the damage each reduction does to the predictions of the unreduced model. A greedy Lagrangian allocation builds candidate schedules under the time budget, and a refinement stage improves the best ones. Where prior methods rely on a single operator, CalToR searches jointly over merging, pruning and proportional-probability sampling and models how their effects interact. It returns one static schedule per GPU and batch size. At equal measured throughput on a GH200 at batch 256, CalToR gains a median of 1.05 pp top-1 over ToMe and 1.70 pp over PiToMe, without retraining or fine-tuning.

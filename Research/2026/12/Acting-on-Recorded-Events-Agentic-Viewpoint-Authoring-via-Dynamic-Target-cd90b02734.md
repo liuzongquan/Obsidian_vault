@@ -1,0 +1,20 @@
+---
+title: "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 79
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.40544"
+tags: ["视角编排", "4D世界模型", "拍摄意图"]
+---
+
+# Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction
+
+研究意图驱动视角编排，用动态目标接地与几何复核生成新机位，并发布4D-FilmIntent。
+
+[阅读原文](https://arxiv.org/abs/2611.40544)
+
+## 内容
+
+arXiv:2611.40544v1 Announce Type: new
+Abstract: 4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. We study intent-driven viewpoint authoring, in which users take a monocular recording and a filming instruction as input and produce a camera trajectory with a new video of the same event. In our pipeline, an agent grounds each stage of the instruction in dynamic targets tracked through the recording. At each key moment, it specifies what the camera should follow and where it should aim, then inspects candidate views to select a composition. After a compiler connects the selected views, a geometric reviewer projects the same targets through the camera sequence to identify where framing breaks between key moments. When the observations support a correction, the system adjusts the camera controls and rechecks the trajectory before synthesis. What's more, we introduce 4D-FilmIntent, a benchmark of 160 videos with a corresponding explicit filming-intent task for each scene, with evaluation centered on task fulfillment and synthesized video quality. Experiments show that our method fulfills filming intent much better than the evaluated baselines while maintaining competitive video quality.

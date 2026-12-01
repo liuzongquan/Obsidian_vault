@@ -1,0 +1,20 @@
+---
+title: "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 84
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.41696"
+tags: ["Platonic", "多模态推理", "JEPA"]
+---
+
+# Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data
+
+提出Platonic Reasoning，无需配对数据即可让语言模型推理新模态，10对样本下优于Qwen3.8等VLM。
+
+[阅读原文](https://arxiv.org/abs/2611.41696)
+
+## 内容
+
+arXiv:2611.41696v1 Announce Type: new
+Abstract: Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasoning needs four ingredients: a frozen encoder of the modality, the {\em anchor}, unpaired text about the modality, a generalist language model, and a few pairs. We prove that the anchor bounds how well any text encoder can align with it, and that every anchor admits a \emph{Platonic JEPA} that reaches this bound, trained on text alone with \emph{Platonic views}. \emph{Platonic View Search} (PVS) finds these views automatically: our 109M-parameter Platonic JEPA, trained on Wikipedia alone, aligns with DINOv2 better than language models of up to 284B parameters. One linear map aligns the anchor with the Platonic JEPA and enables retrieval from text. Two recipes turn this alignment into reasoning: a language model fine-tuned on text alone to decode Platonic JEPA embeddings, or in-context learning with no training. With only 10 pairs, Platonic Reasoning answers blind open questions about physical simulations far better than the latest open-weight vision--language models (VLMs), Qwen3.8 and Gemma~4, even when these VLMs are fine-tuned on the same pairs, and the gap grows when the anchor chooses which samples to label. Platonic Reasoning also leads on the dynamics of single runs and captions sleep EEG and simulations better than the best fine-tuned VLM, opening a path to reason in language about the modalities of science that will never be paired with text.

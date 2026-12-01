@@ -1,0 +1,20 @@
+---
+title: "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.41168"
+tags: ["地震信号处理", "工业AI", "综述"]
+---
+
+# Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions
+
+综述2012至2026年AI在地震信号处理中的进展，提出波形关系驱动的设计原则。
+
+[阅读原文](https://arxiv.org/abs/2611.41168)
+
+## 内容
+
+arXiv:2611.41168v1 Announce Type: new
+Abstract: Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by each processing task. We review advances in data-driven AI from 2012 to 2026 across trace interpolation, source deblending, multiple attenuation, noise attenuation, and first-break picking. Across these tasks, the quantities being estimated and the available reference data shape both supervision and evaluation; under a common 50% random missing-trace protocol, top-three interpolation methods show no overlap between synthetic and field data. Because agreement with training labels or aggregate benchmark scores does not ensure preservation of reflection phase, bandwidth, or directional amplitudes, input organization, wavefield representation, and learning objectives should be developed jointly around the wavefield relationships needed for subsequent processing and interpretation. Gather5D illustrates these design choices in five-dimensional regularization through target-conditioned selection of acquired traces and self-supervised training across multiple gap geometries. Multi-gap training improves synthetic waveform recovery over random withholding, while field results show reflections extending across an offset gap in prestack gathers and corresponding events in consistently processed stacks. We identify physics-informed multidimensional learning, open benchmarks spanning acquisition to interpretation, transferable foundation models, and AI agents with traceable processing decisions as priorities for industrial seismic AI.

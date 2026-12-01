@@ -1,0 +1,20 @@
+---
+title: "PHASE: Pairing History and Anchoring Surgical Evidence for Vision Language Video Understanding"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 79
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.40620"
+tags: ["PHASE", "手术视频VLM", "历史锚定"]
+---
+
+# PHASE: Pairing History and Anchoring Surgical Evidence for Vision Language Video Understanding
+
+提出PHASE，将干净与扰动历史配对训练手术视频VLM，提升烟雾等历史损坏下的阶段识别。
+
+[阅读原文](https://arxiv.org/abs/2611.40620)
+
+## 内容
+
+arXiv:2611.40620v1 Announce Type: new
+Abstract: Temporal experts can give surgical vision-language models (VLMs) phase evidence distilled from preceding video, but this evidence is only as reliable as the history behind it. Smoke, recording gaps and segment boundaries routinely leave that history stale, mismatched or missing, and a corrupted history can mislead the expert more than having no history at all. We observe that such failures never change the current clip or its phase label. Building on this invariance, PHASE anchors training on each clip--label pair and pairs true with disturbed histories at two stages. A History-aware Phase Expert learns to predict the same label under both histories, and the VLM is adapted on case-isolated expert scores that present every clip under both conditions. On CholecT50, PHASE achieves the highest accuracy and case-averaged F1 among temporal, expert-only and image-only VLM baselines, reaching 75.21% F1 on clean and 71.33% on synthetic-smoke inputs. Matched retraining identifies paired expert training as the largest contributor and shows that per-window pairing outperforms globally balanced exposure. The trained recognizer also keeps its predictions when history is removed or replaced at inference. Anchoring on the invariant clip thus turns unreliable history from a deployment hazard into a training signal.

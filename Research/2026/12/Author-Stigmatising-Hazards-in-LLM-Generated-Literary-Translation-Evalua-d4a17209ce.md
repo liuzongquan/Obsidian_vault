@@ -1,0 +1,20 @@
+---
+title: "Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 78
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.39099"
+tags: ["文学翻译", "丹美", "修辞静默提示"]
+---
+
+# Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV
+
+提出Danmei-EPV基准与修辞静默提示，使LLM文学翻译的声音塌陷减少27.4%、内涵扁平化减少19.6%。
+
+[阅读原文](https://arxiv.org/abs/2611.39099)
+
+## 内容
+
+arXiv:2611.39099v1 Announce Type: new
+Abstract: LLM translation is becoming a common way for English-language readers to read non-Western literature. In this setting, the source author can be stigmatised through accumulated translation choices that standard MT metrics do not detect, and NLP currently has no vocabulary for this class of harm. Humanities scholarship documents this process for Chinese danmei author Mo Xiang Tong Xiu (MXTX), whose novels and fan-translated public statements circulate widely in Anglophone fandom. Under China's censorship of queer content, MXTX writes pseudonymously and hedges her public statements. However, Anglophone anti-fans read this survival strategy as suspicious evasion. In this paper, we study whether LLM-based translations reproduce the translation choices underlying this stigmatisation. To this end, we operationalise three measurable hazards, namely voice collapse, connotation flattening, and hedging erasure. We introduce Danmei-EPV, a 412-item benchmark double-annotated by professional literary translators, and evaluate eight LLMs in four prompting conditions against a 2,000-sentence GuoFeng-Webnovel reference. We observe that every model exhibits all hazards at non-trivial rates, 5 to 6 times higher than on the GuoFeng reference. Furthermore, newer high-capacity models optimised for fluent English flatten connotation more than smaller older models. This suggests that optimising for English fluency can trade off against source rhetoricity. Finally, we propose rhetorical-silence prompting, a lightweight inference-time intervention that reduces voice collapse by 27.4% and connotation flattening by 19.6% without retraining.

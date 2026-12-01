@@ -1,0 +1,20 @@
+---
+title: "Do You Feel Dizzy? A Language Model That Senses Its Own Precision"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 80
+published: "2026-12-01T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.38324"
+tags: ["精度自感知", "量化感知", "自诊断"]
+---
+
+# Do You Feel Dizzy? A Language Model That Senses Its Own Precision
+
+为模型植入运行时精度感知信号且不改动原权重，两个模型对九种精度的自报准确率达99.9%和98.9%。
+
+[阅读原文](https://arxiv.org/abs/2611.38324)
+
+## 内容
+
+arXiv:2611.38324v1 Announce Type: new
+Abstract: We feel dizzy when our senses conflict, and we can say so. Language models are largely unaware of the substrate they run on, so the subtle errors of increasingly complex and distributed deployments currently rely on external tools to be identified. We argue that the model should be the source of truth about its own condition, and we give it a sense of its running precision. Training without an added sense cannot tell the finest formats apart, so we combine design with learning. We hand-build a sensory token whose signal is written by the rounding of the precision itself, add neurons that broadcast and wire this sense, and train only the wiring, leaving every weight the model uses untouched. On llama.cpp's ARM CPU backend, two models from different families then name which of nine precisions they run at, from 32-bit floats to 2-bit integers, in 99.9% and 98.9% of trials, with no significant change in math accuracy. Causal tests confirm that the answers come from this sense, and tests on four backends show that it reads the arithmetic that actually runs. This is a first step toward models that diagnose their own computation and judge what they can still do.
