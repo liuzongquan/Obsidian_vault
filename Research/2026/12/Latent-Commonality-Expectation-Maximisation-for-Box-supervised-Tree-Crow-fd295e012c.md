@@ -1,0 +1,20 @@
+---
+title: "Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 75
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2609.26549"
+tags: ["LACE", "树冠分割", "框监督"]
+---
+
+# Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation
+
+提出框监督的潜共性期望最大化模块，从DINOv3特征蒸馏树冠外观，900张框标注即超过用约4.2千多边形标注训练的Mask R-CNN。
+
+[阅读原文](https://arxiv.org/abs/2609.26549)
+
+## 内容
+
+arXiv:2609.26549v2 Announce Type: replace
+Abstract: Individual tree crown segmentation from aerial imagery yields tree-level inventories of woody vegetation, underpinning carbon stock estimation, biodiversity assessment and restoration monitoring at landscape scale. However, existing models are predominantly trained on dense-canopy forest imagery and degrade in savannas and drylands, where tree crowns are sparse, of variable appearance, and underrepresented in annotated benchmarks. We introduce LACE (LAtent Commonality Expectation-maximisation), a box-supervised instance segmentation model for very-high-resolution (0.1 m/px) aerial imagery. Its novel decoder-free module learns crown appearance from the commonality of embeddings across training boxes, contrasted against their surroundings. This approach distils a latent "treeness" from the feature space of a frozen DINOv3-web Vision Transformer (ViT-L/16) encoder to derive masks from the boxes of a DINO-DETR detector. On the multi-biome OAM-TCD holdout test set, LACE trained on 900 box-annotated images outperforms the OAM-TCD authors' Mask R-CNN trained on ~4.2k polygon-annotated images (mask average precision, AP50, 0.714 vs 0.648) with an estimated 14x fewer annotator-hours, as well as the strongest evaluated box-supervised baseline, BoxTeacher (0.664). It also leads every model evaluated on 236 unseen sparse-canopy tiles (0.743 vs BoxTeacher's 0.721) and, given identical boxes, its module outperforms the mask-pretrained Segment Anything Model 3 (0.714 vs 0.701). LACE demonstrates that accurate tree crown segmentation no longer requires polygon masks, opening crown mapping to sparse-canopy landscapes where annotated datasets remain scarce.

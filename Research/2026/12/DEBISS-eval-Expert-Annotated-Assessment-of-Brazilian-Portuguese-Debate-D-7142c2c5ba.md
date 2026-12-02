@@ -1,0 +1,20 @@
+---
+title: "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 73
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.01856"
+tags: ["DEBISS-eval", "葡萄牙语辩论", "LLM评估"]
+---
+
+# DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation
+
+发布巴西葡萄牙语辩论专家标注评测基准，三个商用LLM在最佳配置下胜者准确率0.69、排名相关最高0.74。
+
+[阅读原文](https://arxiv.org/abs/2612.01856)
+
+## 内容
+
+arXiv:2612.01856v1 Announce Type: cross
+Abstract: This study addresses the automated assessment of debater performance in Brazilian Portuguese semi-structured academic debates. We introduce DEBISS-eval, an expert-annotated benchmark built upon the DEBISS corpus of 16 classroom debates, addressing the scarcity of evaluation resources for spoken debate data and for languages other than English. Five independent expert judges with backgrounds in Linguistics evaluated each debater across nine criteria, including argumentation, coherence, persuasion, engagement, and adaptability, achieving moderate to good inter-annotator agreement (ICC(2,k) = 0.806, ICC(3,k) = 0.915). Using this benchmark, we evaluate three commercial LLMs (GPT-4o, Gemini 2.5 Flash, and Claude Opus 4) across four instruction configurations ranging from unconstrained to rubric-based, with each condition repeated three times (576 API calls). The best configurations achieve Winners Accuracy of 0.69 and rank correlations up to $\rho = 0.74$ against expert consensus rankings, with LLM assessments aligning more closely with participant self-evaluations than with expert judgments. Instruction design showed a more pronounced effect on assessment quality than model selection, with the contrast between event-based and rubric-based approaches yielding the only statistically significant differences. Intra-run consistency analysis further revealed that commercial LLM APIs do not produce fully deterministic outputs even at zero temperature (mean intra-run $\tau = 0.83$). These findings underscore the potential of LLMs as auxiliary tools for debate assessment while highlighting the importance of instruction design and the need for evaluation resources beyond English.

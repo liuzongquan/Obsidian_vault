@@ -1,0 +1,20 @@
+---
+title: "Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 73
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2610.40533"
+tags: ["小型语言模型", "扩散LM", "葡萄牙语"]
+---
+
+# Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese
+
+教程在单张消费GPU从零训练葡萄牙语自回归与掩码扩散语言模型，并给出评估协议与缺陷清单。
+
+[阅读原文](https://arxiv.org/abs/2610.40533)
+
+## 内容
+
+arXiv:2610.40533v2 Announce Type: replace
+Abstract: Building a language model of one's own no longer requires a data centre. This tutorial trains one from scratch, tokenizer included, on one consumer GPU, and shows how to tell whether it is good for the tasks of a specialist domain. It proposes no new method. It releases a tested Python package and two notebooks in Brazilian Portuguese with autoregressive and masked diffusion generation on one network, a preregistered comparison protocol, legal tasks built from text alone with a Kneser-Ney floor and public yardsticks, reference numbers for models of 11 to 12M parameters, and a catalogue of defects that only measurement revealed. On Brazilian prose and federal laws, at minutes per run, the autoregressive mode peaks at 64 epochs over the same text and then memorises it, while masked diffusion improves up to 256. At their best points on test, the diffusion bound exceeds the autoregressive likelihood by 0.06 bits per byte, within the preregistered minimum effect. On held-out laws and on acts published after training, the model ties a 6-gram floor in likelihood on the same windows, and it loses to the floor at continuing those acts. It beats the floor at detecting tampered text, and fills cross-references more often than the floor and public models of 160M and 630M parameters, only in decrees, a genre absent from training, where those scorers stay near or below chance, and in filling the blank only when each group weighs the same, since per item it ties the 630M model. On laws, the public models, trained with about 5x10^2 to 10^5 times its compute, lead in tampered text and continuation. The blind human reading is preregistered and not part of this version.

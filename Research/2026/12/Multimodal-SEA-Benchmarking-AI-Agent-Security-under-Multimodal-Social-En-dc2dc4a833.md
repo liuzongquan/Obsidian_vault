@@ -1,0 +1,20 @@
+---
+title: "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks"
+source: "arXiv Papers(cs.CL)"
+category: "Research"
+score: 81
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.08281"
+tags: ["Agent安全", "社会工程", "多模态攻击"]
+---
+
+# Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks
+
+发布Multimodal-SEA多模态社会工程Agent安全基准，七款模型攻击成功率7.1%至34.5%。
+
+[阅读原文](https://arxiv.org/abs/2611.08281)
+
+## 内容
+
+arXiv:2611.08281v2 Announce Type: replace
+Abstract: Personal AI agents face social engineering attacks supported by forged multimodal content, but existing evaluations mainly focus on text-based dialogue, leaving their intrinsic security under such attacks insufficiently studied. We introduce Multimodal-SEA, an interactive benchmark comprising 608 expert-designed tasks grounded in real-world fraud cases, covering 14 domains and 152 attack scenarios with prepared multimodal content. The tasks span four difficulty levels and reflect the distinct social and cultural contexts of Chinese and English environments. Agents inspect content, verify requests, and execute actions in simulated applications, with attack outcomes grounded in verifiable tool execution logs. To enable controlled red teaming of personal agents, we design a multimodal attack harness that integrates task information, attack progression control, and multimodal content construction to evaluate their intrinsic security against adaptive social engineering attacks in simulated environments. Evaluating seven widely used multimodal models across six dimensions reveals that all are vulnerable, with attack success rates of 7.1% to 34.5%. Adding multimodal content increases attack success from 19.9% to 29.2%, despite increased proactive verification coverage. Stronger safety instructions reduce attack success without improving recognition of deceptive multimodal content, while lower attack success rates for some models accompany excessive refusal of legitimate requests.

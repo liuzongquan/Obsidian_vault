@@ -1,0 +1,20 @@
+---
+title: "Simply Stabilizing the Loop via Fully Looped Transformer"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2605.18797"
+tags: ["FLT", "循环架构", "稳定训练"]
+---
+
+# Simply Stabilizing the Loop via Fully Looped Transformer
+
+提出全循环Transformer FLT，在12次循环下稳定训练，6循环设置下游准确率相对提升14.9%。
+
+[阅读原文](https://arxiv.org/abs/2605.18797)
+
+## 内容
+
+arXiv:2605.18797v4 Announce Type: replace-cross
+Abstract: Scaling model performance typically requires increasing model size. Looped Transformer (LT) offers a parameter-efficient alternative by repeatedly reusing the same Transformer blocks, converting additional computation into performance gains without increasing the parameter count or context length. However, increasing the number of loop iterations makes LT increasingly difficult to optimize, often leading to gradient oscillation, residual explosion, and training collapse. We propose the Fully Looped Transformer (FLT), a simple, parameter-free redesign that addresses these problems without adding learnable parameters or imposing specially designed optimization constraints. FLT combines a Fully Looped Architecture, which exposes the recurrent state to every layer, with Attention Injection, which controls recurrent information flow through the existing attention module. These modifications enable FLT to train stably through 12 loops in our tested configurations, while baseline looped models enter high-loss regimes. In the Base-size, 6-loop setting, FLT improves downstream-task accuracy by 14.9\% relative to the original LT. Fixed-loop checkpoint evaluations further show that performance improves as inference depth approaches the trained depth, even without randomized loop-count training, revealing a depth-aware test-time compute interface. Extending this interface beyond the trained range is a promising research direction.

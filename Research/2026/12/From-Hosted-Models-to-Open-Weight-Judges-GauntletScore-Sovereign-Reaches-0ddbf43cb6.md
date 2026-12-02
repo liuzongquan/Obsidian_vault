@@ -1,0 +1,20 @@
+---
+title: "From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 79
+published: "2026-12-02T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.01008"
+tags: ["GauntletScore", "LLM评审", "开放权重"]
+---
+
+# From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact
+
+发布GauntletScore Sovereign，用开放权重评审模型在LLM-AggreFact达79.55。
+
+[阅读原文](https://arxiv.org/abs/2612.01008)
+
+## 内容
+
+arXiv:2612.01008v1 Announce Type: cross
+Abstract: GauntletScore Sovereign 1.0 scored 79.55 balanced accuracy on the full LLM-AggreFact test split (29,320 claims across 11 datasets), the same claims on which its hosted predecessor scored 79.51. Sovereign runs entirely on open-weight models from two U.S. developers, served on one GPU, for organizations that cannot send documents to an outside model service. Its three judges do not all come from the same developer and differ in their task training, and a fixed rule with no fitted weights combines their answers. The build was locked before the first test claim, and the benchmark ran once. The paired difference from the hosted version is +0.04 points (95% document-bootstrap interval -0.76 to +0.83), which is not distinguishable from zero. Under the run's original rule for claims cut off by time limits, the score would have been 79.54. Averaged over the 11 datasets, Sovereign approved fewer unsupported claims (20.61% against 22.83%) and kept fewer supported ones (79.72% against 81.86%). Across all 29,320 claims, it approved 224 fewer unsupported claims and kept 119 more supported ones, and its false-support rate was lower on 8 of the 11 datasets. Every claim received a supported or not-supported verdict from the engine. The highest average listed on the benchmark's leaderboard on 28 November 2026 was 79.5. We release per-claim verdicts and the scripts that reproduce the score and the comparison. The task adapters, the engine and the training data are proprietary and are not released.
