@@ -1,0 +1,51 @@
+---
+title: "Windsurf 3.16.11"
+source: "Windsurf Changelog"
+category: "Developer"
+score: 72
+published: "2026-12-02T08:00:00+08:00"
+link: "https://docs.devin.ai/desktop/changelog#v3-16-11"
+tags: ["Windsurf 3.16", "Devin Local", "浏览器权限"]
+---
+
+# Windsurf 3.16.11
+
+Windsurf 3.16.11更新：管理员可限制应用内浏览器访问站点，Devin Local支持添加文件夹与新标签页操作。
+
+[阅读原文](https://docs.devin.ai/desktop/changelog#v3-16-11)
+
+## 内容
+
+**New**
+
+* Administrators can now limit the [in-app browser](https://docs.devin.ai/desktop/browser) and the Preview tab to approved sites with the [“Browser tab” team setting](https://docs.devin.ai/desktop/browser#admin-controls).
+* Devin Local can now ask to add another folder to your session—such as a git worktree created outside the session’s workspace—via an approval prompt.
+* Right-clicking an in-app link, a session file, or a right-pane tab now includes **Open in new tab** to open it in a window tab.
+* On macOS, right-click selected text in any app and choose **Services → Ask Devin** to open a new session with that text in the chat composer.
+* While reading or scrolling a session’s chat, you can now start typing to focus the message composer automatically without clicking it first.
+
+**Fixed**
+
+* Devin Local now loads system-level skills, rules (`rules/*.md`), and `hooks.json` from the `Devin` [system directory](https://docs.devin.ai/desktop/controls#system-level-files) first and falls back to the legacy `Windsurf` directory per subdirectory or file, instead of reading only the legacy directory and ignoring system rules.
+* Improved Workspace Trust handling when starting or resuming Devin Local sessions.
+* Links in plan files now open only workspace files and `http`, `https`, `mailto`, or `tel` URLs, blocking other URL schemes.
+* Cmd-click (macOS) or Ctrl-click (Windows and Linux) on a session link chip in a chat message now opens that session in a new tab instead of replacing the current session.
+* Typing right after switching session tabs no longer drops the first characters or sends them to the wrong pane.
+* Pasting a message copied from Slack into the chat composer now preserves its formatting.
+* Turning on live follow in a session’s Progress tab now stays enabled when you switch to **New session** and return to the session.
+* Clicking a linked file in a sleeping session’s chat now opens the captured file instead of asking you to wake Devin first.
+* Typing into a session’s computer now follows your keyboard layout instead of sending QWERTY positions with Colemak, Dvorak, or other remapped layouts.
+* The composer now tells you when your organization’s policy blocks voice transcription instead of showing “Failed to transcribe audio. Please try again.”
+* The Browser tab’s Reload button no longer shows a cached copy of a page.
+* Pressing Back on a page that failed to load in the Browser tab no longer alternates between that page and the earlier page.
+* In Editor mode, clicking **Quote in chat** on a file open in an editor tab now opens the Devin panel with the quote in the composer.
+* In Editor mode, Find (`Cmd/Ctrl+F`) in Markdown Preview now finds and highlights matches, and `Cmd/Ctrl+L` adds selected lines to the chat composer.
+* On macOS, clicking an inactive Agents window to bring it forward no longer also clicks the control under the pointer.
+* Opening multiple pull requests in Devin Review tabs no longer hides a tab’s diff view or syncs collapsed and viewed file state across tabs.
+* Local-only members without Cloud session permissions can now create sidebar folders on their device and use **New child session** on a Devin Local session without “Failed to create folder” or “Access denied” errors.
+* The sidebar Done folder now sorts Devin Local and Cloud sessions together chronologically instead of listing all Local sessions after all Cloud sessions.
+* An MCP tool call rejected by a server in a Devin Local session now shows the server’s error message instead of “Failed to connect to MCP server”.
+* Devin Local sessions now convert GIF, WebP, and truncated JPEG images to PNG or JPEG before sending them to models that do not accept those formats directly.
+* On Windows, Claude Code hooks imported with `"shell": "powershell"` now run through PowerShell instead of failing with `exited with code 127`.
+
+Download 3.16.11
