@@ -5,12 +5,12 @@ category: "技术工程"
 score: 76
 published: ""
 link: "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/"
-tags: ["AI Edge Gallery", "端侧ASR", "离线TTS"]
+tags: ["AI Edge Gallery", "端侧ASR", "端侧TTS"]
 ---
 
 # On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery
 
-Google AI Edge Gallery 新增离线端侧语音识别与合成，可与 Gemini Nano、Gemma 4 等端侧小模型组合。
+Google AI Edge Gallery新增离线端侧语音识别与合成，可与Gemini Nano等小模型串联。
 
 [阅读原文](https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/)
 

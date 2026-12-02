@@ -2,15 +2,15 @@
 title: "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 70
+score: 68
 published: ""
 link: "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/"
-tags: ["Agent异常检测", "行为风险", "实操指南"]
+tags: ["Agent异常检测", "实操指南", "Security Command Center"]
 ---
 
 # Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection
 
-手把手演示如何在 Gemini Enterprise Agent Platform 为客服 Agent 配置异常检测并触发主动告警。
+手把手教程：在Gemini Enterprise平台部署示例智能体并配置异常检测告警。
 
 [阅读原文](https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/)
 
