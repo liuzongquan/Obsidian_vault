@@ -2,15 +2,15 @@
 title: "Connecting MongoDB Atlas Managed MCP to AWS Quick: A Step-by-Step Guide"
 source: "MongoDB Blog"
 category: "综合"
-score: 72
-published: "2026-12-02T23:00:04+08:00"
+score: 68
+published: "2026-12-03T05:44:53+08:00"
 link: "https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide"
-tags: ["Atlas MCP", "AWS Quick", "连接器配置"]
+tags: ["Atlas MCP", "AWS Quick", "托管连接器"]
 ---
 
 # Connecting MongoDB Atlas Managed MCP to AWS Quick: A Step-by-Step Guide
 
-MongoDB 官方教程演示如何用最小权限凭证将 Atlas Managed MCP Server 注册为 AWS Quick 自定义连接器并验证连通。
+MongoDB 教程：将 Atlas 托管 MCP 服务器接入 AWS Quick，配置最小权限凭据并验证连接。
 
 [阅读原文](https://www.mongodb.com/company/blog/technical/connecting-atlas-managed-mcp-aws-quick-step-by-step-guide)
 

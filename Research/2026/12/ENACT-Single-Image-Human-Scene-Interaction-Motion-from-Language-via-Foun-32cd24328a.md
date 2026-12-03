@@ -2,19 +2,19 @@
 title: "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration"
 source: "arXiv Papers(cs.CV)"
 category: "Research"
-score: 80
-published: "2026-12-02T13:00:00+08:00"
+score: 75
+published: "2026-12-03T13:00:00+08:00"
 link: "https://arxiv.org/abs/2612.02234"
-tags: ["ENACT", "人体场景交互", "基础模型编排"]
+tags: ["ENACT", "人-场景交互", "单图生成"]
 ---
 
 # ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration
 
-提出免训练流水线ENACT，编排七个冻结基础模型，从单图与文本生成场景感知的人-场景交互动作。
+论文提出免训练流水线 ENACT，用 VLM 编排七个冻结基础模型，从单图与文本生成场景感知人体运动。
 
 [阅读原文](https://arxiv.org/abs/2612.02234)
 
 ## 内容
 
-arXiv:2612.02234v1 Announce Type: new
+arXiv:2612.02234v2 Announce Type: replace
 Abstract: Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods produce only static poses. We propose a training-free pipeline that synthesizes scene-aware human-scene interaction (HSI) motion from a single RGB image and a free-form text prompt, with no HSI-specific training and no pre-scanned 3D scene. The key observation is that every needed capability already exists as a frozen foundation model: the bottleneck is composition, not capability. Our method, ENACT, uses a vision-language model (VLM) for high-level reasoning. The VLM parses the input image and prompt into one structured keyframe per sentence, listing the action verb, the body part, the target object, a six-bin contact yaw, an image-edit prompt, and a foot-grounding flag. The keyframe then drives seven frozen specialists: a monocular 3D model for the scene point cloud, an open-vocabulary segmenter for object localization, a single-view mesh reconstructor for object geometry, an instruction-following image editor for a synthetic interaction image, an image-conditioned human-mesh recoverer for pose initialization, a 2D-grounded 3D contact predictor for object affordance, and a constraint-conditioned motion diffusion model for motion synthesis. Per-keyframe contact poses are optimized under a whole-body diffusion prior, and the motion diffusion model connects successive keyframes into one continuous motion. ENACT achieves the lowest mean and maximum scene penetration and foot sliding among all baselines on a standard HSI benchmark, despite using the least input. It also generalizes to synthetic dataset and in-the-wild phone images, including chained multi-step interactions.
