@@ -2,13 +2,15 @@
 title: "Gemini 4 Hydrogen: a faster model for general purpose robotics"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 87
+score: 85
 published: ""
 link: "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
 tags: ["Gemini 4 Hydrogen", "机器人", "Antigravity"]
 ---
 
 # Gemini 4 Hydrogen: a faster model for general purpose robotics
+
+谷歌发布面向机器人快速高效模型Gemini 4 Hydrogen，并推出Antigravity机器人插件支持仿真与闭环控制。
 
 [阅读原文](https://developers.googleblog.com/gemini-hydrogen-for-robotics/)
 

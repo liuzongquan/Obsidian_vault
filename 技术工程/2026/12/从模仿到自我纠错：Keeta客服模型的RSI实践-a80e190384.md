@@ -2,13 +2,15 @@
 title: "从模仿到自我纠错：Keeta客服模型的RSI实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 88
+score: 84
 published: ""
 link: "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
-tags: ["CARE", "RSI自进化", "客服Agent"]
+tags: ["CARE", "RSI", "客服Agent"]
 ---
 
 # 从模仿到自我纠错：Keeta客服模型的RSI实践
+
+美团开源式披露客服模型RSI闭环CARE，五轮迭代后31B模型Bad Case率从6.42%降至1.97%。
 
 [阅读原文](https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html)
 
