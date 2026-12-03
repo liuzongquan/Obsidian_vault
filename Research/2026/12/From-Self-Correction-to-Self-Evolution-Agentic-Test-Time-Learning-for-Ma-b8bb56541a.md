@@ -1,0 +1,20 @@
+---
+title: "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-12-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.03069"
+tags: ["SC2SE", "测试时学习", "数学推理"]
+---
+
+# From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning
+
+SC2SE在参数冻结下把自我纠错经验蒸馏为技能，平均数学准确率比最强基线高14.3个百分点。
+
+[阅读原文](https://arxiv.org/abs/2612.03069)
+
+## 内容
+
+arXiv:2612.03069v1 Announce Type: new
+Abstract: Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning. With model parameters frozen and without requiring ground-truth answers as learning feedback, SC2SE learns from its own verification and revision experience through four collaborating agents for problem solving, stepwise correction, skill evolution, and role calibration. These agents distill correction experience into skills; role calibration checks each skill's suitability for the solver role before and after skill aggregation, turning diagnoses of existing solutions into actionable guidance for subsequent problem solving. Updated skills guide the next round of problem solving, and new answers undergo further verification and correction, forming a test-time self-evolution loop: correction $\rightarrow$ skill accumulation $\rightarrow$ skill-assisted answering $\rightarrow$ further correction. We conduct same-pool evaluation on four mainstream large language models and five public mathematics datasets. The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines. Together with component comparisons and process case studies, these results support the complementary roles of self-correction and skill accumulation: correction provides experience for skill learning, while accumulated skills support subsequent problem solving and revision.

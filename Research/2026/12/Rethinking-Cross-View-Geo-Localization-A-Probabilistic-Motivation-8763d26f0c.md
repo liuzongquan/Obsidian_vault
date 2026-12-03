@@ -1,0 +1,20 @@
+---
+title: "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 68
+published: "2026-12-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.02623"
+tags: ["ProbInfoNCE", "跨视角定位", "CAV-Geo"]
+---
+
+# Rethinking Cross-View Geo-Localization: A Probabilistic Motivation
+
+论文提出概率动机的ProbInfoNCE与隐变量分解建模，并发布含25.6万街景位置、44万卫星图的CAV-Geo跨视角定位数据集。
+
+[阅读原文](https://arxiv.org/abs/2612.02623)
+
+## 内容
+
+arXiv:2612.02623v1 Announce Type: new
+Abstract: Cross-view geo-localization (CVGL) matches a street-view query, typically a panorama, to a geo-tagged satellite reference image of the same location. Existing methods primarily address the severe viewpoint gap between the two modalities, but pay much less attention to appearance variation caused by weather and daylight. We model a CVGL image as $x=\Phi(z,v,a,\xi)$, where $\Phi$ is an image formation function and $z$ denotes location-preserving content, $v$ viewpoint, $a$ appearance, and $\xi$ residual nuisance. This formulation clarifies the learning objective: preserve information about $z$ while reducing sensitivity to the remaining factors. This probabilistic view motivates ProbInfoNCE, which replaces the shared temperature in InfoNCE with a learned pair-dependent scale to account for sample-dependent ambiguity during training. We also introduce CAV-Geo, a large-scale global dataset with appearance variation, with 256K street-view locations and 440K satellite-view images. CAV-Geo further includes a cross-continental split designed to evaluate out-of-distribution generalization. It is the largest CVGL benchmark with explicit weather and daylight variation, and its cross-continental protocol provides a substantially more challenging evaluation setting than existing standard splits. With the same DINOv3 initialization, ProbInfoNCE improves R@1 over InfoNCE by $5.1\%$ on VIGOR cross-area and $13.6\%$ on CVACT$\rightarrow$CVUSA. Appearance augmentation with dual-matrix training and query-to-query alignment further improves R@1 on original VIGOR cross-area queries by $3.0\%$ relative to ProbInfoNCE trained without appearance augmentation. All percentage gains in this paper are computed as ratios to their stated baselines. Project is available \href{https://zonglinl.github.io/ProbInfoNCE/}{here}.

@@ -1,0 +1,20 @@
+---
+title: "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-12-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.04033"
+tags: ["联邦学习", "乳腺癌", "pCR预测"]
+---
+
+# A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals
+
+在西班牙四家医院部署联邦分割与pCR预测流水线，报告内部验证AUC。
+
+[阅读原文](https://arxiv.org/abs/2612.04033)
+
+## 内容
+
+arXiv:2612.04033v1 Announce Type: cross
+Abstract: Predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC) from pre-treatment breast MRI remains challenging, with reported AUCs of 0.55-0.86 and limited cross-centre validation. Using the FUTURE-ES network, we present a fully automatic federated pipeline deployed across four Spanish hospitals: Hospital Cl\'inic Barcelona (HCB), Hospital Universitari La Fe (HULAFE), Parc Taul\'i (TAULI), and Germans Trias i Pujol (IGTP). Built on an in-house federated learning platform, the system combines federated nnU-Net tumour segmentation with federated pCR classification from clinical and radiomic features. We report practical challenges of real-world deployment, including variable MRI phase counts, heterogeneous hardware performance, and failed federation rounds that did not raise errors and required explicit safeguards. FednnU-Net, not yet converged, achieved a mean internal-validation DSC of 0.671 (n=163), while the combined clinical-radiomic pCR classifier achieved an internal-validation AUC of 0.829 on segmented tumours (n=474: 317 patients from three hospitals, evaluated over 30 seeds of stratified 20% hold-out, plus 157 TAULI patients used only for validation). These results demonstrate the feasibility of decentralized AI for pre-treatment response prediction across hospitals, without claiming clinical validity.

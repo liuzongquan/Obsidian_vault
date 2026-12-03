@@ -1,0 +1,20 @@
+---
+title: "PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 74
+published: "2026-12-03T13:00:00+08:00"
+link: "https://arxiv.org/abs/2611.35713"
+tags: ["PERSTAT", "车载相机去噪", "免训练"]
+---
+
+# PERSTAT: Training-Free Statistical Denoising for Vehicle Cameras with the Smallest Worst-Case Gap across Noise Types
+
+提出免训练统计优化去噪方法PERSTAT，在Boreas 15种噪声条件下最差情况PSNR差距最小，为8.18dB。
+
+[阅读原文](https://arxiv.org/abs/2611.35713)
+
+## 内容
+
+arXiv:2611.35713v2 Announce Type: replace
+Abstract: Deep denoisers achieve high accuracy under the noise they were trained on. However, on a vehicle camera, the noise changes in type and level during a drive. These denoisers can degrade outside their training noise, so covering more conditions requires more data or retraining. We propose PERSTAT, a training-free statistical optimization method that achieves stable, competitive accuracy across noise conditions rather than the best accuracy under one condition. PERSTAT stacks the latest frames into a tensor and measures the noise of the current frame against the past reference, the noise-free frames just before it. It then repairs impulse-corrupted color channels from the intact channels of each pixel, shrinks in closed form the noise along the least-variance color direction of the past frames, and applies total variation bounded by the measured noise. Across 15 noise conditions on Boreas, PERSTAT achieves the smallest worst-case PSNR gap to the best method (8.18 dB), whereas the other 16 methods have gaps of at least 10.54 dB. Experiments on KITTI show that, in front of frozen driving and detection models, PERSTAT preserves the most decisions and detections averaged over Gaussian and impulse noise. Under Gaussian noise alone, however, it detects fewer objects than most learned methods.
