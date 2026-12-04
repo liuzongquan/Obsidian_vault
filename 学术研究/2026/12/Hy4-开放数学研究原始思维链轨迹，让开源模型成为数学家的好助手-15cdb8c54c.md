@@ -1,0 +1,167 @@
+---
+title: "Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手"
+source: "腾讯混元"
+category: "学术研究"
+score: 88
+published: "2026-12-04T11:37:00+08:00"
+link: "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885"
+tags: ["Hy4", "HyProver", "原始思维链"]
+---
+
+# Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手
+
+腾讯混元在140道数学开放问题上评测模型，Hy4 解决65年几何难题并公开全部原始思维链轨迹、开源 HyProver。
+
+[阅读原文](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885)
+
+## 内容
+
+腾讯混元 2026-12-04 11:37 广东
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=b4ebd2bc&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F7avdgR0YVzL2Ynodxe4vZZBTqicVowdIs8YQXRWFRf66ZMvBp2iaLVKXfutNqUicBzUCCkKztjLms1FZL6NZGs976YtKz60oia8FrwrBHQPt3dE%2F0%3Fwx_fmt%3Djpeg)
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=25739cd2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_png%2F7avdgR0YVzJzj7tEnOGibBCSPNyT30XOePtD6U50FsdUDXXH4pf7EiadBV0rFqAVxssmArGUXpwKLWuHSXjpYxrcLTMTcZvVrk97nsVYQHRpk%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+大模型已经开始给出颠覆性的数学成果。截至目前，前沿闭源模型已经攻克了两个千禧年大奖难题，包括 Navier–Stokes 方程与黎曼猜想。然而，这些成果都依赖前沿厂商的内部模型，外界无从得知模型的思维过程，以及借助了怎样的智能体集群。公众能够使用的 GPT 与 Claude 前沿模型同样具备解决一些数学难题的能力，但它们的权重并不公开，数学家无法通过思维链（CoT）看出模型是如何思考的，更无从探究其中的机理。
+
+我们希望**开源模型也能成为数学家的好助手**。我们认为，数学开放问题是衡量模型数学研究能力以及智力的理想试金石。因为答案尚不存在，也就不存在评测泄漏。为此，我们从论文中筛选，并结合专家意见，整理出了**140 道被明确提出但尚未解决的开放问题**，涵盖几何、分析、代数、数论、组合、图论与理论计算机等方向。这些问题覆盖了从小众开放问题到专门领域中的知名难题各个难度梯级，能有效评估模型解决开放数学问题的能力。
+
+我们评测了闭源前沿模型 GPT-6.1 Sol 及其上一代 GPT-5.6 Sol，开源模型 Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash、以及国产模型 Qwen4-Max 与 GLM-5.4。结果显示，GPT-6.1 Sol 优势明显：单次通过率（pass@1）遥遥领先，每轮成本却只有 1.55 美元，在价格与性能上同时优于所有国产模型；GPT-5.6 Sol、Kimi K3.1 Pro、Hy4、DeepSeek V4.1 Flash 四个模型则大致落在同一条成本—性能曲线上，成本越高，通过率也越高。
+
+值得一提的是，Hy4 在几何断层学中一个有 65 年历史的重要问题上取得了重大突破。1961 年，Hammer 问**需要多少张 X 射线，才能唯一确定一个凸体**[1]。1983 年 Falconer 与 Gardner 各自独立证明，只要两个点源的连线穿过平面凸体，两个定向 X 射线就足以确定它。剩下的情形，即两个点源的连线完全落在平面凸体之外的情形，一直悬而未决。Hy4 在 8 次尝试中的 7 次都诚实地承认没有做出来，但剩下的 1 次完整解决了该问题。
+
+在此基础上，Hy4 加上我们研发的用于数学证明的多智能体系统 HyProver 彻底解决了该问题一般维数和更广的  阶弦函数版本。除此之外，Hy4 也在移流扩散方程正则性、反应扩散方程动力学与量子哈密顿量复杂性等领域取得了重要进展。
+
+我们相信，开放是数学研究的本质要求。因此，我们希望通过这篇博客完整展示前沿模型实验室探索数学开放问题的全过程。为此，我们公开了 Hy4 在 52 道做出来题目上的**全部原始思维链轨迹**[2]，既包括成功的尝试，也包括失败的尝试；我们也开源了**HyProver**[3]，它接入 Hy4 额外解决了 13 道问题。我们希望以更开放、更真诚的方式，与数学界一同探索未知领域。
+
+**评测结果**
+
+评测集包含 140 道真实的数学开放问题，覆盖几何、分析、代数、数论、组合、图论与理论计算机等方向，和从小众开放问题到专门领域中的知名难题各个难度梯级。所有模型均可联网检索。国产模型（Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash、Qwen4-Max、GLM-5.4）在 Claude Code 框架下作答，GPT 系列在 Codex 框架下作答。每道题至少独立运行两次，由评审模型 GPT-6 Astra（max）对最终证明打分，并辅以人类专家复核。
+
+**单次通过率**
+
+我们以单次通过率衡量模型给出完整、正确证明的能力。各模型均使用其支持的最高推理档位。
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=1dd104e1&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_png%2F7avdgR0YVzIcCjDRPwxEoE6OibblykcWxibKqI2FXAUUsN1YpUkaEjDNkkYaiaa10n12rwicHyZhcusjjnI5xApBZzCuicm6mOUdOsy0WyOBpLT4%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+*图 1：各模型在 140 道开放问题上的单次通过率（pass@1）。*
+
+**成本与效率**
+
+图 2 比较了各模型的平均每题成本。GPT-6.1 Sol 以**每题平均 1.55 美元的成本取得 59.3% 的通过率**，位于图中左上角，在成本与性能上同时领先。其余模型中有四个大致排成一条成本—性能曲线：DeepSeek V4.1 Flash（0.42 美元，20.4%）、Hy4（4.81 美元，26.4%）、Kimi K3.1 Pro（11.31 美元，31.4%）与 GPT-5.6 Sol（14.30 美元，43.9%）；Qwen4-Max（2.79 美元，20.7%）与 GLM-5.4（7.14 美元，16.1%）则落在这条曲线下方。
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=befbe8c9&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_png%2F7avdgR0YVzLVrhiaPDg8YIz8xNG83gQic8Axde0K0RibpMUfKqVoEXqyrFM1BFJSCVMSbl0jjFRIm8cpeoBbAibXDd5xBOED2Aib54nSliaS0NM0w%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+*图 2：通过率与平均每题 API 成本（美元）。*
+
+**幻觉率**
+
+对数学研究而言，成本和通过率并不是全部。一个模型如果经常声称“证完了”，证明里却藏着缺口，对研究者来说反而更危险：审查一份看似完整的错误证明，往往比自己从头思考还要费力。因此我们也比较了模型的幻觉率（图 3）。
+
+除 GPT-6.1 Sol 遥遥领先（1.2%）外，**Hy4 声称解出的答案中只有 9.5% 有误**，低于 Kimi K3.1 Pro 的 14.6% 和 GPT-5.6 Sol 的 19.1%；DeepSeek V4.1 Flash、Qwen4-Max 与 GLM-5.4 则在 40.0%–45.9% 之间。另一方面，在没做出来的尝试中，**Hy4 有 95.7% 会主动说明证明尚未完成**，仅次于 GPT-6.1 Sol。
+
+![](https://wechat2rss.bestblogs.dev/img-proxy/?k=f68d07d8&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_png%2F7avdgR0YVzLLtXj5UKRpOWowz3SmMSVY8f80Xaz4IT5oW0z4BwTaL3tbtuCPeTH69jpsnYq633Z8MzCQ3fldXMSiaktTvibERMdcC3PpwCOicc%2F640%3Fwx_fmt%3Dpng%26from%3Dappmsg)
+
+图 3：左：模型声称已完整证明的答案中，被评审判为有错误或缺口的比例，越低越好。右：交了答案但未通过的尝试中，模型自己承认没做出来的比例，越高越好
+
+**典型样例**
+
+### 1、两个定向点 X 射线能否确定凸体
+
+### 几何断层学研究如何从截面、投影或 X 射线、弦函数等低维信息重建几何体。1961 年，Hammer 提出了这一领域的一个奠基性问题：需要多少张 X 射线，才能唯一确定一个凸体？对于点源 X 射线，1983 年 Falconer 与 Gardner 各自独立证明了，只要两个点源的连线穿过平面凸体，两个定向 X 射线就足以确定它；1986 年，Volčič 证明了任意三个不共线点源的定向 X 射线总能确定一个平面凸体。剩下的情形，即两个点源的连线完全落在凸体之外的情形，一直悬而未决。
+
+Geometric Tomography, Problem 5.1[4]
+
+设凸体 ，点 。定义定向点 X 射线  为从  出发，方向为  的射线与  相交部分的长度（区分  与 ）。设 、 是两个不同的点，且过它们的直线与  不相交。问  是否由  与  在所有平面凸体中唯一确定？
+
+Hy4 给出的答案是**否定的**。它构造了两个不同的平面凸体，从两个点源中的任意一个看去，二者在每个方向上的定向 X 射线数据都相同[5]。
+
+这个命题的证明非常精彩，Hy4 巧妙地在不同的数学分支建立起了新联系。注意到把凸体在每条射线上截出的线段沿原射线平移，其长度不变，该点源的 X 射线读数也就不变，Hy4 为两个点源分别选取这样的平移，在适当坐标下写成两个保面积剪切  和 。只要 ，这个共同的像就保留了区域  在两个点源处的数据。这样，一个几何断层学问题就变成了一个动力学问题，即寻找保面积映射  的不变区域。 
+
+Hy4 算出  在点  附近有一个椭圆型不动点，且其 Birkhoff 扭转系数为 。借助 Baker 的对数线性型下界选取满足丢番图条件的转数，Hy4 用 Moser 扭转定理得到一列环绕不动点、逐渐缩小的不变闭曲线，回到原平面并放大后，曲线及其剪切像都在  意义下趋近于椭圆，因而在尺度足够小时围出严格凸体。剪切使一条非空截段发生了非零位移，所以这两个凸体确实不同。
+
+在此基础上，HyProver 经过一次尝试，解决了评测集中的另一题，即这题的一般情形[6]。一般情形沿用了原证明的核心思路，但要处理任意正指数的加权弦数据，并将平面反例推广到高维，因此需要更多技术细节。
+
+Geometric Tomography, Problem 6.1[4]
+
+设 ，。设凸体 、点  和单位方向 ，定义  在  处的  阶弦函数为
+
+设 、 是两个不同的点。问  是否由在这两点处的  阶弦函数在所有凸体中唯一确定？
+
+### 2、2D 粗糙流场中的扩散能否保证解的正则性
+
+移流扩散方程描述水流搬运染料、染料同时向周围扩散的过程。对于光滑流场，扩散会在正时间改善浓度分布的正则性。当流场只有平方可积性时，一个基本问题是，初始浓度平方可积的解，是否仍会自动获得有限的梯度能量？Bonicatto、Ciampa 和 Crippa 在讨论粗糙流场下的适定性时，专门提出了二维情形，并追问流场固定不变时是否也能出现反例[7]。
+
+Bonicatto–Ciampa–Crippa 问题
+
+在二维环面上考虑 ，其中  是平方可积的散度自由流场。能否找到一个分布解 ，使它的空间平方积分在有限时间内保持有界，梯度的时空平方积分却发散？如果流场  与时间无关，这样的例子还存在吗？
+
+Hy4 + HyProver 构造了一个与时间无关的流场，**同时回答了两问**[8]。在该流场下，存在一个初值，使得移流扩散方程的一个解具有有限的梯度能量，另一个解在每个正时间都保留空间奇性。这一实例划出了二维粗糙流场中扩散正则化的边界，也揭示了分布解的非唯一性。
+
+3、反应扩散能否让浓度等值面一致变平
+
+反应扩散方程描述物质一边在各处增长或消耗，一边向周围扩散的变化过程。它的长时间动力学研究关心传播有多快，也关心传播界面会变成什么形状。Hamel 和 Rossi[9]提出了一个全局问题：如果初始界面在远处越来越平缓，即使高度无界，演化后的等值面能否在整个空间一起变平？
+
+Hamel–Rossi 平坦化猜想
+
+在 （）上考虑反应扩散方程 ，其中  且 。假设方程存在连接  与  的正速度平面行波。取初值 。假设  局部有界，在某个紧集之外连续可微，且当  时 。 记  为浓度等值面  在横向位置  处的高度。则当  时，对每个固定的 ，等值面的横向坡度  对所有  和  一致趋于零。此外，浓度的横向梯度  也在整个  上一致趋于零。
+
+Hy4 + HyProver 证明了这一猜想，**并主动把结论推广到所有浓度水平**[10]。Hy4 证明了给定任意小的坡度上限，过了同一个时间门槛，无论选哪个空间位置，还是选多接近  或  的浓度，等值面的坡度都低于这个上限。证明无需正速度平面行波假设，初始界面的高度也可以无界。
+
+### 4、无权两比特 stoquastic 相互作用能否刻画 StoqMA 复杂度
+
+求解多体量子系统的基态能量是量子物理与量子计算的核心难题。自 Kitaev 奠定哈密顿量复杂度理论以来，寻找承载量子计算复杂度的“极小物理模型”一直是前沿主线。其中无“量子符号问题”的 stoquastic 哈密顿量是研究量子蒙特卡洛模拟与量子退火计算能力的核心模型，对应复杂度类 StoqMA。
+
+该复杂性类以往的二体困难性证明依赖精细调节不同位置上的耦合强度，最近才证明无权三比特 stoquastic 相互作用可达到 StoqMA 完全性[11]，而单比特情况则是平凡的。由于真实物理自旋耦合以二体为主，我们自然有极小局域性下的关键追问：如果彻底去掉权重调节，每处只放同一个固定的两比特相互作用，仅凭有向图的连接方式能否完整刻画 StoqMA 的复杂度？
+
+固定无权两比特 stoquastic 图哈密顿量问题
+
+对一个  实对称且满足非对角元均非正的矩阵 ，给定  个量子比特上的无自环有向边集 ，在每条有向边上作用系数恒为  的 ，构成总哈密顿量
+
+记  为  在整个希尔伯特空间  上的最小本征值。
+
+问题是：是否存在这样一个固定矩阵 ，使得在已知的逆多项式能量间隙 （、 为有理数阈值， 为含一元比特数的实例编码长度）承诺下，判定  还是  是 StoqMA 完全的？
+
+Hy4 + HyProver 解决了这一问题，**并主动把困难实例的能量判定间隙提升到了常数**[12]。Hy4 显式构造了计算基下的有理矩阵
+
+证明仅靠在互异有向边上无权放置 ，全空间基态能量判定问题就已是 StoqMA 完全的，且归约输出的阈值间隙可至少为 。证明无需调节任何耦合权重、无需重复有向边，也不预设固定状态的辅助比特或限制态空间——仅凭二体有向图的连接拓扑即可在统一能量尺度下模拟完整的 StoqMA 计算，同时证明任意可有效逼近的两比特 stoquastic 图问题均属于 StoqMA 类。
+
+**未来展望**
+
+开放数学问题为衡量模型智力提供了天然的分布外测试，是检验模型进步的试金石。与此同时，我们并不认为 AI 做数学的意义在于替代数学家去“刷题”，而是希望 **AI 成为数学家的好助手**，帮助检索散落在各处的文献、尝试不同的证明思路、验证推导中的细节，把研究者从繁琐的试错中解放出来，让他们把精力留给真正需要人类判断的地方——提出好的问题、选择研究方向、判断一个结果是否重要。
+
+要成为可靠的助手，开放是前提。数学家需要看清模型是如何一步步得到结论的，才能理解它，并在它的基础上继续做出更好的工作。因此，我们选择以最开放的方式展示模型的数学能力：**开放 Hy4 模型权重**[13]，**公开完整的推理轨迹**[2]，**并开源 HyProver**[3]，让每一个证明都可以被检验、被复现、被改进。我们希望 Hy4 能成为数学家身边一个开放、诚实、随手可用的研究助手。
+
+除了持续提升模型的智能上限，要做好数学家的助手，我们还将持续改进模型的使用体验。首先是**严谨**，让每一步推理都经得起推敲，引用的结论都核对过前提，做不出来时如实说明。其次是**可读**，让证明书写结构清晰、思路连贯，让数学家读得懂、查得快，而不是一长串只有机器才能消化的推导。
+
+【参考链接】
+
+[1]Hammer P C. The X-Ray Problems: Problem 2[C]//Klee V, ed. Convexity. Providence, RI: American Mathematical Society, 1963: 498-499. <https://www.ams.org/books/pspum/007/pspum007-endmatter.pdf#page=18.>
+
+[2]腾讯Hy4 . Results of benchmark HYM140: Hy4 trajectories[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/Results%20of%20benchmark%20HYM140/README.md#hy4-trajectories.>
+
+[3]腾讯Hy4 . HyProver[CP/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyprover.>
+
+[4]Gardner R J. Geometric tomography[M]. 2nd ed. Cambridge: Cambridge University Press, 2006. DOI: 10.1017/CBO9781107341029.
+
+[5]Hy4. Two directed X-rays with a source line disjoint from the body (HYM032)[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140/52%20open%20mathematical%20problems%20solved%20by%20Hy4/HYM032.>
+
+[6]HyProver. A weighted-shear construction for two-source chord nonuniqueness (HYM034)[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140/13%20more%20open%20mathematical%20problems%20solved%20by%20HyProve/HYM034.>
+
+[7]Bonicatto P, Ciampa G, Crippa G. Weak and parabolic solutions of advection–diffusion equations with rough velocity field[J]. Journal of Evolution Equations, 2024, 24(1): 1. DOI: 10.1007/s00028-023-00919-6. §3.1, Q5.
+
+[8]HyProver. Nonparabolic solutions of planar advection–diffusion with an autonomous L² drift (HYM092)[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140/13%20more%20open%20mathematical%20problems%20solved%20by%20HyProve/HYM092.>
+
+[9]Hamel F, Rossi L. Spreading, flattening, and logarithmic lag for reaction-diffusion equations in ℝᴺ: Old and new results[J/OL]. EMS Surveys in Mathematical Sciences, 2024-09-24. DOI: 10.4171/EMSS/85. Conjecture 3.4.
+
+[10]HyProver. Uniform flattening for asymptotically horizontal subgraphs (HYM080)[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140/13%20more%20open%20mathematical%20problems%20solved%20by%20HyProve/HYM080.>
+
+[11]Hecker E. The Complexity of Single-Interaction Hamiltonians. arXiv:2609.39592, Section 10.
+
+[12]HyProver. Fixed unweighted two-qubit stoquastic graph simulations (HYM072)[EB/OL]. <https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140/13%20more%20open%20mathematical%20problems%20solved%20by%20HyProve/HYM072.>
+
+[13]腾讯Hy4 . Hy4: 模型权重[EB/OL]. <https://huggingface.co/tencent/Hy4/tree/main.>
+
+[阅读原文](https://hy.tencent.com/research/hymath?langVersion=zh)
+
+[跳转微信打开](https://wechat2rss.bestblogs.dev/link-proxy/?k=eb2a719b&r=1&u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzkwODU2OTQyNQ%3D%3D%26mid%3D2247499190%26idx%3D1%26sn%3D3cc009161d0b3bd302aa1ede6ab58885)
