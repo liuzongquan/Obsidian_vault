@@ -1,20 +1,20 @@
 ---
 title: "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions"
-source: "arXiv Papers(cs.AI)"
+source: "arXiv Papers(cs.CL)"
 category: "Research"
-score: 81
-published: "2026-12-03T13:00:00+08:00"
+score: 80
+published: "2026-12-04T13:00:00+08:00"
 link: "https://arxiv.org/abs/2612.04027"
-tags: ["Optio", "音频决策", "System One"]
+tags: ["Optio-Audio-Jev", "音频决策", "Apache-2.0"]
 ---
 
 # Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions
 
-提出Optio统一音频决策读出接口，突破固定选项数限制并开源模型。
+论文提出按选项内容打分的统一音频决策机制 Optio，50 选项任务准确率达 84-91%，模型与代码全开源。
 
 [阅读原文](https://arxiv.org/abs/2612.04027)
 
 ## 内容
 
-arXiv:2612.04027v1 Announce Type: cross
-Abstract: Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per option slot up to a hard maximum (64 choices in Qwen-Audio-Jev, 255 in Jev), and a separate head for each decision type. A slot is trained only if some training question has that many options, so accuracy falls towards chance as soon as a question offers more options than training did, and no question can go past the cap. We propose Optio, a unified readout in which nothing depends on the number of options. Each option in the prompt is followed by an [OPT] token, and the model scores it by matching that token's state against the decision state; yes/no questions become two options and ratings one option per level, so a single readout serves every decision type. With the same data and training as the Jev head, on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B, Optio matches it in-domain, and its advantage grows with the number of options: trained on questions with at most 13 options, it keeps 86-90% accuracy on ESC-50 questions with 50 options, 46 of them never seen in training, where the Jev head falls to 22-24%, and still answers 73-81% of questions with 219 options, about 17 times more than in training and far past the Jev head's cap of 64. It also adapts to rating scales of other lengths and leaves the backbone's own text generation intact. Optio-Audio-Jev is, to our knowledge, the first open family of System One models for audio: we document every design choice with ablations and release the code, the models and a server that accepts the Jev request format.
+arXiv:2612.04027v2 Announce Type: replace-cross
+Abstract: Audio models are increasingly asked for decisions rather than text, for instance: which emotion does the speaker convey, is this voice a deepfake, how natural does this synthetic speech sound. System One models such as Jev, and its audio counterpart Qwen-Audio-Jev, answer such questions in one forward pass with calibrated probabilities, but read them from fixed-size output heads: one trained slot per option position, up to a hard cap (64 options in Qwen-Audio-Jev, 255 in Jev), and a separate head for each decision type. These heads break as soon as a question has more options than the training questions had, and cannot go past the hard cap. We introduce Optio, a unified decision mechanism that scores each option by its content instead of its position. In a single forward pass, Optio encodes each option as the hidden state of an [OPT] token placed after it, and picks the option whose hidden state is closest to the decision's. The same mechanism thus covers any number of options and every decision type, with yes/no questions as two options and ratings as one option per level. Trained on the same data as Qwen-Audio-Jev and compared with it on two open backbones, Qwen2-Audio-7B and Qwen3-Omni-30B-A3B, Optio is as accurate on the training tasks and far ahead beyond them. On ESC-50 questions with 50 options, almost four times more than any training question and 46 of them never seen in training, Qwen-Audio-Jev reaches only 23% accuracy, while Optio reaches 84-91%; and as questions scale to more than 200 options, far beyond Qwen-Audio-Jev's hard cap, Optio still reaches 73-81%. Unlike Qwen-Audio-Jev, which releases no code or weights, Optio-Audio-Jev is fully open: code, training recipes and both models under Apache-2.0, with every design choice documented, to our knowledge the first such release of System One models for audio.

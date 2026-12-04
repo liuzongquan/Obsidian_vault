@@ -2,15 +2,15 @@
 title: "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 85
+score: 81
 published: ""
 link: "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/"
-tags: ["MoE训练", "Ironwood TPU", "8K芯片"]
+tags: ["Ironwood", "FSDP", "Expert Parallelism"]
 ---
 
 # Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips
 
-谷歌详解用MaxText与JAX在8192颗Ironwood芯片上训练DeepSeek级MoE的基准方法与优化策略。
+Google 介绍用 MaxText 与 JAX 将 DeepSeek-V3 等 MoE 模型扩展至 8192 颗 Ironwood 芯片的训练策略。
 
 [阅读原文](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/)
 
