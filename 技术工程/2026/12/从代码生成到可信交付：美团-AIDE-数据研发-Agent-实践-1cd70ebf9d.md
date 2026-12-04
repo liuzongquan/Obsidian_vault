@@ -2,7 +2,7 @@
 title: "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 82
+score: 78
 published: ""
 link: "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"
 tags: ["美团AIDE", "数据研发Agent", "人机协同"]
@@ -10,7 +10,7 @@ tags: ["美团AIDE", "数据研发Agent", "人机协同"]
 
 # 从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践
 
-美团技术团队分享 AIDE 数据研发 Agent 实践，将跨系统研发流程重构为 AI 原生流程并保留人工确认点。
+美团分享AIDE数据研发Agent实践，把跨系统操作精简为5个命令，关键变更保留人工确认。
 
 [阅读原文](https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html)
 

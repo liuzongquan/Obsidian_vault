@@ -2,15 +2,15 @@
 title: "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践"
 source: "美团技术团队"
 category: "技术工程"
-score: 78
+score: 76
 published: ""
 link: "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html"
-tags: ["Agent评测", "商家助手", "Benchmark"]
+tags: ["Agent评测", "商家AI助手", "Benchmark"]
 ---
 
 # 《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践
 
-美团以商家广告助手为例，介绍从业务SOP与Bad Case构建Agent Benchmark并闭环优化的方法。
+美团以商家广告助手巡检任务为例，介绍业务Benchmark构建、评测器校准与错误分析闭环。
 
 [阅读原文](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html)
 
