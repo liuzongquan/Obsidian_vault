@@ -1,0 +1,20 @@
+---
+title: "Causally aware reinforcement learning agents for autonomous cyber defence"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 74
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.04458"
+tags: ["因果奖励", "网络防御", "PPO"]
+---
+
+# Causally aware reinforcement learning agents for autonomous cyber defence
+
+将因果奖励模型接入改进PPO用于自主网络防御，在YAWNING-TITAN多场景中蓝方胜率较基线提升17%-40%。
+
+[阅读原文](https://arxiv.org/abs/2612.04458)
+
+## 内容
+
+arXiv:2612.04458v1 Announce Type: cross
+Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as Reinforcement Learning (RL) have been used to train agents in cyber adversarial games. One primary challenge is how contextual information could be integrated into RL models to create agents which adapt their behaviour to adversarial posture. Two desirable characteristics identified for such models are that they should be interpretable and causal. To address this challenge, we propose an approach through the integration of a causal rewards model with a modified Proximal Policy Optimisation (PPO) agent in Meta's MBRL-Lib framework. Our RL agents are trained and evaluated against a range of cyber-relevant scenarios in the Dstl YAWNING-TITAN (YT) environment. We have constructed and experimented with two types of reward functions to facilitate the agent's learning process. Evaluation metrics include, among others, games won by the defence agent (blue wins), episode length, healthy nodes and isolated nodes. Results show that, over all scenarios, our causally aware agent achieves better performance than causally-blind state-of-the-art benchmarks in these scenarios for the above evaluation metrics. In particular, with our proposed High Value Target (HVT) rewards function, which aims not to disrupt HVT nodes, the number of isolated nodes is improved by 17% and 18% against the model-free and Neural Network (NN) model-based agents across all scenarios. More importantly, the overall performance improvement for the blue wins metric exceeded that of model-free and NN model-based agents by 40% and 17%, respectively, across all scenarios.

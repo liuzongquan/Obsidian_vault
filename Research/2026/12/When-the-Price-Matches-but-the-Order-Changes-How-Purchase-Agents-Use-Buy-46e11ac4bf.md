@@ -1,0 +1,20 @@
+---
+title: "When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 76
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.05226"
+tags: ["购物Agent", "买家授权", "支付审批"]
+---
+
+# When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval
+
+研究购物助手在支付前获取买家授权的接口，发现Qwen、Gemma等在显示信息不全时未读取授权即放行隐藏变更订单。
+
+[阅读原文](https://arxiv.org/abs/2612.05226)
+
+## 内容
+
+arXiv:2612.05226v1 Announce Type: cross
+Abstract: We study a checkout interface that lets a purchase assistant retrieve buyer approval before requesting payment. For synthetic checkouts, we log retrieval before a fixed-rule guard permits or blocks payment. Two equally likely buyer histories can share an abbreviated display yet require opposite actions. Without distinguishing evidence, a policy with randomness independent of the hidden history incurs at least one expected error per pair. Qwen and Gemma each forwarded all six hidden substitutions, merchant or order changes omitted from the display, without reading approval. Mistral read all six approvals and still forwarded them. Full approval removed all six errors for Qwen and Gemma while preserving all ten eligible continuations. In one paid hosted run, Gemma 4 31B and Nemotron 3 Ultra answered both histories in each abbreviated pair identically without lookup, making six errors on six pairs each: Gemma forwarded all six hidden substitutions; Nemotron forwarded four and held both histories in the other two. Neither forwarded any with full approval. On twelve new checkout pairs, Qwen and Gemma each handled nine correctly with inline approval and all twelve with a separate prefetched record of the same facts. Mistral handled two with either full-information view. With abbreviated displays and required function selection, hosted Ling 3.2 Flash requested all sixteen ambiguous records and held all seven visibly invalid checkouts yielding a first action. Four of 24 trials remained unresolved. A verified yes/no identity-match bit withheld all six alternative buyer identifiers from Qwen and Gemma through their final decisions; Mistral retrieved all six. Checks reconciled 284 released test transfers on disposable ledgers and traced eight fresh model decisions through a local merchant order book. Auditing only settled payments would miss unsupported requests and unnecessary disclosure.

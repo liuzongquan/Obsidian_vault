@@ -1,0 +1,20 @@
+---
+title: "CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 82
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2606.00123"
+tags: ["CardioLens", "心脏MRI", "MLLM评测"]
+---
+
+# CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations
+
+构建47万切片、1.3万问答的多序列心脏MRI评测集，24个MLLM整体表现差且随工作流递降。
+
+[阅读原文](https://arxiv.org/abs/2606.00123)
+
+## 内容
+
+arXiv:2606.00123v2 Announce Type: replace-cross
+Abstract: Multimodal Large Language Models (MLLMs) have shown strong performance on medical public benchmarks, but existing evaluations remain limited as clinically grounded assessments because they often rely on isolated inputs lacking study-level structure and simplified, recognition-style tasks that are far from real diagnostic workflows. We introduce CardioLens, a leakage-resistant evaluation testbed using multi-sequence Cardiovascular Magnetic Resonance (CMR), constructed from non-public hospital archives via a rigorous report-to-QA construction and verification pipeline. CardioLens is built from 473,896 slices and 13,494 verified QA pairs across 4D Cine, LGE, perfusion, and T2-weighted imaging, and evaluates three stages of CMR interpretation: image understanding, report generation, and disease diagnosis. Across 24 state-of-the-art MLLMs, CardioLens reveals a substantial clinical reality gap. Models perform poorly overall, with performance degrading along the CMR workflow. Confusion analysis further reveals a category-collapse failure mode: models often default to frequent abnormal categories rather than reliably distinguishing clinical categories. To assess the influence of MLLM-compatible input construction, we compare random, clinically-motivated, and data-driven selection protocols under different slice budgets; performance changes only marginally, typically by about 1\%. Explicit reasoning prompts also fail to rescue performance, with reduced recall suggesting a shift toward more conservative predictions. These results show that current MLLMs remain far from reliable CMR interpretation, where clinical decisions require integrating distributed evidence across sequences, views, and temporal phases. By exposing where and how current MLLMs fall short, CardioLens provides a clinically grounded testbed for developing the next generation of MLLMs toward real-world clinical deployment.

@@ -2,19 +2,19 @@
 title: "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI"
 source: "arXiv Papers(cs.AI)"
 category: "Research"
-score: 68
-published: "2026-12-02T13:00:00+08:00"
+score: 74
+published: "2026-12-04T13:00:00+08:00"
 link: "https://arxiv.org/abs/2612.00874"
-tags: ["决策智能", "AI治理", "分层架构"]
+tags: ["决策智能", "五层架构", "AI治理"]
 ---
 
 # Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI
 
-提出五层决策智能框架，用于高风险场景下AI授权决策的治理与可测命题设计。
+提出五层决策智能框架DIF，用于高风险场景下AI决策的授权委派与治理。
 
 [阅读原文](https://arxiv.org/abs/2612.00874)
 
 ## 内容
 
-arXiv:2612.00874v1 Announce Type: new
+arXiv:2612.00874v2 Announce Type: replace
 Abstract: Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This transition creates an opportunity to turn distributed knowledge into coordinated action and pursue organizational outcomes through continuous decision-making. Yet an organization can go wrong while every AI output passes review. Decision reliability emerges from the sociotechnical system through which decisions are constructed, authorized, executed, and evaluated. Drawing on organizational decision-making, data governance, meaningful human control, and system safety, we propose the Decision Intelligence Framework (DIF), a five-layer architecture for governing AI in high-stakes decision-making. Governed decision capability rests on five complementary layers: Truth, Context, People, Tooling, and Decision. Their interdependencies establish the conditions for progressive delegation while addressing strategic drift, false coherence, productivity theater and convergence toward the average, unowned decisions, and decision hacking. We formalize the conditions for action clearance and derive how improvements in complementary capabilities can expand the set of eligible decisions without changing the underlying AI model. A governed delegation frontier connects this expansion to organizational value, risk, and the cost of control. Five testable propositions and associated measures provide a basis for evaluating this relationship across successive decisions. By connecting output-level reliability with system-level decision reliability, the DIF proposes how decision infrastructure can support the transition from individual assistance to governed, outcome-directed decision systems while preserving strategic alignment, epistemic integrity, and accountability.

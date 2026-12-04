@@ -1,0 +1,20 @@
+---
+title: "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 80
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.04583"
+tags: ["作业车间调度", "强化学习", "Max-Plus"]
+---
+
+# Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models
+
+论文用19维神经网络替代线性派工策略，无需测试时搜索即在六种车间设置上优于MPC-1+。
+
+[阅读原文](https://arxiv.org/abs/2612.04583)
+
+## 内容
+
+arXiv:2612.04583v1 Announce Type: new
+Abstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts are resolved. Prior work used this recursion as a reinforcement learning (RL) environment for repetitive job shops with due-date tracking. Its linear dispatching policy beat classical rules, but it trailed a one-round model-predictive controller (MPC-1+) by 13-37% on larger shops unless it sampled and evaluated a hundred schedules per round at decision time. We ask whether a richer policy removes the need for this search. In the same Giffler-Thompson scheme, a neural network with 19 features replaces the linear score, which used 7. A second network learns state-dependent release dates. Both are trained jointly with a PPO update adapted to this hybrid action. Features are normalized per period and scores are computed per operation, so one network runs on shops of any size. We test six settings, from 3x3 to 10x5 shops with exact and noisy durations. With no test-time search, the greedy policy has a lower mean cost than MPC-1+ in all six, by 6.0-52.3%, and decides 37-91 times faster. It also beats the earlier search-augmented controller in four settings. On two shops, the learned release dates beat the best constant offset by 8-15%. Policies also transfer to larger shops. A policy trained on 20x10 shops and run zero-shot on 50x20 shops reaches a cost ratio of 0.31 against the best tuned rule, and beats that rule on all 40 test instances.

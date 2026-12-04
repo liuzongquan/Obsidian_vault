@@ -1,0 +1,20 @@
+---
+title: "CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory"
+source: "arXiv Papers(cs.AI)"
+category: "Research"
+score: 75
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.05197"
+tags: ["CoPlan", "户型设计", "空间记忆"]
+---
+
+# CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory
+
+CoPlan以几何-语义-反馈表示与自适应空间记忆支持户型协同设计，并提出IFCD基准。
+
+[阅读原文](https://arxiv.org/abs/2612.05197)
+
+## 内容
+
+arXiv:2612.05197v1 Announce Type: new
+Abstract: Floorplan design involves repeated discussions between users and designers as they clarify requirements and revise layouts together. We refer to this process as interactive floorplan co-design. Each revision must satisfy the latest request, preserve compatible earlier requirements, and coordinate changes to room geometry and openings. Existing methods perform well on generation and reconstruction but struggle to follow evolving instructions. To address this gap, we introduce CoPlan, a training-free large language model (LLM) workflow. Its Geometry-Semantics-Feedback Representation (GSFR) links instances, relations, and intentions to geometric checks and localized feedback, supporting relational reasoning and instance-level revisions. To reconcile evolving requirements and reuse applicable experience, Adaptive Spatial Memory (ASM) maintains active requirements, records unresolved conflicts for clarification, and consolidates validation-backed experience into conditional lessons. For floorplan evaluation, previous studies use IoU and FID to assess overlap and visual similarity, and graph edit distance (GED) to compare connectivity. These metrics do not directly evaluate requirement satisfaction or geometric validity, and connectivity agreement alone does not establish functional usability. We therefore introduce the Interactive Floorplan Co-Design (IFCD) benchmark and a reference-free evaluation framework covering these dimensions. On RPLAN and CubiCasa5K, CoPlan improves requested-edit satisfaction, retention, and functional usability over the evaluated LLM baselines. CoPlan also achieves the highest generation IoU among the evaluated LLM methods.

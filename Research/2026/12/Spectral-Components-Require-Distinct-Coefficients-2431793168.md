@@ -1,0 +1,20 @@
+---
+title: "Spectral Components Require Distinct Coefficients"
+source: "arXiv Papers(cs.CV)"
+category: "Research"
+score: 78
+published: "2026-12-04T13:00:00+08:00"
+link: "https://arxiv.org/abs/2612.05565"
+tags: ["模型合并", "谱系数", "CLIP"]
+---
+
+# Spectral Components Require Distinct Coefficients
+
+提出在正交基上联合学习分量级谱系数，缩小模型合并与专家预测差异，多任务准确率提升。
+
+[阅读原文](https://arxiv.org/abs/2612.05565)
+
+## 内容
+
+arXiv:2612.05565v1 Announce Type: new
+Abstract: Model merging combines task-specific experts into a single multi-task model without joint retraining. Cross-task orthogonalization eliminates overlap between the retained task subspaces in weight space, yet the merged model's predictions still differ from those of the task experts. We show that reweighting retained spectral components reduces this expert discrepancy while keeping their directions fixed. We find that spectral components from the same task and layer affect expert discrepancy differently and therefore require distinct coefficients. Accordingly, we jointly learn component-wise spectral coefficients in this fixed orthogonal basis by matching expert predictions on a small set of calibration inputs, without labels or test-time data. Across three CLIP backbones and benchmarks of 8, 14, and 20 tasks, our method achieves the highest accuracy among the evaluated methods in all nine settings. On ViT-B/32, it improves normalized accuracy over the strongest baseline by 3.2, 4.0, and 6.3 percentage points with 8, 14, and 20 tasks, respectively. Experiments on MergeBench further show improvements over the evaluated merging baselines for both base and instruction-tuned Llama-3.2-3B models.
