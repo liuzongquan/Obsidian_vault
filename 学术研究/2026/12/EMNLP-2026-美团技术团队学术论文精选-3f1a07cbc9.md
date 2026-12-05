@@ -2,15 +2,15 @@
 title: "EMNLP 2026 | 美团技术团队学术论文精选"
 source: "美团技术团队"
 category: "学术研究"
-score: 78
+score: 80
 published: ""
 link: "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html"
-tags: ["EMNLP 2026", "LTS-Agent", "论文精选"]
+tags: ["EMNLP 2026", "LTS-Agent", "Latent-GRPO"]
 ---
 
 # EMNLP 2026 | 美团技术团队学术论文精选
 
-美团技术团队精选12篇EMNLP 2026主会长文，覆盖流式语音、GRPO改进、评估框架等方向。
+美团技术团队精选12篇被EMNLP 2026主会收录的论文，涵盖流式语音Agent、无验证器强化学习等方向。
 
 [阅读原文](https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html)
 

@@ -2,15 +2,15 @@
 title: "美团 LongCat-2.5 正式开源：从看见，到抵达"
 source: "美团技术团队"
 category: "技术工程"
-score: 88
+score: 90
 published: ""
 link: "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html"
-tags: ["LongCat-2.5", "1.6T参数", "MIT开源"]
+tags: ["LongCat-2.5", "1.6万亿参数", "MIT协议"]
 ---
 
 # 美团 LongCat-2.5 正式开源：从看见，到抵达
 
-美团以MIT协议开源原生多模态模型LongCat-2.5，1.6T总参数、480亿激活、百万上下文。
+美团以MIT协议开源LongCat-2.5，1.6万亿参数MoE、百万上下文，面向长程智能体与视觉编程。
 
 [阅读原文](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)
 

@@ -2,15 +2,15 @@
 title: "Bringing Google Antigravity to Your Eclipse IDE!"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 76
+score: 80
 published: ""
 link: "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
-tags: ["Antigravity", "Eclipse", "Gemini智能体"]
+tags: ["Antigravity", "Eclipse插件", "Gemini Agent"]
 ---
 
 # Bringing Google Antigravity to Your Eclipse IDE!
 
-Google Antigravity扩展上架Eclipse市场，将Gemini驱动的自主编码智能体引入企业IDE工作区。
+Google Antigravity登陆Eclipse市场，将Gemini驱动的自主Agent引入企业IDE工作区。
 
 [阅读原文](https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/)
 

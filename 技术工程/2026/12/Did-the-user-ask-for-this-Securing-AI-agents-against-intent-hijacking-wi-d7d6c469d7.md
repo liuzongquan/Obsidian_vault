@@ -2,15 +2,15 @@
 title: "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 82
+score: 84
 published: ""
 link: "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/"
-tags: ["语义治理", "意图劫持", "AgentDojo"]
+tags: ["语义治理策略", "意图劫持", "AgentDojo"]
 ---
 
 # Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies
 
-谷歌提出语义治理策略，在执行前校验工具调用，AgentDojo上攻击成功率从48.7%降至0.9%。
+Google提出语义治理策略校验Agent工具调用，在AgentDojo上将攻击成功率从48.7%降至0.9%。
 
 [阅读原文](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/)
 
