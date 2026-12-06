@@ -5,12 +5,12 @@ category: "技术工程"
 score: 64
 published: ""
 link: "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/"
-tags: ["Google Pay", "动态按钮API", "支付转化"]
+tags: ["Google Pay", "PayerMax", "动态按钮API"]
 ---
 
 # How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button
 
-PayerMax接入Google Pay动态按钮API，结账转化率提升6.3%，支付成功率提升3.8%。
+PayerMax 集成 Google Pay 动态按钮 API，结账转化率提升 6.3%，支付成功率提升 3.8%。
 
 [阅读原文](https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/)
 

@@ -2,15 +2,15 @@
 title: "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 80
+score: 79
 published: ""
 link: "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/"
-tags: ["On-Policy RL", "TPU v5p", "JAX"]
+tags: ["On-Policy RL", "TPU v5p", "Tunix"]
 ---
 
 # Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch
 
-Google 用 JAX 与 Pallas 在 64 颗 TPU v5p 上消除 on-policy RL 训练与推理的浮点 logprob 漂移。
+利用 JAX 与 Pallas 方案在 64 颗 TPU v5p 上消除 on-policy RL 训练与推理的浮点 logprob 偏差。
 
 [阅读原文](https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/)
 

@@ -5,12 +5,12 @@ category: "技术工程"
 score: 82
 published: ""
 link: "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"
-tags: ["Ironwood", "DeepSeek-V3", "MoE训练"]
+tags: ["DeepSeek-V3", "Ironwood TPU", "batch-split调度"]
 ---
 
 # Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance
 
-Google Cloud 披露在最多 8192 颗 Ironwood TPU 上预训练 DeepSeek-V3 671B 的优化细节与批次拆分调度。
+Google Cloud 在 8192 颗 Ironwood TPU 上基准测试 DeepSeek-V3 671B 预训练，提出 batch-split 调度隐藏通信开销。
 
 [阅读原文](https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/)
 

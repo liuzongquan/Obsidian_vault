@@ -2,15 +2,15 @@
 title: "Check what your AI agents do before they do it, with Semantic governance policies"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 77
+score: 75
 published: ""
 link: "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/"
-tags: ["语义治理策略", "Agent Gateway", "提示注入"]
+tags: ["语义治理策略", "Agent Gateway", "提示注入防护"]
 ---
 
 # Check what your AI agents do before they do it, with Semantic governance policies
 
-Google 推出语义治理策略，在执行前内联校验 Agent 的每次工具调用，防越权共享与提示注入。
+谷歌推出语义治理策略，在执行前逐一校验 Agent 的工具调用是否符合用户意图与自然语言规则。
 
 [阅读原文](https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/)
 

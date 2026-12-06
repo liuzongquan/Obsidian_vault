@@ -2,15 +2,15 @@
 title: "Agents are sessions, not requests: size GKE node pools for AI agent sessions"
 source: "Google Developers Blog"
 category: "技术工程"
-score: 75
+score: 72
 published: ""
 link: "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/"
-tags: ["GKE", "Agent Substrate", "会话调度"]
+tags: ["GKE", "Agent Substrate", "会话编排"]
 ---
 
 # Agents are sessions, not requests: size GKE node pools for AI agent sessions
 
-Google 介绍用 Agent Substrate 与 AX 将空闲 Agent 会话挂起到对象存储，GKE 节点成本最多降低 40%。
+提出将 Agent 会话视为长驻会话，用 Agent Substrate 将空闲会话停放至对象存储，可降低节点成本最高 40%。
 
 [阅读原文](https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/)
 
